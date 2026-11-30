@@ -282,11 +282,25 @@ Profile text is stored in the database, so it shows on the live site as soon as 
 ```bash
 printf '%s\n' https://www.nigeriandirectory.com.ng/education/universities/<state>/<city>/<slug>/ > urls.txt
 python3 -I tools/content/measure_pages.py --file urls.txt     # run twice, a few minutes apart
-tools/content/request_reindex.sh urls.txt                     # IndexNow now; prints the Google checklist
+tools/content/request_reindex.sh urls.txt                     # IndexNow, then Google (API if a key is set)
+node tools/content/google_index.mjs inspect --file urls.txt    # a few days later: is each page indexed?
 ```
 
 - Every page must show `200`, words at or above the bar, `faqpage yes` and no `NOINDEX`.
-- **Google:** there is no API for "Request indexing" on ordinary pages. The site owner opens Search Console, inspects each URL and presses **Request indexing** (there is a daily quota, so do the most important pages first), then resubmits `sitemap.xml`.
+- **Google, from the session (`tools/content/google_index.mjs`).** This needs a service-account key; see the one-time setup below. The `all` step run by `request_reindex.sh` does three things:
+  1. It sends an Indexing API `URL_UPDATED` notice for each URL. Google documents that API only for job-posting and livestream pages; for other pages it is a nudge that may be ignored, with a 200/day default quota.
+  2. It resubmits `sitemap.xml` through the Search Console API. This is the supported signal, and the loader already moved `lastmod`.
+  3. It runs the URL Inspection API to print each page's real state: verdict, coverage, last crawl, robots and fetch result.
+
+  Re-run `inspect` a few days later and record the result in the batch report. A page reported as "Crawled – currently not indexed" or "Discovered – currently not indexed" needs more original content or more internal links, not more submissions.
+- **Google, by hand (still the strongest single request):** in Search Console, use URL inspection, then **Request indexing**. This step has no API. There is a daily quota, so do the most important pages first.
+- **One-time Google setup (owner):**
+  1. In Google Cloud, create a project and enable **Google Search Console API** and **Web Search Indexing API**.
+  2. Create a service account and a JSON key.
+  3. In Search Console, under Settings, then Users and permissions, add the service account's email as an **Owner** of the property.
+  4. Put the key in the cloud environment as the environment variable `GOOGLE_SERVICE_ACCOUNT_JSON`. The raw JSON or its base64 both work. Never paste it into chat.
+  5. If the property is a URL-prefix one, also set `GSC_SITE` (for example `https://www.nigeriandirectory.com.ng/`). The default is `sc-domain:nigeriandirectory.com.ng`.
+  6. Test with `node tools/content/google_index.mjs check`.
 - **Local preview (only if needed before loading):**
   ```bash
   cd frontend && rm -rf .next/cache/fetch-cache
@@ -342,7 +356,8 @@ Also report:
 | `tools/content/validate_profile.py` | Rules check (CI job `content-check`) |
 | `tools/content/load_profiles.mjs` | Safe, transactional load into the database |
 | `tools/content/measure_pages.py` | Live word count, FAQPage, noindex |
-| `tools/content/request_reindex.sh` | IndexNow submission and Google checklist |
+| `tools/content/request_reindex.sh` | IndexNow submission, then Google via the API (or the manual checklist) |
+| `tools/content/google_index.mjs` | Google: `check`, `sitemap`, `inspect`, `notify`, `all` (service-account key) |
 | `.circleci/config.yml` | CI |
 | `.claude/skills/rich-page-upgrade/SKILL.md` | Instructions for Claude sessions to follow this playbook |
 

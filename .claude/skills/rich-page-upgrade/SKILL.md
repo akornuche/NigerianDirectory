@@ -25,7 +25,7 @@ Read `documents/CONTENT_PLAYBOOK.md` in full before doing anything else, and fol
 5. **Validate.** `python3 -I tools/content/validate_profile.py backend/database/profiles/<id>.json` must pass.
 6. **Load.** `node tools/content/load_profiles.mjs --dry-run …`, then the same command without `--dry-run`. Propose row updates (name, head) to the owner, backing up the old values first.
 7. **Publish.** Commit the profile files and open a PR. CircleCI must be green, including `content-check`. Merge only on the owner's "merge".
-8. **Verify and re-index.** Run `measure_pages.py` twice, then `tools/content/request_reindex.sh urls.txt`. IndexNow goes out automatically; hand the owner the Google Search Console list.
+8. **Verify and re-index.** Run `measure_pages.py` twice, then `tools/content/request_reindex.sh urls.txt`. That sends IndexNow, and Google too when `GOOGLE_SERVICE_ACCOUNT_JSON` is set (Indexing API notice, sitemap resubmission and URL inspection). A few days later, run `node tools/content/google_index.mjs inspect --file urls.txt` and report each page's real index state. Without a key, hand the owner the Search Console list.
 9. **Report.** Send the before/after table, what was unverifiable, any row changes found, the PR link and the re-index status (playbook section 11).
 
 If something new goes wrong (a blocked site, a cache trap, a misleading source), add it to the playbook's section 3 and section 5.3 in the same PR, so the next batch doesn't repeat it.
