@@ -28,7 +28,7 @@ const EDITABLE = {
     accreditation: 'text', year_chartered: 'year', postgraduate: 'bool', distance_learning: 'bool',
     enriched_history: 'text', enriched_academics: 'text', enriched_campus_info: 'text',
     enriched_student_life: 'text', meta_title: 'text', meta_description: 'text',
-    content_sources: 'json', field_sources: 'json',
+    content_sources: 'json', field_sources: 'json', profile: 'json',
 };
 const GENDERS = ['co-ed', 'boys-only', 'girls-only'];
 const STATUSES = ['verified', 'unverified', 'rejected'];

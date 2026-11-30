@@ -1,0 +1,394 @@
+{
+ "id": 351,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Ahmadu Bello University at a glance",
+   "paragraphs": [
+    "Ahmadu Bello University (ABU) is a federal public research university in Zaria, Kaduna State. It opened on 4 October 1962 as the University of Northern Nigeria and bears the name of Sir Ahmadu Bello, who in 1954 became the first Premier of Northern Nigeria. His former residence in Kaduna, Arewa House, is now a museum and research centre managed by the university. It runs two campuses in Zaria: Samaru, home to the Senate Building, most faculties and the admission of new students, and Kongo, near Zaria old city, home to the faculties of Law and Administration.",
+    "ABU is one of the biggest universities in Africa. Wikipedia describes it as having four colleges, three schools, 18 faculties, 110 academic departments, 17 centres and seven institutes, with more than 600 professors, about 3,000 academic staff, over 7,000 non-teaching staff and more than 400 postgraduate programmes. Its land area of about 7,000 hectares makes it, by Wikipedia's account, the largest university in sub-Saharan Africa by land occupied. Wikidata records 41,555 students in 2019.",
+    "ABU's reach extends well beyond Zaria. It nurtured two other universities, Bayero University Kano and Abubakar Tafawa Balewa University, Bauchi, and about 30 colleges of education, polytechnics and schools of basic studies are affiliated to it. Wikipedia notes that, more than any other Nigerian university, it has drawn students from every state of the federation."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahmadu Bello University",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    },
+    {
+     "title": "Wikidata: Ahmadu Bello University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q401034"
+    },
+    {
+     "title": "Wikipedia: Ahmadu Bello",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of Ahmadu Bello University",
+   "paragraphs": [
+    "When Nigeria became independent on 1 October 1960, its only degree-awarding institution was at Ibadan. The Ashby Report, published a month earlier, backed proposals for a university in each region. In May 1960 the Northern Region had upgraded the School of Arabic Studies in Kano into the Ahmadu Bello College for Arabic and Islamic Studies, and after Ashby it chose to build a University of Northern Nigeria at Zaria. The new university absorbed the Nigerian College of Arts, Science and Technology at Samaru, the Ahmadu Bello College in Kano, the Agricultural Research Institute at Samaru, the Institute of Administration at Zaria and the Veterinary Research Institute at Vom. The Northern Region legislature passed its founding law in 1961.",
+    "ABU opened on 4 October 1962 with four faculties, 15 departments and 426 students, only 147 of them from the North, reflecting how far northern education had lagged under colonial rule. Its first vice-chancellor, the New Zealander Norman Alexander, built up staff, departments and buildings; by 1966 there were a thousand students. In the first round of appointments, the only Nigerian academics were the mathematician Iya Abubakar and the educationist Adamu Baikie.",
+    "Alexander's successor, the paediatrician Ishaya Shuaibu Audu, born in Wusasa near Zaria, was ABU's first Nigerian vice-chancellor. The university kept growing through the crises of 1966, and in 1968 it created a School of Basic Studies to prepare more northern students for degree study. Ten years after opening it had more than 7,000 students and 2,333 graduates; by comparison, the University of Ibadan had graduated 615 in its first ten years. From 1975 a Graduate Assistantship programme trained ABU's best graduates as future staff, and the share of expatriate lecturers fell rapidly.",
+    "Harder years followed. Funding fell sharply in the 1980s under the Structural Adjustment Programme, and in May 1986 security forces killed 20 demonstrators and bystanders at a peaceful campus rally against the programme. ABU's Kano campus, renamed Abdullahi Bayero College, taught Hausa, Arabic and Islamic studies, and ABU went on to nurture Bayero University Kano. On 5 February 2025 the Governing Council appointed Professor Adamu Ahmed vice-chancellor, and he took over from Professor Kabiru Bala on 30 April 2025."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahmadu Bello University",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    },
+    {
+     "title": "ABU: Prof. Adamu Ahmed takes over as 13th Vice-Chancellor",
+     "url": "https://abu.edu.ng/?p=9721"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "ABU has 18 faculties, more than 100 academic departments and over 400 postgraduate programmes, reflecting its aim to become a postgraduate-centred university. Vice-chancellors normally serve one five-year, non-renewable term, with a chancellor as ceremonial head. Faculties and departments listed by Wikipedia include those below."
+   ],
+   "items": [
+    {
+     "name": "Arts",
+     "detail": "African Languages and Cultures; Arabic; Archaeology and History; English and Literary Studies; French; History; Philosophy; Theatre and Performing Arts."
+    },
+    {
+     "name": "Education",
+     "detail": "Educational Psychology and Counselling; Arts and Social Science Education; Library and Information Science; Vocational and Technical Education; Human Kinetics and Health Education; Science Education; Educational Foundations and Curriculum."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Electrical and Computer; Mechanical; Metallurgical and Materials; Computer; Electronics and Telecommunication; Civil; Chemical; Agricultural and Bio-Resources; Water Resources and Environmental; Polymer and Textile Engineering."
+    },
+    {
+     "name": "Environmental Design",
+     "detail": "Architecture; Building; Fine Arts; Geomatics; Glass and Silicone Technology; Industrial Design; Urban and Regional Planning; Quantity Surveying."
+    },
+    {
+     "name": "Life Sciences",
+     "detail": "Biochemistry; Biology; Botany; Microbiology; Zoology."
+    },
+    {
+     "name": "Physical Sciences",
+     "detail": "Chemistry; Computer Science; Geography; Geology; Mathematics; Physics; Statistics; Polymer and Textile Science."
+    },
+    {
+     "name": "Veterinary Medicine",
+     "detail": "Veterinary Medicine; Anatomy; Microbiology; Physiology; Pathology; Parasitology and Entomology; Pharmacology and Toxicology; Public Health and Preventive Medicine; Surgery and Radiology; Theriogenology and Production."
+    },
+    {
+     "name": "Administration (Kongo campus)",
+     "detail": "Accounting; Business Administration; Public Administration; Local Government and Development Studies."
+    },
+    {
+     "name": "Agriculture",
+     "detail": "Soil Science; Agricultural Economics; Agricultural Extension and Rural Development; Agronomy; Animal Science; Crop Protection; Plant Science."
+    },
+    {
+     "name": "Law (Kongo campus)",
+     "detail": "Public Law; Private Law; Commercial Law; Islamic Law."
+    },
+    {
+     "name": "Business School",
+     "detail": "Accounting; Actuarial Science and Insurance; Banking and Finance; Business Administration; Economics; Marketing."
+    },
+    {
+     "name": "Basic Medical Sciences",
+     "detail": "Faculty of Basic Medical Sciences."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahmadu Bello University – faculties and schools",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "ABU's general UTME cut-off for the 2025/2026 session was 180, according to Legit.ng, and Wikipedia gives the same minimum. Candidates need at least five O'Level credits in WAEC, NECO or SSCE, including Mathematics, English Language and other subjects relevant to the course. Legit.ng adds that the JAMB result must be no more than three years old.",
+    "Scoring 180 only qualifies you for ABU's Post-UTME screening, which is managed through the portal at portal.abu.edu.ng, where candidates register, pay, download documents and check their screening status. Competitive courses such as Medicine, Law, Pharmacy and the engineering programmes need higher scores. ABU had not published its 2026/2027 departmental cut-off marks in any source we could verify, so check the portal before choosing a course."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: Ahmadu Bello University courses, school fees and cut-off mark",
+     "url": "https://www.legit.ng/1089094-abu-zaria-courses.html"
+    },
+    {
+     "title": "Wikipedia: Ahmadu Bello University – admission requirements",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "As a federal university, ABU does not charge Nigerian undergraduates tuition, but it does levy registration and service charges. Legit.ng reports that ABU's 2026 charges for Nigerian students range from ₦66,500 to ₦95,750, depending on the course. These are third-party figures; your exact charges will appear on your ABU portal invoice.",
+    "Hostel charges are separate. Because hostel places do not meet demand, new students should plan their accommodation early (see below)."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: Ahmadu Bello University courses, school fees and cut-off mark",
+     "url": "https://www.legit.ng/1089094-abu-zaria-courses.html"
+    }
+   ]
+  },
+  {
+   "id": "hostels",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "ABU's halls of residence, such as Umar Suleiman Hall, do not have enough beds for every student who wants to live on campus. Wikipedia notes that many new students are stranded at the start of each session, and that the lucky ones find squatting space with friends or relatives who already have rooms. Lecture rooms are also under pressure, with clashes over venues in busy morning slots.",
+    "Campus life is shaped by ABU's mix of students from every part of Nigeria. Its best-known event is the annual ABU Zaria Cultural Carnival, which brings together students, cultural associations, staff, traditional title holders and the wider community to celebrate Nigeria's ethnic and cultural traditions.",
+    "The university also runs demonstration primary and secondary schools, extension and consultancy services, and a Division of Agricultural Colleges, so the campus community extends well beyond its degree students."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahmadu Bello University",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Few Nigerian universities have produced as many national leaders as ABU: vice-presidents, chief justices, central bank governors, inspectors-general of police, governors and ministers. Wikipedia's list of alumni includes the following."
+   ],
+   "items": [
+    {
+     "name": "Atiku Abubakar",
+     "detail": "Former Vice-President of Nigeria."
+    },
+    {
+     "name": "Oladipo Diya",
+     "detail": "Former Vice-President and Chief of General Staff."
+    },
+    {
+     "name": "Sanusi Lamido Sanusi",
+     "detail": "Former Governor of the Central Bank of Nigeria and Emir of Kano."
+    },
+    {
+     "name": "Idris Legbo Kutigi",
+     "detail": "Former Chief Justice of Nigeria."
+    },
+    {
+     "name": "Dahiru Musdapher",
+     "detail": "Former Chief Justice of Nigeria."
+    },
+    {
+     "name": "Attahiru Jega",
+     "detail": "Professor and former chairman of the Independent National Electoral Commission."
+    },
+    {
+     "name": "Ghali Umar Na'Abba",
+     "detail": "Former Speaker of the House of Representatives."
+    },
+    {
+     "name": "Rilwanu Lukman",
+     "detail": "Former Secretary General of OPEC and Minister of Petroleum."
+    },
+    {
+     "name": "Mohammed Bello Adoke",
+     "detail": "Former Attorney General of the Federation."
+    },
+    {
+     "name": "Ahmed Nuhu Bamalli",
+     "detail": "Emir of Zazzau and former ambassador to Thailand."
+    },
+    {
+     "name": "Abubakar Ibn Umar Garbai El-Kanemi",
+     "detail": "Shehu of Borno."
+    },
+    {
+     "name": "Donald Duke",
+     "detail": "Former Governor of Cross River State."
+    },
+    {
+     "name": "Ahmed Makarfi",
+     "detail": "Former Governor of Kaduna State."
+    },
+    {
+     "name": "Solomon Arase",
+     "detail": "Former Inspector-General of Police."
+    },
+    {
+     "name": "Azubuike Ihejirika",
+     "detail": "Former Chief of Army Staff."
+    },
+    {
+     "name": "Ibrahim Lamorde",
+     "detail": "Former chairman of the EFCC."
+    },
+    {
+     "name": "Yonov Frederick Agah",
+     "detail": "Diplomat and former Deputy Director-General of the World Trade Organization."
+    },
+    {
+     "name": "Grace Chijimma Ezema",
+     "detail": "Nigeria's first female electrical engineer."
+    },
+    {
+     "name": "Demas Nwoko",
+     "detail": "Artist and architect."
+    },
+    {
+     "name": "Uche Okeke",
+     "detail": "Artist and educator."
+    },
+    {
+     "name": "Bruce Onobrakpeya",
+     "detail": "Artist."
+    },
+    {
+     "name": "Franca Brown",
+     "detail": "Actress."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahmadu Bello University – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Adamu Ahmed",
+   "paragraphs": [
+    "Professor Adamu Ahmed is ABU's 13th substantive vice-chancellor. The Governing Council, chaired by Mahmud Yayale Ahmed, announced his appointment at 6:15 am on Wednesday, 5 February 2025, during its 209th (Special) meeting, and he took over from Professor Kabiru Bala at a handover in the Senate Chambers on 30 April 2025.",
+    "He is an ABU product. He earned a BSc in Geography at ABU, then an MSc (1990) and PhD (2000) in Urban and Regional Planning, and became a professor in 2012. He joined ABU as a lecturer in 1991 and has since served as Head of the Department of Urban and Regional Planning, Deputy Director of ABU Consultancy Services and Director of the Directorate of University Advancement. In June 2024, President Bola Tinubu appointed him Pro-Chancellor and Chairman of the Governing Council of the Federal University of Education, Kano.",
+    "He has also served in government. He chaired a committee on land administration in Bauchi State for Governor Mohammed Abdullahi Abubakar, and from 2019 to 2021 he was Bauchi State's Commissioner for Lands and Survey under Governor Bala Muhammad.",
+    "On taking office he pledged to serve \"with diligence, humility and fairness\" and to close the gap in timely, impactful research. At ABU's 45th convocation on 31 January 2026 he warned that overlapping oversight and approval demands from multiple government agencies were eroding university autonomy."
+   ],
+   "sources": [
+    {
+     "title": "ABU: Prof Adamu Ahmed is new Vice-Chancellor",
+     "url": "https://abu.edu.ng/prof-adamu-ahmed-is-new-vice-chancellor-of-ahmadu-bello-university"
+    },
+    {
+     "title": "ABU: Prof. Adamu Ahmed takes over as 13th Vice-Chancellor",
+     "url": "https://abu.edu.ng/?p=9721"
+    },
+    {
+     "title": "Arbiterz: Professor Adamu Ahmed appointed Vice-Chancellor, ABU",
+     "url": "https://arbiterz.com/professor-adamu-ahmed-appointed-vice-chancellor-ahmadu-bello-university-abu-zaria/amp"
+    },
+    {
+     "title": "ABU: Administrative congestion deprives universities of autonomy (45th convocation)",
+     "url": "https://abu.edu.ng/?p=12490"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Zaria and the Kingdom of Zazzau",
+   "paragraphs": [
+    "Zaria was the capital of the Hausa kingdom of Zazzau, the southernmost of the Hausa city-states. Zazzau is thought to have been founded around 1536, and late in the sixteenth century the city was renamed after Zaria, sister of Queen Amina, though Hausa farming and trading settlements in the area are older still. Islam reached Zaria in the late 1450s from its sister cities Kano and Katsina, and camel caravans brought Saharan salt to trade.",
+    "Zazzau reached its height under Queen Amina, whose campaigns made Kano and Katsina pay tribute. After her death it fell under the influence of the Jukun kingdom, and between the fifteenth and sixteenth centuries it was a tributary of the Songhai Empire. In 1805 the Fulani captured Zaria during the jihad, and in 1901 British forces under Frederick Lugard took the city. Today the Emir of Zazzau, Ahmed Nuhu Bamalli, himself an ABU alumnus, rules from the palace in the old city.",
+    "The old city, Birnin Zazzau, was once ringed by walls, now mostly gone. Clay buildings in the Hausa style stand beside the modern university and government blocks. Zaria's economy rests on agriculture, mainly guinea corn and millet, with cotton, groundnuts and tobacco as cash crops, and on crafts: for more than 200 years its textile workers have made the hand-embroidered robes worn by men across Nigeria and West Africa. From 1914 to 1927 Zaria was the junction for the Bauchi Light Railway to the tin mines at Jos.",
+    "Zazzau was one of the Hausa Bakwai, the seven 'true' Hausa states, alongside Daura, Kano, Gobir, Katsina, Rano and Biram. Hausa tradition traces them to the Bayajidda legend: a hero from Baghdad killed a snake in a well at Daura and married its queen, Daurama, and their descendants founded the seven states, with Daura as the 'mother city'. Oral tradition also holds that Hausa settlements first grew where nature spirits (iskoki) were found, under family heads and 'kings of farming' (sarkin noma) responsible for the harvest. Before Amina's time, Zazzau was already one of the largest Hausa states and the main source of the captives sold in the slave markets of Kano and Katsina.",
+    "Amina of Zazzau (c. 1533–1610) is Zaria's most celebrated figure. Palace tradition calls her queen (sarauniya), while other traditions call her a princess (gimbiya), and some sources date her reign to 1576–1610. According to oral traditions collected by the anthropologist David E. Jones, she was raised in her grandfather's court, named Magajiya (heir apparent) at 16, and became a leading warrior in her brother Karama's cavalry. After Karama died in 1576, tradition says she waged a 34-year campaign to expand Zazzau. Her expansion north was blocked by Kano and Katsina and east by the Jos Plateau, so she pushed south-east and south-west with an army said to number 20,000 foot soldiers and 1,000 cavalry, reaching as far as Kwararafa and Nupe. She ringed her towns with earthen walls, known as ganuwar Amina (Amina's walls), many of which survive. She is still praised in Hausa songs as 'a woman as capable as a man'. Historians note, however, that her name does not appear on the regnal lists in the Chronicle of Abuja or those published by E. J. Arnett.",
+    "Today Zaria is a metropolitan city spread across four local government areas of Kaduna State: Zaria, Sabon Gari, Giwa and Soba. The 2006 census put its population at about 736,000. The old walled city and the neighbouring Tudun Wada area are home mainly to indigenous Hausa families living in traditional adobe compounds, and the palace of the Emir of Zazzau is among the oldest traditional buildings in Kaduna State. In the Anguwan Kahu quarter, people have long used cotton from the great silk-cotton trees to make mattresses, pillows and horse garments, and their head, the Wakilin Kahu Zazzau, represents them at the emir's palace. Zaria celebrates the durbar twice a year, at Eid al-Fitr and Eid al-Adha. It begins with Hawan Sallah, the emir's procession from the Eid ground to his palace with district heads and royal guards, followed by further days of riding.",
+    "Besides ABU, Zaria hosts the Federal College of Education, the Nigerian College of Aviation Technology, the Nigerian Institute of Transport Technology, the Nigeria Institute of Leather and Science Technology, Nuhu Bamalli Polytechnic and the National Research Institute for Chemical Technology. The nearby town of Wusasa, where former head of state Yakubu Gowon resides, has historic schools such as St Bartholomew's. Zaria lies north of the Kaduna rail junction on the Lagos–Kano line. Its tropical savanna climate brings rain from April to September and a drier season from October to March. A 2020 study found that built-up land grew by 66% and vegetation by 29% between 1990 and 2020, thanks to farming and reforestation."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Zaria",
+     "url": "https://en.wikipedia.org/wiki/Zaria"
+    },
+    {
+     "title": "Wikipedia: Hausa Kingdoms",
+     "url": "https://en.wikipedia.org/wiki/Hausa_Kingdoms"
+    },
+    {
+     "title": "Wikipedia: Amina of Zazzau",
+     "url": "https://en.wikipedia.org/wiki/Amina_of_Zazzau"
+    },
+    {
+     "title": "Wikipedia: Kaduna State",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to ABU Zaria",
+   "paragraphs": [
+    "ABU has two campuses in Zaria, Kaduna State. Most faculties, the Senate Building and new-student admission are at the Samaru main campus; the faculties of Law and Administration are at the Kongo campus near Zaria old city. Check which campus you need before you travel.",
+    "By rail, Zaria lies north of the rail junction at Kaduna. The Lagos–Kano line is functional, so the city has rail links to Lagos and Kano; the eastern line towards Port Harcourt is not operating.",
+    "By road, Zaria is in Kaduna State, north of Kaduna. The Samaru main campus is where new students report for admission."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ahmadu Bello University",
+     "url": "https://en.wikipedia.org/wiki/Ahmadu_Bello_University"
+    },
+    {
+     "title": "Wikipedia: Zaria",
+     "url": "https://en.wikipedia.org/wiki/Zaria"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the ABU Zaria cut-off mark?",
+   "a": "ABU's general UTME cut-off for 2025/2026 was 180, according to Legit.ng and Wikipedia. Competitive courses need higher scores, and admission also depends on the Post-UTME screening."
+  },
+  {
+   "q": "What O'Level results do I need for ABU?",
+   "a": "At least five credits in WAEC, NECO or SSCE, including English Language, Mathematics and other subjects relevant to your course."
+  },
+  {
+   "q": "How much are ABU Zaria school fees?",
+   "a": "Legit.ng reports 2026 charges for Nigerian students of ₦66,500 to ₦95,750, depending on the course. Hostel fees are separate. Check your portal invoice for the exact amount."
+  },
+  {
+   "q": "Does ABU have enough hostels?",
+   "a": "No. Wikipedia notes that ABU's halls cannot house every student who wants to live on campus, and many new students struggle for accommodation at the start of the session. Plan early."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of ABU?",
+   "a": "Professor Adamu Ahmed, a professor of urban and regional planning, who took over from Professor Kabiru Bala on 30 April 2025 as ABU's 13th substantive vice-chancellor."
+  },
+  {
+   "q": "Where is ABU located?",
+   "a": "In Zaria, Kaduna State, on two campuses: Samaru (the main campus) and Kongo (Law and Administration)."
+  },
+  {
+   "q": "When was ABU founded?",
+   "a": "ABU opened on 4 October 1962 as the University of Northern Nigeria, with four faculties, 15 departments and 426 students."
+  },
+  {
+   "q": "Why is it called Ahmadu Bello University?",
+   "a": "It bears the name of Sir Ahmadu Bello, who became the first Premier of Northern Nigeria in 1954. His former Kaduna residence, Arewa House, is now a museum and research centre run by the university."
+  },
+  {
+   "q": "Is ABU the largest university in Africa?",
+   "a": "Wikipedia describes ABU as the largest university in sub-Saharan Africa by land area, covering about 7,000 hectares."
+  },
+  {
+   "q": "How many faculties does ABU have?",
+   "a": "18 faculties and more than 100 academic departments, plus colleges, institutes and over 400 postgraduate programmes."
+  },
+  {
+   "q": "Which universities came from ABU?",
+   "a": "ABU nurtured two universities: Bayero University Kano and Abubakar Tafawa Balewa University, Bauchi. About 30 colleges and polytechnics are affiliated to it."
+  },
+  {
+   "q": "Which famous people studied at ABU?",
+   "a": "Alumni include former Vice-President Atiku Abubakar, former CBN Governor and Emir of Kano Sanusi Lamido Sanusi, former INEC chairman Attahiru Jega, two former Chief Justices of Nigeria, and the artists Demas Nwoko, Uche Okeke and Bruce Onobrakpeya."
+  },
+  {
+   "q": "Can I get to ABU Zaria by train?",
+   "a": "Yes. Zaria is on the functional Lagos–Kano railway, north of the Kaduna junction."
+  }
+ ]
+}

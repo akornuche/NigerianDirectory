@@ -1,0 +1,402 @@
+{
+ "id": 339,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "The University of Maiduguri at a glance",
+   "paragraphs": [
+    "The University of Maiduguri (UNIMAID) is a federal university in Maiduguri, the capital of Borno State in north-east Nigeria. It was created in 1975 as one of Nigeria's second-generation universities, under the Third National Development Plan (1975–80) of the then Federal Military Government. Wikipedia describes about 25,000 students across its programmes, while Wikidata records 45,938 students in 2019.",
+    "In July 2025 the Federal Executive Council approved renaming the university Muhammadu Buhari University, Maiduguri, in honour of the late former President Muhammadu Buhari, who died on 13 July 2025. President Bola Tinubu announced the change at a special council session, but Premium Times reported that the National Assembly still has to amend the university's establishment Act. Throughout 2026, news reports and the university's own events continued to use the name University of Maiduguri, which is why this page keeps it.",
+    "UNIMAID celebrated its Golden Jubilee, fifty years since its founding, at its 25th convocation on 29 November 2025, when 205 students graduated with first-class degrees. At its most recent matriculation it admitted 6,553 students into 100 and 200 level through the UTME, Direct Entry and its remedial programmes."
+   ],
+   "sources": [
+    {
+     "title": "Premium Times: Tinubu renames Nigerian university after late President Buhari",
+     "url": "https://www.premiumtimesng.com/news/headlines/807899-just-in-tinubu-renames-nigerian-university-after-late-president-buhari.html"
+    },
+    {
+     "title": "Wikipedia: University of Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/University_of_Maiduguri"
+    },
+    {
+     "title": "Wikidata: University of Maiduguri (student count)",
+     "url": "https://www.wikidata.org/wiki/Q3509668"
+    },
+    {
+     "title": "Peoples Gazette: UNIMAID to graduate 205 first class students at 25th convocation",
+     "url": "https://gazettengr.com/unimaid-to-graduate-205-first-class-students-at-25th-convocation/"
+    },
+    {
+     "title": "Leadership: UNIMAID matriculates 6,553 students",
+     "url": "https://leadership.ng/vc-urges-discipline-as-unimaid-matriculates-6553-students/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the University of Maiduguri",
+   "paragraphs": [
+    "The Federal Government created the University of Maiduguri in 1975 to become one of the country's principal centres of higher education in the north-east. It was one of the second-generation universities established under the Third National Development Plan. With federal encouragement it has since expanded its research activity.",
+    "The university has worked through the Boko Haram insurgency, which began in Maiduguri. On 16 January 2017, a suicide bomber attacked a mosque on campus, killing four people, including Professor Aliyu Mani, and injuring seventeen; the wounded were treated at the University of Maiduguri Teaching Hospital. Three more suicide bombers attacked the university on 25 and 26 June 2017, killing a security guard. In response the university began digging a 27-kilometre trench around its perimeter to keep attackers out.",
+    "Leadership in recent years passed from Professor Aliyu Shugaba, vice-chancellor from 3 June 2019 to 3 June 2024, to Professor Mohammed Laminu Mele, who acted as vice-chancellor from June 2024 and was appointed substantively by the Governing Council on 18 September 2024. In July 2025 the Federal Government announced the university's renaming after President Buhari. Reaction in Borno was mixed: some residents welcomed it, citing Buhari's ties to the state, while the change still awaits an amendment to the university's founding law.",
+    "The university also affiliates and supervises degree programmes at colleges across the north-east approved by the National Universities Commission. They include the Umar Ibn Ibrahim El-Kanemi College of Education, Science and Technology, Bama; the College of Education, Azare (Bauchi State); the College of Education, Gashua (Yobe State); the Federal College of Education (Technical), Gombe; and the Federal College of Education, Yola."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/University_of_Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Mohammed Laminu Mele",
+     "url": "https://en.wikipedia.org/wiki/Mohammed_Laminu_Mele"
+    },
+    {
+     "title": "Premium Times: renaming announcement",
+     "url": "https://www.premiumtimesng.com/news/headlines/807899-just-in-tinubu-renames-nigerian-university-after-late-president-buhari.html"
+    },
+    {
+     "title": "Premium Times: Mixed reactions trail proposed renaming",
+     "url": "https://www.premiumtimesng.com/regional/nnorth-east/807941-mixed-reactions-trail-proposed-renaming-of-university-of-maiduguri-after-buhari.html"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "UNIMAID runs a College of Medical Sciences and faculties covering Agriculture, Arts, Environmental Sciences, Allied Health Sciences, Basic Medical Sciences, Dentistry, Education, Engineering, Law, Management Sciences, Pharmacy, Science, Social Sciences and Veterinary Medicine. Its language programmes are unusual: alongside English, French, Arabic and Hausa, it teaches Kanuri and Fulfulde, the languages of the region.",
+    "The programmes below are those listed in UNIMAID's approved 2026/2027 cut-off marks and on Wikipedia."
+   ],
+   "items": [
+    {
+     "name": "Medical and health sciences",
+     "detail": "Medicine and Surgery (MBBS); Dental Surgery (BDS); Doctor of Pharmacy (PharmD); Nursing Science; Medical Laboratory Science; Radiography; Physiotherapy; Human Anatomy; Human Physiology; Nutrition and Dietetics; Pharmacology."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Agricultural; Chemical; Civil and Water Resources; Computer; Electrical and Electronics; Mechanical; Petroleum and Gas; Food Science and Technology."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Architecture; Building; Surveying and Geomatics; Urban and Regional Planning; Fine Arts; Industrial Design."
+    },
+    {
+     "name": "Law",
+     "detail": "LL.B (Common Law); LL.B Common and Sharia Law; departments of Private Law, Public Law and Sharia Law."
+    },
+    {
+     "name": "Arts and languages",
+     "detail": "English and Literary Studies; History and Strategic Studies; Language and Linguistics (including Kanuri and Fulfulde); Hausa; Kanuri; French; Arabic Studies; Islamic Studies; Theatre Arts; Mass Communication; Journalism and Media Studies; Broadcasting."
+    },
+    {
+     "name": "Science",
+     "detail": "Computer Science; Chemistry; Physics; Mathematics; Statistics; Geology; Industrial Chemistry; Petroleum Chemistry; Forensic Science; Botany; Zoology; Biology; Biochemistry; Biotechnology; Microbiology; Environmental Biology; Environmental Management and Toxicology."
+    },
+    {
+     "name": "Management and Social Sciences",
+     "detail": "Accounting; Business Administration; Banking and Finance; Entrepreneurship; Marketing; Public Administration; Local Government and Development Studies; Economics; Geography."
+    },
+    {
+     "name": "Agriculture",
+     "detail": "Agriculture; Fisheries; Forestry and Wildlife; Animal Science; Crop Production; Crop Protection; Soil Science; Agricultural Economics and Extension."
+    },
+    {
+     "name": "Education",
+     "detail": "Education; Library and Information Science; Physical and Health Education; Continuing Education and Extension Services."
+    },
+    {
+     "name": "Veterinary Medicine",
+     "detail": "Faculty of Veterinary Medicine."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/University_of_Maiduguri"
+    },
+    {
+     "title": "Student Village: UNIMAID 2026/2027 cut-off marks",
+     "url": "https://studentvillage.com.ng/university-of-maiduguri-releases-2026-2027-cut-off-marks-for-admission-screening/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "For the 2026/2027 session, UNIMAID's Post-UTME and Direct Entry registration ran from Monday, 14 June to Monday, 14 August 2026, with a ₦2,000 screening fee paid through Remita. Only candidates who chose UNIMAID as their first choice were eligible. UTME candidates needed at least 150, or the higher mark set for their course, plus at least five relevant O'Level credits, including English Language and Mathematics, in no more than two sittings. Direct Entry candidates needed at least a lower credit at ND or HND, or a merit pass at NCE.",
+    "UNIMAID publishes approved cut-off marks for each programme in three categories: merit, catchment and ELDS (educationally less developed states). For 2026/2027 these were, in merit / catchment / ELDS order: Medicine and Surgery and Dental Surgery 250 / 220 / 250; Pharmacy (PharmD) 240 / 220 / 230; Nursing, Medical Laboratory Science, Radiography and Physiotherapy 220 / 200 / 220; Law (LL.B) 250 / 190 / 220; Law and Sharia 220 / 180 / 190; Computer Science 250 / 180 / 200; Computer Engineering 220 / 170 / 170; Architecture 220 / 200 / 200; and Mass Communication 200 / 190 / 190.",
+    "Many arts, agriculture and basic science courses sit near the minimum: English, History, Hausa, Kanuri, French, Theatre Arts, Botany, Zoology, Chemistry and Physics were 155 / 150 / 150, and Economics, Geography, Mathematics and Statistics 160 / 150 / 150. Meeting a cut-off does not guarantee admission, but scoring below it rules you out of that course."
+   ],
+   "sources": [
+    {
+     "title": "uLearnGo: UNIMAID Post-UTME/DE 2026/2027",
+     "url": "https://ulearngo.com/blog/ng/unimaid-post-utme-de-admission-screening"
+    },
+    {
+     "title": "Student Village: UNIMAID 2026/2027 cut-off marks",
+     "url": "https://studentvillage.com.ng/university-of-maiduguri-releases-2026-2027-cut-off-marks-for-admission-screening/"
+    },
+    {
+     "title": "uLearnGo: UNIMAID cut-off marks 2026/2027",
+     "url": "https://ulearngo.com/blog/ng/unimaid-admission-cut-off-mark"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "As a federal university, UNIMAID does not charge undergraduate tuition; students pay registration and service charges that vary by programme and level. We could not find an official 2026/2027 UNIMAID fee schedule, and the third-party figures we found did not agree, so we have not printed amounts here.",
+    "The Post-UTME screening fee is paid through Remita from the university portal. Check your portal invoice for the exact charges for your programme before paying."
+   ],
+   "sources": [
+    {
+     "title": "uLearnGo: UNIMAID Post-UTME/DE 2026/2027",
+     "url": "https://ulearngo.com/blog/ng/unimaid-post-utme-de-admission-screening"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Hostels, security and campus life",
+   "paragraphs": [
+    "Details of hostel allocation and fees for 2026/2027 were not published in any source we could verify, so check with the university's Student Affairs Division after admission.",
+    "Security shapes campus life in Maiduguri. After the 2017 suicide attacks, the university began digging a 27-kilometre trench around its perimeter. The vice-chancellor has urged new students to avoid examination malpractice, cultism, drug abuse, misuse of social media and any form of violence, warning that the university will not tolerate anything that threatens peace and discipline on campus.",
+    "Matriculation takes place at the university's Convocation Square, where new students take the oath."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/University_of_Maiduguri"
+    },
+    {
+     "title": "Leadership: UNIMAID matriculates 6,553 students",
+     "url": "https://leadership.ng/vc-urges-discipline-as-unimaid-matriculates-6553-students/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "UNIMAID has produced a Vice-President, a Senate President, several governors, a Chief of Army Staff, an Inspector General of Police and the head of Nigeria's national oil company. Wikipedia lists the following among its alumni."
+   ],
+   "items": [
+    {
+     "name": "Kashim Shettima",
+     "detail": "Vice-President of Nigeria and former Governor of Borno State."
+    },
+    {
+     "name": "Ahmad Ibrahim Lawan",
+     "detail": "Senate President of Nigeria."
+    },
+    {
+     "name": "Babagana Umara Zulum",
+     "detail": "Professor and Governor of Borno State."
+    },
+    {
+     "name": "Orji Uzor Kalu",
+     "detail": "Former Governor of Abia State."
+    },
+    {
+     "name": "Okezie Ikpeazu",
+     "detail": "Former Governor of Abia State."
+    },
+    {
+     "name": "Abubakar Sani Bello",
+     "detail": "Governor of Niger State."
+    },
+    {
+     "name": "Hadiza Sabuwa Balarabe",
+     "detail": "Deputy Governor of Kaduna State."
+    },
+    {
+     "name": "Tukur Yusuf Buratai",
+     "detail": "Lieutenant-General and former Chief of Army Staff."
+    },
+    {
+     "name": "Ibrahim Kpotun Idris",
+     "detail": "Former Inspector General of Police."
+    },
+    {
+     "name": "Mele Kyari",
+     "detail": "Group Managing Director of the Nigerian National Petroleum Corporation."
+    },
+    {
+     "name": "Danladi Umar",
+     "detail": "Jurist."
+    },
+    {
+     "name": "Umar Buba Bindir",
+     "detail": "Agricultural engineer and Director-General of NOTAP."
+    },
+    {
+     "name": "Aliyu Shugaba",
+     "detail": "Vice-Chancellor of the University of Maiduguri (2019–2024)."
+    },
+    {
+     "name": "Mala Mohammed Daura",
+     "detail": "Former UNIMAID vice-chancellor and Vice-Chancellor of Yobe State University."
+    },
+    {
+     "name": "Andrew Haruna",
+     "detail": "Vice-Chancellor of Federal University Gashua."
+    },
+    {
+     "name": "Jude Rabo",
+     "detail": "Vice-Chancellor of Federal University Wukari."
+    },
+    {
+     "name": "Imrana Alhaji Buba",
+     "detail": "Activist, social entrepreneur and Queen's Young Leader Award recipient."
+    },
+    {
+     "name": "Fatima Mohammed Habib",
+     "detail": "Social entrepreneur and founder of the Advocacy for Human Value Foundation."
+    },
+    {
+     "name": "Chelsea Eze",
+     "detail": "Actress."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Maiduguri – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/University_of_Maiduguri"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Mohammed Laminu Mele",
+   "paragraphs": [
+    "Professor Mohammed Laminu Mele is the vice-chancellor of the University of Maiduguri. He served as acting vice-chancellor from 3 June 2024, after Professor Aliyu Shugaba's tenure ended, and the Governing Council appointed him substantive vice-chancellor on 18 September 2024 on the recommendation of the joint council and senate selection board. The university's Registrar, Ahmad A. Lawan, said his \"exceptional scholarship and leadership have earned him this coveted role\".",
+    "He is a professor of English and Linguistics with more than two decades of teaching, research and community service. Before leading the university he was Deputy Vice-Chancellor (Central Administration). He is a native of Mafa Local Government Area in Borno State.",
+    "His research focuses on Kanuri language and culture. His published work includes \"Kanuri Proverbs: Metaphoric Conceptualization of a Cultural Discourse\" and \"Nigerian Languages and Conflict Resolution: The Case for Proverbs and Figurative Expressions\", both published in international journals.",
+    "Under his leadership the university marked its Golden Jubilee at the 25th convocation in November 2025. He has also stressed discipline, warning new students against examination malpractice, cultism, drug abuse and violence."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mohammed Laminu Mele",
+     "url": "https://en.wikipedia.org/wiki/Mohammed_Laminu_Mele"
+    },
+    {
+     "title": "Tribune Online: UNIMAID appoints Prof Mele as substantive VC",
+     "url": "https://tribuneonlineng.com/unimaid-appoints-prof-mele-as-substantive-vc"
+    },
+    {
+     "title": "Peoples Gazette: 25th convocation",
+     "url": "https://gazettengr.com/unimaid-to-graduate-205-first-class-students-at-25th-convocation/"
+    },
+    {
+     "title": "Leadership: UNIMAID matriculation",
+     "url": "https://leadership.ng/vc-urges-discipline-as-unimaid-matriculates-6553-students/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Maiduguri, Borno and the Kanem–Bornu heritage",
+   "paragraphs": [
+    "Maiduguri is the capital of Borno State, Nigeria's second-largest state by area and the only one that borders three countries: Niger, Chad and Cameroon. Its peoples include the Kanuri and Shuwa Arabs across the north and centre, and Mafa, Margi, Kilba, Bura and others in the south.",
+    "The land has a long imperial history. From the 700s it lay within the Kanem Empire, which stretched from the Fezzan in southern Libya through Chad. In the late 1300s, after losing wars, Kanem's rulers moved west and founded the Bornu Empire, which dominated the region for about five hundred years. The Fulani jihad of the early 1800s weakened it, and the Kanemi dynasty took control of the Borno Emirate. In 1893 the warlord Rabih az-Zubayr conquered Borno; within a decade the British, French and Germans had invaded, and in 1902 the British made Borno part of the Northern Nigeria Protectorate.",
+    "Maiduguri as a city dates from this period and is made up of two settlements. Yerwa, to the west, was founded in 1907 by Abubakar Garbai of Borno on the site of a small village called Kalwa, as the new capital of the Kanuri people, replacing Kukawa. Old Maiduguri, to the east, became the British military headquarters and the seat of the Resident in 1908. The railway arrived in 1964, and the city became a major regional trading centre once known as a hub of Islamic scholarship.",
+    "Since 2009 Maiduguri has been at the centre of the Boko Haram insurgency. The group was founded in the city in 2002, and attacks in 2009 left more than 700 dead; a state of emergency was declared across the north-east in May 2013. The city has endured repeated bombings, most recently a mosque attack near Gamboru market on 24 December 2025.",
+    "People have lived in the inner Chad Basin since at least the 6th millennium BCE, and the region was smelting iron by the 5th century BCE. The Kanem Empire is usually dated from about AD 700. The Arab geographer al-Ya'qubi first mentions it in 872, and its rulers took the title mai. Its first capital was probably Njimi, east of Lake Chad. In the 11th century mai Hu (or Hawwa) became Kanem's first Muslim ruler, and mai Hummay founded the Sayfawa dynasty, which ruled for centuries. By the 12th century Kanem was a literate society whose scribes developed their own script style, the barnawi. The 13th-century mai Dunama II Dibalemi commanded a cavalry of 40,000 horsemen and extended his rule to the Fezzan. Much of this history comes from the girgam, the empire's royal chronicle, which was preserved orally before European scholars wrote it down in the mid-19th century.",
+    "After the civil wars of the 14th and 15th centuries, mai Ali I Gaji founded Ngazargamu on the Yobe River in about 1472. It was the first substantial capital of Bornu and stood at the southern end of the trans-Saharan trade routes. In the 1570s mai Idris IV Alooma allied with the Ottoman Empire against the Songhai, and by the end of the 16th century Bornu's influence reached from Hausaland to the Bahr el Ghazal and from south of Lake Chad to the Fezzan. When Songhai collapsed in 1591 and Timbuktu declined, Bornu became the leading centre of Islamic learning in central Africa, a heritage reflected in Maiduguri's later reputation as a hub of Islamic scholarship.",
+    "In 1808, during the Fulani jihads, Fulani forces captured and destroyed Ngazargamu. The scholar Muhammad al-Amin al-Kanemi rallied Bornu's defence, became its de facto ruler and in 1814 took the title shehu (sheikh). He established a new seat at Kukawa, which grew into one of the great cities of sub-Saharan Africa and was the capital from 1846 to 1893. In 1893 the Sudanese warlord Rabih az-Zubayr conquered Bornu, the first time the empire fell under foreign rule, and made Dikwa his capital. After Rabih was killed at Kousséri in 1900, the French installed Abubakar Garbai as shehu. In March 1902 British forces occupied much of Bornu, ending the Kanem–Bornu Empire after more than a thousand years. Abubakar Garbai moved to British Bornu, and in 1907 he founded Yerwa, today's Maiduguri.",
+    "Under the British, Old Maiduguri became the military headquarters in 1908, replacing Mafoni, and the seat of the Resident Commissioner for British Bornu. The colonial administration made tree planting a priority, and large trees still shade the main roads. In 1957 Yerwa became the official name of the urban centre. In 1964 the railway arrived, and Maiduguri remains the terminus of the line from Port Harcourt through Enugu, Kafanchan, Kuru and Bauchi. This made it the main trading hub of north-eastern Nigeria, with lorries carrying goods to Dikwa, Cameroon and Chad. Maiduguri is one of the fifteen local government areas of the traditional Borno Emirate. Its residents are mostly Muslim Kanuri, Hausa, Shuwa, Bura, Marghi and Fulani, with a considerable Christian population and settlers from southern Nigeria. Its estimated population was 1,907,600 in 2007.",
+    "The city has a hot semi-arid climate. Its record high was 47 °C on 28 May 1983 and its record low 5 °C on 26 December 1979. A 2009 survey ranked Maiduguri the third most expensive property market in Nigeria, after Abuja and Lagos. The insurgency and climate-driven harvest failures have since brought displaced people into the city, and in 2019 Maiduguri had 22 camps for internally displaced people."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Borno State",
+     "url": "https://en.wikipedia.org/wiki/Borno_State"
+    },
+    {
+     "title": "Wikipedia: Kanem–Bornu Empire",
+     "url": "https://en.wikipedia.org/wiki/Kanem%E2%80%93Bornu_Empire"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to UNIMAID",
+   "paragraphs": [
+    "The university is in Maiduguri, Borno State. Its map coordinates are 11.8049°N, 13.1970°E.",
+    "By air, Maiduguri is served by the Maiduguri International Airport. By rail, the city is the terminus of the eastern line that runs from Port Harcourt through Enugu, Kafanchan, Kuru and Bauchi.",
+    "Because of the security situation in parts of Borno State, check current travel advice before making road journeys. Within the city, the university is reached by road."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/University_of_Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Has the University of Maiduguri been renamed?",
+   "a": "In July 2025 the Federal Executive Council approved renaming it Muhammadu Buhari University, Maiduguri, after the late President Buhari. The National Assembly still has to amend the university's founding Act, and reports through 2026 continued to use the name University of Maiduguri."
+  },
+  {
+   "q": "What is the UNIMAID cut-off mark?",
+   "a": "The general minimum for 2026/2027 was 150, but many courses set higher marks. In merit / catchment / ELDS order, Medicine and Surgery was 250 / 220 / 250, Law 250 / 190 / 220, Computer Science 250 / 180 / 200 and Nursing 220 / 200 / 220."
+  },
+  {
+   "q": "What does catchment and ELDS mean in UNIMAID cut-off marks?",
+   "a": "UNIMAID sets three cut-offs per course: merit (open competition), catchment (candidates from the university's catchment states) and ELDS (educationally less developed states). Candidates are measured against the mark for their category."
+  },
+  {
+   "q": "How much is the UNIMAID Post-UTME form?",
+   "a": "The 2026/2027 screening fee was ₦2,000, paid through Remita. Registration ran from 14 June to 14 August 2026."
+  },
+  {
+   "q": "What are the O'Level requirements for UNIMAID?",
+   "a": "At least five relevant O'Level credits, including English Language and Mathematics, in no more than two sittings."
+  },
+  {
+   "q": "What do Direct Entry candidates need for UNIMAID?",
+   "a": "At least a lower credit at ND or HND level, or a merit pass at NCE level, and UNIMAID as first choice on the JAMB DE application."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of UNIMAID?",
+   "a": "Professor Mohammed Laminu Mele, a professor of English and Linguistics from Mafa, Borno State, appointed substantive vice-chancellor on 18 September 2024."
+  },
+  {
+   "q": "When was UNIMAID established?",
+   "a": "In 1975, as one of Nigeria's second-generation universities. It marked its Golden Jubilee at its 25th convocation on 29 November 2025."
+  },
+  {
+   "q": "Does UNIMAID teach Kanuri?",
+   "a": "Yes. UNIMAID offers Kanuri and Language and Linguistics (including Kanuri and Fulfulde), alongside Hausa, Arabic, French and English."
+  },
+  {
+   "q": "Is UNIMAID safe?",
+   "a": "Maiduguri has suffered Boko Haram attacks, including suicide bombings on campus in 2017, after which the university began digging a 27-km security trench around its perimeter. Check current travel advice before visiting."
+  },
+  {
+   "q": "Which famous people studied at UNIMAID?",
+   "a": "Alumni include Vice-President Kashim Shettima, former Senate President Ahmad Lawan, Borno Governor Babagana Zulum, former Army Chief Tukur Buratai and former NNPC head Mele Kyari."
+  },
+  {
+   "q": "How many students graduated with first class at UNIMAID's 25th convocation?",
+   "a": "205 students graduated with first-class degrees at the 25th convocation, held with the Golden Jubilee celebrations in November 2025."
+  },
+  {
+   "q": "Is there an airport in Maiduguri?",
+   "a": "Yes. Maiduguri International Airport serves the city. Maiduguri is also the end of the railway line from Port Harcourt."
+  }
+ ]
+}

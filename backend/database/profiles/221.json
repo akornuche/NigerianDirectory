@@ -1,0 +1,367 @@
+{
+ "id": 221,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Ambrose Alli University at a glance",
+   "paragraphs": [
+    "Ambrose Alli University (AAU) is a state-owned university in Ekpoma, Edo State. It was founded in 1981 by Professor Ambrose Folorunsho Alli, then Governor of Bendel State (now Edo and Delta States). It was first called Bendel State University, later Edo State University, and was finally renamed in honour of its founder. It is accredited by the National Universities Commission (NUC).",
+    "AAU is one of Nigeria's larger state universities: Wikidata records 33,929 students in 2019. It runs eleven faculties on its main campus and a College of Medicine with Faculties of Basic Medical Sciences and Clinical Sciences.",
+    "Admission at AAU works differently from most universities. For the 2026/2027 session the university announced that cut-off marks would be based only on candidates' JAMB scores, with no Post-UTME screening examination."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ambrose Alli University",
+     "url": "https://en.wikipedia.org/wiki/Ambrose_Alli_University"
+    },
+    {
+     "title": "Wikidata: Ambrose Alli University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q4741757"
+    },
+    {
+     "title": "AAU: Sales of 2026/2027 undergraduate admission form",
+     "url": "https://aauekpoma.edu.ng/sales-of-2026-2027-academic-session-undergraduate-admission-form/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of Ambrose Alli University",
+   "paragraphs": [
+    "AAU was established in 1981 by Ambrose Folorunsho Alli, Governor of the old Bendel State, as Bendel State University. After Bendel State was divided, it became Edo State University, and it was later renamed Ambrose Alli University to commemorate its founder.",
+    "The university library tells the story of its early years. The first librarian was hired in 1982 and the library opened fully in 1983, with 36,509 volumes (30,818 books and 5,691 government documents), 369 journal titles and 24 staff. It moved from a temporary office to a temporary administrative building, then to a three-bedroom house, before settling on the Emaudo campus in December 1982. In 1987 it moved to the Ujemen campus, and in 1999 the head of state opened a three-storey, 14,000-square-metre library building.",
+    "Wikipedia credits a former vice-chancellor, Ignatius A. Onimawo, with applying information and communications technology to every part of the university's day-to-day running. Professor Sunday Olowo Samuel was appointed on 8 February 2022 by Governor Godwin Obaseki. In September 2025, Governor Monday Okpebholo appointed Professor Eunice Eboserehimen Omonzejie as vice-chancellor, choosing her from three candidates recommended by the governing council.",
+    "In October 2026 the university disowned a circular dated 7 October 2026 that claimed fees were being increased for 2026/2027, describing it as fake, unauthorised and AI-generated, and denied approving or announcing any fee increase."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ambrose Alli University",
+     "url": "https://en.wikipedia.org/wiki/Ambrose_Alli_University"
+    },
+    {
+     "title": "Peoples Gazette: Okpebholo appoints Omonzejie as new AAU VC",
+     "url": "https://gazettengr.com/okpebholo-appoints-omonzejie-as-new-aau-vice-chancellor/"
+    },
+    {
+     "title": "MySchoolGist: AAU denies 2026/2027 school fees increase",
+     "url": "https://myschoolgist.com/news/aau-denies-school-fees-increase-194697/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "AAU's main campus faculties are Agriculture (Agriculture, Natural Resources and Food Sciences), Arts, Education, Engineering and Technology, Environmental Studies, Law, Life Sciences, Management Sciences, Medical Laboratory Science, Physical Sciences and Social Sciences. Its College of Medicine has Faculties of Basic Medical Sciences and Clinical Sciences. The departments below are those listed in the university's approved 2026/2027 cut-off marks."
+   ],
+   "items": [
+    {
+     "name": "Agriculture, Natural Resources and Food Sciences",
+     "detail": "Agricultural Economics; Animal Science and Food Science; Soil and Environmental Science; Crop Science and Agricultural Biotechnology; Agricultural Extension Management."
+    },
+    {
+     "name": "Arts",
+     "detail": "English; Modern Languages (French); History and International Studies; Philosophy; Mass Communication; Religious Management and Cultural Studies; Theatre and Media Arts."
+    },
+    {
+     "name": "Basic Medical Sciences",
+     "detail": "Anatomy; Human Physiology; Nursing Science; Medicine and Surgery (MBBS)."
+    },
+    {
+     "name": "Education",
+     "detail": "Business, Curriculum, Foundations and Management, Guidance and Counselling, Human Kinetics and Health, and Vocational and Technical Education, with subject programmes from English and Biology to Computer Science and Home Economics."
+    },
+    {
+     "name": "Engineering and Technology",
+     "detail": "Civil; Electrical/Electronic; Mechanical; Industrial and Production; Materials and Metallurgical; Agricultural and Bio-resources Engineering."
+    },
+    {
+     "name": "Environmental Studies",
+     "detail": "Architecture; Building; Fine and Visual Arts; Geography and Environmental Management."
+    },
+    {
+     "name": "Life Sciences",
+     "detail": "Biochemistry; Human Nutrition and Dietetics; Microbiology; Plant Science and Biotechnology; Zoology."
+    },
+    {
+     "name": "Law",
+     "detail": "LL.B."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Accounting; Banking and Finance; Business Administration; Public Administration."
+    },
+    {
+     "name": "Medical Laboratory Science",
+     "detail": "Medical Laboratory Science."
+    },
+    {
+     "name": "Physical Sciences",
+     "detail": "Chemistry; Industrial Chemistry; Computer Science; Physics; Geophysics; Mathematics; Industrial Mathematics; Statistics."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Economics; Political Science; Library and Information Science; Psychology; Sociology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ambrose Alli University – faculties",
+     "url": "https://en.wikipedia.org/wiki/Ambrose_Alli_University"
+    },
+    {
+     "title": "AAU: 2026/2027 admission form and cut-off marks",
+     "url": "https://aauekpoma.edu.ng/sales-of-2026-2027-academic-session-undergraduate-admission-form/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "AAU's 2026/2027 admission notice invited candidates who chose Ambrose Alli University as their first choice to apply online at eportal.aauekpoma.edu.ng/ug/admissions between Monday, 1 June and Tuesday, 30 June 2026. The form cost ₦5,000, paid through Interswitch (Quickteller Business Payment). Crucially, the university said there would be no Post-UTME screening examination: cut-off marks were based strictly on candidates' JAMB scores. O'Level and Direct Entry results had to be uploaded to JAMB CAPS by 30 June 2026, and Direct Entry candidates had to verify their A'Level results through JAMB's e-facility.",
+    "On the recommendation of the University Admissions Board, the vice-chancellor approved these 2026/2027 JAMB cut-offs on behalf of Senate: Law 260; Mass Communication 200; Nursing Science 190; Microbiology and Computer Science 180; Business Administration 172; Theatre and Media Arts 168; and 160 for Anatomy, Human Physiology, Civil, Electrical/Electronic and Mechanical Engineering, Biochemistry, Human Nutrition and Dietetics, Accounting and Political Science.",
+    "Most other programmes, including all Agriculture and Education courses, English, French, History, Philosophy, Architecture, Building, Banking and Finance, Public Administration, Economics, Psychology, Sociology, Chemistry, Physics and Mathematics, required 152 and above. No cut-off was listed for Medicine and Surgery or Medical Laboratory Science in that table. Applicants were warned that false information or incorrect uploads would lead to automatic disqualification, and that names must be written in full."
+   ],
+   "sources": [
+    {
+     "title": "AAU: Sales of 2026/2027 undergraduate admission form and approved cut-off marks",
+     "url": "https://aauekpoma.edu.ng/sales-of-2026-2027-academic-session-undergraduate-admission-form/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "As a state-owned university, AAU sets its own charges. We could not find an official 2026/2027 AAU fee schedule, so we have not printed figures here.",
+    "Beware of fake fee notices. In October 2026 AAU disowned a circular dated 7 October 2026 that claimed fees would rise for 2026/2027, calling it fake, unauthorised and AI-generated, and stated that it had not approved or announced any increase for prospective or returning students. Confirm any fee information on the university's official website or portal before paying."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: AAU denies 2026/2027 school fees increase",
+     "url": "https://myschoolgist.com/news/aau-denies-school-fees-increase-194697/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life in Ekpoma",
+   "paragraphs": [
+    "AAU dominates life in Ekpoma. Wikipedia's article on the town describes its people as mainly Esan, many of them academic and non-academic staff of the university, owners of small businesses, farmers, traders and AAU students. Wikipedia describes Ekpoma as developing quickly, with new infrastructure, hospitals, schools, eateries and roads. We could not find an official 2026/2027 hostel schedule, so check accommodation with the Student Affairs Division after admission.",
+    "The university's main library, a three-storey building of 14,000 square metres opened in 1999, anchors academic life, supported by smaller outreach libraries in a hybrid print and digital system. AAU also competes in university sport; in March 2026 the vice-chancellor received the university's contingent to the Nigerian University Games (NUGA).",
+    "Discipline is enforced: in December 2021 AAU dismissed four lecturers for gross misconduct after an emergency meeting."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ekpoma",
+     "url": "https://en.wikipedia.org/wiki/Ekpoma"
+    },
+    {
+     "title": "Wikipedia: Ambrose Alli University",
+     "url": "https://en.wikipedia.org/wiki/Ambrose_Alli_University"
+    },
+    {
+     "title": "AAU: News",
+     "url": "https://aauekpoma.edu.ng/category/news/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "AAU's graduates include a First Lady, a state governor, one of Africa's leading investors, the founder of a global church and some of Nigeria's best-known entertainers. Wikipedia lists the following among its alumni."
+   ],
+   "items": [
+    {
+     "name": "Aisha Buhari",
+     "detail": "First Lady of Nigeria, wife of President Muhammadu Buhari."
+    },
+    {
+     "name": "Tony Elumelu",
+     "detail": "Chairman of Heirs Holdings; investor and philanthropist."
+    },
+    {
+     "name": "Benedict Ayade",
+     "detail": "Governor of Cross River State."
+    },
+    {
+     "name": "Festus Keyamo",
+     "detail": "Lawyer, columnist and human rights activist."
+    },
+    {
+     "name": "Chris Oyakhilome",
+     "detail": "Founder of Christ Embassy."
+    },
+    {
+     "name": "Samuel Oboh",
+     "detail": "Canadian architect and president of the Alberta chapter of the Royal Architectural Institute of Canada."
+    },
+    {
+     "name": "Juwon Lawal",
+     "detail": "Founder of Crestal Group."
+    },
+    {
+     "name": "Don Jazzy",
+     "detail": "Singer, producer and entrepreneur."
+    },
+    {
+     "name": "Omawumi",
+     "detail": "Singer."
+    },
+    {
+     "name": "Alibaba Akpobome",
+     "detail": "Comedian."
+    },
+    {
+     "name": "Buchi",
+     "detail": "Comedian."
+    },
+    {
+     "name": "Peggy Ovire",
+     "detail": "Actress."
+    },
+    {
+     "name": "ICent",
+     "detail": "Singer and songwriter."
+    },
+    {
+     "name": "Samantha Agazuma",
+     "detail": "Cricketer."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ambrose Alli University – alumni",
+     "url": "https://en.wikipedia.org/wiki/Ambrose_Alli_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Eunice Eboserehimen Omonzejie",
+   "paragraphs": [
+    "Professor (Mrs) Eunice Eboserehimen Omonzejie is the vice-chancellor of Ambrose Alli University. The Governor of Edo State and Visitor to the university, Senator Monday Okpebholo, approved her appointment with immediate effect in September 2025, selecting her from three candidates recommended by the governing council. She took over from the acting vice-chancellor, Professor Sunday Olowo Samuel, at a ceremony attended by principal officers, management, staff and students.",
+    "She is a professor of French and Francophone African Literature and has spent decades in AAU's Department of Modern Languages. Before becoming vice-chancellor she was President of the AAU chapter of the National Association of Women Academics (NAWACS).",
+    "Her research examines gender, power and the natural world in African fiction. Her publications include \"Repealing Traditional Patriarchy in Two Male-Authored Narratives\" in the Journal of the African Literature Association (2015); a zoocritical study of Alain Mabanckou's novel Mémoires de porc-épic (2013); and The Humanities and the Dynamics of African Culture in the 21st Century (Cambridge Scholars Publishing, 2017), which she co-edited with John Ayotunde Isola Bewaji and Kenneth W. Harrow.",
+    "In her inaugural address she credited her appointment to \"God's doing and the collective efforts of members of staff and students to create a better university environment\", told staff that \"growing this university is our collective responsibility\", and promised fair, firm and thorough leadership."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Eunice Omonzejie",
+     "url": "https://en.wikipedia.org/wiki/Eunice_Omonzejie"
+    },
+    {
+     "title": "AAU: New Vice-Chancellor assumes duty",
+     "url": "https://aauekpoma.edu.ng/?p=1891"
+    },
+    {
+     "title": "The Sun: Okpebholo appoints Prof. Eunice Omonzejie AAU VC",
+     "url": "https://thesun.ng/okpebholo-appoints-prof-eunice-omonzejie-aau-vice-chancellor/"
+    },
+    {
+     "title": "Peoples Gazette: Okpebholo appoints Omonzejie",
+     "url": "https://gazettengr.com/okpebholo-appoints-omonzejie-as-new-aau-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ekpoma and the history of Esanland",
+   "paragraphs": [
+    "Ekpoma is the headquarters of Esan West Local Government Area in Edo State. It has a population of over 290,000, covers 502 square kilometres in ten political wards, and with Uromi is one of the two principal towns of the Esan people. The Ekpoma kingdom has twelve villages with Eguare as its political headquarters, where the palace of the Onojie, the hereditary king, stands, while Ihunmudumu is the ancestral headquarters and home of the Oto shrine (Alu Oto). Councils of elders (Iko-Edion), led by the eldest man, the Odionwele, settle disputes. The people speak Esan, related to the Edo, Etsako and Owan languages.",
+    "Esanland has been inhabited for at least 3,000 years. Between 500 and 750 AD, its early peoples built moats and walls around family properties, enclosures up to five kilometres across that grew into villages and, by about 800, into hierarchical kingdoms. Esan tradition links the land's modern identity to 1460, when Oba Ewuare of Benin passed severe mourning laws banning bathing, drumming, dancing and cooking, and many people fled Benin to Esanland.",
+    "Esan kingdoms kept their autonomy while cooperating with Benin; the Oba approved their kings, but wars were frequent. In the Uzea War of 1502–1503, the Uromi kingdom fought Benin after Onojie Agba refused Oba Ozolua's offer of friendship. In peacetime, Esan soldiers fought for Benin, including in the Idah War of 1515–1516. Esanland traded cloth, ivory and pepper with European merchants, and in the nineteenth century northern Esan kingdoms beat back raids by Nupe armies seeking slaves and converts.",
+    "Esan historians describe three main waves of migration that formed the Esan people. Some oral traditions and historical research suggest that the earliest settlers came from the Nok cultural zone in north-central Nigeria, around the Niger–Benue confluence, and by about AD 500 had established mini-kingdoms called iyala in the savanna-forest belt of present-day Esanland. Before the 10th century a second wave came back from Igodomigodo, the early Benin kingdom: according to tradition, Queen Oakha led the three sons of Ogiso Owodo, the last Ogiso, to settle at Uromi, Uzea and Ekperi. The third wave came during the reign of Oba Ewuare I (c. 1440–1473), when Esan groups left Benin to escape the Oba's centralising and expansionist rule. This led to the formal establishment of many of the 35 Esan kingdoms, including Ekpoma, Irrua, Uromi, Ubiaja, Ewu, Igueben, Ewohimi and Uzea. Each is ruled by its own Onojie, in a loose confederation that historians have compared to the city-states of ancient Greece.",
+    "The origin of the name Esan is uncertain. One popular view links it to the acrobatic igbabonelimhin dance ('ele' = them, 'san' = jump), and the colonial British form of the name was 'Ishan'. Wars with Benin were common. A new Oba would send white chalk to the Esan kingdoms as a token of friendship, and a rejection could lead to invasion. According to tradition, the Uzea War of 1502–1503 ended at Uzea with Oba Ozolua beheaded, while Onojie Agba of Uromi vanished into the forest and is remembered as the Esan god of war.",
+    "Esanland resisted British rule longer than Benin did. After the 1897 Benin Expedition, the British invaded the Esan kingdoms in 1899. The Kingdom of Ekpon fought back from 22 April and ambushed the British camp at Okueme on 29 April. On 16 March 1901 the British attacked Uromi and killed its aged Onojie, Okolo, but Prince Okojie led a guerrilla resistance that forced the British to release him. Esan kingdoms kept fighting even when their neighbours gave in, and the British razed captured villages in response. Only in 1906 did Esanland submit, and its 34 kingdoms became the Ishan Division of colonial Nigeria. During the Nigerian Civil War, Esanland became a battleground after Biafran forces invaded the Mid-West on 9 August 1967. The occupation turned many Esan people against the Biafran cause, and mass graves and accounts of civilian executions remain part of local memory.",
+    "Today an estimated one to 1.5 million Esan people live in Esanland, on a plateau in the Edo Central Senatorial District about 136 metres above sea level. The Esan language is taught in primary schools and broadcast on radio and television, and Ekpoma's dialect is very close to the Irrua dialect regarded as standard Esan. The Esan are traditionally farmers, herbal healers, hunters and soldiers. They grow palm trees, kola nut, bush mango (erhonhiele), yams, cassava, cocoyam, maize, rice, plantains and many fruits. The young men's acrobatic igbabonelimhin dance is traditionally performed every two weeks of the Esan calendar and on market days, and the agogo bell keeps the rhythm; the Esan word for 'hour' is also agogo. Many Esan are Christians, mostly Catholic, while traditional worship of ancestral spirits and deities, similar to Edo religion, remains strong. In Ekpoma, residents use two general hospitals and traditional healers and bone-setters, and many go to Irrua Specialist Teaching Hospital nearby."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ekpoma",
+     "url": "https://en.wikipedia.org/wiki/Ekpoma"
+    },
+    {
+     "title": "Wikipedia: Esan people",
+     "url": "https://en.wikipedia.org/wiki/Esan_people"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to AAU Ekpoma",
+   "paragraphs": [
+    "AAU is in Ekpoma, Esan West Local Government Area, Edo State. The university's map coordinates are 6.7446°N, 6.0846°E. Its campuses include Emaudo and Ujemen, where the main library has stood since 1987.",
+    "By air, the nearest airport named in our sources is Benin Airport in Benin City, the Edo State capital, which has domestic flights to other parts of Nigeria. From Benin City, Ekpoma is reached by road.",
+    "Applicants do not need to travel for screening in 2026/2027, because there was no Post-UTME examination; check the admission portal (aaue.waeup.org) for admission lists and further instructions."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ambrose Alli University",
+     "url": "https://en.wikipedia.org/wiki/Ambrose_Alli_University"
+    },
+    {
+     "title": "Wikipedia: Benin City",
+     "url": "https://en.wikipedia.org/wiki/Benin_City"
+    },
+    {
+     "title": "AAU: 2026/2027 admission notice",
+     "url": "https://aauekpoma.edu.ng/sales-of-2026-2027-academic-session-undergraduate-admission-form/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Does AAU Ekpoma conduct Post-UTME?",
+   "a": "Not for 2026/2027. AAU announced that there would be no Post-UTME screening examination and that cut-off marks would be based strictly on candidates' JAMB scores."
+  },
+  {
+   "q": "What is the AAU Ekpoma cut-off mark?",
+   "a": "Most courses required 152 and above in 2026/2027. Higher marks applied to some courses: Law 260, Mass Communication 200, Nursing 190, Microbiology and Computer Science 180, Business Administration 172, and Engineering, Accounting and Biochemistry 160."
+  },
+  {
+   "q": "What is the AAU cut-off mark for Law?",
+   "a": "260 and above for the 2026/2027 session."
+  },
+  {
+   "q": "How much is the AAU admission form?",
+   "a": "₦5,000 for 2026/2027, paid online through Interswitch (Quickteller Business Payment). Sales ran from 1 to 30 June 2026."
+  },
+  {
+   "q": "Did AAU increase school fees for 2026/2027?",
+   "a": "AAU denied approving or announcing any fee increase for 2026/2027 and called a circular dated 7 October 2026 claiming an increase fake, unauthorised and AI-generated."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of AAU?",
+   "a": "Professor Eunice Eboserehimen Omonzejie, a professor of French and Francophone African Literature, appointed by Governor Monday Okpebholo in September 2025."
+  },
+  {
+   "q": "Who owns Ambrose Alli University?",
+   "a": "It is owned by the Edo State Government. It was founded in 1981 by Ambrose Alli, then Governor of Bendel State."
+  },
+  {
+   "q": "What was AAU's former name?",
+   "a": "It was founded as Bendel State University, later became Edo State University, and was renamed Ambrose Alli University in honour of its founder."
+  },
+  {
+   "q": "Where is AAU located?",
+   "a": "In Ekpoma, headquarters of Esan West Local Government Area, Edo State."
+  },
+  {
+   "q": "Does AAU have a College of Medicine?",
+   "a": "Yes. Its College of Medicine has Faculties of Basic Medical Sciences and Clinical Sciences."
+  },
+  {
+   "q": "Which famous people studied at AAU?",
+   "a": "Alumni include former First Lady Aisha Buhari, investor Tony Elumelu, Christ Embassy founder Chris Oyakhilome, lawyer Festus Keyamo, music producer Don Jazzy and singer Omawumi."
+  },
+  {
+   "q": "What language is spoken in Ekpoma?",
+   "a": "Esan, which is related to the Edo, Etsako and Owan languages. Ekpoma and Uromi are the two principal Esan towns."
+  }
+ ]
+}

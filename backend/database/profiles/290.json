@@ -1,0 +1,287 @@
+{
+ "id": 290,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Ladoke Akintola University of Technology at a glance",
+   "paragraphs": [
+    "Ladoke Akintola University of Technology (LAUTECH) is a public university of technology in Ogbomoso, Oyo State. Founded in 1990 as Oyo State University of Technology, it is named after Samuel Ladoke Akintola, the Ogbomoso-born Premier of the Western Region who was assassinated in the coup of 15 January 1966. Since November 2020 it has been owned solely by the Oyo State Government.",
+    "LAUTECH enrols about 30,000 students and employs more than 3,000 staff. Its main campus in Ogbomoso North houses the administration, most faculties and the Postgraduate School; its College of Health Sciences is on the Old Ogbomoso–Ilorin Road; and a third campus at Iseyin, opened in 2023, hosts its College of Agricultural Sciences and Renewable Natural Resources. Wikidata records 25,894 students in 2019.",
+    "The National Universities Commission rated LAUTECH the best state university in Nigeria in 2003 and 2004, and Webometrics has ranked it seventh among Nigerian universities and first among universities of technology. At its 18th convocation in April 2026 it graduated 10,223 students."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ladoke Akintola University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola_University_of_Technology"
+    },
+    {
+     "title": "Wikipedia: Samuel Ladoke Akintola",
+     "url": "https://en.wikipedia.org/wiki/Samuel_Ladoke_Akintola"
+    },
+    {
+     "title": "Wikidata: LAUTECH (student count)",
+     "url": "https://www.wikidata.org/wiki/Q6469794"
+    },
+    {
+     "title": "LAUTECH: Press conference, 18th convocation ceremonies",
+     "url": "https://flash.lautech.edu.ng/node/369"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of LAUTECH",
+   "paragraphs": [
+    "In 1987 the Governing Council of the Polytechnic, Ibadan asked the then Military Governor of Oyo State, Adetunji Olurin, to establish a state university. In 1988 he formed a seven-member inter-ministerial committee, chaired by Mrs Oyinkan Ayoola, which recommended it. The Federal Military Government approved the request on 13 March 1990, and Colonel Sasaenia Oresanya signed the edict establishing Oyo State University of Technology on 23 April 1990.",
+    "The university began its first session on 19 October 1990 with 436 students in four faculties: Agricultural Sciences, Environmental Sciences, Engineering and Management Sciences, and Pure and Applied Sciences. A College of Health Sciences followed a year later. Professor Olusegun Ladimeji Oke was the first vice-chancellor, and Bashorun M. K. O. Abiola became the first chancellor in January 1991. When Osun State was created from Oyo State, the university was renamed Ladoke Akintola University of Technology.",
+    "Ownership of LAUTECH was long contested between Oyo and Osun States, its two owner states, especially after Osun established its own university. The dispute peaked in 2010 under Governors Adebayo Alao-Akala of Oyo and Olagunsoye Oyinlola of Osun, and was eventually resolved through political mediation and the National Universities Commission. On 20 November 2020 the NUC confirmed sole ownership by Oyo State under Governor Seyi Makinde. The former Osogbo campus became the UNIOSUN Teaching Hospital, and LAUTECH's College of Health Sciences moved to Ogbomoso.",
+    "The Iseyin campus was inaugurated on 15 September 2023 and welcomed its first 1,533 students on 10 October 2023; all Agriculture and Biotechnology departments moved there, and the state built the 76.67-kilometre Iseyin–Fapote–Ogbomoso road to link the campuses. In June 2024 Governor Makinde confirmed Professor Razaq Olatunde Rom Kalilu, the first Ogbomoso indigene to lead the university, as substantive vice-chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ladoke Akintola University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola_University_of_Technology"
+    },
+    {
+     "title": "Tribune: High expectations as first Ogbomoso indigene becomes VC",
+     "url": "https://tribuneonlineng.com/?p=899384"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "LAUTECH runs its programmes across the Ogbomoso main campus, the College of Health Sciences and the Iseyin campus, with undergraduate, postgraduate and open and distance learning programmes; it also admits more than 150 JUPEB students into 200 level each year. At the 2026 convocation the university said it was turning its Department of Architecture into a Faculty of Architecture with three departments, and planned new programmes in Medical Biotechnology and Mechatronics and a Faculty of Allied Medical Sciences. Departments listed by Wikipedia include those below, grouped here by field."
+   ],
+   "items": [
+    {
+     "name": "Agricultural Sciences and Renewable Natural Resources (Iseyin)",
+     "detail": "Agricultural Economics; Agricultural Extension and Rural Development; Crop Production and Soil Science; Crop and Environmental Protection; Animal Nutrition and Biotechnology; Animal Production and Health."
+    },
+    {
+     "name": "Computing and Informatics",
+     "detail": "Computer Science; Cyber Security Science; Information Systems."
+    },
+    {
+     "name": "Food and Consumer Sciences",
+     "detail": "Food Science; Nutrition and Dietetics; Consumer Science."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Architecture; Fine and Applied Arts; Urban and Regional Planning."
+    },
+    {
+     "name": "Engineering and Technology",
+     "detail": "Agricultural; Chemical; Civil; Computer; Electronic and Electrical; Food; Mechanical Engineering."
+    },
+    {
+     "name": "Pure and Applied Sciences",
+     "detail": "Earth Science; Biology; Chemistry; Mathematics; Physics; Science Laboratory Technology; Statistics."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Management and Accounting; Transport Management; Marketing; Economics; Business Management."
+    },
+    {
+     "name": "Basic Medical and Clinical Sciences (College of Health Sciences)",
+     "detail": "Medical Microbiology and Pathology; Physiology; Biochemistry; Medical Laboratory Science; Chemical Pathology; Haematology; Medicine; Surgery; Paediatrics; Obstetrics; Radiology; Psychiatry; Ophthalmology; Anaesthesia; Community Medicine."
+    },
+    {
+     "name": "Humanities",
+     "detail": "Sociology; History; English and Literary Studies; Philosophy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ladoke Akintola University of Technology – faculties and departments",
+     "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola_University_of_Technology"
+    },
+    {
+     "title": "LAUTECH: 18th convocation press conference",
+     "url": "https://flash.lautech.edu.ng/node/369"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "For 2026/2027, LAUTECH's Post-UTME and Direct Entry portal was open from Monday, 15 June to Sunday, 12 July 2026. UTME candidates needed at least 170 in the 2026 UTME and had to upload their O'Level results to JAMB CAPS. Applicants need at least five relevant O'Level credits in WAEC, NECO or NABTEB in no more than two sittings, but candidates for Medicine, Nursing and Medical Laboratory Science must have their five credits at one sitting.",
+    "LAUTECH released its programme cut-off marks for 2026/2027 admission on Tuesday, 22 September 2026, through its official channels. Because figures for individual courses differ widely between unofficial sites, check the university's own list for your programme."
+   ],
+   "sources": [
+    {
+     "title": "uLearnGo: LAUTECH Post-UTME/DE 2026/2027",
+     "url": "https://ulearngo.com/blog/ng/lautech-post-utme-direct-entry-screening"
+    },
+    {
+     "title": "Legit.ng: LAUTECH announces UTME cut-off marks for 2026/2027",
+     "url": "https://www.legit.ng/education/1732469-lautech-announces-utme-cut-marks-20262027-admission-full-list-emerges/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "LAUTECH is a state-owned university and sets its own charges. We could not find an official 2026/2027 schedule of fees, so we have not printed figures; check the university portal for your exact charges.",
+    "The university says it has tackled one long-standing complaint: from 2024 it has prepared graduates' certificates before convocation, after years of criticism over delays in issuing certificates and transcripts."
+   ],
+   "sources": [
+    {
+     "title": "LAUTECH: 18th convocation press conference",
+     "url": "https://flash.lautech.edu.ng/node/369"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "The Ogbomoso main campus has a second entrance, known as the \"Under G\" gate, which leads to areas such as Under-G, Nurudeen, Stadium and Kuye. The Iseyin campus has its own lecture halls, laboratories and hostels. The library, on its permanent site since February 1999, seats about 3,000 users at a time. The university also runs a health centre, a farm, a bookshop and a staff school. We could not find an official 2026/2027 hostel schedule, so check with the Students Affairs Unit after admission.",
+    "Results at the 18th convocation give a sense of academic standards: of 7,641 first-degree graduates from 11 faculties, 137 earned first-class honours, 1,889 second-class upper and 3,549 second-class lower, and in Nursing Science 17 graduated with distinction. The best graduating student, Oladepo Caleb Olugbenga of Electronic and Electrical Engineering, finished with a CGPA of 4.89. A further 2,582 graduated with postgraduate diplomas and higher degrees."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ladoke Akintola University of Technology – location and library",
+     "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola_University_of_Technology"
+    },
+    {
+     "title": "LAUTECH: 18th convocation press conference",
+     "url": "https://flash.lautech.edu.ng/node/369"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "The university's namesake and community",
+   "paragraphs": [
+    "Wikipedia's article on LAUTECH does not list notable alumni, so we have not published a list we cannot verify. The university's namesake, Samuel Ladoke Akintola, was born in Ogbomoso to Akintola Akinbola and Akanke. He became Premier of the Western Region, was restored to the premiership in 1963, and won it again in the 1964 election as leader of the Nigerian National Democratic Party. He was assassinated in Ibadan on 15 January 1966, the day of Nigeria's first military coup, which ended the First Republic.",
+    "LAUTECH's first chancellor, from January 1991, was Bashorun M. K. O. Abiola. Its current vice-chancellor, Professor Kalilu, is the first Ogbomoso indigene to lead the university."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Samuel Ladoke Akintola",
+     "url": "https://en.wikipedia.org/wiki/Samuel_Ladoke_Akintola"
+    },
+    {
+     "title": "Wikipedia: Ladoke Akintola University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola_University_of_Technology"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Razaq Olatunde Rom Kalilu",
+   "paragraphs": [
+    "Professor Razaq Olatunde Rom Kalilu is LAUTECH's vice-chancellor. He became acting vice-chancellor on 12 June 2023, and Governor Seyi Makinde confirmed him as substantive vice-chancellor for a single five-year term from 12 June 2024, chosen from among ten other applicants. He is the first Ogbomoso indigene to lead the university.",
+    "He is a Professor of Art and Art History. He joined LAUTECH on 1 September 1992 and became a professor in the Department of Fine and Applied Arts, Faculty of Environmental Sciences, on 1 October 1999.",
+    "His honours include a gold medal in the 1978–1979 All Africa Painting Contest, a merit prize in an international postage stamp design contest (1997), the Outstanding People of the 20th Century Outstanding Achievement Medal (2000) and the Twentieth Century Achievement Award (2001). He was elected to the New York Academy of Sciences for his contributions to science and technology, is a Fellow of the Society of Nigerian Artists, and belongs to the Australian Ceramic Society and the International Association of Astronomical Artists.",
+    "His administration says it has ended delays in issuing certificates by preparing them before convocation, and it presided over the 18th convocation in April 2026, graduating 10,223 students."
+   ],
+   "sources": [
+    {
+     "title": "Leadership: Gov Makinde confirms Ogbomoso-born Prof Kalilu as LAUTECH VC",
+     "url": "https://leadership.ng/gov-makinde-confirms-ogbomoso-born-prof-kalilu-as-lautech-vice-chancellor"
+    },
+    {
+     "title": "Tribune: High expectations as first Ogbomoso indigene becomes VC",
+     "url": "https://tribuneonlineng.com/?p=899384"
+    },
+    {
+     "title": "LAUTECH: 18th convocation press conference",
+     "url": "https://flash.lautech.edu.ng/node/369"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ogbomoso: the town of hunters and warriors",
+   "paragraphs": [
+    "Ogbomoso was founded in the mid-seventeenth century by Ogunlola, a hunter of Ibariba origin, who with his wife Esuu built a hut beside an Ajagbon tree. He invited other hunters he found nearby to form the Alongo Society, for defence against slave raiders, group hunting and mutual help; after each day's hunting they gathered at his hut, where Esuu served Sekete wine brewed from guinea corn. Esuu introduced the worship of Orisapopo, which became the patron deity of the town.",
+    "Tradition holds that when the Ibariba, under Elemoso, besieged the Oyo capital, Oyo-Ile, Ogunlola distinguished himself. The Alaafin asked him to stay in the capital, but Ogunlola replied \"Ejeki a ma se ohun\", \"let me manage that place\", a phrase later contracted to Ogbomoso. His compound by the Ajagbon tree became the palace of the Soun, the town's ruler; Ogunlola was the first Soun.",
+    "Ogbomoso grew from a village into a town thanks to its strategic position and its warriors. During the nineteenth-century Fulani wars, people from about 147 deserted towns and villages took refuge there. An early missionary described it in 1891 as a walled city whose gates were watched by day and closed at night, its strength lying in its wall and moat.",
+    "Ogbomoso grew up within the Oyo Empire, the largest Yoruba-speaking state. Oyo tradition holds that it was founded by Oranmiyan, the last prince of Ile-Ife, who followed a snake until it stopped for seven days and vanished into the ground, and became the first Alaafin ('owner of the palace') at that spot. Unusually for a Yoruba state, Oyo built its power on cavalry, since its northern savanna was partly free of the tsetse fly. Heavy cavalry rode larger imported horses and fought with bows, while light cavalry rode small local horses and carried clubs. By 1680 the empire covered more than 150,000 km², and it reached its height in the 18th century, when its supreme field commander, the Aare Ona Kakanfo, was stationed on a frontier province.",
+    "Oyo's decline set the stage for Ogbomoso's growth. From 1754 the Oyo prime minister Gaha forced successive Alaafins to commit ritual suicide. Alaafin Abiodun's campaigns against Borgu in 1783 and Nupe in 1789 failed, and in 1793 the Aare Ona Kakanfo Afonja, based at Ilorin, broke with Alaafin Awole, starting the chain of events that led to Ilorin's secession. After Oyo-Ile was destroyed, the capital moved south to Ago d'Oyo, and Ibadan, a war camp settled by Oyo commanders in 1830, became the new centre of Yoruba power. Ogbomoso's warriors were central to the region's security. In the 1830s Yoruba forces inflicted a decisive defeat on the Ilorin emirate at the Battle of Ogbomoso, and in 1891 a missionary wrote that the country depended for its security on the warriors of Ogbomoso and Ikirun. Ogbomoso is one of the Yoruba cities that flourished after old Oyo's collapse.",
+    "The Soun of Ogbomoso rules with a traditional council of seven officeholders, six men and one woman, led by the Areago, the Soun's deputy, together with the Jagun, the Bara, the Ikolaba, the Abese and the Balogun, the commander of the town's armies. The first Soun, Olabanjo Ogunlola Ogundiran, had five sons and was succeeded by the youngest, Erinbaba Alamu Jogioro. The palace was home to Alagba, a sacred tortoise said to have been born in 1675 and brought from the forest by the third Soun, Oba Ikumoyede (1770–1797). Believed to be the oldest tortoise in Africa, Alagba died on 5 October 2019.",
+    "Ogbomoso is the second-largest city in Oyo State and the third most populous in south-western Nigeria after Lagos and Ibadan, with an urban population of about 744,835 in 2024 spread over five local government areas. Around 257 villages and towns acknowledge the Soun. Farming dominates the economy, with large cashew and mango plantations and a strong cassava tradition, and the town has five radio stations and an NTA television station. Ogbomoso is known for its Baptist heritage: the Nigerian Baptist Theological Seminary is one of the oldest degree-awarding institutions in the country, and Bowen University Teaching Hospital grew from a missionary medical facility founded in March 1907. LAUTECH is named after Ogbomoso's most famous son, Samuel Ladoke Akintola, Premier of the old Western Region, who was killed in the January 1966 coup. Christianity, Islam and traditional religion are all practised, and the rains fall mainly from May to October."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ogbomoso",
+     "url": "https://en.wikipedia.org/wiki/Ogbomoso"
+    },
+    {
+     "title": "Wikipedia: Oyo Empire",
+     "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+    },
+    {
+     "title": "Wikipedia: Ilorin Emirate",
+     "url": "https://en.wikipedia.org/wiki/Ilorin_Emirate"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to LAUTECH",
+   "paragraphs": [
+    "LAUTECH's main campus is in Ogbomoso North Local Government Area, Oyo State, at about 8°8′N, 4°16′E. The College of Health Sciences is along the Old Ogbomoso–Ilorin Road in Ogbomoso, and the Iseyin campus, for agriculture, is in Iseyin, linked to Ogbomoso by the 76.67-kilometre Iseyin–Fapote–Ogbomoso road.",
+    "Check which campus your programme is on before travelling: agriculture students are at Iseyin, and medical and health students are at the College of Health Sciences."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ladoke Akintola University of Technology – location",
+     "url": "https://en.wikipedia.org/wiki/Ladoke_Akintola_University_of_Technology"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the LAUTECH cut-off mark?",
+   "a": "For 2026/2027, UTME candidates needed at least 170 to apply for Post-UTME. LAUTECH released programme cut-off marks on 22 September 2026; check its official list for your course."
+  },
+  {
+   "q": "When was the LAUTECH 2026/2027 Post-UTME registration?",
+   "a": "The portal was open from Monday, 15 June to Sunday, 12 July 2026."
+  },
+  {
+   "q": "Does LAUTECH accept two O'Level sittings?",
+   "a": "Yes, up to two sittings in WAEC, NECO or NABTEB, except for Medicine, Nursing and Medical Laboratory Science, which require five credits at one sitting."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of LAUTECH?",
+   "a": "Professor Razaq Olatunde Rom Kalilu, a professor of art and art history, confirmed by Governor Seyi Makinde for a five-year term from 12 June 2024. He is the first Ogbomoso indigene to lead LAUTECH."
+  },
+  {
+   "q": "Who owns LAUTECH?",
+   "a": "The Oyo State Government. After a long dispute with Osun State, the NUC confirmed sole Oyo State ownership on 20 November 2020."
+  },
+  {
+   "q": "Who is LAUTECH named after?",
+   "a": "Samuel Ladoke Akintola, the Ogbomoso-born Premier of the Western Region who was assassinated on 15 January 1966."
+  },
+  {
+   "q": "When was LAUTECH founded?",
+   "a": "The edict establishing it as Oyo State University of Technology was signed on 23 April 1990, and its first session began on 19 October 1990 with 436 students."
+  },
+  {
+   "q": "Where is the LAUTECH Iseyin campus?",
+   "a": "In Iseyin, Oyo State. It opened on 15 September 2023 and houses the College of Agricultural Sciences and Renewable Natural Resources."
+  },
+  {
+   "q": "How many students graduated at LAUTECH's 18th convocation?",
+   "a": "10,223 in April 2026: 7,641 first-degree graduates (137 with first-class honours) and 2,582 postgraduate graduates."
+  },
+  {
+   "q": "Is LAUTECH a good university?",
+   "a": "The NUC rated it the best state university in Nigeria in 2003 and 2004, and Webometrics has ranked it first among Nigerian universities of technology."
+  },
+  {
+   "q": "Where did the name Ogbomoso come from?",
+   "a": "Tradition says the town's founder, the hunter Ogunlola, told the Alaafin \"Ejeki a ma se ohun\" (\"let me manage that place\"), which was contracted to Ogbomoso."
+  }
+ ]
+}

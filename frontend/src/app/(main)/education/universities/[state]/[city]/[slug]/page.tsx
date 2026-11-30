@@ -19,6 +19,7 @@ import { api, movedToPath, School } from '@/lib/api';
 import AdBanner from '@/components/ads/AdBanner';
 import PhotoCredit from '@/components/content/PhotoCredit';
 import SourceReferences from '@/components/content/SourceReferences';
+import InstitutionProfile, { faqJsonLd, type InstitutionProfileData } from '@/components/content/InstitutionProfile';
 import { assessContentQuality } from '@/lib/content-quality';
 import { pageTitle } from '@/lib/seo';
 import { recordPath, toSlugSegment } from '@/lib/slug';
@@ -202,6 +203,8 @@ export default async function UniversityPage({ params }: Props) {
             jobTitle: uni.principal_title || 'Vice-Chancellor',
         } : undefined,
     };
+    const profile = (uni.profile || null) as InstitutionProfileData | null;
+    const faqLd = faqJsonLd(profile, uniUrl);
     const breadcrumbJsonLd = {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
@@ -217,6 +220,7 @@ export default async function UniversityPage({ params }: Props) {
         <div className="bg-paper min-h-screen pb-12">
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(universityJsonLd) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+            {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
             {/* Hero: the name large on paper, beside the photograph printed in
                 one colour, or the founding year on a green field when the
                 record has no photograph. */}
@@ -338,8 +342,10 @@ export default async function UniversityPage({ params }: Props) {
                             );
                         })()}
 
-                        {/* AI Enriched Dynamic Sections */}
-                        {sections.length > 0 ? (
+                        {/* Long-form sourced profile, when written; otherwise the shorter sections */}
+                        {profile?.sections?.length ? (
+                            <InstitutionProfile profile={profile} name={uni.name} />
+                        ) : sections.length > 0 ? (
                             sections.map((section) => (
                                 <div key={section.id} id={section.id} className="scroll-mt-24">
                                     <div className="flex items-center gap-4 mb-6">

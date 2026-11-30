@@ -1,0 +1,392 @@
+{
+ "id": 511,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Lagos State University at a glance",
+   "paragraphs": [
+    "Lagos State University (LASU) is a public university owned by the Lagos State Government. It was established in 1983, during the administration of Governor Lateef Kayode Jakande, \"for the advancement of learning and establishment of academic excellence\". Its main campus is at Ojo, along the Lagos–Badagry Expressway, with other campuses at Epe and Ikeja, where the College of Medicine is based.",
+    "LASU is one of Nigeria's largest universities. Wikipedia describes it as catering to over 35,000 students, and Wikidata records 90,885 for its total student count. It offers diploma, degree and postgraduate programmes, including an MBA. Times Higher Education ranked it among the world's top 600 universities for 2020, named it the second-best university in Nigeria in September 2020, and it was the only state university in THE's Nigerian rankings for 2022. On 23 June 2021, THE named LASU the best young university (under 50 years old) in Nigeria.",
+    "The university has also drawn international funding, including support for a World Bank Group Africa Centre of Excellence in Science, Technology, Engineering and Mathematics. Its campus radio station, LASU Radio (95.7 FM), founded in 2016, broadcasts from Ojo."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    },
+    {
+     "title": "Wikidata: Lagos State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q849611"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of Lagos State University",
+   "paragraphs": [
+    "LASU was established by the Lagos State Government in 1983 and was originally planned as a multi-campus, non-residential university. It opened with three faculties: Commerce and Business Administration, Law and Medicine. At its first meeting, the board renamed the commerce faculty the Faculty of Business and Social Studies. The faculties of Arts, Education, Engineering, Social Sciences, Management Sciences, Science and Communication and Media Studies, and a School of Transport, followed later.",
+    "As the student population grew, the Ojo campus could no longer hold the Faculty of Engineering, so the university developed a second campus at Epe on the north side of the Lekki Lagoon. The Epe site was converted from military barracks released through the persuasion of the then military governor during the Olusegun Obasanjo regime. It is fully residential, it is the university's largest property, bigger than the main campus, and it has its own generator supply for hostels, lecture rooms and staff quarters. Its information commons, built and commissioned in late 2008 by the then council chairman, Mr Kekere-Ekun, seats 400 readers plus 100 in a wifi-connected e-library.",
+    "LASU has had ten substantive vice-chancellors: Folabi Olumide (1983–1988), Jadesola Akande (1989–1993), Enitan Bababunmi (1993–1996), Fatiu Ademola Akesode (1997–2001), Abisogun Leigh (2001–2005), Abdul Lateef A. Hussein (2005–2011), John Obafunwa (2011–2015), Olanrewaju Fagbohun (2016–2021), Ibiyemi Olatunji-Bello (2021–2026) and Ayodeji Badejo (from 2026). In 2019, Professor Fagbohun introduced a two-stream system in which students can take entrepreneurship training alongside their degree.",
+    "LASU is moving towards a more residential model. A 1,128-bed purpose-built student hostel was completed at the university through a public-private partnership, and in 2026 the Minister of Education, Dr Tunji Alausa, broke ground on a further 1,500-bed hostel at Ojo, built with TETFund and private partners."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    },
+    {
+     "title": "The Guardian: Advent Integrated completes LASU hostel project",
+     "url": "https://guardian.ng/?p=2466765"
+    },
+    {
+     "title": "ThisDay: FG to spend N250bn on student hostels (2 May 2026)",
+     "url": "https://www.thisdaylive.com/2026/05/02/fg-to-spend-n250bn-on-student-hostels-nationwide-to-tackle-accommodation-deficit/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "LASU's programmes run across its Ojo, Epe and Ikeja campuses. The Epe campus houses the Faculty of Engineering, the School of Agriculture, the Faculty of Environmental Sciences, the School of Pre-degree Studies and diploma programmes. Six engineering departments are based there: Mechanical; Electronics and Computer; Chemical; Aeronautical and Astronautical; Civil; and Industrial and Systems Engineering, which was added in 2021. The College of Medicine is at Ikeja. Programmes listed by Wikipedia include those below."
+   ],
+   "items": [
+    {
+     "name": "Arts",
+     "detail": "Foreign Languages (French, Russian, Arabic, Portuguese); English Language; English Literature; Linguistics, African and Asian Studies; Philosophy; History and International Studies; Visual Arts; Theatre Arts; Music."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Economics; Political Science; Geography and Planning; Social Work; Psychology; Criminology and Security Studies; Sociology; Public and International Affairs."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Business Administration; Industrial Relations and Personnel Management; Insurance; Accounting; Banking and Finance; Project Management Technology; Marketing; Public Administration."
+    },
+    {
+     "name": "Law",
+     "detail": "Jurisprudence and International Law; Commercial and Industrial Law; Public Law; Islamic Law; Private and Property Law."
+    },
+    {
+     "name": "Science",
+     "detail": "Mathematics; Physics; Chemistry; Computer Science; Zoology and Environmental Biology; Fisheries; Botany; Microbiology; Biochemistry."
+    },
+    {
+     "name": "Engineering (Epe campus)",
+     "detail": "Chemical and Polymer; Electronic and Computer; Mechanical; Aeronautical and Astronautical; Civil; Industrial and Systems Engineering."
+    },
+    {
+     "name": "College of Medicine (Ikeja)",
+     "detail": "Medicine and Surgery; Dentistry; Pharmacology; Nursing; Physiology."
+    },
+    {
+     "name": "Education",
+     "detail": "Guidance and Counselling; Adult Education; science, arts and language education programmes; Human Kinetics and Health Education; Business Education; Educational Administration and Planning; Educational Psychology; and more."
+    },
+    {
+     "name": "Communication and Media Studies",
+     "detail": "Broadcasting; Journalism; Public Relations and Advertising."
+    },
+    {
+     "name": "School of Transport",
+     "detail": "Transportation Planning and Management; Transport Management and Operations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "For the 2026/2027 session, LASU opened its admission screening on 1 June 2026, announced by the Registrar, Emmanuel A. Fanu, for UTME candidates entering 100 level and Direct Entry candidates entering 200 level. The screening is mandatory. To take part, UTME candidates must have chosen LASU as their first choice in the 2026 UTME and scored at least 195. They must also be at least 16 years old by 1 October 2026. Legit.ng reported the online registration window as 3 to 23 June 2026, through lasu.edu.ng/admissionscreening.",
+    "LASU does not consider candidates who listed it as a second choice. Legit.ng's admission guide states that candidates need five O'Level credits, including English Language and Mathematics, in no more than two sittings, and that final selection is based on an aggregate of the UTME and screening scores, so competitive courses need far more than the 195 minimum.",
+    "Direct Entry candidates must also submit their online screening report and notification of their diploma (LASU Diploma) or NCE result at the Admission Annex/Liaison Office (Room 7, Administrative Block II) on the Ojo campus."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: LASU opens 2026/2027 Post-UTME and DE screening",
+     "url": "https://www.legit.ng/education/1712566-lasu-announces-application-20262027-post-utme-de-online-admission-screening-exercise/"
+    },
+    {
+     "title": "Legit.ng: LASU cut-off mark for all courses",
+     "url": "https://www.legit.ng/education/1583276-lasu-cut-mark-courses-admission"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "LASU's most recent published fee schedule we could confirm is for 2024/2025, as reported by Legit.ng. Regular fresh students paid ₦57,048 in school fees plus a ₦1,000 utility fee, a total of ₦58,048. Students on the New Special Programme (Stream 2), which adds entrepreneurship training, paid ₦150,000 plus the ₦1,000 utility fee, a total of ₦151,000. Returning students paid ₦25,000 in tuition.",
+    "For 2025/2026, LASU opened its fee payment and bio-data registration portal for newly admitted full-time undergraduates, for students who had completed their admission processing and been assigned matriculation numbers. Payment and registration began on Monday, 6 October 2025, with all payments due within the first two weeks. Fees are paid online through the Payment Services menu under the Student tab on www.lasu.edu.ng. Hostel fees are charged separately."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: LASU school fees for freshers and returning students",
+     "url": "https://www.legit.ng/education/1634588-lasu-school-fees-freshers-returning-students-how-pay"
+    },
+    {
+     "title": "MySchoolNews: LASU announces 2025/2026 school fees payment",
+     "url": "https://myschoolnews.ng/lasu-announces-commencement-of-20252026-school-fees-payment-and-bio-data-registration-for-newly-admitted-students"
+    }
+   ]
+  },
+  {
+   "id": "hostels",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "LASU was designed as a non-residential university, but it is building up accommodation. The Epe campus is fully residential. At Ojo, a 1,128-bed purpose-built student accommodation block was completed through a public-private partnership with the Lagos State Government and the developer Advent Integrated Services. It has furnished rooms with en-suite bathrooms, study and common areas, a launderette, convenience stores, cafeterias, recreational spaces and internet access.",
+    "In 2026 the Federal Government broke ground on a 1,500-bed hostel at the Ojo campus, part of a national ₦250 billion plan for student hostels. The then vice-chancellor, Professor Ibiyemi Olatunji-Bello, described it as a major milestone that would give students a safe, modern living environment. It is being delivered as a public-private partnership involving LASU, TETFund and the private developer Integrated Projects for Self Development.",
+    "Campus life centres on Ojo. The Students' Union government includes officers elected to represent the Epe campus (vice-president, welfare director and assistant general secretary). LASU Radio 95.7 FM broadcasts from Ojo. In November 2026 the new vice-chancellor highlighted the opening of what she called West Africa's largest digital library, LASU's selection to host the south-west's only National Centre of Excellence in Artificial Intelligence, Robotics and Cyber Sciences, and the international achievements of the university's women's football team."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    },
+    {
+     "title": "The Guardian: Advent Integrated completes LASU hostel project",
+     "url": "https://guardian.ng/?p=2466765"
+    },
+    {
+     "title": "ThisDay: FG to spend N250bn on student hostels",
+     "url": "https://www.thisdaylive.com/2026/05/02/fg-to-spend-n250bn-on-student-hostels-nationwide-to-tackle-accommodation-deficit/"
+    },
+    {
+     "title": "ThisDay: LASU must move beyond size to impact, says new VC (4 November 2026)",
+     "url": "https://www.thisdaylive.com/2026/11/04/lasu-must-move-beyond-size-to-impact-says-new-vc/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "LASU graduates are prominent in Lagos politics, traditional leadership and above all in Nigeria's film and music industries. Wikipedia lists the following among its notable alumni."
+   ],
+   "items": [
+    {
+     "name": "Oluranti Adebule",
+     "detail": "Former Deputy Governor of Lagos State."
+    },
+    {
+     "name": "Mudashiru Obasa",
+     "detail": "Speaker of the Lagos State House of Assembly."
+    },
+    {
+     "name": "Tajudeen Obasa",
+     "detail": "Member of the National Assembly."
+    },
+    {
+     "name": "Oba Saheed Ademola Elegushi",
+     "detail": "Traditional ruler."
+    },
+    {
+     "name": "Desmond Elliot",
+     "detail": "Actor, producer and politician."
+    },
+    {
+     "name": "Tunji Disu",
+     "detail": "Police officer."
+    },
+    {
+     "name": "Tara Fela-Durotoye",
+     "detail": "Celebrity make-up artist."
+    },
+    {
+     "name": "Annie Macaulay-Idibia",
+     "detail": "Actress."
+    },
+    {
+     "name": "Eniola Badmus",
+     "detail": "Actress."
+    },
+    {
+     "name": "Chioma Chukwuka",
+     "detail": "Actress."
+    },
+    {
+     "name": "Jennifer Eliogu",
+     "detail": "Actress."
+    },
+    {
+     "name": "Angela Okorie",
+     "detail": "Actress."
+    },
+    {
+     "name": "Rukky Sanda",
+     "detail": "Actress."
+    },
+    {
+     "name": "Tope Oshin",
+     "detail": "Television and film director."
+    },
+    {
+     "name": "Brymo",
+     "detail": "Singer and songwriter."
+    },
+    {
+     "name": "Sound Sultan",
+     "detail": "Singer and songwriter (1976–2021)."
+    },
+    {
+     "name": "Ruggedman",
+     "detail": "Rapper."
+    },
+    {
+     "name": "Ada Ehi",
+     "detail": "Singer."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Ayodeji Olawunmi Badejo",
+   "paragraphs": [
+    "Professor Ayodeji Olawunmi Badejo is the tenth substantive vice-chancellor of Lagos State University. The Governor of Lagos State and Visitor to the university, Babajide Sanwo-Olu, appointed her on 9 September 2026 under the LASU Law 2004, and she assumed office on 20 September 2026 for a single five-year term. She succeeded Distinguished Professor Ibiyemi Olatunji-Bello, whose tenure ended on 19 September 2026.",
+    "Born on 4 August 1962, she is a Professor of Counselling Psychology with more than three decades in university teaching, research and administration. She earned an NCE in 1983, a Bachelor of Education in 1986, a Master of Education in 1988 and a PhD in Guidance and Counselling in 1998, then rose through the lecturer ranks to professor.",
+    "At LASU she chaired the Senate Curriculum Committee, aligning programmes with National Universities Commission standards, and served as Dean of the Faculty of Education, a period in which about 20 academic staff became professors and every programme in the faculty gained full NUC accreditation. As chair of the LASU International School Board, she oversaw growth in the school's capital reserves from about ₦88,000 to ₦121 million. She has also chaired the LASU Research Ethics Committee.",
+    "Known as the \"Mentor of Mentors\", she supervised 23 PhD graduates between 2012 and 2026, including the winner of the 2024 Best PhD Thesis Award. She has more than 80 major publications, including four books, 17 book chapters and over 60 peer-reviewed journal articles, and she wrote a patented Youth Anthem for LASU. At her first senate meeting she set out her vision, \"Towards an Even Greater LASU\": to make LASU Africa's most consequential city university, with Lagos as its living laboratory and a focus on impact rather than size."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: Six things to know about new LASU VC",
+     "url": "https://tribuneonlineng.com/six-things-to-know-about-new-lasu-vc-ayodeji-badejo/"
+    },
+    {
+     "title": "Within Nigeria: 19 things about Prof. Ayodeji Badejo",
+     "url": "https://www.withinnigeria.com/2026/09/11/19-things-you-probably-dont-know-about-prof-ayodeji-badejo-new-lasu-vice-chancellor/"
+    },
+    {
+     "title": "ThisDay: LASU must move beyond size to impact, says new VC",
+     "url": "https://www.thisdaylive.com/2026/11/04/lasu-must-move-beyond-size-to-impact-says-new-vc/"
+    },
+    {
+     "title": "Wikipedia: Lagos State University",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ojo: the town and its history",
+   "paragraphs": [
+    "LASU's main campus is in Ojo, a town and local government area in the Badagry Division of Lagos State, about 37 kilometres west of Lagos city proper and part of the Lagos metropolitan area. Ojo is mainly residential but hosts major markets: Alaba International Market, the Alaba livestock market (Alaba Rago), the old Lagos International Trade Fair Complex and Iyana-Iba Market. It is also home to the divisional headquarters of the Nigerian Army's 81st Division and to Navy Town. South of the town, across Badagry Creek, the local government area is thinly populated mangrove swamp and sandy beaches that become holiday spots in the festive season.",
+    "Oral tradition holds that Ojo was founded by Esugbemi, a hunter, with his wife Erelu and the chief priest Osu, who migrated from Ile-Ife and set up a settlement called Ilufe. Esugbemi explored the swamp forests, and after Osu consulted an oracle at Ikemo, in today's Olojo District, the settlement expanded. Other Awori settlers came from Iddo Island and Idumota and built Irewe Osolu, south of Oto-Awori. Later Awori migrants from Ile-Ife settled first at Obadore in Iba and spread west, developing the western (Oto-Awori) and northern (Iba and Igbo-Elerin) parts independently. Late in the eighteenth century an Oba from Oto-Awori came to rule alongside the Olojo of Ojo.",
+    "Ojo local government was created in May 1989 out of the old Badagry local government, under the military administration of General Ibrahim Babangida, when Brigadier General Raji Rasaki was military governor of Lagos State. The 2006 census counted 609,173 people in the area.",
+    "Ojo keeps a strong festival tradition. The Olojo festival is when the Olojo wears his crown. Other festivals honour Egungun, Obaluwaye, Sango, Ogun, Ota and Osun, while Iyemoja, Gelede and Alaalu are celebrated in the Oto-Awori district.",
+    "Ojo sits on the eastern stretch of the Trans–West African Coastal Highway, which runs west to east through the town and divides it in two. The main roads in the southern half are Olojo Drive, Old Ojo Road, Kemberi Road and Alaba Road. In the northern half they are Chief Esan Way, Iyana-Ipaja Road and Igbo-Elerin Road. Because Ojo lies on a peninsula, ferries and speedboats also run across Badagry Creek from jetties at Muwo, Shibiri and off Olojo Drive, and a railway line from Lagos through Ojo is under construction. The creek-side swamps and beaches south of the town hold crocodiles, iguanas, monitor lizards and many birds, and whales and dolphins have been seen offshore.",
+    "Alaba International Market in Ojo is the largest electronics market in Nigeria. Besides selling electronics, its traders repair household appliances. In June 2023 the Lagos State Building Control Agency identified 17 of its buildings as structurally 'beyond redemption' and slated them for demolition. Before Ojo local government was carved out of the old Badagry local government in 1989, the area was judged the most populous in the country.",
+    "Ojo belongs to the Badagry Division of Lagos State, and its history is closely tied to the coastal town of Badagry, about 69 km south-west of Lagos on Porto-Novo Creek. One Yoruba tradition holds that the first settlers in the Badagry area were Awori people from Ile-Ife. The historian Robin Law instead describes Badagry as a refuge for displaced Ogu, Ewe and Oyo Yoruba peoples. In 1736 a European trader known locally as Yovo Huntokonu, whom many sources identify as the Dutchman Hendrik Hertogh, set up a trading post on land given to him at Apa. Badagry then grew into a slave port serving mainly the Oyo Empire. Its peak slave-trading years were 1736 to 1789, and the 'Point of No Return' memorial marks where captives were taken to the ships. In 1784 Ouidah, Oyo and Lagos combined to sack the town. In 1821 the exiled Oba Adele of Lagos made Badagry a politically independent state.",
+    "Badagry was also the gateway through which Christianity and Western education entered the region. After a Sierra Leonean Methodist settler asked for a catechist around 1837, missionaries led by Thomas Birch Freeman and Charles DeGraft came and first preached under an agia tree; Christmas was first celebrated in Nigeria at Badagry on 25 December 1842. In 1845 a Church Missionary Society party that included Henry Townsend and Samuel Ajayi Crowther arrived and stayed for a year and a half. Badagry's 'first storey building in Nigeria', begun in 1842 and finished in 1845, was erected by Townsend, and Crowther lived there while translating the Bible into Yoruba. The Ojo festival calendar reflects the area's mixed Awori heritage: the Olojo festival, when the Olojo wears his crown, Oro rites held on the death of an Olojo or baale, and festivals for Egungun, Sango, Ogun and Osun, with Iyemoja, Gelede and Alaalu celebrated in Oto-Awori."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ojo, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Ojo,_Lagos"
+    },
+    {
+     "title": "Wikipedia: Alaba International Market",
+     "url": "https://en.wikipedia.org/wiki/Alaba_International_Market"
+    },
+    {
+     "title": "Wikipedia: Badagry",
+     "url": "https://en.wikipedia.org/wiki/Badagry"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to LASU",
+   "paragraphs": [
+    "The main campus is at Ojo, along the Lagos–Badagry Expressway, part of the Trans-West African Coastal Highway, which runs west to east through the town. Most travel to Ojo is by road; the main routes include Olojo Drive, Old Ojo Road, Alaba Road and Iyana-Ipaja Road. Note that the Faculty of Engineering, the School of Agriculture and the Faculty of Environmental Sciences are at the Epe campus, and the College of Medicine is at Ikeja, so check which campus you need before travelling.",
+    "Ojo sits on a peninsula, so you can also travel by water: ferries and speed boats run through Badagry Creek, with jetties at Muwo, Shibiri and off Olojo Drive. A railway line from Lagos through Ojo is under construction.",
+    "By air, the nearest airport is Murtala Muhammed International Airport (LOS) in Ikeja, the main airport serving Lagos State. From there, continue to Ojo by road."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ojo, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Ojo,_Lagos"
+    },
+    {
+     "title": "Wikipedia: Lagos State University",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University"
+    },
+    {
+     "title": "Wikipedia: Murtala Muhammed International Airport",
+     "url": "https://en.wikipedia.org/wiki/Murtala_Muhammed_International_Airport"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the LASU cut-off mark?",
+   "a": "To take part in LASU's 2026/2027 admission screening, you needed at least 195 in the 2026 UTME, with LASU as your first choice. Final admission depends on your aggregate of UTME and screening scores, so competitive courses need much more than 195."
+  },
+  {
+   "q": "Does LASU accept second choice candidates?",
+   "a": "No. Only candidates who chose LASU as their first choice in the UTME are eligible for its admission screening."
+  },
+  {
+   "q": "How old must I be to enter LASU?",
+   "a": "For the 2026/2027 admission exercise, candidates had to be at least 16 years old by 1 October 2026."
+  },
+  {
+   "q": "How much are LASU school fees?",
+   "a": "The latest schedule we could confirm (2024/2025, reported by Legit.ng) was ₦58,048 for regular fresh students (₦57,048 school fees plus a ₦1,000 utility fee), ₦151,000 for the Stream 2 programme with entrepreneurship training, and ₦25,000 tuition for returning students. Pay through the Payment Services menu on www.lasu.edu.ng."
+  },
+  {
+   "q": "Does LASU have hostels?",
+   "a": "Yes, increasingly. The Epe campus is fully residential, a 1,128-bed purpose-built hostel has been completed through a public-private partnership, and work began in 2026 on a further 1,500-bed hostel at Ojo. LASU was originally planned as a non-residential university."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of LASU?",
+   "a": "Professor Ayodeji Olawunmi Badejo, a professor of counselling psychology, who became LASU's tenth substantive vice-chancellor on 20 September 2026."
+  },
+  {
+   "q": "Where is LASU located?",
+   "a": "The main campus is at Ojo, along the Lagos–Badagry Expressway, about 37 km west of Lagos city proper. LASU also has a campus at Epe (Engineering, Agriculture, Environmental Sciences) and the College of Medicine at Ikeja."
+  },
+  {
+   "q": "Is engineering at LASU taught in Ojo?",
+   "a": "No. The Faculty of Engineering is at the Epe campus, on the north side of the Lekki Lagoon, along with the School of Agriculture and the Faculty of Environmental Sciences."
+  },
+  {
+   "q": "When was LASU founded?",
+   "a": "1983, by the Lagos State Government under Governor Lateef Kayode Jakande. Its first vice-chancellor was Folabi Olumide."
+  },
+  {
+   "q": "What is the LASU Stream 2 programme?",
+   "a": "Introduced in 2019 by Vice-Chancellor Olanrewaju Fagbohun, the two-stream system lets students combine their degree with entrepreneurship and handicraft training. Stream 2 costs more; in 2024/2025 it was ₦151,000 for fresh students."
+  },
+  {
+   "q": "Is LASU a good university?",
+   "a": "LASU has a strong ranking record: Times Higher Education placed it in the world's top 600 for 2020 and named it Nigeria's best young university in June 2021, and it was the only state university in THE's 2022 Nigerian rankings."
+  },
+  {
+   "q": "Which famous people attended LASU?",
+   "a": "Alumni include former Lagos Deputy Governor Oluranti Adebule, Lagos Assembly Speaker Mudashiru Obasa, Oba Saheed Elegushi, actor-politician Desmond Elliot, make-up artist Tara Fela-Durotoye, and musicians Brymo and the late Sound Sultan."
+  },
+  {
+   "q": "How do I get to LASU Ojo?",
+   "a": "By road along the Lagos–Badagry Expressway, or by water through Badagry Creek, where ferries and speed boats stop at jetties including Muwo and Shibiri. The nearest airport is Murtala Muhammed International Airport in Ikeja."
+  },
+  {
+   "q": "Does LASU have a radio station?",
+   "a": "Yes. LASU Radio broadcasts on 95.7 FM from the Ojo campus and was founded in 2016."
+  }
+ ]
+}
