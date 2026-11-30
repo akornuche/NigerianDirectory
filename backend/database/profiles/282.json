@@ -1,0 +1,257 @@
+{
+ "id": 282,
+ "kind": "university",
+ "name": "Kaduna State University",
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Kaduna State University at a glance",
+   "paragraphs": [
+    "Kaduna State University (KASU) is a state government university in Kaduna, the capital of Kaduna State in north-western Nigeria. Wikipedia says it was established under a Kaduna State law promulgated in May 2004, has two main campuses, in Kaduna city and Kafanchan, and is organised into colleges and faculties; it counts sixteen faculties with over 50 departments. Its website is kasu.edu.ng.",
+    "Wikidata records 15,135 students for 2019. The university's own website names Professor Abdullahi Ibrahim Musa as Vice-Chancellor. Its Barau Dikko teaching hospital is described by Wikipedia as meant for training health students."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    },
+    {
+     "title": "Wikidata: Kaduna State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q6345764"
+    },
+    {
+     "title": "KASU: Office of the Vice-Chancellor",
+     "url": "https://kasu.edu.ng/office-of-the-vice-chancellor"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of KASU",
+   "paragraphs": [
+    "According to Wikipedia, the Kaduna State law of May 2004 followed the need to boost higher education in the north and south of the state, and two campuses were approved, one in Kaduna and one in Kafanchan. Governor Dr Ahmed Mohammed Makarfi, the Visitor, appointed Professor Idris Abdulkadir as pro-chancellor and chairman of the Governing Council and Professor Abubakar Sani Sambo as the first Vice-Chancellor. The Kaduna campus began with basic degree programmes; Wikipedia says Arts, Science, Social Sciences and Management Sciences were pioneer faculties established in 2005, the College of Medicine was established in 2008, and Pharmaceutical Sciences, Environmental Sciences and Agriculture came in 2012.",
+    "Later vice-chancellors named by Wikipedia include Professor Aminu S. Mikailu, Professor Ezzeldin Muktar Abdurahman and Professor W. B. Quirix, appointed in January 2012, who did not complete a five-year tenure. Professor Ado-Baba Ahmed acted from 16 September 2016 to 24 January 2017, and Professor Muhammad Tanko was Vice-Chancellor from 2017 to 2021. Professor Yohanna Tella acted from January to June 2022, and Professor Abdullahi Musa Ashafa acted from 22 June 2022. Wikipedia says Governor Nasir El-Rufai then appointed Professor Abdullahi Ibrahim Musa on 19 October 2022, and describes the Vice-Chancellor's term as five years and non-renewable.",
+    "Wikipedia also records that the Senate reorganised the faculties into a collegiate system, with colleges for humanities, education and law; science, computing and engineering; medicine; allied health and pharmaceutical sciences; communications, social and management sciences; and agricultural and environmental sciences, plus a College of Basic and Remedial Studies with campuses at Maiduguri Road, Kaduna (set up in 2004) and Kafanchan (2012)."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    },
+    {
+     "title": "KASU: Office of the Vice-Chancellor",
+     "url": "https://kasu.edu.ng/office-of-the-vice-chancellor"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges, faculties and departments",
+   "paragraphs": [
+    "Wikipedia lists the colleges and faculties below. The current list of programmes should be confirmed on kasu.edu.ng or in the JAMB brochure."
+   ],
+   "items": [
+    {
+     "name": "College of Humanities, Education and Law",
+     "detail": "Faculty of Arts (Arabic, Christian Religious Studies, English and Drama, French, History, Islamic Studies, Nigerian Languages and Linguistics) and Faculty of Education (arts and social science education, science education and educational foundations, with 11 programmes)."
+    },
+    {
+     "name": "College of Science, Computing and Engineering",
+     "detail": "Faculty of Computing (Secure Computing, Intelligent Computing), Faculty of Life Sciences (Biochemistry, Biological Sciences and others) and Faculty of Physical Sciences."
+    },
+    {
+     "name": "College of Medicine",
+     "detail": "Faculties of Basic Medical Sciences, Basic Clinical Sciences, Clinical Sciences and Dentistry; the college was first established in 2008."
+    },
+    {
+     "name": "College of Allied Health and Pharmaceutical Sciences",
+     "detail": "Faculty of Pharmaceutical Sciences (established 2012; founding dean Prof. Ahmed Tijjani Mora) and Faculty of Allied Health Sciences (Medical Radiography, Medical Laboratory Science)."
+    },
+    {
+     "name": "College of Communications, Social and Management Sciences",
+     "detail": "Faculty of Communication and Media (Mass Communication), Faculty of Social Sciences (Political Science and others) and Faculty of Management Sciences (Business Administration, Public Administration, Procurement and Supply Chain Management)."
+    },
+    {
+     "name": "College of Agricultural and Environmental Sciences (Kafanchan campus)",
+     "detail": "Faculty of Environmental Sciences (Estate Management, Quantity Surveying, Environmental Management and others) and Faculty of Agriculture (Agricultural Economics and Extension, Animal Science, Crop Science and others)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "The 2026/2027 notice, signed by the Registrar, Samira Balarabe, Esq., says candidates must have sat the 2026 UTME, chosen KASU as first choice and obtained the minimum JAMB score for their programme. The cut-off scores for the various programmes were published in a PDF attached to the notice, which we could not read, so we do not state programme cut-offs. A blog post dated 29 June 2026 says cut-offs ranged from 170 to 210 depending on the faculty; that is a third-party figure we have not verified.",
+    "Candidates awaiting O'Level results could apply. Applicants applied at applicant.safapply.com/kasu, selecting Post UTME or Direct Entry, entering their JAMB number to check eligibility and paying a non-refundable ₦2,000 screening fee, excluding bank charges. They then filled in their biodata and O'Level details from not more than two sittings, with A'Level details for Direct Entry candidates, and uploaded a NIN slip or national ID, birth certificate, indigene certificate, 2026 JAMB registration slip and result slip, a signature and a passport photograph (JPEG, white background, no more than 1 MB). All applicants had to upload O'Level results on JAMB CAPS before they could be considered, and give a valid email address and phone number. Enquiries go to kasudaeadm@kasu.edu.ng. The same blog post gave a closing date of Monday 13 July 2026; the notice we read gives no dates."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: KASU Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/news/kasu-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    },
+    {
+     "title": "AbSApp blog: KASU Post UTME form 2026/2027 is out (29 June 2026)",
+     "url": "https://www.abstechconnect.com/blogs/kasu-post-utme-form-20262027-is-out--apply-now"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The only fee we could verify is the ₦2,000 screening fee in the 2026/2027 notice. We could not find a published schedule of KASU tuition and other charges, so we do not quote any."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: KASU Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/news/kasu-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus and student life",
+   "paragraphs": [
+    "Wikipedia says the main library, set up in 2004 to support teaching, learning and research, is on the main campus and offers online journal databases across faculties, that the Faculty of Education is at Makera, Kakuri, and that the Faculty of Arts, Social Sciences and Management Sciences are on the Kaduna campus. The Kafanchan campus hosts the Faculties of Environmental Sciences and Agriculture. Wikipedia's photographs show a university stadium, a monument and a pharmacy lecture theatre.",
+    "We could not verify hostel names, numbers or prices, or the list of clubs and societies, from a published source, so we do not list them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia's article on KASU lists no notable alumni and we could not find a verified list from another source, so none is given. The university was founded in 2004 and its first graduates entered the workforce in the years that followed, but we do not name individuals without a source."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Abdullahi Ibrahim Musa",
+   "paragraphs": [
+    "KASU's own website names Professor Abdullahi Ibrahim Musa as Vice-Chancellor. It says he holds a PhD in Library Science from Emporia University, Kansas, and an MBA from Bayero University, Kano, served as the university librarian before becoming Vice-Chancellor, and, in the website's words, is dedicated to transforming KASU with a focus on applied sciences and sustainability.",
+    "Wikipedia says Governor Nasir El-Rufai appointed him on 19 October 2022 and that Sanusi Lamido Sanusi is pro-chancellor, with Hussaini Adamu Dikko as chairman of the Governing Council. The website page we read carries no date, and we could not confirm those officers from a dated 2026 source, so check kasu.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "KASU: Office of the Vice-Chancellor",
+     "url": "https://kasu.edu.ng/office-of-the-vice-chancellor"
+    },
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Kaduna, the former capital of the North",
+   "paragraphs": [
+    "KASU's main campus is in Kaduna, the capital of Kaduna State, on the Kaduna River. Wikipedia says the name is said to be a corruption of the Hausa word kadduna, crocodiles, because the river once had many, and that it may also link to the Gbagyi word Odna, meaning river. The city was founded by the British in 1900, when Sir Frederick Lugard chose the site for its closeness to the Lagos–Kano railway. It became capital of the Northern Region in 1917 and kept that status until 1967, and Wikipedia says it is still the headquarters of many political, military and cultural organisations in Northern Nigeria.",
+    "The city's population was 760,084 at the 2006 census, and Wikipedia gives an estimate of 1.2 million in 2024. Residents include Gbagyi, Adara, Hausa, Atyap, Bajju, Ham, Yoruba, Fulani, Kanuri, Nupe, Marghi and Igbo communities. Kaduna is a trade centre and transport hub: it has textile, steel, aluminium, petroleum and plastics manufacturing, a Peugeot assembly plant and the Kaduna Refining and Petrochemical Company, one of Nigeria's four main refineries, supplied by pipeline from the Niger Delta. Wikipedia says the textile industry has declined and that a 2009 World Bank survey ranked Kaduna among the six cities with the highest unemployment. It has an inland dry port, Kaduna International Airport (open since 1982), and trains to Abuja leave from Rigasa Railway Station; the Nigerian Defence Academy and Air Force Institute of Technology are also in the city.",
+    "The state's history reaches much further back. Wikipedia says Kaduna State is home to the sites of some of Africa's oldest civilisations, including the Nok civilisation, which flourished from about 1500 BC to about 500 AD. It says the Hausa kingdoms, noted by the geographer Ya'qubi in the 9th century, lasted until the region joined the Sokoto Caliphate in the early 1800s, and that Zazzau, traditionally founded in 1536, was later renamed Zaria. The Hausa of Zaria and the Ham of Jaba are described as the old ancestral peoples of the north and south of the region.",
+    "Under colonial rule Kaduna became the capital of the Northern Nigeria Protectorate. In 1967 the Northern Region was divided into six states and Kaduna became the capital of North-Central State, renamed Kaduna State in 1976 under Murtala Mohammed; Katsina was later split off, though Wikipedia's articles give both 1987 and 1991 for the split. The state is nicknamed the 'Centre of Learning', has an economy based on agriculture, especially cotton and groundnuts, and borders seven states, including Niger for about 468 kilometres, Kano for 255 kilometres and Nasarawa for 169 kilometres, as well as the Federal Capital Territory. Wikipedia records the 2002 Miss World riots in the capital, which left around 250 dead and about 30,000 homeless, and says bandit attacks in 2021 included the kidnapping of 22 people at Greenfield University, six of whom were killed.",
+    "Within the city, Wikipedia lists a racecourse at Murtala Mohammed Square, which contains the Kaduna Polo Club, as well as the Kaduna Golf Club, the Ahmadu Bello Stadium and the Ranchers Bees Stadium. It says Governor Nasir el-Rufai's administration added an underpass, flyovers and streetlights. Other institutions it names in Kaduna include the Nigerian Defence Academy, Greenfield University, the National Open University's study centre, the National Teachers Institute and the School of Midwifery. The Kaduna River, a tributary of the Niger, flows through the state, and many communities are prone to seasonal flooding in the rainy season; the Bank of Agriculture has its headquarters in the city, and agricultural exports include cotton, peanuts, sorghum and ginger. Wikipedia also says the city has a branch of the Nigerian Stock Exchange."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna",
+     "url": "https://en.wikipedia.org/wiki/Kaduna"
+    },
+    {
+     "title": "Wikipedia: Kaduna State",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State"
+    },
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to KASU",
+   "paragraphs": [
+    "KASU's Kaduna campus is in the state capital; Wikipedia says the College of Basic and Remedial Studies has its main campus at Maiduguri Road, Kaduna, but we could not find a published street address for the whole university. Kaduna International Airport has served the city since 1982, trains to Abuja leave from Rigasa Railway Station, and Kaduna is a junction on Nigeria's Cape gauge railway network. The Kafanchan campus is in the south of the state.",
+    "We could not verify bus routes, fares or travel times from a published source, so we do not give any. Ask for Kaduna State University and check kasu.edu.ng for directions."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kaduna",
+     "url": "https://en.wikipedia.org/wiki/Kaduna"
+    },
+    {
+     "title": "Wikipedia: Kaduna State University",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the KASU cut-off mark for 2026/2027?",
+   "a": "The university published programme cut-offs in a PDF we could not read. A third-party blog gave a range of 170 to 210, which we have not verified."
+  },
+  {
+   "q": "Must KASU be my first choice?",
+   "a": "Yes. The 2026/2027 notice says candidates must have chosen KASU as first choice."
+  },
+  {
+   "q": "How much is the KASU Post-UTME fee?",
+   "a": "₦2,000, non-refundable and excluding bank charges."
+  },
+  {
+   "q": "Where do I apply for KASU Post-UTME?",
+   "a": "At applicant.safapply.com/kasu, choosing Post UTME or Direct Entry."
+  },
+  {
+   "q": "What documents does KASU require?",
+   "a": "A NIN slip or national ID, birth certificate, indigene certificate, JAMB registration slip and result slip, a signature and a passport photograph."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of KASU?",
+   "a": "Professor Abdullahi Ibrahim Musa, according to the university's website. Wikipedia says he was appointed on 19 October 2022."
+  },
+  {
+   "q": "When was KASU established?",
+   "a": "Under a Kaduna State law promulgated in May 2004, according to Wikipedia."
+  },
+  {
+   "q": "Where are KASU's campuses?",
+   "a": "In Kaduna city and Kafanchan, according to Wikipedia."
+  },
+  {
+   "q": "Which faculties are in Kafanchan?",
+   "a": "Environmental Sciences and Agriculture, according to Wikipedia."
+  },
+  {
+   "q": "Does KASU have a College of Medicine?",
+   "a": "Yes. Wikipedia says it was established in 2008 and has been reorganised into new faculties, including Dentistry."
+  },
+  {
+   "q": "Why is Kaduna called the Centre of Learning?",
+   "a": "Wikipedia says Kaduna State has that nickname because of its many important educational institutions."
+  },
+  {
+   "q": "When was Kaduna city founded?",
+   "a": "In 1900 by the British, according to Wikipedia."
+  }
+ ]
+}

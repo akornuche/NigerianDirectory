@@ -69,6 +69,12 @@ Benchmarks from the first 20 (live, 30 Nov 2026):
 | GitHub Actions blocked by a billing lock, so CI never ran | No test signal | CI runs on CircleCI (`.circleci/config.yml`) |
 | Two institutions in the same city (NOUN and the University of Abuja) | Risk of duplicate location text | Give each a different angle (one on the city, one on its district and peoples) |
 | Some sites block fetching (section 5.3) | Repeated failed attempts | Check the blocked list first and go straight to alternatives |
+| News and blog pages print TODAY's date in the page header (for example "Monday, November 30, 2026"), so an old article looks new | Nearly dated a 2022 appointment as current | Trust only dates written in the article text, and use a dated source for any "current" head |
+| "Remo" fetched a drum company, "Zazzau" landed on Zaria, "Akungba-Akoko" redirected to Akungba | Wrong place nearly cited | Open the `SOURCE:` URL and read the first paragraph before using a fetched page |
+| Wikipedia contradicts itself (birth years, the year a state was split, campus areas of 871 vs 671 hectares, a VC's dates) | Risk of stating one version as fact | State both versions and attribute them, or leave the detail out |
+| Wikipedia's "present Vice-Chancellor" was stale or wrongly spelled (ATBU dates, Babcock, COOU "acting") | Wrong head on a page | Take the head from a dated 2026 report or the university's own page, and say when the date is unverified |
+| The institution's own site failed TLS verification (ADSU) | Could not read faculties or the VC date | Do not bypass certificate checks; use COPSUN, uniRank or news pages, and mark unread points as unverified |
+| Third-party admission pages disagree on cut-offs and dates (ESUT, KASU) | Risk of quoting a wrong cut-off | Prefer the page that reproduces the university's signed notice (Registrar's name, portal URL) and say which source it is |
 
 ---
 
@@ -122,6 +128,10 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 - `unijos.edu.ng`: certificate error.
 - Wikipedia's REST and action APIs: 429. Use `wiki_fetch.py` instead.
 - Guardian (NG) URLs with non-ASCII characters: `page_fetch.py` fails; find another source.
+- `myschoolnews.ng` was intermittent: it failed in one batch and worked in the next, so retry once before giving up.
+- `adsu.edu.ng`: certificate host-name mismatch (and connection resets earlier). Do not disable verification.
+- `linkedin.com`: 999.
+- `page_fetch.py --out DIR` writes to `DIR/pages/<key>.txt`; pass the research directory, not its `pages` folder, or the files land in `pages/pages/`.
 
 Add to this list whenever a site blocks you.
 

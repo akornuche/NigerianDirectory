@@ -1,0 +1,371 @@
+{
+ "id": 254,
+ "kind": "university",
+ "name": "Enugu State University of Science and Technology",
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "ESUT at a glance",
+   "paragraphs": [
+    "The Enugu State University of Science and Technology (ESUT) is a state university owned by the Enugu State Government. Wikipedia says it was founded on 30 July 1980 by the Anambra State governor, Jim Nwobodo, as the Anambra State University of Technology (ASUTECH), and was renamed and moved to Enugu after Enugu State was created out of Anambra State in 1991. Its website is esut.edu.ng.",
+    "The university's main campus is at Agbani in Nkanu West Local Government Area, with a College of Medicine campus and an Enugu city campus. The 2026/2027 admission notice lists 14 faculties. Wikidata records 16,212 students for 2019. Professor Aloysius-Michaels Nnabugwu Okolie has been Vice-Chancellor since 4 April 2022."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Wikipedia: Agbani",
+     "url": "https://en.wikipedia.org/wiki/Agbani"
+    },
+    {
+     "title": "Myschool News: ESUT Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/index.php/news/esut-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    },
+    {
+     "title": "Wikidata: Enugu State University of Science and Technology (student count)",
+     "url": "https://www.wikidata.org/wiki/Q5380877"
+    },
+    {
+     "title": "Gazette: Aloysius-Michaels Okolie appointed ESUT's new vice-chancellor (NAN, 5 April 2022)",
+     "url": "https://gazettengr.com/aloysius-michaels-okolie-appointed-esuts-new-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of ESUT",
+   "paragraphs": [
+    "Wikipedia says the Anambra State House of Assembly enacted the law founding the Anambra State University of Technology on 30 July 1980, and that its motto was 'Technology for Service'. Professor Kenneth Dike was appointed pioneer president and chaired the Provisional Council from October 1980 to October 1983. The writer Chinua Achebe was appointed pro-chancellor and chairman of council, and Professor Chiweyite Ejike was Vice-Chancellor from 1987 to 1988. Professor Gaius Igboeli served as pro-chancellor from 1989 to 1991.",
+    "After General Ibrahim Babangida's government created Enugu State in 1991, the university became the Enugu State University of Science and Technology. Wikipedia lists Justice Anthony Aniagolu as the new pro-chancellor and Professor Julius Onuorah Onah as Vice-Chancellor from 1992 to 1996, followed by acting vice-chancellors Professor T. C. Nwodo and Professor Mark Anikpo. Professor Samuel C. Chukwu was Vice-Chancellor from January 2000 to December 2003. A management committee governed the university between August 2004 and August 2006 after the death of the pro-chancellor, Igwe Francis Okwor, and Professor Ikechukwu Chidobem became Vice-Chancellor in 2006.",
+    "In 2022 the Enugu State Government approved the appointment of Professor Aloysius-Michaels Nnabugwu Okolie as substantive Vice-Chancellor with effect from Monday 4 April 2022, according to a statement by the Secretary to the State Government, Prof. Simon Uchenna Ortuanya."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Gazette: Aloysius-Michaels Okolie appointed ESUT's new vice-chancellor (NAN, 5 April 2022)",
+     "url": "https://gazettengr.com/aloysius-michaels-okolie-appointed-esuts-new-vice-chancellor/"
+    },
+    {
+     "title": "MySchoolGist: ESUT gets new Vice-Chancellor",
+     "url": "https://myschoolgist.com/news/esut-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The 2026/2027 admission notice signed by the Registrar lists 14 faculties and the programmes below. Wikipedia's older list has fewer faculties, so use the notice."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture and Natural Resources Management",
+     "detail": "Agricultural Economics and Extension, Agronomy and Ecological Management, Animal Science and Fisheries Management, Food Sciences and Technology."
+    },
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Doctor of Optometry, Doctor of Physiotherapy, Human Nutrition and Dietetics, Medical Laboratory Sciences, Nursing Sciences, Public Health, Radiography."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "English and Literary Studies, History and International Studies."
+    },
+    {
+     "name": "Faculty of Basic Medical Sciences",
+     "detail": "Anatomy."
+    },
+    {
+     "name": "Faculty of Biological Sciences",
+     "detail": "Applied Biochemistry, Applied Biology and Biotechnology, Applied Microbiology."
+    },
+    {
+     "name": "Faculty of Clinical Medicine",
+     "detail": "Medicine and Surgery."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Fifteen programmes including Agricultural, Business, Computer and Technology and Vocational Education, Guidance and Counselling, and Human Kinetics and Health Education."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Agriculture and Bioresources, Biomedical, Chemical, Civil, Computer, Electrical and Electronics, Mechanical and Production, Mechatronics, Metallurgical and Material, and Software Engineering."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Architecture, Building, Environmental Management, Estate Management, Geography and Meteorology, Quantity Surveying, Surveying and Geo-informatics, Urban and Regional Planning."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Law."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Accountancy, Banking and Finance, Business Administration, Co-operative Economics and Management, Insurance and Risk Management, Marketing, Mass Communication, Public Administration."
+    },
+    {
+     "name": "Faculty of Pharmaceutical Sciences",
+     "detail": "Pharmacy."
+    },
+    {
+     "name": "Faculty of Physical Sciences",
+     "detail": "Artificial Intelligence, Computer Science, Cyber Security, Data Science, Geology and Mining, Industrial Chemistry, Mathematics, Industrial Physics, Statistics."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Economics, Intelligence and Security Studies, International Relations and Diplomacy, Library and Information Science, Political Science, Psychology, Sociology/Anthropology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: ESUT Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/index.php/news/esut-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    },
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "ESUT's 2026/2027 notice sets minimum UTME scores by course: 240 for Medicine and Surgery, Nursing Sciences and Law; 220 for Pharmacy, Doctor of Optometry and Doctor of Physiotherapy; 200 for Medical Laboratory Sciences, Medical Radiography, Computer Science, Intelligence and Security Studies, Cyber Security, Data Science, Software Engineering and Artificial Intelligence; 180 for Anatomy, Public Health, Civil and Electrical/Electronic Engineering, Accountancy, Business Administration, Mass Communication, Political Science, Biochemistry, Microbiology, International Relations and Diplomacy and Architecture; and 160 for the Faculties of Agriculture, Education, Environmental Sciences and other courses.",
+    "Screening was online, with no physical screening or aptitude test, and the processing fee was ₦2,000. Registration ran from Tuesday 7 July to Saturday 15 August 2026 on portal.esut.edu.ng, and payment could be made through Interswitch by debit card or at a bank branch with the generated invoice. Candidates awaiting WAEC, NECO or NABTEB results could apply, but results released after 30 September 2026 would not be accepted. Names on O'Level certificates, UTME results and registration documents had to match, and all candidates had to upload their O'Level results on JAMB CAPS. Direct Entry candidates who chose ESUT were also screened online and had to ask their former institutions to verify and clear them on JAMB e-facilities. Admission status is communicated through the ESUT portal and JAMB CAPS."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: ESUT Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/index.php/news/esut-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The only fee we could verify is the ₦2,000 screening processing fee in the 2026/2027 notice. We could not find a published schedule of ESUT tuition and other charges, so we do not quote any."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: ESUT Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/index.php/news/esut-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus and student life",
+   "paragraphs": [
+    "Wikipedia says ESUT has three campuses: the main campus at Agbani, the Enugu State College of Medicine and the Enugu campus. It gives the area of the Agbani campus as 871 hectares in its infobox but 671 hectares in its text, so we do not rely on either figure. It says there is regular road transport between Enugu and Agbani.",
+    "Wikipedia describes Agbani as a student town because students are present throughout the year; it hosts the Nigerian Law School, ESUT, Renaissance University and an Airforce school, along with Eke Market, banks, churches and a building-material market. The university's sports nickname is 'Esutite'. We could not verify hostel names, numbers or prices from a published source, so we do not list them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Wikipedia: Agbani",
+     "url": "https://en.wikipedia.org/wiki/Agbani"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia lists these notable ESUT alumni, with the descriptions it gives."
+   ],
+   "items": [
+    {
+     "name": "Dave Umahi",
+     "detail": "Governor of Ebonyi State."
+    },
+    {
+     "name": "Nnamdi Okonkwo",
+     "detail": "Chief executive officer and managing director of Fidelity Bank Nigeria."
+    },
+    {
+     "name": "Chigozie Atuanya",
+     "detail": "Actor, producer and entrepreneur."
+    },
+    {
+     "name": "Blossom Chukwujekwu",
+     "detail": "Actor."
+    },
+    {
+     "name": "Nkiru Sylvanus",
+     "detail": "Actress."
+    },
+    {
+     "name": "Genny Uzoma",
+     "detail": "Actress."
+    },
+    {
+     "name": "Chika Okpala",
+     "detail": "Comedian."
+    },
+    {
+     "name": "Sandra Ezekwesili",
+     "detail": "Broadcast journalist, radio presenter and compere."
+    },
+    {
+     "name": "Mao Ohuabunwa",
+     "detail": "Politician and businessman."
+    },
+    {
+     "name": "Chima Obieze",
+     "detail": "Politician and lawyer."
+    },
+    {
+     "name": "Orjinta Nnaemeka Orji",
+     "detail": "Nigerian-American computer scientist."
+    },
+    {
+     "name": "Stephen Ocheni",
+     "detail": "Professor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Aloysius-Michaels Nnabugwu Okolie",
+   "paragraphs": [
+    "The Enugu State Government appointed Professor Aloysius-Michaels Nnabugwu Okolie as Vice-Chancellor of ESUT with effect from 4 April 2022, according to a statement by the Secretary to the State Government reported by the News Agency of Nigeria. He was a professor of Political Science and International Relations at the University of Nigeria, Nsukka, and Dean of its Faculty of Social Sciences. The statement says he holds a B.Sc. in Political Science/Administrative Studies, a master's degree and a PhD in International Relations, was a Fulbright scholar in 2004 at the American Studies Institute on United States foreign policy, and holds a postgraduate diploma in Management of Higher Education from the Galilee International Management Institute, Israel.",
+    "Wikipedia's list of principal officers, marked 'as of 2026', still names him Vice-Chancellor, with Professor Chike E. Nwoha as Deputy Vice-Chancellor and Mr Ambrose George Ugwu as Registrar. The 2026/2027 admission notice is signed by Ambrose G. Ugwu as Registrar. We did not find a dated 2026 report confirming his tenure, so check the university's website."
+   ],
+   "sources": [
+    {
+     "title": "Gazette: Aloysius-Michaels Okolie appointed ESUT's new vice-chancellor (NAN, 5 April 2022)",
+     "url": "https://gazettengr.com/aloysius-michaels-okolie-appointed-esuts-new-vice-chancellor/"
+    },
+    {
+     "title": "MySchoolGist: ESUT gets new Vice-Chancellor",
+     "url": "https://myschoolgist.com/news/esut-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Myschool News: ESUT Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/index.php/news/esut-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Agbani, Nkanu and the Coal City",
+   "paragraphs": [
+    "ESUT's main campus is at Agbani, a town in Nkanu West Local Government Area of Enugu State. Wikipedia says Agbani comprised eight villages before autonomous communities were created: Uwani Amakpu, Amiyi Amakpu, Amafor Amakpu, Obeagu Amakpu, Ndibinegu Amakpu, Umuoyida Amakpu, Ogbeke and Mbogodo. Its notable people include Dr Chimaroke Nnamani, a former governor of Enugu State, and the basketball player Zeke Nnaji. Wikipedia also lists Barrister Ifeanyi Nwoga, a former Attorney-General of the state, and Chief Onyemuche Nnamani, a former Secretary to the State Government, among them, and notes that the town is home to Eke Market and a building-material market.",
+    "The state takes its name from Enugu, its capital and largest city. Wikipedia says the word comes from Enu Ugwu, 'the top of the hill'. In 1909 the British mining engineer Albert Kitson, looking for silver, found coal in the Udi Ridge, which is why Enugu is called the Coal City. Governor Frederick Lugard took a keen interest, and the first shipment of coal went to Britain by 1914. A cosmopolitan settlement grew around the mines and a railway, and Enugu acquired township status in 1917 as Enugwu-Ngwo; it was renamed Enugu in 1928 as it expanded into land of other indigenous communities. Businesses such as John Holt, Kingsway Stores, the British Bank of West Africa and the United Africa Company moved in, and the colonial Government Reserved Area still shows Georgian buildings and narrow roads.",
+    "Enugu became a symbol of anti-colonial resistance after the 1949 massacre of striking coal miners in the Iva Valley. It was the capital of the Southern Provinces, then of the Eastern Region, of the secessionist Biafra until federal forces captured it in October 1967, and of East Central State, Anambra State and, since 1991, Enugu State. Anambra State was formed in 1976 under Murtala Muhammed, Enugu State was carved out of it fifteen years later, and in 1996 part of its east was removed to form Ebonyi State.",
+    "Wikipedia describes the state as the heart of Igboland, with the Igbo as the main people and small minorities of Idoma, Hausa, Yoruba and Igala. Before colonisation it was part of the medieval Kingdom of Nri and the Aro Confederacy, which British troops defeated in the Anglo-Aro War in the early 1900s. The state had over 4.4 million people in 2016, a tropical wet-and-dry climate, and an economy of trading, manufacturing and services along with yams, rice, cocoyam, oil palm and cassava. Geographically it lies at the foot of the Udi Plateau, with the Ekulu River flowing through the capital and the highest point, 592 metres, on the Enugu Escarpment. The capital is on the railway from Port Harcourt and at the intersection of roads from Aba, Onitsha and Abakaliki, and Wikipedia says Onitsha is about an hour's drive and Aba about two hours' drive away.",
+    "On the map, Wikipedia says Enugu State shares borders with Abia State for about 25 kilometres to the south, Ebonyi State to the east, Benue State for 84 kilometres to the north-east, Kogi State for 112 kilometres to the north-west and Anambra State for 139 kilometres to the west, and that it lies at the foot of the Udi Plateau. It gives the state a tropical wet-and-dry (savanna) climate, with February the hottest month at a mean of about 30.6 °C and December the coolest at about 15.9 °C, and says the state has the tenth highest Human Development Index in Nigeria. It also describes the capital as about four hours' drive from Port Harcourt, where coal shipments left Nigeria. Closer to the campus, Agbani has a good road network, commercial banks, churches and the Lionsden Athletics Club, which Wikipedia says offers a gym, an innovation lab and a swimming pool."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Agbani",
+     "url": "https://en.wikipedia.org/wiki/Agbani"
+    },
+    {
+     "title": "Wikipedia: Enugu",
+     "url": "https://en.wikipedia.org/wiki/Enugu"
+    },
+    {
+     "title": "Wikipedia: Enugu State",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State"
+    },
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to ESUT",
+   "paragraphs": [
+    "The main campus is at Agbani, Nkanu West LGA. Wikipedia says there is regular road transport between Enugu and Agbani and that Agbani is easily accessible from all parts of Nigeria. Enugu city sits at the intersection of roads from Aba, Onitsha and Abakaliki and on the railway from Port Harcourt.",
+    "We could not verify exact distances, fares or travel times between Enugu and Agbani, because Wikipedia's article gives conflicting information about the campus, so we do not state them. Ask for ESUT, Agbani, and check the university's website for directions."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enugu State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Wikipedia: Enugu",
+     "url": "https://en.wikipedia.org/wiki/Enugu"
+    },
+    {
+     "title": "Wikipedia: Agbani",
+     "url": "https://en.wikipedia.org/wiki/Agbani"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the ESUT cut-off mark for 2026/2027?",
+   "a": "It depends on the course: 240 for Medicine, Nursing Sciences and Law; 220 for Pharmacy; 200 for Medical Laboratory Sciences and computing courses; 180 for courses such as Civil Engineering and Accountancy; and 160 for Agriculture, Education, Environmental Sciences and other courses."
+  },
+  {
+   "q": "Is ESUT Post-UTME screening online?",
+   "a": "Yes. The notice says screening is online and there is no physical screening or aptitude test."
+  },
+  {
+   "q": "How much is the ESUT screening fee?",
+   "a": "₦2,000, paid through Interswitch by debit card or at a bank branch."
+  },
+  {
+   "q": "When did ESUT registration open and close?",
+   "a": "It opened on Tuesday 7 July 2026 and ended on Saturday 15 August 2026."
+  },
+  {
+   "q": "How do I register for ESUT screening?",
+   "a": "Visit portal.esut.edu.ng, click 2026/2027, choose Admission Screening Registration under Regular Students, and enter your JAMB registration number."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of ESUT?",
+   "a": "Professor Aloysius-Michaels Nnabugwu Okolie, appointed with effect from 4 April 2022."
+  },
+  {
+   "q": "When was ESUT founded?",
+   "a": "On 30 July 1980, as the Anambra State University of Technology, according to Wikipedia."
+  },
+  {
+   "q": "Why was the university renamed?",
+   "a": "Enugu State was created from Anambra State in 1991, and the university was renamed and moved to Enugu, according to Wikipedia."
+  },
+  {
+   "q": "Where is the ESUT main campus?",
+   "a": "At Agbani in Nkanu West Local Government Area of Enugu State."
+  },
+  {
+   "q": "How many faculties does ESUT have?",
+   "a": "The 2026/2027 admission notice lists 14 faculties."
+  },
+  {
+   "q": "Does ESUT offer Medicine and Pharmacy?",
+   "a": "Yes. The notice lists Medicine and Surgery under the Faculty of Clinical Medicine and Pharmacy under the Faculty of Pharmaceutical Sciences."
+  },
+  {
+   "q": "Who are famous ESUT alumni?",
+   "a": "Wikipedia lists Dave Umahi, Governor of Ebonyi State, and Nnamdi Okonkwo, managing director of Fidelity Bank Nigeria."
+  }
+ ]
+}
