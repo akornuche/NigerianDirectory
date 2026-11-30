@@ -1,0 +1,361 @@
+{
+ "id": 228,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Bayero University Kano at a glance",
+   "paragraphs": [
+    "Bayero University Kano (BUK) is a federal university in Kano, the capital of Kano State and Nigeria's second-largest city. It was the first university in Kano State. It grew out of a college founded in 1960, became Bayero University College in 1975 and gained full university status as Bayero University in 1977. It is named after Abdullahi Bayero, Emir of Kano.",
+    "BUK is one of Nigeria's larger universities: Wikidata records 29,255 students in 2019. Its main campus, the New Campus, lies about 12.8 kilometres from the city on the Kano–Gwarzo (Janguza) road; it also has an Old Campus on BUK Road, a campus at Aminu Kano Teaching Hospital (AKTH) and the Mambayya campus.",
+    "Its research centres include the Centre for Dryland Agriculture, the African Centre of Excellence in Population Health and Policy, the Centre for Renewable Energy and the Centre for Islamic Civilisation and Inter-faith Dialogue, and it houses the International Institute of Islamic Banking and Finance, which Wikipedia describes as the only one of its kind in Nigeria."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bayero University Kano",
+     "url": "https://en.wikipedia.org/wiki/Bayero_University_Kano"
+    },
+    {
+     "title": "Wikidata: Bayero University, Kano (student count)",
+     "url": "https://www.wikidata.org/wiki/Q3511498"
+    },
+    {
+     "title": "BUK: The Vice-Chancellor and campuses",
+     "url": "https://buk.edu.ng/node/207"
+    },
+    {
+     "title": "Wikipedia: Kano (city)",
+     "url": "https://en.wikipedia.org/wiki/Kano_(city)"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of Bayero University",
+   "paragraphs": [
+    "BUK began as Ahmadu Bello College, founded in January 1960 by the Northern Nigeria Ministry of Education, then headed by Isa Kaita, to prepare students for GCE A-levels in Arabic, Hausa, Islamic History, Islamic Studies and English Literature. It was first housed in the School of Arabic Studies near the Emir's palace. When Ahmadu Bello University was established in Zaria, the college was renamed Abdullahi Bayero College, after the Emir of Kano, and became a faculty of ABU. Its first ten undergraduates began a BA programme in February 1964 and graduated in July 1966.",
+    "The college later moved to the old Kano Airport Hotel, and in March 1968, during the civil war, moved again to western Kano to make way for a military hospital. Its provosts were Abdalla Eltayeb (1964–1966), Hamidu Alkali (1966–1969) and Shehu Galadanci (1969–1975). In 1975 it became Bayero University College, with Mahmud Tukur as principal, and in 1977 it became Bayero University with Tukur as its first vice-chancellor. It stopped functioning as a faculty of ABU in 1980.",
+    "BUK's vice-chancellors include J. O. C. Ezeilo (1977–1978), Ibrahim Umar (1979–1986), Attahiru Jega (2004–2010), Abubakar Adamu Rasheed (2010–2015), Muhammad Yahuza Bello (2015–2020) and Sagir Adamu Abbas (2020–2025). In August 2025 the Governing Council appointed Professor Haruna Musa as the 12th vice-chancellor. That same month TETFund's executive secretary, Sonny Echono, commissioned a new international conference centre on campus.",
+    "The university library dates from 1964 and now runs nine branch libraries across the campuses, with its headquarters in the Main Library on the New Campus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bayero University Kano",
+     "url": "https://en.wikipedia.org/wiki/Bayero_University_Kano"
+    },
+    {
+     "title": "BUK: The Vice-Chancellor",
+     "url": "https://buk.edu.ng/node/207"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "BUK organises its teaching into colleges and faculties. The College of Health Sciences contains the Faculties of Allied Health Sciences, Basic Medical Sciences, Clinical Sciences and Dentistry; the College of Natural and Pharmaceutical Sciences contains Life Sciences, Pharmaceutical Sciences and Physical Sciences. The other faculties are Agriculture; Arts and Islamic Studies; Communication; Computing; Earth and Environmental Sciences; Education; Engineering; Law; Economics and Management Sciences; Social Sciences; and Veterinary Medicine.",
+    "The programmes below are those listed in BUK's official 2026/2027 screening bulletin."
+   ],
+   "items": [
+    {
+     "name": "Agriculture",
+     "detail": "Agricultural Economics and Extension; Agriculture; Fisheries and Aquaculture; Food Science and Technology; Forestry and Wildlife Management; Family and Consumer Science."
+    },
+    {
+     "name": "Allied Health Sciences",
+     "detail": "Environmental Science; Medical Laboratory Science; Nursing; Physiotherapy; Radiography; Doctor of Optometry."
+    },
+    {
+     "name": "Arts and Islamic Studies",
+     "detail": "Arabic; English; French; Hausa; History; Islamic Studies; Linguistics; Shariah."
+    },
+    {
+     "name": "Basic Medical and Clinical Sciences; Dentistry",
+     "detail": "Anatomy; Biochemistry; Nutrition and Dietetics; Physiology; MBBS; Dentistry/Dental Surgery."
+    },
+    {
+     "name": "Communication",
+     "detail": "Theatre and Performing Arts; Information and Media Studies; Mass Communication."
+    },
+    {
+     "name": "Computing",
+     "detail": "Computer Science; Cyber Security; Information Technology; Software Engineering."
+    },
+    {
+     "name": "Earth and Environmental Sciences",
+     "detail": "Architecture; Building; Environmental Management; Estate Management; Geography; Geology; Meteorology; Quantity Surveying; Urban and Regional Planning."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Agricultural and Environmental; Automotive; Chemical; Civil; Computer; Electrical; Mechanical; Mechatronics; Petroleum; Telecommunication Engineering."
+    },
+    {
+     "name": "Law",
+     "detail": "LL.B Common and Islamic Law."
+    },
+    {
+     "name": "Life, Pharmaceutical and Physical Sciences",
+     "detail": "Applied Biology; Botany; Biotechnology; Microbiology; Zoology; Doctor of Pharmacy; Pharmacology; Chemistry; Electronics with Physics; Forensic Science; Industrial Chemistry; Mathematics; Physics; Statistics."
+    },
+    {
+     "name": "Economics and Management Sciences",
+     "detail": "Accounting; Business Administration; Economics; Entrepreneurship; Finance; Marketing; Public Administration; Taxation."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Criminology and Security Studies; International Relations; Library and Information Science; Political Science; Sociology."
+    },
+    {
+     "name": "Education",
+     "detail": "Technology Education, Adult Education, Early Childhood Education and subject-teaching degrees in Arabic, English, French, Hausa, History, Islamic Studies, Mathematics, Physics and Human Kinetics."
+    },
+    {
+     "name": "Veterinary Medicine",
+     "detail": "Doctor of Veterinary Medicine."
+    }
+   ],
+   "sources": [
+    {
+     "title": "BUK Special Bulletin, 30 June 2026: cut-off points and screening (PDF)",
+     "url": "https://www.buk.edu.ng/sites/default/files/bulletin/2026/Special%20Bulletin_tuesday_30th%20June_2026_No_52_060700.pdf"
+    },
+    {
+     "title": "Wikipedia: Bayero University Kano – academic sections",
+     "url": "https://en.wikipedia.org/wiki/Bayero_University_Kano"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "BUK's Special Bulletin of 30 June 2026 announced an online screening for 2026/2027 UTME candidates from Friday, 19 June to Sunday, 16 August 2026. Candidates had to have chosen Bayero University as first choice and scored at least the minimum set for their programme. Screening costs ₦2,000: candidates generate a Personalised Payment Invoice with a Remita reference (RRR) on the BUK portal and pay online or at any commercial bank. Direct Entry candidates who applied through JAMB with BUK as first choice had a separate screening.",
+    "The approved cut-off points are: Medicine and Surgery (MBBS) 250; Dentistry and Doctor of Pharmacy 220; Nursing 210; Medical Laboratory Science, Software Engineering and Law (Common and Islamic) 200; Physiotherapy, Radiography, Optometry, Computer Science, Cyber Security, Information Technology and Architecture 190; Mass Communication and Pharmacology 180; and Civil, Computer and Electrical Engineering, Accounting, Business Administration and Veterinary Medicine 170.",
+    "All other listed programmes, including Agriculture, the Arts and Islamic Studies programmes, Anatomy, Biochemistry, Physiology, Building, Geography, Geology, the Education programmes, Chemical, Mechanical, Mechatronics and Petroleum Engineering, the sciences, Economics, Finance, Public Administration and the Social Sciences, required 160. Candidates who failed to register within the stated dates were not considered."
+   ],
+   "sources": [
+    {
+     "title": "BUK Special Bulletin, 30 June 2026 (PDF)",
+     "url": "https://www.buk.edu.ng/sites/default/files/bulletin/2026/Special%20Bulletin_tuesday_30th%20June_2026_No_52_060700.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees and hostel charges",
+   "paragraphs": [
+    "BUK is a federal university, so Nigerian undergraduates pay charges rather than tuition; the amount depends on the course and on whether the student is Nigerian or international. Legit.ng reports that BUK's acceptance fee is ₦10,000, shown on the student's payment form and paid through Remita.",
+    "Legit.ng also reports that BUK hostel fees range from ₦37,590 to ₦300,180 per academic session, depending on the hostel and room type. These are third-party figures; check your BUK portal for the official charges for your programme and hostel."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: Bayero University Kano courses, cut-off mark and fees in 2026",
+     "url": "https://www.legit.ng/1105911-bayero-university-kano-buk-courses-cut-mark-fees.html"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The New Campus outside the city holds the Main Library, most faculties and the international conference centre commissioned in August 2025. Clinical and health science teaching also takes place at the Aminu Kano Teaching Hospital campus, and the Old Campus on BUK Road remains in use.",
+    "Hostel places come at a wide range of prices, from about ₦37,590 to ₦300,180 a session according to Legit.ng, so compare options when allocation opens."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bayero University Kano",
+     "url": "https://en.wikipedia.org/wiki/Bayero_University_Kano"
+    },
+    {
+     "title": "BUK: Campuses",
+     "url": "https://buk.edu.ng/node/207"
+    },
+    {
+     "title": "Legit.ng: BUK hostel fees",
+     "url": "https://www.legit.ng/1105911-bayero-university-kano-buk-courses-cut-mark-fees.html"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "BUK graduates include ministers, a governor, diplomats, writers and scholars at universities abroad. Wikipedia lists the following among its alumni."
+   ],
+   "items": [
+    {
+     "name": "Mansur Dan Ali",
+     "detail": "Minister of Defence."
+    },
+    {
+     "name": "Saleh Mamman",
+     "detail": "Minister of Power."
+    },
+    {
+     "name": "Mukhtar Shehu Idris",
+     "detail": "Politician; Governor-elect of Zamfara State."
+    },
+    {
+     "name": "Farouk Lawan",
+     "detail": "Politician."
+    },
+    {
+     "name": "Mohammed Mabdul",
+     "detail": "Diplomat and former ambassador to Algeria."
+    },
+    {
+     "name": "Zuwaira Gambo",
+     "detail": "Borno State Commissioner for Women Affairs and Poverty Development."
+    },
+    {
+     "name": "Zaynab Alkali",
+     "detail": "Author."
+    },
+    {
+     "name": "Farooq Kperogi",
+     "detail": "Author, columnist and journalism professor at Kennesaw State University."
+    },
+    {
+     "name": "Moses Ochonu",
+     "detail": "Historian and author."
+    },
+    {
+     "name": "Abba Gumel",
+     "detail": "Professor of Mathematics at Arizona State University."
+    },
+    {
+     "name": "Ahmed Adamu",
+     "detail": "Petroleum economist and lecturer."
+    },
+    {
+     "name": "Jumai Bello",
+     "detail": "Managing Director, Bauchi Radio Corporation."
+    },
+    {
+     "name": "Haruna Musa",
+     "detail": "Polymer scientist and the university's 12th vice-chancellor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bayero University Kano – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/Bayero_University_Kano"
+    },
+    {
+     "title": "Wikipedia: Haruna Musa",
+     "url": "https://en.wikipedia.org/wiki/Haruna_Musa"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Haruna Musa",
+   "paragraphs": [
+    "Professor Haruna Musa is the 12th substantive vice-chancellor of Bayero University Kano. The Governing Council appointed him on 18 August 2025 for a single five-year term, to lead the university, in its words, \"into its next phase of growth, innovation, and global collaboration\". He succeeded Professor Sagir Adamu Abbas.",
+    "He was born on 20 June 1967 in Dambatta, Kano State, and attended Government Secondary School, Dambatta, from 1985. He earned a BSc in Chemistry at BUK in 1991 and a master's degree in polymer chemistry in 1999, then completed a PhD in polymer chemistry at the University of Bristol in the United Kingdom in 2009.",
+    "He joined BUK as a graduate assistant in 1993 and became a professor in 2019. He has headed the Department of Pure and Industrial Chemistry, chaired the BUK branch of the Academic Staff Union of Universities, and served as Deputy Director of the Centre for Renewable Energy and Sustainability Transition. On 3 March 2025 he became Deputy Vice-Chancellor (Academics), months before his appointment as vice-chancellor."
+   ],
+   "sources": [
+    {
+     "title": "BUK: The Vice-Chancellor",
+     "url": "https://buk.edu.ng/node/207"
+    },
+    {
+     "title": "Wikipedia: Haruna Musa",
+     "url": "https://en.wikipedia.org/wiki/Haruna_Musa"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Kano: a thousand years of history",
+   "paragraphs": [
+    "Kano is Nigeria's second-largest city after Lagos, with more than four million people, and one of the best-known historic Hausa city-states. In the seventh century, Dala Hill was home to a hunting and iron-working community. The Kano Chronicle records that Bagauda, grandson of the legendary Bayajidda, became the first king of Kano in 999 and reigned until 1063. His grandson Gijimasu began the city walls at the foot of Dala Hill, and Tsaraki, the fifth king, completed them.",
+    "In the twelfth century King Ali Yaji renounced the old cult of Tsumburbura, converted to Islam and proclaimed a sultanate that lasted until the nineteenth century. Kano's golden age came under Muhammad Rumfa (1463–1499), who expanded the Gidan Rumfa (the Emir's Palace), extended the walls, built the Kurmi market and invited Islamic scholars to the city; the Kano Chronicle credits him with twelve \"innovations\". Kano grew rich on trans-Saharan trade and became famous for textiles and indigo dyeing, as at the Kofar Mata dye pits; in 1903 a British newspaper called it the \"Manchester of Nigeria\".",
+    "In 1805, during Usman dan Fodio's jihad, the last sultan of Kano was defeated and Kano became an emirate of the Sokoto Caliphate. In March 1903, after the Battle of Kano, the British captured the city, and Kano soon replaced Lokoja as the administrative centre of Northern Nigeria. Kano has long been cosmopolitan, with settled Arab, Tuareg and Kanuri communities, and Hausa, spoken by more than 70 million people in the region, is its lingua franca."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kano (city)",
+     "url": "https://en.wikipedia.org/wiki/Kano_(city)"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to BUK",
+   "paragraphs": [
+    "BUK's main (New) campus is about 12.8 kilometres (8 miles) from Kano city along the Kano–Gwarzo road (Janguza road). The Old Campus is on BUK Road in the city, and clinical teaching takes place at the Aminu Kano Teaching Hospital campus.",
+    "By air, Mallam Aminu Kano International Airport lies near the city. By rail, Kano has a railway station with trains to Lagos via Kaduna. From either, the campuses are reached by road."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bayero University Kano – location",
+     "url": "https://en.wikipedia.org/wiki/Bayero_University_Kano"
+    },
+    {
+     "title": "Wikipedia: Kano (city)",
+     "url": "https://en.wikipedia.org/wiki/Kano_(city)"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the BUK cut-off mark?",
+   "a": "It depends on the programme. For 2026/2027, BUK set MBBS at 250, Dentistry and Pharmacy at 220, Nursing at 210, Law and Software Engineering at 200, Computer Science at 190, and most other programmes at 160."
+  },
+  {
+   "q": "What is the BUK cut-off mark for Medicine?",
+   "a": "250 for MBBS, according to BUK's Special Bulletin of 30 June 2026."
+  },
+  {
+   "q": "What is the BUK cut-off mark for Law?",
+   "a": "200 for LL.B Common and Islamic Law in the 2026/2027 screening."
+  },
+  {
+   "q": "How much is the BUK Post-UTME screening fee?",
+   "a": "₦2,000, paid with a Remita reference generated from the BUK portal, online or at any commercial bank."
+  },
+  {
+   "q": "When was the BUK 2026/2027 screening?",
+   "a": "The online screening for UTME candidates ran from Friday, 19 June to Sunday, 16 August 2026."
+  },
+  {
+   "q": "How much is the BUK acceptance fee?",
+   "a": "Legit.ng reports ₦10,000, paid through Remita."
+  },
+  {
+   "q": "How much are BUK hostel fees?",
+   "a": "Legit.ng reports ₦37,590 to ₦300,180 per session, depending on the hostel and room."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of BUK?",
+   "a": "Professor Haruna Musa, a polymer chemist from Dambatta and BUK alumnus, appointed the 12th vice-chancellor on 18 August 2025."
+  },
+  {
+   "q": "When was Bayero University founded?",
+   "a": "It began as Ahmadu Bello College in January 1960, became Abdullahi Bayero College, then Bayero University College in 1975, and gained full university status in 1977."
+  },
+  {
+   "q": "Who is BUK named after?",
+   "a": "Abdullahi Bayero, Emir of Kano."
+  },
+  {
+   "q": "Where is BUK's main campus?",
+   "a": "About 12.8 km from Kano city on the Kano–Gwarzo (Janguza) road. There is also an Old Campus on BUK Road."
+  },
+  {
+   "q": "Does BUK offer Islamic banking?",
+   "a": "Yes. BUK houses the International Institute of Islamic Banking and Finance, which Wikipedia describes as the only one of its kind in Nigeria."
+  },
+  {
+   "q": "Which famous people studied at BUK?",
+   "a": "Alumni include former Defence Minister Mansur Dan Ali, author Zaynab Alkali, columnist Farooq Kperogi and mathematician Abba Gumel."
+  },
+  {
+   "q": "Is there an airport in Kano?",
+   "a": "Yes. Mallam Aminu Kano International Airport lies near the city, and Kano also has a railway station with trains to Lagos via Kaduna."
+  }
+ ]
+}
