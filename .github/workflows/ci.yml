@@ -1,10 +1,10 @@
 name: CI/CD Pipeline
 
+# CI now runs on CircleCI (.circleci/config.yml). GitHub Actions is kept as a
+# manual fallback only, because the GitHub account's Actions minutes are
+# unavailable (billing lock) and every automatic run failed before starting.
 on:
-  push:
-    branches: [main, develop]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
 
 env:
   NODE_VERSION: '18'

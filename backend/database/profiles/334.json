@@ -1,5 +1,7 @@
 {
  "id": 334,
+ "kind": "university",
+ "name": "University of Benin",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -169,7 +171,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "UNIBEN offers university hostels at rates that depend on the facilities and the number of students per room, and students can also choose private hostels off campus. Legit.ng lists the following rates: Halls 1, 2, 3 and 4 at ₦31,000; Hall 5 at ₦46,000; Hall 6 at ₦73,000; the NDDC Hostel at ₦60,000; the Festus Akingbola hostel at ₦100,000 for two to a room (second floor), and ₦71,000 (bottom bunk) or ₦46,000 (top bunk) for four to a room; and the Intercontinental hostel at ₦100,000. The clinical students' hostel, known as the Medical Hostel, stands directly opposite the John Harris Library.",

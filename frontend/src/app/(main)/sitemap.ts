@@ -105,7 +105,7 @@ async function getSchools() {
     const rows = await sql`
       SELECT slug, state, area, updated_at,
              enriched_history, enriched_academics,
-             enriched_campus_info, enriched_student_life
+             enriched_campus_info, enriched_student_life, profile
       FROM schools
       WHERE institution_category = 'school' AND verification_status = 'verified' ORDER BY state, name
     `;
@@ -124,7 +124,7 @@ async function getUniversities() {
     const rows = await sql`
       SELECT slug, state, city, updated_at,
              enriched_history, enriched_academics,
-             enriched_campus_info, enriched_student_life
+             enriched_campus_info, enriched_student_life, profile
       FROM schools
       WHERE institution_category = 'university' AND verification_status = 'verified' ORDER BY state, name
     `;

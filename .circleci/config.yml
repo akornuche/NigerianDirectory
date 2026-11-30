@@ -1,0 +1,233 @@
+# CircleCI pipeline for NigerianDirectory.
+#
+# This replaces the GitHub Actions jobs in .github/workflows/ci.yml and
+# deploy.yml (those are now manual-only). Deployment itself is done by
+# Vercel's GitHub integration on every push to main; CI only verifies.
+#
+# Jobs mirror the old workflow one for one:
+#   backend-test      Postgres 15 + Redis 7, init.sql + migrations, jest, eslint
+#   vercel-api-deps   root package.json must carry every backend dependency
+#   frontend-test     next lint + next build
+#   crawler-test      compile + offline pytest (network tests informational)
+#   content-check     profile JSON in backend/database/profiles/ is well formed
+#   docker-build      backend, frontend and crawler images build
+#   smoke-test        (main only) live site and API answer after Vercel deploys
+version: 2.1
+
+executors:
+  node:
+    docker:
+      - image: cimg/node:18.20
+    resource_class: medium
+  python:
+    docker:
+      - image: cimg/python:3.11
+    resource_class: medium
+
+commands:
+  npm-install:
+    parameters:
+      dir:
+        type: string
+    steps:
+      - restore_cache:
+          keys:
+            - npm-v1-<< parameters.dir >>-{{ checksum "<< parameters.dir >>/package-lock.json" }}
+      - run:
+          name: npm ci (<< parameters.dir >>)
+          working_directory: << parameters.dir >>
+          command: npm ci
+      - save_cache:
+          key: npm-v1-<< parameters.dir >>-{{ checksum "<< parameters.dir >>/package-lock.json" }}
+          paths:
+            - ~/.npm
+
+jobs:
+  backend-test:
+    docker:
+      - image: cimg/node:18.20
+        environment:
+          NODE_ENV: test
+          DB_HOST: localhost
+          DB_PORT: "5432"
+          DB_NAME: nigerian_directory_test
+          DB_USER: postgres
+          DB_PASSWORD: testpassword123
+          PGPASSWORD: testpassword123
+          REDIS_HOST: localhost
+          REDIS_PORT: "6379"
+          JWT_SECRET: test-jwt-secret-for-ci-minimum-32-chars
+      - image: cimg/postgres:15.8
+        environment:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: testpassword123
+          POSTGRES_DB: nigerian_directory_test
+      - image: cimg/redis:7.2
+    steps:
+      - checkout
+      - npm-install:
+          dir: backend
+      - run:
+          name: Install psql client
+          command: sudo apt-get update -qq && sudo apt-get install -y -qq postgresql-client
+      - run:
+          name: Wait for Postgres and Redis
+          command: |
+            for i in $(seq 1 30); do pg_isready -h localhost -p 5432 -U postgres && break; sleep 2; done
+            for i in $(seq 1 30); do (echo > /dev/tcp/localhost/6379) 2>/dev/null && break; sleep 2; done
+      - run:
+          name: Load base schema and run migrations
+          working_directory: backend
+          # Migrations alter tables that init.sql creates, so the base schema
+          # is loaded first. A failure here fails the build.
+          command: |
+            psql -h localhost -U postgres -d nigerian_directory_test -v ON_ERROR_STOP=1 -q -f database/init.sql
+            npm run migrate
+      - run:
+          name: Backend tests
+          working_directory: backend
+          command: npm test
+      - run:
+          name: Lint backend
+          working_directory: backend
+          command: npm run lint
+
+  # The Vercel API function installs packages from the root package.json, so
+  # it must declare every backend dependency.
+  vercel-api-deps:
+    executor: node
+    steps:
+      - checkout
+      - run:
+          name: Check root dependencies match backend
+          command: node scripts/check-root-deps.js
+      - run:
+          name: Install from the root only and load the API entry point
+          environment:
+            VERCEL: "1"
+            NODE_ENV: production
+            JWT_SECRET: test-jwt-secret-for-ci-minimum-32-chars
+            FRONTEND_URL: http://localhost:3000
+          command: |
+            npm ci
+            node -e "require('./api/index.js'); console.log('api/index.js loaded')"
+
+  frontend-test:
+    executor: node
+    resource_class: large
+    steps:
+      - checkout
+      - npm-install:
+          dir: frontend
+      - run:
+          name: Lint frontend
+          working_directory: frontend
+          command: npm run lint
+      - run:
+          name: Type-check frontend
+          working_directory: frontend
+          command: npx tsc --noEmit
+      - run:
+          name: Build frontend
+          working_directory: frontend
+          environment:
+            NEXT_PUBLIC_API_URL: http://localhost:3001/api
+            NEXT_PUBLIC_SITE_URL: http://localhost:3000
+          command: npm run build
+
+  crawler-test:
+    executor: python
+    steps:
+      - checkout
+      - run:
+          name: Install crawler dependencies
+          working_directory: crawler
+          command: |
+            pip install -r requirements.txt
+            pip install pytest pytest-cov
+      - run:
+          name: Check crawler sources compile
+          working_directory: crawler
+          command: python -m compileall -q .
+      - run:
+          name: Offline crawler tests
+          working_directory: crawler
+          # tests/ holds the data-standard tests (crawler/standards.py).
+          command: pytest -q test_seo_fix.py tests/
+      - run:
+          # The remaining test_*.py files call live search engines, school
+          # websites or a database, so their results depend on the network.
+          # They run, but a failure does not fail the build.
+          name: Network-dependent crawler tests (informational)
+          working_directory: crawler
+          no_output_timeout: 15m
+          command: pytest -q --ignore=test_seo_fix.py --ignore=tests || echo "informational tests failed (not blocking)"
+
+  # Every long-form profile must match the shape the frontend renders and
+  # obey the content rules in documents/CONTENT_PLAYBOOK.md.
+  content-check:
+    executor: python
+    steps:
+      - checkout
+      - run:
+          name: Validate profile JSON files
+          command: python3 -I tools/content/validate_profile.py backend/database/profiles/*.json
+
+  docker-build:
+    executor: node
+    steps:
+      - checkout
+      - setup_remote_docker
+      - run:
+          name: Build backend image
+          command: docker build -t nigerian-directory-backend ./backend
+      - run:
+          name: Build frontend image
+          command: docker build -t nigerian-directory-frontend ./frontend
+      - run:
+          name: Build crawler image
+          command: docker build -t nigerian-directory-crawler ./crawler
+
+  # Vercel redeploys on every push to main; this checks the live site answers,
+  # retrying while Vercel finishes the build.
+  smoke-test:
+    docker:
+      - image: cimg/base:current
+    steps:
+      - run:
+          name: Check live endpoints
+          no_output_timeout: 15m
+          command: |
+            set -u
+            check() {
+              local url="$1" expect="$2"
+              for i in $(seq 1 20); do
+                body=$(curl -fsSL --max-time 30 "$url") && echo "$body" | grep -qi "$expect" && {
+                  echo "OK  $url"; return 0; }
+                echo "... $url not ready (attempt $i/20), retrying in 15s"
+                sleep 15
+              done
+              echo "FAIL $url"; return 1
+            }
+            status=0
+            check "https://nigeriandirectory-api.vercel.app/health" "ok\|healthy\|status" || status=1
+            check "https://nigeriandirectory-api.vercel.app/api/news/months?limit=1" "months" || status=1
+            check "https://www.nigeriandirectory.com.ng/" "Nigerian Directory" || status=1
+            check "https://www.nigeriandirectory.com.ng/news/" "News" || status=1
+            check "https://www.nigeriandirectory.com.ng/sitemap.xml" "<urlset" || status=1
+            exit $status
+
+workflows:
+  ci:
+    jobs:
+      - backend-test
+      - vercel-api-deps
+      - frontend-test
+      - crawler-test
+      - content-check
+      - docker-build:
+          requires: [backend-test, vercel-api-deps, frontend-test, crawler-test, content-check]
+      - smoke-test:
+          filters:
+            branches:
+              only: main

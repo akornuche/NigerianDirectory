@@ -1,0 +1,156 @@
+{
+ "id": 0,
+ "kind": "polytechnic",
+ "name": "<insert: name as stored in schools.name>",
+ "updated": "YYYY-MM-DD",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "<Name> at a glance",
+   "paragraphs": [
+    "<insert: type (federal/state/private), where, founding year, accreditation body (NBTE), current Rector>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of <Name>",
+   "paragraphs": [
+    "<insert: founding edict/act, earlier names, milestones, list of rectors>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "schools-and-programmes",
+   "title": "Schools and programmes",
+   "paragraphs": [
+    "<insert: ND and HND programmes by school>"
+   ],
+   "items": [
+    {
+     "name": "<insert: name>",
+     "detail": "<insert: one sourced line>"
+    }
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "<insert: ND via JAMB/UTME cut-off, HND entry rules, IT/SIWES requirement, current session dates and fees for screening>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "<insert: sourced figures or an explicit 'could not verify'>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "<insert: hostels, facilities, student bodies; only sourced names>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "<insert: only people a source lists>"
+   ],
+   "items": [
+    {
+     "name": "<insert: name>",
+     "detail": "<insert: one sourced line>"
+    }
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "rector",
+   "title": "The Rector: <title and full name>",
+   "paragraphs": [
+    "<insert: appointment, tenure, background, from a dated source>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "<Town>: history of the <town/people>",
+   "paragraphs": [
+    "<insert: 650-900 words of sourced local history, oldest first: earliest settlement/archaeology; founding tradition (attributed: 'According to tradition...'); kingdom/empire/clan structure; colonial conquest and administration with dates; independence-era state creation; civil war where relevant; traditional rulers and festivals; economy, climate, landmarks; population with census year. Never reuse another page's location text: if two institutions share a city, give each a different angle>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to <short name>",
+   "paragraphs": [
+    "<insert: Nearest airport (name, distance, routes, with year if service is stated as of a date); main roads and highways; rail if operating; where on the town the campus sits. Only what a source says; no invented bus routes or fares>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "<insert: question a prospective student/parent types into Google, ending with ?>",
+   "a": "<insert: 15-60 word answer, using only facts already stated and sourced in the sections above>"
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 {
  "id": 337,
+ "kind": "university",
+ "name": "University of Ilorin",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -159,7 +161,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "UNILORIN's own halls are known as Villages. Wikipedia lists Village I (male, 500 places in five compounds), Village II, also called Lagos (female, 880 places), Village III, Abuja and Kwara (female, 434 places), Village IV, Zamfara (female, 720 places), and Village V, Trunil (female, 240 places). Five new hostels were completed on the Main Campus in 2002.",
