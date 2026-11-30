@@ -1,0 +1,156 @@
+{
+ "id": 0,
+ "kind": "school",
+ "name": "<insert: name as stored in schools.name>",
+ "updated": "YYYY-MM-DD",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "<Name> at a glance",
+   "paragraphs": [
+    "<insert: type (federal unity/state/mission/private), gender, day/boarding, where, founding year, proprietor/mission, current Principal>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of <Name>",
+   "paragraphs": [
+    "<insert: founding body and year, founders, first students, name changes, government takeover/return to missions, milestones>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "academics",
+   "title": "Curriculum and results",
+   "paragraphs": [
+    "<insert: curriculum (Nigerian/WAEC/NECO, British, IB), subjects or departments, verified exam results or competition wins with year and source>"
+   ],
+   "items": [
+    {
+     "name": "<insert: name>",
+     "detail": "<insert: one sourced line>"
+    }
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "<insert: entry class, entrance exam (e.g. NCEE for unity colleges), age rules, current session dates; only sourced>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "<insert: sourced figures with session; or say they could not be verified>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "boarding-and-campus-life",
+   "title": "Boarding and campus life",
+   "paragraphs": [
+    "<insert: houses, hostels, clubs, sports, uniforms only if sourced>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni (old students)",
+   "paragraphs": [
+    "<insert: only people a source lists; old students' association if sourced>"
+   ],
+   "items": [
+    {
+     "name": "<insert: name>",
+     "detail": "<insert: one sourced line>"
+    }
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "principal",
+   "title": "The Principal: <title and full name>",
+   "paragraphs": [
+    "<insert: appointment and background from a dated source; if the current principal cannot be verified, say so>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "<Town>: history of the <town/people>",
+   "paragraphs": [
+    "<insert: 650-900 words of sourced local history, oldest first: earliest settlement/archaeology; founding tradition (attributed: 'According to tradition...'); kingdom/empire/clan structure; colonial conquest and administration with dates; independence-era state creation; civil war where relevant; traditional rulers and festivals; economy, climate, landmarks; population with census year. Never reuse another page's location text: if two institutions share a city, give each a different angle>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to <short name>",
+   "paragraphs": [
+    "<insert: Nearest airport (name, distance, routes, with year if service is stated as of a date); main roads and highways; rail if operating; where on the town the campus sits. Only what a source says; no invented bus routes or fares>"
+   ],
+   "sources": [
+    {
+     "title": "<insert: Publisher: page title>",
+     "url": "https://<insert: exact page the facts came from>"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "<insert: question a prospective student/parent types into Google, ending with ?>",
+   "a": "<insert: 15-60 word answer, using only facts already stated and sourced in the sections above>"
+  }
+ ]
+}

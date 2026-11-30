@@ -3,6 +3,7 @@ export interface ContentFields {
   enriched_academics?: string | null;
   enriched_campus_info?: string | null;
   enriched_student_life?: string | null;
+  profile?: unknown;
 }
 
 export interface ContentQualityResult {
@@ -10,6 +11,8 @@ export interface ContentQualityResult {
   manageable: boolean;
   strongSectionCount: number;
   originalWords: number;
+  /** Words in the long-form profile (included in originalWords). */
+  profileWords: number;
   populatedSectionCount: number;
   repeatedFields: string[];
   irrelevantFields: string[];
@@ -55,6 +58,36 @@ function wordCount(value: string): number {
 // its own text is indexable even if its other sections are short.
 const MIN_ORIGINAL_WORDS = 80;
 
+// A long-form sourced profile (schools.profile, see
+// documents/CONTENT_PLAYBOOK.md) of at least this many words makes a page
+// indexable on its own, whatever the older short fields say.
+export const MIN_PROFILE_WORDS = 600;
+
+type ProfileLike = {
+  sections?: { paragraphs?: unknown[]; items?: { name?: unknown; detail?: unknown }[] }[];
+  faqs?: { q?: unknown; a?: unknown }[];
+};
+
+/** Words in a profile's paragraphs, list items and FAQs. */
+export function profileWordCount(profile: unknown): number {
+  let p = profile as ProfileLike | string | null | undefined;
+  if (typeof p === 'string') {
+    try {
+      p = JSON.parse(p) as ProfileLike;
+    } catch {
+      return 0;
+    }
+  }
+  if (!p || typeof p !== 'object') return 0;
+  const parts: string[] = [];
+  for (const s of Array.isArray(p.sections) ? p.sections : []) {
+    for (const para of Array.isArray(s.paragraphs) ? s.paragraphs : []) parts.push(String(para));
+    for (const it of Array.isArray(s.items) ? s.items : []) parts.push(`${it.name ?? ''} ${it.detail ?? ''}`);
+  }
+  for (const f of Array.isArray(p.faqs) ? p.faqs : []) parts.push(`${f.q ?? ''} ${f.a ?? ''}`);
+  return wordCount(parts.join(' '));
+}
+
 function normalizedSentences(value: string): string[] {
   return value
     .split(/[.!?\n]+/)
@@ -98,9 +131,14 @@ export function assessContentQuality(fields: ContentFields): ContentQualityResul
   const historyStrong = (sections.find((s) => s.field === 'enriched_history')?.value.length || 0) >= 200;
   const substantial = strongSections.length >= 2 || (historyStrong && originalWords >= MIN_ORIGINAL_WORDS);
 
+  const profileWords = profileWordCount(fields.profile);
+
   return {
-    indexable: substantial && repeatedFields.length === 0 && irrelevantFields.length === 0,
-    originalWords,
+    indexable:
+      profileWords >= MIN_PROFILE_WORDS ||
+      (substantial && repeatedFields.length === 0 && irrelevantFields.length === 0),
+    originalWords: originalWords + profileWords,
+    profileWords,
     manageable,
     strongSectionCount: strongSections.length,
     populatedSectionCount: populatedSections.length,

@@ -1,5 +1,7 @@
 {
  "id": 511,
+ "kind": "university",
+ "name": "Lagos State University",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -138,7 +140,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "LASU was designed as a non-residential university, but it is building up accommodation. The Epe campus is fully residential. At Ojo, a 1,128-bed purpose-built student accommodation block was completed through a public-private partnership with the Lagos State Government and the developer Advent Integrated Services. It has furnished rooms with en-suite bathrooms, study and common areas, a launderette, convenience stores, cafeterias, recreational spaces and internet access.",

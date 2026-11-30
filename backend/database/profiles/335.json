@@ -1,5 +1,7 @@
 {
  "id": 335,
+ "kind": "university",
+ "name": "University of Calabar",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -153,7 +155,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "UNICAL has university hostels for both fresh and returning students. For 2025/2026, the university's notice said that only students who had paid all their school charges for the session would be considered. Students had to submit a photocopy of their verified school charges receipt, with their preferred hostel written on the back, to the Dean of Students' Office by Friday, 24 October 2025; those who missed the deadline were left off the accommodation list.",

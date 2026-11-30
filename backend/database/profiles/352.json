@@ -1,5 +1,7 @@
 {
  "id": 352,
+ "kind": "university",
+ "name": "National Open University of Nigeria",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -140,7 +142,7 @@
    ]
   },
   {
-   "id": "student-life",
+   "id": "campus-life",
    "title": "Study centres and student life",
    "paragraphs": [
     "NOUN has no hostels. Instead, its network of study centres, 128 according to the university's website, serves as students' local base. Study centres screen new students, hold examinations, upload seminar, project and teaching-practice results, and help with student email and support. The study centre is where most NOUN students meet staff and classmates in person.",

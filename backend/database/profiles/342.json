@@ -1,5 +1,7 @@
 {
  "id": 342,
+ "kind": "university",
+ "name": "University of Port Harcourt",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -149,7 +151,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "UNIPORT's hostel space is limited and is managed through the Office of the Deputy Vice-Chancellor for Research and Development. In a memo dated 10 November 2025, the university reviewed available hostel spaces, confirmed some allocations and revoked others, and reserved the remaining hostel allocations exclusively for year-one students. First-year students should therefore apply as soon as the allocation window opens.",

@@ -8,14 +8,10 @@ name: Production smoke test
 # `secrets` in `if:` conditions, which GitHub rejects, so every run failed
 # before any job started.)
 
+# The same smoke test runs on CircleCI after every push to main
+# (.circleci/config.yml, job smoke-test). This copy is manual-only.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'frontend/**'
-      - 'backend/**'
-      - '.github/workflows/deploy.yml'
 
 concurrency:
   group: production-smoke-test

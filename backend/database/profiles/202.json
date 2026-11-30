@@ -1,5 +1,7 @@
 {
  "id": 202,
+ "kind": "university",
+ "name": "University of Lagos",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -202,7 +204,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "UNILAG houses undergraduates in halls of residence on the Akoka campus. Halls named in the university's own notices include Moremi, Jaja, Fagunwa, Kofo Ademola, Honours, Biobaku, El-Kanemi and the UNILAG Women Society (ULWS) halls. Bed spaces are allocated by a random ballot, not on a first-come basis. For 2025/2026, students from 200 to 500 level who had completed course registration and were within the normal length of their programme applied through their portals between 17 and 20 November 2025. Balloting followed on 21 November, and payment was due within a week of allocation.",

@@ -1,5 +1,7 @@
 {
  "id": 351,
+ "kind": "university",
+ "name": "Ahmadu Bello University",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -141,7 +143,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "ABU's halls of residence, such as Umar Suleiman Hall, do not have enough beds for every student who wants to live on campus. Wikipedia notes that many new students are stranded at the start of each session, and that the lucky ones find squatting space with friends or relatives who already have rooms. Lecture rooms are also under pressure, with clashes over venues in busy morning slots.",

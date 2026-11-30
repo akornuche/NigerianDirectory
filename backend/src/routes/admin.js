@@ -253,7 +253,7 @@ router.get('/page-health', async (req, res, next) => {
 
         const { rows } = await query(
             `SELECT id, name, slug, state, city, area, type, institution_category, verification_status,
-                    enriched_history, enriched_academics, enriched_campus_info, enriched_student_life,
+                    enriched_history, enriched_academics, enriched_campus_info, enriched_student_life, profile,
                     meta_title, meta_description, hero_image_url, logo_url, website, updated_at
              FROM schools`
         );
@@ -268,6 +268,7 @@ router.get('/page-health', async (req, res, next) => {
                 updated_at: r.updated_at,
                 indexable: quality.indexable,
                 original_words: quality.originalWords,
+                profile_words: quality.profileWords,
                 has_history: filled(r.enriched_history),
                 has_academics: filled(r.enriched_academics),
                 has_campus: filled(r.enriched_campus_info),

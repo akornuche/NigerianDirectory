@@ -1,5 +1,7 @@
 {
  "id": 355,
+ "kind": "university",
+ "name": "Obafemi Awolowo University",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -132,7 +134,7 @@
    ]
   },
   {
-   "id": "hostels",
+   "id": "campus-life",
    "title": "Hostels and campus life",
    "paragraphs": [
     "OAU's halls of residence are named after national and pan-African figures. The male halls are Awolowo Hall, Angola Hall, ETF (Education Trust Fund) Hall and Fajuyi Hall; the female halls are Alumni Hall, Ladoke Akintola Hall, Moremi Hall and Mozambique Hall; and Murtala Muhammed Hall is a mixed postgraduate hall.",

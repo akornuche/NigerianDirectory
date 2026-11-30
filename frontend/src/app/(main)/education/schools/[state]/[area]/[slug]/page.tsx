@@ -20,6 +20,7 @@ import {
 import { getSchoolByPath, movedToPath, School } from '@/lib/api';
 import AdBanner from '@/components/ads/AdBanner';
 import PhotoCredit from '@/components/content/PhotoCredit';
+import InstitutionProfile, { faqJsonLd, type InstitutionProfileData } from '@/components/content/InstitutionProfile';
 import { assessContentQuality } from '@/lib/content-quality';
 import { pageTitle } from '@/lib/seo';
 import { recordPath } from '@/lib/slug';
@@ -214,6 +215,9 @@ export default async function SchoolPage({ params }: Props) {
 
   // Generate dynamic content sections
   const contentSections = generateSchoolSections(school);
+  // Long-form sourced profile (documents/CONTENT_PLAYBOOK.md), when written.
+  const profile = (school.profile || null) as InstitutionProfileData | null;
+  const faqLd = faqJsonLd(profile, schoolUrl);
 
   // JSON-LD structured data for School
   const schoolJsonLd = {
@@ -301,6 +305,9 @@ export default async function SchoolPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {faqLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      )}
 
       {/* Top Leaderboard Ad */}
       <div className="bg-gray-100 py-2">
@@ -513,8 +520,10 @@ export default async function SchoolPage({ params }: Props) {
                 <AdBanner slot="school-content-rect-1" size="large-rectangle" />
               </div>
 
-              {/* Dynamic Content Sections - Unique per school for SEO */}
-              {contentSections.map((section, index) => (
+              {/* Long-form sourced profile when written; otherwise the shorter generated sections */}
+              {profile?.sections?.length ? (
+                <InstitutionProfile profile={profile} name={school.name} />
+              ) : contentSections.map((section, index) => (
                 <article key={section.id} id={section.id} className="card p-6 lg:p-8">
                   <div className="flex items-center gap-3 mb-4">
                     <div className="p-2 bg-primary-100 rounded-lg">

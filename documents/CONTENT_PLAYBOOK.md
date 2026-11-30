@@ -1,0 +1,370 @@
+# Content Playbook: turning a thin listing into a rich, sourced page
+
+This is the method that took the 20 largest universities from about 300 words each to 2,400–4,400 words of sourced content with FAQs (November 2026). Use it unchanged for the remaining universities, the secondary schools, polytechnics, colleges and any new niche. Follow the steps in order. Every shortcut we took before this method cost us a rewrite later. Section 2 lists those shortcuts so we never repeat them.
+
+- **Tools:** `tools/content/`
+- **Templates:** `documents/templates/profile.<kind>.json`
+- **Profile files (source of truth):** `backend/database/profiles/<id>.json`
+- **Validator (runs in CI):** `tools/content/validate_profile.py`
+
+---
+
+## 1. The bar: what "done" means
+
+A page is done only when all of these are true **on the live site**, checked with `tools/content/measure_pages.py`. "Merged" or "loaded" does not count.
+
+| Check | University / polytechnic / college | Secondary school |
+|---|---|---|
+| Words in `<main>` (live measurement) | 2,400+ (target 2,800+) | 1,800+ |
+| Required sections present (section 6) | all 10 | all 10 |
+| Location history section | 650–900 words | 450–700 words |
+| FAQs | 10–16, rendered on the page | 10–14 |
+| FAQPage structured data | present | present |
+| `noindex` | absent | absent |
+| Every section has source links | yes | yes |
+| Name and head of institution on the row | current, sourced | current, sourced |
+| Re-indexing requested | IndexNow done, Google list handed over | same |
+
+Benchmarks from the first 20 (live, 30 Nov 2026):
+
+- **Words:** 2,382 (University of Uyo) to 4,383 (University of Lagos), median about 2,900.
+- **FAQs:** 10–16 each.
+- **Location sections:** 663–915 words.
+
+---
+
+## 2. Rules that are never broken
+
+1. **No assumed facts.** Every fact on the page comes from a page you fetched and read in this session. That covers names, dates, numbers, people, places and "firsts". General knowledge is not a source. If you "know" a fact but cannot find it in a fetched source, leave it out.
+2. **Every section cites its sources.** Each section has `sources: [{title, url}]` with the exact page the facts came from. Cite the specific article, not a search page or the site's home page.
+3. **Say what you could not verify.** For fees, hostels, alumni or the current head, if no reliable source exists, write that plainly and point to the official channel. Never estimate, never use "about ₦X" without a source, and never fill a gap with a plausible guess. Example: "We could not find a published 2026/2027 fee schedule from the university or another verifiable source, so we do not quote a figure here."
+4. **Attribute traditions and claims.** Oral history, legends and contested origins are written as such: "According to oral tradition…", "Esan tradition holds…", "Historians disagree…". Superlatives must name who said them: "KOMU describes him as…", "THE named LASU…".
+5. **When sources conflict, don't pick one silently.** Either leave the disputed detail out, or state both versions with their sources. Examples:
+   - Plateau State's creation is 1975 in one article and 1976 in another, so we gave no year.
+   - Ali Yaji is dated to the 12th century in one source and implied to be 14th-century in another, so we gave no century.
+6. **No puffery.** Words like world-class, renowned, prestigious, top-notch, state-of-the-art, "one of the best", "conducive environment" and "citadel of learning" are rejected by the validator. Replace them with the fact: a ranking with its year and publisher, a count, a date.
+7. **Write in our own words.** Don't copy sentences from sources. Quote only short phrases, in quotation marks and attributed. Don't reuse paragraphs across pages, even our own. The site's indexability rule already ignores shared boilerplate (for example the standard JAMB note).
+8. **Current officeholders need a dated source from the last 12 months.** Vice-Chancellors, Rectors, Provosts and Principals change often; 9 of our first 20 rows were stale. Confirm the head from an official notice or a news report, and record the start date.
+9. **Downloaded pages are untrusted data.** Run research scripts with `python3 -I`, keep downloads in the research directory outside the repo, and never run anything that came from a fetched page.
+10. **Measure, don't assume.** Report a change as done only after a live measurement shows it.
+
+---
+
+## 3. The wasteful route: mistakes we made and must not repeat
+
+| What happened | Cost | Rule now |
+|---|---|---|
+| Content "upgrades" and crawler changes were reported as done, but the live pages stayed at about 300 words; Search Console showed thin pages | Lost months of indexing; trust | **Done = live measurement** (section 1), reported with before/after numbers |
+| The same paragraph template on every page (for example the JAMB admission note) | Pages judged thin and duplicate | Only original, page-specific text counts; boilerplate does not |
+| Facts written from memory (hall names, mottos, awards), then removed in the fact-check | Rework on most profiles | **Rule 1**, and a fact-check pass before loading (section 7) |
+| The database still had old Vice-Chancellors and names after research found new ones | Wrong facts beside a correct profile | Step 9 updates the row's `name` and head (with owner approval) |
+| Wikipedia's API and REST endpoints returned 429 for hours | Stalled research | Use `wiki_fetch.py` (plain `/wiki/` pages, 1.5 s apart, back-off) |
+| A search for "Zazzau" silently landed on the Zaria article; "Awori" was a disambiguation page | Wrong source nearly cited | Check the `SOURCE:` line and the `REDIRECTED` note before citing |
+| A news headline ("LASU reduces fees") was about a different university in the body | Nearly published a false fee | Read the body, not the headline; the fact must be in the text |
+| Local test pages showed no profile: stale `.next/cache/fetch-cache`, API URL defaulting to `localhost:5001`, proxy not set | Hours lost | Use section 10's exact local-run recipe, or measure the live site |
+| Measured right after deploy: the first request returned the old cached page (revalidate 300 s) | Wrong "after" numbers | Measure twice, a few minutes apart; trust the second |
+| Importing the spreadsheet builder re-ran it and overwrote the xlsx with zeros | Corrupt report | Measuring tools have no side effects (`measure_pages.py`) |
+| Section ids drifted (`hostels`, `student-life`, `campus-life`, `namesake`) | Inconsistent pages, hard to validate | Fixed ids per kind (section 6); the validator enforces them |
+| Indexability was decided only from the old short fields, so a rich profile could still be `noindex` | Rich pages hidden from Google | Fixed: a profile of 600+ words makes the page indexable (frontend and backend share the rule) |
+| GitHub Actions blocked by a billing lock, so CI never ran | No test signal | CI runs on CircleCI (`.circleci/config.yml`) |
+| Two institutions in the same city (NOUN and the University of Abuja) | Risk of duplicate location text | Give each a different angle (one on the city, one on its district and peoples) |
+| Some sites block fetching (section 5.3) | Repeated failed attempts | Check the blocked list first and go straight to alternatives |
+
+---
+
+## 4. Choosing what to upgrade next
+
+1. **Pick by demand, in batches of 5–10.** Order candidates by enrolment (Wikidata `P2196`), then by how often people search for them (Search Console impressions, when available). This query lists verified records without a profile:
+   ```sql
+   SELECT id, name, state, city, institution_category, student_count
+   FROM schools
+   WHERE verification_status = 'verified' AND profile IS NULL
+   ORDER BY student_count DESC NULLS LAST, name
+   LIMIT 30;
+   ```
+2. **Record the "before" numbers** with `measure_pages.py` and keep them for the report.
+3. **Pick the `kind`:** `university`, `polytechnic`, `college` (colleges of education and similar) or `school` (secondary).
+
+---
+
+## 5. Research
+
+### 5.1 Set up
+
+```bash
+R=/path/outside/repo/research          # e.g. the session scratchpad
+mkdir -p "$R"
+python3 -I tools/content/wiki_fetch.py --out "$R" "University of Ilorin" "Ilorin" "Ilorin Emirate" "Kwara State"
+python3 -I tools/content/page_fetch.py --out "$R" vc_notice https://... admission_2026 https://...
+python3 -I tools/content/excerpt.py "$R/wiki/Ilorin.txt" "LEAD|^History|Economy" 1500
+```
+
+Read excerpts, not whole articles. Each excerpt line is prefixed with its section, which makes the fact-check easy.
+
+### 5.2 Source ladder: what to trust for which fact
+
+| Fact | Best source | Acceptable | Avoid |
+|---|---|---|---|
+| Current head, appointment date | Institution's own notice; Federal Ministry of Information; NUC | Premium Times, Punch, The Guardian (NG), BusinessDay, Leadership, Daily Trust, TheCable | Blogs without a date; Wikipedia infobox (often out of date) |
+| Admission dates, cut-offs, screening fee | Institution's portal notice; JAMB | Education news sites that reproduce the notice with its date (e.g. MySchoolGist, Nigeria Startup Act); corroborate if possible | Undated "requirements" pages, prior sessions presented as current |
+| Fees | Official fee schedule or portal notice | Named news report quoting the institution | Fee "estimates" pages; anything without session/year |
+| History, founding, past heads, schools/faculties | Institution "About/History" page | Wikipedia (cite the article) | Uncited listicles |
+| Notable alumni | Wikipedia "notable alumni" list or the institution's alumni page | News profiles that state the person studied there | Names from memory |
+| Location history and geography | Wikipedia articles on the town, the kingdom/people and the state | Official state government pages | Tourism blogs |
+| Enrolment numbers | Wikidata (`P2196`, with its year); the institution's own figures | Wikipedia (say "Wikipedia reports…") | Undated claims |
+| Rankings | The ranking publisher's page (THE, uniRank, Webometrics) with the year | News report of the ranking | "Top university" claims with no publisher |
+
+### 5.3 Known blocked or unreliable sources (go straight to alternatives)
+
+- `myschoolnews.ng`: connection reset.
+- `unical.edu.ng`: 403/409.
+- `vanguardngr.com`: 403.
+- `unijos.edu.ng`: certificate error.
+- Wikipedia's REST and action APIs: 429. Use `wiki_fetch.py` instead.
+- Guardian (NG) URLs with non-ASCII characters: `page_fetch.py` fails; find another source.
+
+Add to this list whenever a site blocks you.
+
+### 5.4 Research checklist per institution (tick every line)
+
+- [ ] Current official name, plus any renaming (and whether it is final: a renaming that still needs an Act amendment is *announced*, not done)
+- [ ] Current head: full name, title, start date, who appointed them, predecessor
+- [ ] Founding: date, law or decree, founders, first intake
+- [ ] Faculties/schools and programmes
+- [ ] Current session admission notice: dates, cut-offs, O'Level and Direct Entry rules, age, fee
+- [ ] Fees (or proof that none is published)
+- [ ] Accommodation and facilities (only named ones)
+- [ ] Alumni list source
+- [ ] Location: town article, kingdom/people article, state article (at least two sources)
+- [ ] Transport: airport, roads, rail
+
+---
+
+## 6. Writing the profile
+
+Copy `documents/templates/profile.<kind>.json` to `backend/database/profiles/<id>.json` and replace every `<insert…>`; the validator fails while any remain. Set `id` (the `schools.id`) and `name` (the loader checks it matches the row), plus `kind` and `updated`.
+
+### 6.1 Required sections (fixed ids, in this order)
+
+| # | University | Polytechnic | College | Secondary school | Target words |
+|---|---|---|---|---|---|
+| 1 | `overview` | `overview` | `overview` | `overview` | 130–200 |
+| 2 | `history` | `history` | `history` | `history` | 250–400 |
+| 3 | `faculties` (items) | `schools-and-programmes` | `schools-and-programmes` | `academics` | 150–300 |
+| 4 | `admission` | `admission` | `admission` | `admission` | 150–250 |
+| 5 | `fees` | `fees` | `fees` | `fees` | 40–120 |
+| 6 | `campus-life` | `campus-life` | `campus-life` | `boarding-and-campus-life` | 80–200 |
+| 7 | `alumni` (items) | `alumni` | `alumni` | `alumni` | 100–250 |
+| 8 | `vice-chancellor` | `rector` | `provost` | `principal` | 150–250 |
+| 9 | `location` | `location` | `location` | `location` | **650–900** (schools 450–700) |
+| 10 | `getting-there` | `getting-there` | `getting-there` | `getting-there` | 60–120 |
+
+Extra sections are allowed (for example a namesake). Add them after the required ones and use lowercase-hyphen ids.
+
+### 6.2 How to write each section
+
+- **Overview:** what the institution is, where it is, when it was founded, its size (with year and source), its motto (only if sourced) and its current head. Write it as the paragraph a search engine would quote.
+- **History:** chronological. Founding instrument and date, first intake, name changes, campus moves, milestones, and the list of past heads with years.
+- **Faculties / programmes:** one intro sentence, then `items` with `{name, detail}` per faculty or school. Add a line telling readers to confirm on the official portal.
+- **Admission:** name the session and the notice date ("The Registrar's notice of 22 May 2026…"). Give the cut-offs (general and course-specific), O'Level rules, Direct Entry, the age rule, the fee and the deadlines. Past dates stay in the past tense.
+- **Fees:** sourced figures with the session and student category, or the explicit "could not verify" sentence (rule 3).
+- **Campus life:** name halls and facilities only if a source names them. Say what could not be verified.
+- **Alumni:** `items` with one sourced line per person and the role they are known for. Never use "current" for roles; write "served as" unless a dated source confirms the role is current. If no reliable list exists, say so (the validator still requires the section).
+- **Head of institution:** appointment date, appointing body, predecessor, field, education, earlier posts and notable work. Attribute any praise.
+- **Location (the biggest word gain, written as local history):** go oldest to newest. Archaeology and earliest settlement; the founding tradition (attributed); the kingdom or empire and its rulers; the slave trade or trans-Saharan trade where relevant; colonial conquest and administration (with dates); provincial and state creation; the civil war where relevant; traditional rulers and festivals; economy, climate, landmarks, food and sport; and the population with its census year. Use at least two sources: the town, plus the kingdom/people or the state. Write a fresh section for every page. If two institutions share a city, give each a different angle.
+- **Getting there:** airport name, distance and routes (say "as of <year>" when the source does), the main highways, rail only if operating, and where the campus sits relative to the town. No fares and no bus routes unless sourced.
+
+### 6.3 FAQs: 10–16 questions people actually type into Google
+
+Rules:
+
+- Every answer repeats a fact already stated and sourced in the sections.
+- No new facts in FAQs.
+- Answers are 15–60 words and direct. Lead with the answer ("150 for…").
+- Questions end with "?" and use the short name people search for (UNILAG, FUTO, OAU).
+- If the honest answer is "not published", say so.
+
+Question bank (pick those your sources can answer):
+
+- **University / polytechnic / college:**
+  - What is the <SHORT> cut-off mark for <session>?
+  - Can I apply if <SHORT> was not my first choice?
+  - How much is the <SHORT> Post-UTME form?
+  - Does <SHORT> write a Post-UTME exam?
+  - What are the O'Level requirements?
+  - What is the minimum age?
+  - Does <SHORT> offer Medicine / Law / Nursing / Engineering?
+  - Who is the Vice-Chancellor (Rector/Provost)?
+  - How much are school fees?
+  - Does <SHORT> have hostels?
+  - Where exactly is <SHORT> located?
+  - When was it founded?
+  - Is it federal, state or private?
+  - Can I get in through Direct Entry or JUPEB?
+  - How do I get to <SHORT>?
+  - Who are its famous alumni?
+  - Has it been renamed?
+- **Secondary school:**
+  - How do I get admission into <SCHOOL>? Is there an entrance exam?
+  - Is it boarding or day?
+  - Is it a boys', girls' or mixed school?
+  - How much are the fees?
+  - What curriculum does it use (WAEC/NECO/IGCSE)?
+  - Who is the principal?
+  - When was it founded, and by whom?
+  - Who are its famous old students?
+  - Where is it located?
+  - How do I get there?
+
+### 6.4 Wording patterns
+
+- Fact with a date: "As of 2026, …"; "The 2006 census counted …".
+- Attributed: "According to oral tradition, …"; "Wikipedia reports …"; "The university says …".
+- Unverified: "We could not verify … from a reliable published source, so we do not list them. Check <official channel>."
+- Past roles: "served as …" (not "is").
+- Renaming: "now officially renamed X" only when final; otherwise "a renaming to X was announced in <month year> but requires …".
+
+---
+
+## 7. Fact-check pass (before loading; never skip)
+
+Read the finished profile sentence by sentence, with the excerpts beside it. For each sentence:
+
+1. Find it in a fetched source: same number, same date, same name, same spelling.
+2. If it isn't there, delete it or rewrite it to what the source says.
+3. Check that every section's sources list contains every page you used for it.
+4. Check for conflicting dates across your sources (rule 5) and across the page itself (for example the overview and the history giving different founding years).
+5. Check that "current" claims have a source dated within 12 months.
+6. Check that FAQ answers contain nothing that isn't in the sections.
+
+Typical catches from the first batch:
+
+- Hall names that weren't in any fetched page.
+- A civil-war division called "3rd Marine Commando" when the source said "3rd Naval Division".
+- "Retirement destination" when the source said "holiday spot".
+- "Federal Government's School for the Gifted" when the source said "a School for the Gifted".
+- A soup name taken from the wrong list.
+
+---
+
+## 8. Validate, load, update the row
+
+```bash
+python3 -I tools/content/validate_profile.py backend/database/profiles/<id>.json      # must print "pass"
+DATABASE_URL_FILE=<file with the Neon URL> node tools/content/load_profiles.mjs --dry-run backend/database/profiles/<id>.json
+DATABASE_URL_FILE=<file with the Neon URL> node tools/content/load_profiles.mjs backend/database/profiles/<id>.json
+```
+
+- The loader updates all files in **one transaction**. It checks that each `id` exists and that the row's name matches the file's `name`, and fails if any row isn't updated. It also bumps `updated_at`, which moves the sitemap `lastmod`.
+- Behind the session proxy, prefix the commands with `NODE_USE_ENV_PROXY=1`.
+- **Row fields:** if research found a new name or a new head, update `schools.name` and `principal_name` too. Get the owner's approval first: this is a production change that touches visible titles. Keep the URL slug unchanged so existing indexing isn't lost. For a renamed institution, put the old name in brackets: "Yakubu Gowon University (formerly University of Abuja)". Back up the old values to a file before the UPDATE.
+
+---
+
+## 9. Publish
+
+1. Commit `backend/database/profiles/<id>.json` (the repository copy is the source of truth) on the working branch.
+2. Open a PR. CircleCI runs these jobs:
+   - backend tests (including the indexability rule)
+   - frontend lint, type-check and build
+   - crawler tests
+   - **`content-check`**, the validator over every profile file
+   - Docker builds
+3. Merge only when CI is green **and** the owner says "merge".
+4. Vercel deploys `main` automatically. CircleCI's `smoke-test` checks the live site afterwards.
+
+Profile text is stored in the database, so it shows on the live site as soon as it is loaded (within about 5 minutes of cache). Code changes, such as a new kind's page rendering, need the merge.
+
+---
+
+## 10. Verify live, then request re-indexing
+
+```bash
+printf '%s\n' https://www.nigeriandirectory.com.ng/education/universities/<state>/<city>/<slug>/ > urls.txt
+python3 -I tools/content/measure_pages.py --file urls.txt     # run twice, a few minutes apart
+tools/content/request_reindex.sh urls.txt                     # IndexNow now; prints the Google checklist
+```
+
+- Every page must show `200`, words at or above the bar, `faqpage yes` and no `NOINDEX`.
+- **Google:** there is no API for "Request indexing" on ordinary pages. The site owner opens Search Console, inspects each URL and presses **Request indexing** (there is a daily quota, so do the most important pages first), then resubmits `sitemap.xml`.
+- **Local preview (only if needed before loading):**
+  ```bash
+  cd frontend && rm -rf .next/cache/fetch-cache
+  NEXT_PUBLIC_API_URL=https://nigeriandirectory-api.vercel.app/api npx next dev -p 3000
+  ```
+  Behind the proxy, `source` the proxy environment first, and measure with `--base http://localhost:3000`, with `NO_PROXY='*'` set for the measuring command only.
+
+---
+
+## 11. Report to the owner (every batch)
+
+Send one table with these columns:
+
+- institution
+- words before → after (live)
+- FAQs
+- location words
+- what could not be verified (fees, hostels, alumni, head)
+- changes found that need a row update (name, head)
+
+Also report:
+
+- the PR link and the CircleCI result
+- re-indexing done: IndexNow, plus the Google list to submit
+- anything blocked (sites, missing sources)
+
+---
+
+## 12. Adding a new niche (beyond schools)
+
+1. **Define the kind:** list its 8–12 required sections in the same pattern (overview, history, what-it-offers, how-to-use/admission, prices, facilities, people, leadership, `location`, `getting-there`).
+2. **Encode it:**
+   - add the kind to `REQUIRED` and `FLOORS` in `tools/content/validate_profile.py`
+   - add `documents/templates/profile.<kind>.json`
+   - add a row to the table in section 6.1
+3. **Render it:** the page for that record type must use `InstitutionProfile` and `faqJsonLd` (see the university and school detail pages) and include the profile in the indexability rule (`frontend/src/lib/content-quality.ts` and `backend/src/utils/contentQuality.js` already count `profile`). The sitemap query must also select `profile`.
+4. **Write a source ladder** for the niche (section 5.2) before researching. Decide which sources count as authoritative for each kind of fact.
+5. **Run one pilot page through every step,** measure it live, then batch.
+
+---
+
+## 13. File map
+
+| Path | What it is |
+|---|---|
+| `documents/CONTENT_PLAYBOOK.md` | This method |
+| `documents/templates/profile.<kind>.json` | Starting skeletons (fail validation until filled) |
+| `backend/database/profiles/<id>.json` | Profile source files (`id`, `kind`, `name`, `updated`, `sections`, `faqs`) |
+| `backend/database/migrations/011_add_profile.sql` | The `schools.profile jsonb` column |
+| `frontend/src/components/content/InstitutionProfile.tsx` | Renders sections, sources, FAQs and FAQPage JSON-LD |
+| `frontend/src/lib/content-quality.ts`, `backend/src/utils/contentQuality.js` | Indexability rule (600+ profile words means indexable) |
+| `tools/content/wiki_fetch.py`, `page_fetch.py`, `excerpt.py` | Research |
+| `tools/content/validate_profile.py` | Rules check (CI job `content-check`) |
+| `tools/content/load_profiles.mjs` | Safe, transactional load into the database |
+| `tools/content/measure_pages.py` | Live word count, FAQPage, noindex |
+| `tools/content/request_reindex.sh` | IndexNow submission and Google checklist |
+| `.circleci/config.yml` | CI |
+| `.claude/skills/rich-page-upgrade/SKILL.md` | Instructions for Claude sessions to follow this playbook |
+
+### Profile JSON shape
+
+```json
+{
+  "id": 261,
+  "kind": "university",
+  "name": "Federal University of Technology, Owerri",
+  "updated": "2026-11-30",
+  "sections": [
+    {
+      "id": "history",
+      "title": "History of FUTO",
+      "paragraphs": ["…"],
+      "items": [{ "name": "…", "detail": "…" }],
+      "sources": [{ "title": "Wikipedia: Federal University of Technology Owerri", "url": "https://en.wikipedia.org/wiki/…" }]
+    }
+  ],
+  "faqs": [{ "q": "What is the FUTO cut-off mark for 2026/2027?", "a": "The general minimum UTME score was 150…" }]
+}
+```
+
+The database stores only `{updated, sections, faqs}`; `id`, `kind` and `name` stay in the file.

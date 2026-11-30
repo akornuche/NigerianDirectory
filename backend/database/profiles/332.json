@@ -1,5 +1,7 @@
 {
  "id": 332,
+ "kind": "university",
+ "name": "Yakubu Gowon University",
  "updated": "2026-11-30",
  "sections": [
   {
@@ -165,9 +167,10 @@
    ]
   },
   {
-   "id": "namesake",
-   "title": "The university's namesake: General Yakubu Gowon",
+   "id": "alumni",
+   "title": "Notable alumni and the university's namesake",
    "paragraphs": [
+    "Wikipedia's article on the university does not list notable alumni, and we found no other reliable published list, so we have not published names we cannot verify. This section covers the person the university is now named after.",
     "General Yakubu Dan'juma \"Jack\" Gowon, born on 19 October 1934, was Nigeria's military head of state from 1966 to 1975. He came to power after the July 1966 counter-coup, was then still a lieutenant colonel, and ruled for almost nine years, making him Nigeria's longest continuously serving head of state until he was overthrown in Brigadier Murtala Mohammed's coup of 1975. He led Nigeria through the civil war (the Biafran War) and, at its end, delivered his famous \"no victor, no vanquished\" speech to promote reconciliation; the war remains one of the deadliest in modern history, and some have accused his government of crimes against humanity.",
     "The Federal Government renamed the University of Abuja after him on his 90th birthday in December 2024, citing his contribution to Nigeria's unity and progress. Wikipedia does not list notable alumni of the university, so we have not published a list we cannot verify."
    ],
