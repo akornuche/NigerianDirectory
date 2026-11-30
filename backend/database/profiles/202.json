@@ -1,0 +1,486 @@
+{
+ "id": 202,
+ "updated": "2026-11-29",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "The University of Lagos at a glance",
+   "paragraphs": [
+    "The University of Lagos, known across Nigeria as UNILAG, is a federal public research university founded in 1962, two years after Nigeria's independence from Britain. It is one of the five institutions the country calls its \"first generation universities\", and it is overseen and accredited by the National Universities Commission (NUC).",
+    "The university runs three campuses on the Lagos mainland. The main campus is at Akoka in Yaba, a second Yaba campus occupies the former School of Radiography, and the College of Medicine sits at Idi-Araba in Surulere, beside the Lagos University Teaching Hospital (LUTH). The Akoka campus covers 802 acres and is largely surrounded by the Lagos Lagoon, which gives the university its well-known Lagoon Front.",
+    "UNILAG is one of the largest universities in Nigeria. Wikipedia, citing the university's Pocket Statistics, records 52,106 students in the 2024/25 session, of whom 35,177 were undergraduates and 10,943 postgraduates. The same article notes that the university admits around 8,500 new undergraduates a year. Its motto is \"In deed and in truth\" and its colours are gold and maroon."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Lagos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Lagos"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the University of Lagos",
+   "paragraphs": [
+    "UNILAG was established in 1962 as part of the first wave of Nigerian universities created after independence. Its first vice-chancellor was Professor Eni Njoku, who served from 1962 to 1965 and is recorded as the first black vice-chancellor of the university. He was succeeded in 1965 by Professor Saburi Biobaku. Biobaku's appointment was controversial, and he was stabbed by a student, Kayode Adams, who believed the appointment was unfair and ethnically motivated.",
+    "Over six decades the university has been led by thirteen substantive vice-chancellors: Eni Njoku (1962–1965), Saburi Biobaku (1965–1971), Jacob F. Adeniyi Ajayi (1972–1978), Babatunde Kwaku Adadevoh (1978–1980), Akinpelu Oludele Adesola (1981–1988), Nurudeen Oladapo Alao (1988–1995), Jelili Adebisi Omotola (1995–2000), Oyewusi Ibidapo Obe (acting from 2000, substantive 2002–2007), Tolu Olukayode Odugbemi (2007–2010), Babatunde Adetokunbo Sofoluwe (2010–2012), Rahmon Ade Bello (2012–2017), Oluwatoyin Ogundipe (2017–2022) and Folasade Ogunsola (2022 to date).",
+    "On 29 May 2012, President Goodluck Jonathan proposed renaming the university Moshood Abiola University, in honour of Moshood Abiola, who died in detention as a political prisoner in 1998. Students and alumni protested against the change, and the federal government dropped the proposal.",
+    "A visitation panel later reviewed the university's affairs between 2016 and 2020. It found cases of financial abuse by top officials and ordered the university to close its accounts with commercial banks. In August 2020, during a leadership crisis that followed the removal of the vice-chancellor by the university council, Professor Folasade Ogunsola served briefly as acting vice-chancellor. She was appointed substantive vice-chancellor on 7 October 2022 and took office on 12 November 2022, becoming the first woman to lead the university.",
+    "Two recent milestones mark the current era. On 1 August 2025 the university's restructured list of 19 faculties came into force, unbundling several older faculties into new ones. On 24 March 2026, UNILAG revived its Students' Union, which had been proscribed in 2016 after violent agitation on campus, by swearing in new union and hall executives at Tayo Aderinokun Hall."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Lagos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Lagos"
+    },
+    {
+     "title": "Wikipedia: Folasade Ogunsola",
+     "url": "https://en.wikipedia.org/wiki/Folasade_Ogunsola"
+    },
+    {
+     "title": "UNILAG: new faculties and departments (2025)",
+     "url": "https://unilag.edu.ng/?p=59443"
+    },
+    {
+     "title": "UNILAG: Students' Union revived (24 March 2026)",
+     "url": "https://unilag.edu.ng/unilag-revives-students-union-after-10-year-hiatus-inaugurates-renaissance-administration/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Since 1 August 2025, UNILAG has run 19 faculties. The restructuring created new faculties such as Computing and Informatics, Communication and Media Studies, Creative Arts, Health Professions, Life Sciences, and Physical and Earth Sciences out of older, larger faculties. The university has said that degrees awarded before the change remain valid. The faculties and their departments are listed below as published by the university.",
+    "Beyond the faculties, the university runs a School of Postgraduate Studies, the University of Lagos Business School (ULBS), the Distance Learning Institute (DLI) and the Institute of Continuing Education (ICE). The College of Medicine is associated with the Lagos University Teaching Hospital."
+   ],
+   "items": [
+    {
+     "name": "Architecture",
+     "detail": "Architecture; Landscape Architecture and Urban Design; Interior Architecture and Design."
+    },
+    {
+     "name": "Arts",
+     "detail": "English; European Languages and Integration Studies; History and Strategic Studies; Linguistics, African and Asian Studies; Philosophy; Religious Studies."
+    },
+    {
+     "name": "Basic Clinical Sciences",
+     "detail": "Anatomic and Molecular Pathology; Haematology and Blood Transfusion; Medical Microbiology and Parasitology; Clinical Pathology; Clinical Pharmacology."
+    },
+    {
+     "name": "Basic Medical Sciences",
+     "detail": "Anatomy; Physiology; Medical Biochemistry; Pharmacology, Therapeutics and Toxicology."
+    },
+    {
+     "name": "Clinical Sciences",
+     "detail": "Anaesthesia; Community Health and Primary Care; Medicine; Obstetrics and Gynaecology; Ophthalmology; Paediatrics; Psychiatry; Radiation Biology, Radiotherapy and Radiodiagnosis; Surgery."
+    },
+    {
+     "name": "Communication and Media Studies",
+     "detail": "Mass Communication; Public Relations and Advertising; Journalism, Broadcasting and Media Studies."
+    },
+    {
+     "name": "Computing and Informatics",
+     "detail": "Computer Science; Intelligent Systems and Robotics; Cybersecurity and Software Engineering."
+    },
+    {
+     "name": "Creative Arts",
+     "detail": "Music and Sound Production; Theatre Arts and Film Studies; Fine and Applied Arts."
+    },
+    {
+     "name": "Dental Sciences",
+     "detail": "Child Dental Health; Oral and Maxillofacial Pathology/Biology; Oral and Maxillofacial Surgery; Preventive Dentistry; Restorative Dentistry."
+    },
+    {
+     "name": "Education",
+     "detail": "Adult Education; Arts Education; Educational Foundations; Educational Management; Human Kinetics and Health Education; Science Education; Social Sciences Education; Technology and Vocational Education."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Biomedical; Chemical; Petroleum and Gas; Civil and Environmental; Electrical and Electronics; Mechanical; Metallurgical and Materials; Surveying and Geoinformatics; Systems Engineering."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Building; Estate Management; Quantity Surveying; Urban and Regional Planning."
+    },
+    {
+     "name": "Health Professions",
+     "detail": "Medical Laboratory Science; Nursing Science; Physiotherapy; Radiography."
+    },
+    {
+     "name": "Law",
+     "detail": "Commercial and Industrial Law; Jurisprudence and International Law; Private and Property Law; Public Law."
+    },
+    {
+     "name": "Life Sciences",
+     "detail": "Biochemistry; Botany; Cell Biology and Genetics; Marine Science; Microbiology; Zoology; Fisheries and Aquaculture."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Accounting; Actuarial Science and Insurance; Business Administration; Employment Relations and Human Resource Management; Finance."
+    },
+    {
+     "name": "Pharmacy",
+     "detail": "Clinical Pharmacy and Biopharmacy; Pharmaceutical Chemistry; Pharmaceutical Microbiology and Biotechnology; Pharmaceutics and Pharmaceutical Technology; Pharmacognosy."
+    },
+    {
+     "name": "Physical and Earth Sciences",
+     "detail": "Chemistry; Geosciences; Mathematics; Physics; Statistics."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Economics; Geography; Library and Information Science; Political Science; Psychology; Social Work; Sociology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNILAG: official list of faculties and departments from 1 August 2025",
+     "url": "https://unilag.edu.ng/?p=59443"
+    },
+    {
+     "title": "UNILAG: Faculties",
+     "url": "https://unilag.edu.ng/faculties"
+    },
+    {
+     "title": "Wikipedia: University of Lagos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Lagos"
+    },
+    {
+     "title": "UNILAG: 56th convocation report",
+     "url": "https://unilag.edu.ng/professor-ogunsola-is-the-best-vice-chancellor-in-nigeria-minister-of-education-declares-as-unilag-awards-5922-postgraduate-degrees-at-56th-convocation-ceremonies/"
+    },
+    {
+     "title": "UNILAG: DLI 2026/2027 admission exercise",
+     "url": "https://unilag.edu.ng/dli-unilag-2026-2027-admission-exercise/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "For the 2026/2027 session, UNILAG's Post-UTME notice (9 June 2026) set these conditions. Candidates must have chosen the University of Lagos as their first choice in the 2026/2027 UTME and scored 200 or above. They need five credit passes at one sitting in relevant O'Level subjects, including English Language and Mathematics, uploaded to both JAMB CAPS and the UNILAG application portal. Candidates who will not be 16 years old by 30 September 2026 are not eligible, and anyone who skips the online Post-UTME aptitude test is not considered.",
+    "The 2026/2027 screening cost ₦2,000 plus a ₦3,500 application fee, paid through applications.unilag.edu.ng. Registration ran from 15 June to 8 July 2026, mock tests from 22 June to 26 July, and the online aptitude test from 27 to 31 July 2026. Post-UTME enquiries go to postutme@unilag.edu.ng. The university also states that it has zero tolerance for drug use and will withdraw the admission of any student who tests positive, before or after registration.",
+    "Admission is then decided by course cut-off marks (aggregate scores), published per programme for merit candidates and for catchment states. In the official 2025/2026 list, the merit cut-off for Medicine and Surgery was 85.025, Computer Science 83.425, Computer Engineering 82.875, Nursing 79.8, Law 78.225 and Accounting 75.7. UNILAG published its 2026/2027 merit cut-off marks on 16 September 2026; check the university's website for the full current table.",
+    "Former students whose admission was withdrawn for poor academic performance may reapply only for a different programme, and expelled students cannot be offered fresh admission."
+   ],
+   "sources": [
+    {
+     "title": "UNILAG: Important notice on 2026/2027 Post-UTME screening",
+     "url": "https://unilag.edu.ng/important-notice-on-2026-2027-post-utme-screening-exercise/"
+    },
+    {
+     "title": "UNILAG: 2025/2026 UTME merit cut-off marks",
+     "url": "https://unilag.edu.ng/unilag-releases-2025-2026-utme-merit-cut-off-marks/"
+    },
+    {
+     "title": "Legit.ng: UNILAG announces 2026/2027 merit cut-off marks",
+     "url": "https://www.legit.ng/education/1731398-unilag-announces-utme-merit-cut-marks-20262027-admission/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "Undergraduate tuition at UNILAG, a federal university, is free; students pay obligatory charges instead. The most recent official breakdown is the university's revised schedule of September 2023. New students pay ₦116,325 for courses without a laboratory and ₦166,300 for courses with a laboratory or studio. Returning students pay ₦80,750 without a laboratory, ₦120,250 with a laboratory or studio, and ₦170,250 for medical and pharmacy programmes.",
+    "The new-student charge covers registration (₦15,000), identity card (₦5,000), result verification (₦5,500), examinations (₦15,000), library services (₦15,000), IT and entrepreneurship (₦15,000), student handbook (₦5,000), accreditation (₦5,825), medical services (₦10,000), TISHIP health insurance (₦5,000), sports (₦10,000), matriculation (₦5,000) and the endowment fund (₦5,000). Laboratory or studio courses add ₦49,975. On top of these, every undergraduate pays a ₦15,000 utility charge, new students pay a ₦10,000 toxicology (drug test) charge, and final-year students pay a ₦27,000 convocation fee.",
+    "For the 2025/2026 session, the university said on 28 October 2025 that it had not raised fees. Following a Federal Ministry of Education directive for universities with Nigeria Education Loan Fund (NELFUND) beneficiaries, it moved faculty and departmental dues that used to be collected separately into a single programme-specific amount on each student's portal. That is why portal totals can look higher than the obligatory charges above. Hostel fees are charged separately. Students can pay in instalments; new students must first pay the utility and toxicology charges in full plus at least half of the obligatory fee."
+   ],
+   "sources": [
+    {
+     "title": "UNILAG: Revised obligatory fees (September 2023)",
+     "url": "https://unilag.edu.ng/?p=26564"
+    },
+    {
+     "title": "Nigerian NewsDirect: UNILAG says no fee increase for 2025/2026",
+     "url": "https://nigeriannewsdirect.com/unilag-clarifies-alleged-fee-hike-says-no-increase-in-charges/"
+    },
+    {
+     "title": "UNILAG: Procedure for instalment payment of fees",
+     "url": "https://unilag.edu.ng/?p=26566"
+    }
+   ]
+  },
+  {
+   "id": "hostels",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "UNILAG houses undergraduates in halls of residence on the Akoka campus. Halls named in the university's own notices include Moremi, Jaja, Fagunwa, Kofo Ademola, Honours, Biobaku, El-Kanemi and the UNILAG Women Society (ULWS) halls. Bed spaces are allocated by a random ballot, not on a first-come basis. For 2025/2026, students from 200 to 500 level who had completed course registration and were within the normal length of their programme applied through their portals between 17 and 20 November 2025. Balloting followed on 21 November, and payment was due within a week of allocation.",
+    "Some hostels sit outside the ballot. Students living in El-Kanemi Hall 2, Gbajabiamila Hall, the Women Society hall and similar hostels around campus were not eligible to take part in the 2025/2026 balloting, and the Student Affairs Division warned that violators would face the Students' Disciplinary Board.",
+    "Student life changed significantly in 2026. On 24 March 2026, the University of Lagos Students' Union (ULSU) returned after a ten-year suspension that began in 2016. The vice-chancellor approved a ₦5 million take-off grant, temporary office space and a refurbished 18-seater bus for the union. A fully constituted Students' Union Executive Council and Students' Parliament are expected in the 2026/2027 session.",
+    "The campus itself is a draw. Its Lagoon Front faces the Lagos Lagoon, and the surrounding Yaba district is Lagos's technology hub, home to start-ups and incubators such as Co-Creation Hub (CcHUB). Yaba is also known for its busy markets around Tejuosho and for the E-Centre, which houses the Ozone cinemas and is popular with students."
+   ],
+   "sources": [
+    {
+     "title": "UNILAG: 2025/2026 hostel balloting notice",
+     "url": "https://unilag.edu.ng/?p=65214"
+    },
+    {
+     "title": "UNILAG: Update on movement into halls of residence",
+     "url": "https://unilag.edu.ng/?p=56246"
+    },
+    {
+     "title": "UNILAG: mental health campaign in halls of residence",
+     "url": "https://unilag.edu.ng/?p=20637"
+    },
+    {
+     "title": "UNILAG: Students' Union revived",
+     "url": "https://unilag.edu.ng/unilag-revives-students-union-after-10-year-hiatus-inaugurates-renaissance-administration/"
+    },
+    {
+     "title": "Wikipedia: Yaba, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Yaba,_Lagos"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "UNILAG's graduates hold top positions in Nigerian government, law, business, the media and entertainment. Former Vice-President Yemi Osinbajo is among its best-known alumni. The list below is drawn from Wikipedia's record of University of Lagos alumni."
+   ],
+   "items": [
+    {
+     "name": "Yemi Osinbajo",
+     "detail": "Former Vice-President of Nigeria."
+    },
+    {
+     "name": "Tony Elumelu",
+     "detail": "Economist, entrepreneur and philanthropist."
+    },
+    {
+     "name": "Femi Gbajabiamila",
+     "detail": "Lawyer and Speaker of Nigeria's 9th House of Representatives."
+    },
+    {
+     "name": "Seyi Makinde",
+     "detail": "Electrical engineer, businessman and Governor of Oyo State."
+    },
+    {
+     "name": "Akinwunmi Ambode",
+     "detail": "Former Governor of Lagos State."
+    },
+    {
+     "name": "Kayode Fayemi",
+     "detail": "Former Governor of Ekiti State and former Minister of Solid Minerals Development."
+    },
+    {
+     "name": "Gbenga Daniel",
+     "detail": "Former Governor of Ogun State."
+    },
+    {
+     "name": "Ogbonnaya Onu",
+     "detail": "First executive Governor of Abia State and former Minister of Science and Technology."
+    },
+    {
+     "name": "Obiageli Ezekwesili",
+     "detail": "Accountant and politician."
+    },
+    {
+     "name": "Lai Mohammed",
+     "detail": "Lawyer who served as Nigeria's Minister of Information and Culture."
+    },
+    {
+     "name": "Rilwan Akiolu",
+     "detail": "Oba of Lagos."
+    },
+    {
+     "name": "Dele Olojede",
+     "detail": "Journalist; the first African-born winner of the Pulitzer Prize."
+    },
+    {
+     "name": "John Momoh",
+     "detail": "Chairman of Channels Television Group."
+    },
+    {
+     "name": "Wole Olanipekun",
+     "detail": "Lawyer and Senior Advocate of Nigeria."
+    },
+    {
+     "name": "Bayo Ojo",
+     "detail": "SAN and former Attorney General of the Federation."
+    },
+    {
+     "name": "Daniel Kolawole Olukoya",
+     "detail": "Pastor, scientist and professor."
+    },
+    {
+     "name": "Tunde Bakare",
+     "detail": "Serving Overseer of the Citadel Global Community Church."
+    },
+    {
+     "name": "Genevieve Nnaji",
+     "detail": "Award-winning actress, director and producer."
+    },
+    {
+     "name": "Funke Akindele",
+     "detail": "Award-winning actress and producer."
+    },
+    {
+     "name": "Ramsey Nouah",
+     "detail": "Actor and director."
+    },
+    {
+     "name": "Yemi Alade",
+     "detail": "Award-winning musician."
+    },
+    {
+     "name": "Linda Ikeji",
+     "detail": "Blogger."
+    },
+    {
+     "name": "Chude Jideonwo",
+     "detail": "Lawyer, journalist and media entrepreneur."
+    },
+    {
+     "name": "George Magoha",
+     "detail": "Surgeon and academic."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Lagos – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/University_of_Lagos"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Folasade Ogunsola",
+   "paragraphs": [
+    "Professor Folasade Tolulope Ogunsola, OON, is the 13th substantive vice-chancellor of the University of Lagos and the first woman to hold the office. She was appointed on 7 October 2022 and assumed office on 12 November 2022. She is a professor of medical microbiology who specialises in disease control, particularly HIV/AIDS.",
+    "She was born in London in 1958 and grew up on the campus of the University of Ibadan, where her father, the geographer Akin Mabogunje, taught. She attended Queen's College, Lagos, and between 1974 and 1982 earned her first degree at the University of Ife (now Obafemi Awolowo University). She took a master's degree at the College of Medicine, University of Lagos, and then a doctorate in medical microbiology at the College of Medicine, University of Wales, Cardiff, between 1992 and 1997.",
+    "Before becoming vice-chancellor she was Head of the Department of Medical Microbiology and then Provost of the College of Medicine, the first woman in that role, and Deputy Vice-Chancellor (Development Services) from 2017 to 2021. She served briefly as acting vice-chancellor in 2020. She is principal investigator at the AIDS Prevention Initiative in Nigeria (APIN) at UNILAG, has chaired the infection control committee of the Lagos University Teaching Hospital, chaired the National Association of Colleges of Medicine in Nigeria from 2014 to 2016, and was a founding member of the Nigerian Society for Infection Control in 1998.",
+    "Her research covers infections, antibiotic resistance and HIV prevention, including work on Acinetobacter and Enterobacter infections at LUTH and a community-engaged approach to Ebola control (2015). In May 2023 she was made an Officer of the Order of the Niger (OON). At UNILAG's 56th convocation on 22 January 2026, where the university awarded 5,922 postgraduate degrees in a single day, the Minister of Education, Dr Tunji Alausa, called her \"literally the best Vice-Chancellor in this country\". Her tenure also saw the 2025 faculty restructuring and the 2026 return of the Students' Union."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Folasade Ogunsola",
+     "url": "https://en.wikipedia.org/wiki/Folasade_Ogunsola"
+    },
+    {
+     "title": "UNILAG: 56th convocation report (25 January 2026)",
+     "url": "https://unilag.edu.ng/professor-ogunsola-is-the-best-vice-chancellor-in-nigeria-minister-of-education-declares-as-unilag-awards-5922-postgraduate-degrees-at-56th-convocation-ceremonies/"
+    },
+    {
+     "title": "Wikipedia: University of Lagos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Lagos"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Akoka, Yaba and the history of Lagos",
+   "paragraphs": [
+    "UNILAG's main campus is in Akoka, a suburb of Yaba on the Lagos mainland, which also hosts the Federal College of Education (Technical), Akoka. Yaba is one of Nigeria's densest clusters of schools and colleges. Its institutions include Queen's College, Methodist Girls' High School, Igbobi College, the Yaba College of Technology, the Federal Science and Technical College, the Nigerian Institute of Medical Research and the Lagos State College of Health Technology. The Federal Neuro-Psychiatric Hospital in Yaba has cared for patients since 1907, and the 68 Nigerian Army Reference Hospital treated wounded Allied soldiers during the Second World War.",
+    "As a local government unit, Yaba is young. Lagos Mainland became a separate local government in 1977, after the national local government reform of September 1976; Surulere was carved out of it on 27 August 1991. Yaba Local Council Development Area was later created out of Lagos Mainland as one of 37 new council areas established under Governor Bola Ahmed Tinubu. From late 2011, when Bosun Tijani and colleagues founded the Co-Creation Hub, Yaba grew into the technology centre of Lagos, attracting companies such as Andela, Konga and Hotels.ng.",
+    "The city around the campus has a long and turbulent history. Lagos was first settled by the Awori, a sub-group of the Yoruba, who knew Lagos Island as Oko. Awori tradition holds that their ruler Olofin was given a mud plate by Oduduwa and told to settle where it sank; it sank in the Lagos Lagoon. The island later became Eko under the influence of the Kingdom of Benin, whose forces turned it into a fortified military post around 1600; the Benin-appointed ruler Ashipa founded the royal dynasty, and tribute to Benin continued until 1830. The Portuguese explorer Rui de Sequeira reached the area in 1472, and the Portuguese name Lagos stuck.",
+    "From the 1760s, under Oba Akinsemoyin, Lagos became a major port of the Atlantic slave trade. A long succession struggle followed in the early nineteenth century, including the 1845 siege remembered as Ogun Olomiro, the Salt Water War. In 1851 the British bombarded Lagos and installed Oba Akitoye, who signed a treaty abolishing the slave trade. On 6 August 1861, under threat of further bombardment, Oba Dosunmu signed the Lagos Treaty of Cession, which made Lagos a British possession. Lagos later served as Nigeria's capital, and as of 2023 it was the largest city in both Nigeria and Africa."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akoka",
+     "url": "https://en.wikipedia.org/wiki/Akoka"
+    },
+    {
+     "title": "Wikipedia: Yaba, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Yaba,_Lagos"
+    },
+    {
+     "title": "Wikipedia: History of Lagos",
+     "url": "https://en.wikipedia.org/wiki/History_of_Lagos"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to UNILAG",
+   "paragraphs": [
+    "The main campus is at Akoka, Yaba, on the Lagos mainland. The university's map coordinates are 6.5167°N, 3.3861°E, which you can enter into any map app. The College of Medicine is a separate site at Idi-Araba, Surulere, next to the Lagos University Teaching Hospital, so check which campus your department or appointment is on before you travel.",
+    "By air, the nearest airport is Murtala Muhammed International Airport (LOS) in Ikeja, an international airport and the main airport serving Lagos State. From the airport, the campus is reached by road.",
+    "By rail, Yaba is home to the Mobolaji Johnson Central Station, opened in 2021, the Lagos terminus of the standard-gauge railway to Ibadan. Travellers from Ibadan and other places on that line can arrive by train in Yaba itself.",
+    "By road, Yaba has a large bus station, recognisable by its tent-like roof. Akoka itself is a suburb of Yaba, so once you reach Yaba you are in the university's neighbourhood."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Lagos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Lagos"
+    },
+    {
+     "title": "Wikipedia: Murtala Muhammed International Airport",
+     "url": "https://en.wikipedia.org/wiki/Murtala_Muhammed_International_Airport"
+    },
+    {
+     "title": "Wikipedia: Yaba, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Yaba,_Lagos"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the cut-off mark for UNILAG?",
+   "a": "To sit UNILAG's Post-UTME you need at least 200 in the UTME, with the University of Lagos as your first choice. Final admission depends on each course's aggregate cut-off. In the official 2025/2026 list, merit cut-offs included Medicine and Surgery 85.025, Computer Science 83.425, Nursing 79.8, Law 78.225 and Accounting 75.7. UNILAG published its 2026/2027 merit cut-off marks on 16 September 2026."
+  },
+  {
+   "q": "Is UNILAG tuition free?",
+   "a": "Yes. Undergraduate tuition at UNILAG is listed as nil, but students pay obligatory charges. Under the university's latest official schedule, these are ₦116,325 for new students on courses without a laboratory and ₦166,300 with a laboratory or studio, plus a ₦15,000 utility charge and a ₦10,000 toxicology charge for new students."
+  },
+  {
+   "q": "How much is UNILAG school fees for new students?",
+   "a": "The official obligatory charge for new undergraduates is ₦116,325 for courses without a laboratory and ₦166,300 for courses with a laboratory or studio. Add the ₦15,000 utility charge and the ₦10,000 toxicology charge. Since 2025/2026, faculty and departmental dues are added to the same portal bill, so the total on your portal will be programme-specific."
+  },
+  {
+   "q": "What O'Level subjects do I need for UNILAG?",
+   "a": "You need five credit passes at one sitting in subjects relevant to your course, including English Language and Mathematics. You must upload the result to both JAMB CAPS and the UNILAG portal by the deadline in the admission notice."
+  },
+  {
+   "q": "How old must I be to be admitted into UNILAG?",
+   "a": "For the 2026/2027 admission exercise, candidates had to be 16 years old by 30 September 2026. Younger candidates were told not to apply."
+  },
+  {
+   "q": "How much is the UNILAG Post-UTME form?",
+   "a": "For 2026/2027, the screening fee was ₦2,000 and the application fee ₦3,500, paid through applications.unilag.edu.ng."
+  },
+  {
+   "q": "Does UNILAG test students for drugs?",
+   "a": "Yes. New students pay a ₦10,000 toxicology charge, and the university says it will withdraw the admission of any student who tests positive for drug use, whether the test is done before or after registration."
+  },
+  {
+   "q": "How many faculties does UNILAG have?",
+   "a": "UNILAG has 19 faculties since 1 August 2025: Architecture; Arts; Basic Clinical Sciences; Basic Medical Sciences; Clinical Sciences; Communication and Media Studies; Computing and Informatics; Creative Arts; Dental Sciences; Education; Engineering; Environmental Sciences; Health Professions; Law; Life Sciences; Management Sciences; Pharmacy; Physical and Earth Sciences; and Social Sciences."
+  },
+  {
+   "q": "How do I get a hostel in UNILAG?",
+   "a": "Bed spaces are allocated by a random ballot. For 2025/2026, eligible 200 to 500 level students applied through their portals from 17 to 20 November 2025, the ballot held on 21 November, and payment was due within a week of allocation. Students in some hostels, such as Gbajabiamila Hall and El-Kanemi Hall 2, could not take part in the ballot."
+  },
+  {
+   "q": "Who is the current Vice-Chancellor of UNILAG?",
+   "a": "Professor Folasade Ogunsola, a professor of medical microbiology. She assumed office on 12 November 2022 and is the first woman to lead the University of Lagos."
+  },
+  {
+   "q": "Where is UNILAG located?",
+   "a": "The main campus is at Akoka, Yaba, on the Lagos mainland, largely surrounded by the Lagos Lagoon. A second campus is in Yaba at the former School of Radiography, and the College of Medicine is at Idi-Araba, Surulere."
+  },
+  {
+   "q": "When was UNILAG founded?",
+   "a": "1962. It is one of Nigeria's five first-generation universities. Its first vice-chancellor was Professor Eni Njoku."
+  },
+  {
+   "q": "How many students does UNILAG have?",
+   "a": "Wikipedia, citing the university's Pocket Statistics, records 52,106 students in 2024/25, including 35,177 undergraduates and 10,943 postgraduates."
+  },
+  {
+   "q": "Does UNILAG have a Students' Union?",
+   "a": "Yes. The Students' Union was suspended in 2016 and revived on 24 March 2026, when new union and hall executives were sworn in. A full executive council and students' parliament are expected in the 2026/2027 session."
+  },
+  {
+   "q": "Which famous people studied at UNILAG?",
+   "a": "Alumni include former Vice-President Yemi Osinbajo, businessman Tony Elumelu, Oyo State Governor Seyi Makinde, former Lagos Governor Akinwunmi Ambode, Pulitzer Prize winner Dele Olojede, the Oba of Lagos Rilwan Akiolu, and actresses Genevieve Nnaji and Funke Akindele."
+  },
+  {
+   "q": "What is the nearest airport to UNILAG?",
+   "a": "Murtala Muhammed International Airport (LOS) in Ikeja, the main airport for Lagos State. Travellers from Ibadan can also take the train to the Mobolaji Johnson Central Station in Yaba."
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": 342,
+ "updated": "2026-11-29",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "The University of Port Harcourt at a glance",
+   "paragraphs": [
+    "The University of Port Harcourt (UNIPORT) is a federal public research university at Aluu and Choba, on the edge of Port Harcourt in Rivers State. It was established in 1975 as University College, Port Harcourt, and gained full university status in 1977. Its main campus is in the Choba district.",
+    "UNIPORT is one of Nigeria's largest universities. Wikidata gives a student count of 60,000 for 2026. In 2015 Times Higher Education ranked it sixth in Africa and first in Nigeria. At its 36th convocation on 6 June 2026, the university awarded degrees and certificates to 8,156 graduates, 120 of them with first-class honours.",
+    "The university's main library is the Professor Donald Ekong Library Complex, named after its first vice-chancellor. UNIPORT also supervises degree programmes at affiliated institutions approved by the National Universities Commission, including the National Missionary Seminary of St. Paul in Gwagwalada, Abuja, the Methodist Theological Institute in Umuahia and the Baptist College of Theology in Obinze, Owerri."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/University_of_Port_Harcourt"
+    },
+    {
+     "title": "Wikidata: University of Port Harcourt (student count)",
+     "url": "https://www.wikidata.org/wiki/Q5103051"
+    },
+    {
+     "title": "The Guardian: 120 bag First Class as UNIPORT graduates 8,156 students",
+     "url": "https://guardian.ng/education/120-bag-first-class-as-uniport-graduates-8156-students/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of UNIPORT",
+   "paragraphs": [
+    "UNIPORT opened in 1975 as University College, Port Harcourt, and became a full university in 1977. It began with a school system. Its first schools were Humanities, Social Sciences, Biological Sciences, Chemical Sciences, Physical Sciences and Educational Studies, along with the School of Science Laboratory Technology. In 1982 it switched to the faculty system it uses today.",
+    "In 1981 the university approved an affiliation with the then College of Education, Uyo, in the old Cross River State. That arrangement produced education graduates in 1985 and 1986 and ended when the college was upgraded.",
+    "UNIPORT's leaders have been Donald E. U. Ekong (1977–1982), Sylvanus J. Cookey (1982–1989), Kelsey Harrison (1989–1992), Njidda M. Gadzama (acting, 1992–1994), Ademola Salau (acting, 1994–1995), Nimi Briggs (acting 1995–1996, then 2000–2005), Theo Vincent (1996–2000), Don Baridam (2005–2010), Joseph Atubokiki Ajienka (2010–2015), Ndowa Lale (2015–2020) and Stephen Okodudu (acting, 2020–2021). Owunari Georgewill was appointed vice-chancellor in July 2021, and Professor Princewill Chike succeeded him in 2026 as the university's tenth vice-chancellor.",
+    "Distinguished scholars who have taught at UNIPORT include the political scientist Claude Ake, the playwright Ola Rotimi, the linguist Kay Williamson, the anthropologist Robin Horton, the philosopher Silvia Federici, the poetry scholar Gerald Moore, the novelist I. N. C. Aniebo, the emeritus professor of English Ayo Banjo and the chemical engineer Ogbonnaya Onu."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/University_of_Port_Harcourt"
+    },
+    {
+     "title": "Wikipedia: List of University of Port Harcourt people",
+     "url": "https://en.wikipedia.org/wiki/List_of_University_of_Port_Harcourt_people"
+    },
+    {
+     "title": "Premium Times: UNIPORT gets new vice-chancellor",
+     "url": "https://www.premiumtimesng.com/regional/south-south-regional/885413-uniport-gets-new-vice-chancellor.html"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "UNIPORT runs faculties and a College of Health Sciences covering the humanities, sciences, engineering, management, law and medicine. The Faculty of Communication and Media Studies was accredited in 2023. The university also runs a College of Continuing Education for part-time study.",
+    "The College of Health Sciences and the clinical faculties train doctors, dentists, nurses and pharmacists, working with the University of Port Harcourt Teaching Hospital. Departments include Internal Medicine; Paediatrics and Child Health; Anaesthesiology; Surgery; Obstetrics and Gynaecology; Preventive and Social Medicine; Nursing; Radiology; Mental Health; Ear, Nose and Throat Surgery; Ophthalmology; Anatomy; Physiology; Pharmacology; Anatomical Pathology; Chemical Pathology; Haematology, Blood Transfusion and Immunology; and Medical Microbiology."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Humanities"
+    },
+    {
+     "name": "Faculty of Social Sciences"
+    },
+    {
+     "name": "Faculty of Education"
+    },
+    {
+     "name": "Faculty of Engineering"
+    },
+    {
+     "name": "Faculty of Management Sciences"
+    },
+    {
+     "name": "Faculty of Law"
+    },
+    {
+     "name": "Faculty of Science"
+    },
+    {
+     "name": "Faculty of Computing"
+    },
+    {
+     "name": "Faculty of Agriculture"
+    },
+    {
+     "name": "Faculty of Pharmaceutical Sciences"
+    },
+    {
+     "name": "Faculty of Communication and Media Studies",
+     "detail": "Accredited in 2023."
+    },
+    {
+     "name": "College of Health Sciences",
+     "detail": "With the Faculties of Basic Medical Sciences, Clinical Sciences and Dentistry."
+    },
+    {
+     "name": "School of Science Laboratory Technology",
+     "detail": "One of the university's original schools from 1977."
+    },
+    {
+     "name": "College of Continuing Education",
+     "detail": "Part-time programmes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/University_of_Port_Harcourt"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements",
+   "paragraphs": [
+    "Every UNIPORT degree programme requires screening after the UTME. Candidates must make UNIPORT their first choice. Legit.ng's 2026/2027 guide gives the general UTME benchmark for screening as 160, while noting that departmental cut-offs for competitive courses are higher.",
+    "For the 2026/2027 session, the Post-UTME registration closed on 6 June 2026, and the faculty-based screening ran from 8 to 13 June 2026. The screening fee was ₦2,000, paid through a Remita invoice generated on the university's registration portal.",
+    "Because cut-off marks for individual courses change each year and were not published in any source we could verify, check UNIPORT's admission portal for the current departmental cut-offs before choosing your course."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: UNIPORT cut-off mark, courses and school fees 2026/2027",
+     "url": "https://www.legit.ng/1174506-uniport-postgraduate-school-fees.html"
+    },
+    {
+     "title": "uLearnGo: UNIPORT Post-UTME 2026",
+     "url": "https://ulearngo.com/blog/ng/uniport-post-utme"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "UNIPORT is a federal university, so undergraduates pay charges rather than tuition, and the amount varies by programme and level. We could not find an official 2026/2027 fee schedule from UNIPORT, and published third-party estimates disagree widely, so we have not printed figures here.",
+    "UNIPORT has publicly clarified that it does not charge fresh students an acceptance fee. Hostel accommodation is paid for separately. Before paying, check your portal invoice, and treat any request for payment outside the official portal with suspicion."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolNews: UNIPORT clarifies no acceptance fee for fresh students",
+     "url": "https://myschoolnews.ng/uniport-clarifies-no-acceptance-fee-charged-for-fresh-students"
+    },
+    {
+     "title": "Legit.ng: UNIPORT cut-off mark, courses and school fees",
+     "url": "https://www.legit.ng/1174506-uniport-postgraduate-school-fees.html"
+    }
+   ]
+  },
+  {
+   "id": "hostels",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "UNIPORT's hostel space is limited and is managed through the Office of the Deputy Vice-Chancellor for Research and Development. In a memo dated 10 November 2025, the university reviewed available hostel spaces, confirmed some allocations and revoked others, and reserved the remaining hostel allocations exclusively for year-one students. First-year students should therefore apply as soon as the allocation window opens.",
+    "Security and conduct are a focus of the current administration. On taking office, Professor Princewill Chike warned that his administration would not tolerate cultism, sexual harassment or any behaviour that threatens peace and academic excellence on campus.",
+    "UNIPORT has produced many of Nigeria's best-known entertainers and beauty queens, including Agbani Darego, Miss World 2001, and the actresses Rita Dominic and Monalisa Chinda."
+   ],
+   "sources": [
+    {
+     "title": "uLearnGo: UNIPORT hostel accommodation notice for year one students",
+     "url": "https://ulearngo.com/blog/ng/uniport-hostel-accommodation-notice-year-one-students"
+    },
+    {
+     "title": "ThisDay: UNIPORT VC declares zero tolerance for cultism, sexual harassment",
+     "url": "https://www.thisdaylive.com/2026/07/15/uniport-vc-declares-zero-tolerance-for-cultism-sexual-harassment/"
+    },
+    {
+     "title": "The Guardian: New UNIPORT VC assumes office, warns against cultism",
+     "url": "https://guardian.ng/?p=2877530"
+    },
+    {
+     "title": "Wikipedia: List of University of Port Harcourt people",
+     "url": "https://en.wikipedia.org/wiki/List_of_University_of_Port_Harcourt_people"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "UNIPORT can claim a former President of Nigeria and his wife, several governors, and some of Nollywood's biggest names among its graduates. Wikipedia's list of University of Port Harcourt people includes the following."
+   ],
+   "items": [
+    {
+     "name": "Goodluck Jonathan",
+     "detail": "President of Nigeria."
+    },
+    {
+     "name": "Patience Jonathan",
+     "detail": "First Lady of Nigeria."
+    },
+    {
+     "name": "Rotimi Amaechi",
+     "detail": "Governor of Rivers State."
+    },
+    {
+     "name": "Timipre Sylva",
+     "detail": "Governor of Bayelsa State."
+    },
+    {
+     "name": "Emmanuel Paulker",
+     "detail": "Senator of the Federal Republic of Nigeria."
+    },
+    {
+     "name": "Dakuku Peterside",
+     "detail": "Politician."
+    },
+    {
+     "name": "Godknows Igali",
+     "detail": "Diplomat, federal permanent secretary and technocrat."
+    },
+    {
+     "name": "Alex Otti",
+     "detail": "Former Group Managing Director of Diamond Bank."
+    },
+    {
+     "name": "Tonye Princewill",
+     "detail": "Chairman of Riverdrill Group of Companies."
+    },
+    {
+     "name": "Franklin Erepamo Osaisai",
+     "detail": "Nuclear engineer and energy scientist."
+    },
+    {
+     "name": "Henry A. A. Ugboma",
+     "detail": "Professor of maternal-fetal medicine and Chief Medical Director of the University of Port Harcourt Teaching Hospital."
+    },
+    {
+     "name": "Agbani Darego",
+     "detail": "Miss World 2001 and model."
+    },
+    {
+     "name": "Rita Dominic",
+     "detail": "Actress."
+    },
+    {
+     "name": "Monalisa Chinda",
+     "detail": "Actress."
+    },
+    {
+     "name": "Linda Ejiofor",
+     "detail": "Actress and model."
+    },
+    {
+     "name": "Francis Duru",
+     "detail": "Actor."
+    },
+    {
+     "name": "Bimbo Manuel",
+     "detail": "Actor."
+    },
+    {
+     "name": "Clem Ohameze",
+     "detail": "Actor."
+    },
+    {
+     "name": "Muma Gee",
+     "detail": "Singer and actress."
+    },
+    {
+     "name": "M Trill",
+     "detail": "Rapper."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: List of University of Port Harcourt people",
+     "url": "https://en.wikipedia.org/wiki/List_of_University_of_Port_Harcourt_people"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Princewill Chike",
+   "paragraphs": [
+    "Professor Princewill Chike is the tenth vice-chancellor of the University of Port Harcourt. The university's 17th Governing Council approved his appointment in 2026, after a search team and a joint council-senate selection board completed the statutory process. The Pro-Chancellor, Senator Mao Ohuabunwa, said Chike \"possesses the capacity to advance the university's vision and sustain its tradition of excellence\". He succeeded Professor Owunari Georgewill, whose tenure ended on 13 July 2026.",
+    "He is a physician and professor of medicine. Before becoming vice-chancellor he served as Rivers State Commissioner for Health under Governor Nyesom Wike. According to Wikipedia, he was earlier chairman of the Rivers State Primary Health Care Management Board, was sworn in as a member of Wike's second executive council on 31 August 2017, and took charge of the Ministry of Health as commissioner in September 2017.",
+    "In his inaugural speech he set out his vision: \"To position the University of Port Harcourt as a globally respected institution distinguished by academic excellence, impactful research, technological innovation, responsible leadership, societal relevance, and sustainable development.\" He unveiled eight strategic pillars: academic excellence and quality assurance; research, innovation and knowledge translation; digital transformation and ICT-driven governance; institutional harmony and inclusive leadership; internationalisation; student support; financial sustainability; and resource mobilisation."
+   ],
+   "sources": [
+    {
+     "title": "Premium Times: UNIPORT gets new vice-chancellor",
+     "url": "https://www.premiumtimesng.com/regional/south-south-regional/885413-uniport-gets-new-vice-chancellor.html"
+    },
+    {
+     "title": "The Guardian: Former Rivers health commissioner emerges UNIPORT VC",
+     "url": "https://guardian.ng/?p=2853949"
+    },
+    {
+     "title": "Radio Nigeria: UNIPORT new vice-chancellor assumes office",
+     "url": "https://radionigeriasouthsouth.gov.ng/uniport-new-vice-chancellor-assumes-office/"
+    },
+    {
+     "title": "The Guardian: New UNIPORT VC assumes office",
+     "url": "https://guardian.ng/?p=2877530"
+    },
+    {
+     "title": "Wikipedia: Princewill A. Chike",
+     "url": "https://en.wikipedia.org/wiki/Princewill_A._Chike"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Port Harcourt: the city and its history",
+   "paragraphs": [
+    "UNIPORT sits at Choba and Aluu, on the edge of Port Harcourt, the capital of Rivers State and the centre of Nigeria's oil economy. The land the city stands on belonged to Ikwerre communities: the colonial government made the people of Diobu cede their land in 1912, and villages such as Oroworukwo, Oromeruezimgbu, Nkpogu and Rumuomasi were later absorbed. The creeks to the south were the fishing grounds of the Rebisi Ikwerre people.",
+    "Port Harcourt was founded in 1912 by Frederick Lugard, then governor of both the Northern and Southern Nigeria Protectorates, as a port to export the coal that the geologist Albert Ernest Kitson had found at Enugu in 1909. During the First World War the port was a base for operations against German Kamerun.",
+    "Oil transformed the city. After crude oil was discovered at Oloibiri in 1956, Port Harcourt shipped Nigeria's first oil export in 1958 and became the hub of the petroleum industry. It was also the commercial centre and leading industrial city of the old Eastern Region. During the civil war, after Biafra seceded in 1967, Port Harcourt fell to Nigerian forces on 19 May 1968. The city has since grown far beyond the 15.54 square kilometres it covered in 1914."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/Port_Harcourt"
+    },
+    {
+     "title": "Wikipedia: University of Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/University_of_Port_Harcourt"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to UNIPORT",
+   "paragraphs": [
+    "The main campus is at Choba, with parts of the university at Aluu, both on the outskirts of Port Harcourt in Rivers State. The campus map coordinates are 4.9071°N, 6.9170°E.",
+    "By air, Port Harcourt International Airport is on the outskirts of the city. Some domestic flights use the Nigerian Air Force base in Port Harcourt, which is the only other airport used by commercial airlines such as Aero Contractors. From either airport, the campus is reached by road.",
+    "If you are coming for Post-UTME screening, note that screening is organised by faculty, so check your screening slip for the venue before you set out."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/University_of_Port_Harcourt"
+    },
+    {
+     "title": "Wikipedia: Port Harcourt",
+     "url": "https://en.wikipedia.org/wiki/Port_Harcourt"
+    },
+    {
+     "title": "uLearnGo: UNIPORT Post-UTME 2026",
+     "url": "https://ulearngo.com/blog/ng/uniport-post-utme"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the UNIPORT cut-off mark?",
+   "a": "Legit.ng's 2026/2027 guide gives 160 as the general UTME benchmark for UNIPORT screening, with UNIPORT as your first choice. Departmental cut-offs for competitive courses are higher and change yearly, so check the admission portal."
+  },
+  {
+   "q": "How much is the UNIPORT Post-UTME form?",
+   "a": "The 2026/2027 screening fee was ₦2,000, paid through a Remita invoice from the university's registration portal."
+  },
+  {
+   "q": "Does UNIPORT charge an acceptance fee?",
+   "a": "UNIPORT has publicly clarified that it does not charge fresh students an acceptance fee."
+  },
+  {
+   "q": "How much are UNIPORT school fees?",
+   "a": "Charges vary by programme and level and are shown on your student portal invoice. We could not find an official 2026/2027 schedule, and third-party estimates disagree, so rely on your portal invoice."
+  },
+  {
+   "q": "Does UNIPORT have hostels for freshers?",
+   "a": "Yes, but spaces are limited. In a memo dated 10 November 2025, UNIPORT reserved its remaining hostel allocations exclusively for year-one students."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of UNIPORT?",
+   "a": "Professor Princewill Chike, a professor of medicine and former Rivers State Commissioner for Health, who succeeded Professor Owunari Georgewill in 2026 as the university's tenth vice-chancellor."
+  },
+  {
+   "q": "Where is UNIPORT located?",
+   "a": "At Choba and Aluu, on the outskirts of Port Harcourt, Rivers State. The main campus is in the Choba district."
+  },
+  {
+   "q": "When was UNIPORT founded?",
+   "a": "In 1975 as University College, Port Harcourt. It became a full university in 1977, with Professor Donald Ekong as its first vice-chancellor."
+  },
+  {
+   "q": "Is UNIPORT a good university?",
+   "a": "In 2015 Times Higher Education ranked UNIPORT sixth in Africa and first in Nigeria. At its 36th convocation in June 2026, 120 of its 8,156 graduates earned first-class honours."
+  },
+  {
+   "q": "Which famous people studied at UNIPORT?",
+   "a": "Alumni include former President Goodluck Jonathan and former First Lady Patience Jonathan, former Rivers Governor Rotimi Amaechi, Miss World 2001 Agbani Darego, and actresses Rita Dominic and Monalisa Chinda."
+  },
+  {
+   "q": "How many faculties does UNIPORT have?",
+   "a": "UNIPORT has faculties covering the humanities, social sciences, education, engineering, management sciences, law, science, computing, agriculture, pharmaceutical sciences and communication and media studies, plus a College of Health Sciences and a College of Continuing Education."
+  },
+  {
+   "q": "Does UNIPORT tolerate cultism?",
+   "a": "No. The vice-chancellor, Professor Princewill Chike, declared zero tolerance for cultism, sexual harassment and any behaviour that threatens peace and academic excellence when he took office."
+  },
+  {
+   "q": "What is the nearest airport to UNIPORT?",
+   "a": "Port Harcourt International Airport, on the outskirts of the city."
+  },
+  {
+   "q": "Why is Port Harcourt important?",
+   "a": "Founded in 1912 to export Enugu coal, Port Harcourt shipped Nigeria's first crude oil export in 1958 and is the centre of the country's oil industry."
+  }
+ ]
+}

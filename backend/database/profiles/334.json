@@ -1,0 +1,423 @@
+{
+ "id": 334,
+ "updated": "2026-11-29",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "The University of Benin at a glance",
+   "paragraphs": [
+    "The University of Benin (UNIBEN) is a federal public research university in Benin City, the capital of Edo State. Founded in 1970, it has two campuses, Ugbowo and Ekehuan, about fifteen faculties, and a central library named after its pioneer librarian, John Harris. Its teaching hospital is the University of Benin Teaching Hospital (UBTH).",
+    "UNIBEN is among Nigeria's largest universities: Wikidata records 77,000 students for 2026. At its 2025/2026 convocation the university graduated 11,357 students, 8,789 undergraduates and 2,568 postgraduates, of whom 140 earned first-class honours. After an accreditation exercise by the National Universities Commission (NUC) in October and November 2025, the university announced that all of its academic programmes had full accreditation, which it said was the first time in many years.",
+    "The university received the Africa Outstanding University of the Year Award in 2023. It made history in 1985 when Grace Alele-Williams became its vice-chancellor, the first woman to lead any Nigerian university."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Benin (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/University_of_Benin_(Nigeria)"
+    },
+    {
+     "title": "Wikidata: University of Benin (student count)",
+     "url": "https://www.wikidata.org/wiki/Q1816069"
+    },
+    {
+     "title": "Premium Times: 140 UNIBEN graduates earn first-class honours",
+     "url": "https://www.premiumtimesng.com/regional/south-south-regional/926064-140-uniben-graduates-earn-1st-class-honours.html"
+    },
+    {
+     "title": "Gazette: UNIBEN gets full accreditation for all programmes",
+     "url": "https://gazettengr.com/uniben-gets-full-accreditation-for-all-programmes/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the University of Benin",
+   "paragraphs": [
+    "The University of Benin began in 1970 as an Institute of Technology, created by the Institute of Technology edict of 1970. On 1 July 1971 the National Universities Commission recognised it as a full university, and on 1 April 1975 it became a federal government-owned institution. The John Harris Library was established under the same 1970 Institute of Technology edict.",
+    "Medical education came early. The School of Medicine, first a Faculty of Medicine, was set up in 1973 to run a six-year MBBS programme, with Professor T. Belo-Osagie as its pioneer dean (1973–1975). The School of Dentistry was created as part of the College of Medical Sciences in 1975 and admitted its first students in the 1976/77 session. A School of Basic Medical Sciences followed in December 2003 and opened in January 2004.",
+    "UNIBEN's vice-chancellors include Kenneth Robson Hill, the pioneer vice-chancellor; T. M. Yesufu, the first indigenous vice-chancellor; Adamu Baikie; Grace Alele-Williams (1985–1991), Nigeria's first female vice-chancellor and the first Nigerian woman to earn a doctorate; Andrew Onokheroraye; Abhulimen Richard Anao; Emmanuel Nwanze; Osayuki Godwin Oshodin (2009–2014); Faraday Osasere Orumwense (2014–2019); Lilian Salami (2019–2024), the university's second female vice-chancellor; and Edoba Omoregie, in office since 2 December 2024. The mathematician Alexander Oppenheim taught at UNIBEN from 1973 to 1977.",
+    "Recent years have brought rebuilding. When Professor Omoregie took over, a ThisDay commentary noted, the university faced crumbling hostels and a three-month electricity disconnection. Since then UNIBEN has secured approval for five new faculties and seventeen new programmes, won full NUC accreditation for all programmes, and in 2026 launched a University of Benin Trust Development Fund to diversify revenue and secure long-term funding."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Benin (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/University_of_Benin_(Nigeria)"
+    },
+    {
+     "title": "National Daily: Omoregie assumes office as 11th VC",
+     "url": "https://nationaldailyng.com/prof-edoba-omoregie-assumes-office-as-11th-vice-chancellor-of-uniben/"
+    },
+    {
+     "title": "ThisDay: Edoba Omoregie's pragmatic vision for UNIBEN (26 July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/26/edoba-omoregies-pragmatic-vision-for-uniben/"
+    },
+    {
+     "title": "Gazette: UNIBEN launches trust fund",
+     "url": "https://gazettengr.com/uniben-launches-trust-fund-to-boost-financial-sustainability/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "UNIBEN teaches across its Ugbowo and Ekehuan campuses through about fifteen faculties and a College of Medical Sciences. Its faculty libraries cover Arts, Environmental Sciences, Law, Pharmacy, Agriculture, Education, Engineering, Physical Sciences, Management Sciences, Life Sciences and Social Sciences, alongside the College of Medical Sciences. In 2025 and 2026 the NUC approved five new faculties and seventeen new programmes.",
+    "The College of Medical Sciences is made up of three schools and an institute. The School of Medicine runs the six-year MBBS degree. The School of Dentistry awards the Bachelor of Dental Surgery (BDS); in 2012 it introduced regenerative endodontics with support from the International Federation of Endodontic Associations and the University of Texas at Houston School of Dentistry. The School of Basic Medical Sciences has seven departments: Anatomy, Medical Biochemistry, Medical Laboratory Science, Nursing Science, Physiology, Physiotherapy, and Radiography and Radiation Science. Clinical training takes place at the University of Benin Teaching Hospital.",
+    "Postgraduate study has grown sharply: a ThisDay commentary reports that postgraduate graduands rose from fewer than 300 at earlier convocations to 1,790, and 2,568 postgraduates graduated at the 2025/2026 convocation. The university has also built technical and vocational education into its academic programmes, which President Bola Tinubu commended."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Agricultural programmes; served by its own faculty library."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "Humanities and languages."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Teacher education and educational studies."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Engineering programmes."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Including Quantity Surveying."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Including the Department of Private and Property Law."
+    },
+    {
+     "name": "Faculty of Life Sciences",
+     "detail": "Biological sciences."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Business and management programmes."
+    },
+    {
+     "name": "Faculty of Pharmacy",
+     "detail": "Pharmacy (B.Pharm)."
+    },
+    {
+     "name": "Faculty of Physical Sciences",
+     "detail": "Physics, chemistry, mathematics and related sciences."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Including Sociology and Anthropology."
+    },
+    {
+     "name": "College of Medical Sciences",
+     "detail": "Schools of Medicine, Dentistry and Basic Medical Sciences."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Benin (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/University_of_Benin_(Nigeria)"
+    },
+    {
+     "title": "ThisDay: Edoba Omoregie's pragmatic vision for UNIBEN",
+     "url": "https://www.thisdaylive.com/2026/07/26/edoba-omoregies-pragmatic-vision-for-uniben/"
+    },
+    {
+     "title": "Premium Times: 2025/2026 convocation",
+     "url": "https://www.premiumtimesng.com/regional/south-south-regional/926064-140-uniben-graduates-earn-1st-class-honours.html"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "For the 2026/2027 session, UNIBEN's Post-UTME and Direct Entry screening was open only to candidates who applied through JAMB, chose the University of Benin as their first choice, and, for UTME candidates, scored at least 200. Candidates also needed at least five O'Level credit passes in relevant subjects, including English Language and Mathematics where required, from WAEC (SSCE), NECO, GCE or an equivalent, in no more than two sittings.",
+    "The screening fee was ₦2,000, excluding portal access charges. Applications originally closed at midnight on Friday, 3 July 2026, and candidates were told to check online from 17 July for their screening day and venue. The computer-based screening was scheduled for 27 July to 1 August 2026 at designated centres on the Ugbowo campus.",
+    "Scoring 200 only makes you eligible for screening. Admission to each course depends on your combined UTME and screening performance, and competitive courses such as Medicine, Law and Pharmacy need much higher scores than the minimum. Check the university's portal for the current list."
+   ],
+   "sources": [
+    {
+     "title": "uLearnGo: UNIBEN 2026/2027 Post-UTME/DE screening",
+     "url": "https://ulearngo.com/blog/ng/uniben-post-utme-direct-entry-screening"
+    },
+    {
+     "title": "University of Benin: official website",
+     "url": "https://uniben.edu/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "UNIBEN, a federal university, charges no tuition but bills students for services. Legit.ng's breakdown of UNIBEN fees puts the total for new students at ₦95,000 for science courses and ₦85,000 for non-science courses. That covers examinations (₦10,000), laboratory (₦15,000 science or ₦5,000 non-science), library (₦5,000), sport (₦3,500), ICT (₦2,500), counselling (₦1,000), utility (₦7,000), medical (₦5,000), accreditation (₦15,000), sanitation (₦5,000), bank and portal charges (₦3,000), a development levy (₦19,500) and the Students' Union (₦2,500).",
+    "New students also pay one-off charges totalling ₦20,000 on admission: orientation brochure, certificate screening, academic gown rental and a forensic ID card, at ₦5,000 each. Returning students pay less, ₦60,500 for science and ₦56,500 for non-science, because their bill drops the one-off items and has a smaller development levy (₦9,500) and laboratory fee.",
+    "According to Legit.ng, UNIBEN does not allow fees to be paid in instalments unless a student's bursary or sponsorship is itself paid in instalments. Fees are paid through the undergraduate portal on the university's website. Applications for 2026/2027 student loans from the Nigeria Education Loan Fund (NELFUND) were advertised on the UNIBEN homepage."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: UNIBEN school fees for freshers and continuing students",
+     "url": "https://www.legit.ng/education/1642899-uniben-school-fees-freshers-continuing-students-how-payments"
+    },
+    {
+     "title": "University of Benin: official website",
+     "url": "https://uniben.edu/"
+    }
+   ]
+  },
+  {
+   "id": "hostels",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "UNIBEN offers university hostels at rates that depend on the facilities and the number of students per room, and students can also choose private hostels off campus. Legit.ng lists the following rates: Halls 1, 2, 3 and 4 at ₦31,000; Hall 5 at ₦46,000; Hall 6 at ₦73,000; the NDDC Hostel at ₦60,000; the Festus Akingbola hostel at ₦100,000 for two to a room (second floor), and ₦71,000 (bottom bunk) or ₦46,000 (top bunk) for four to a room; and the Intercontinental hostel at ₦100,000. The clinical students' hostel, known as the Medical Hostel, stands directly opposite the John Harris Library.",
+    "The Ugbowo campus is spread out, with buildings set well apart. Campus landmarks include the main gate, the John Harris Library, the Centre for Research, Innovation and Development, and St. Albert's Catholic Church.",
+    "Student welfare has been a stated priority of the current administration. Its five-point agenda includes better staff and student welfare, upgraded infrastructure and good relations with host communities, and a 2026 ThisDay commentary noted visible improvements in sanitation and cleanliness across the campus."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: UNIBEN school fees and hostel fees",
+     "url": "https://www.legit.ng/education/1642899-uniben-school-fees-freshers-continuing-students-how-payments"
+    },
+    {
+     "title": "Wikipedia: University of Benin (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/University_of_Benin_(Nigeria)"
+    },
+    {
+     "title": "ThisDay: A new dawn at UNIBEN with Edoba Omoregie (28 June 2026)",
+     "url": "https://www.thisdaylive.com/2026/06/28/a-new-dawn-at-uniben-with-edoba-omoregie/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "UNIBEN graduates include state governors, ministers, business founders and some of Nigeria's best-known actors and entertainers. Wikipedia lists the following among its alumni."
+   ],
+   "items": [
+    {
+     "name": "Babatunde Fashola",
+     "detail": "Governor of Lagos State (2007–2015) and later Minister of Power, Works and Housing."
+    },
+    {
+     "name": "James Ibori",
+     "detail": "Governor of Delta State (1999–2007)."
+    },
+    {
+     "name": "Emmanuel Uduaghan",
+     "detail": "Former Governor of Delta State."
+    },
+    {
+     "name": "Ovie Omo-Agege",
+     "detail": "Senator in Nigeria's eighth Senate."
+    },
+    {
+     "name": "Enyinnaya Abaribe",
+     "detail": "Politician from Abia State."
+    },
+    {
+     "name": "Josephine Anenih",
+     "detail": "Lawyer and former minister."
+    },
+    {
+     "name": "Aigboje Aig-Imoukhuede",
+     "detail": "Co-founder of Access Bank Plc; founder and chairman of the Africa Initiative for Governance."
+    },
+    {
+     "name": "Benedict Peters",
+     "detail": "Founder of Aiteo Group."
+    },
+    {
+     "name": "Oritsemeyiwa Eyesan",
+     "detail": "Commission Chief Executive, Nigerian Upstream Petroleum Regulatory Commission (NUPRC)."
+    },
+    {
+     "name": "Tom Ilube",
+     "detail": "Founder and CEO of Crossword Cybersecurity."
+    },
+    {
+     "name": "Amaju Pinnick",
+     "detail": "President of the Nigeria Football Federation."
+    },
+    {
+     "name": "Ijeoma Uchegbu",
+     "detail": "Scientist and professor."
+    },
+    {
+     "name": "Helen Asemota",
+     "detail": "Professor of biochemistry and biotechnology."
+    },
+    {
+     "name": "Richard Mofe-Damijo",
+     "detail": "Nollywood actor."
+    },
+    {
+     "name": "Omoni Oboli",
+     "detail": "Actress, film director and producer."
+    },
+    {
+     "name": "Bright Okpocha (Basketmouth)",
+     "detail": "Comedian."
+    },
+    {
+     "name": "Lota Chukwu",
+     "detail": "Actress."
+    },
+    {
+     "name": "Wellington Jighere",
+     "detail": "2015 WESPA world Scrabble champion."
+    },
+    {
+     "name": "Suyi Davies Okungbowa",
+     "detail": "Author and scholar."
+    },
+    {
+     "name": "Osonye Tess Onwueme",
+     "detail": "Writer and professor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Benin (Nigeria) – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/University_of_Benin_(Nigeria)"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Edoba Bright Omoregie, SAN",
+   "paragraphs": [
+    "Professor Edoba Bright Omoregie, SAN, is the 11th substantive vice-chancellor of the University of Benin. He was inaugurated on 2 December 2024, taking over from Professor Lilian Salami, and is himself a UNIBEN alumnus.",
+    "He was born on 5 April 1969 and raised in Benin City. He earned his first law degree at UNIBEN, attended the Nigerian Law School in Victoria Island, Lagos, and returned to UNIBEN for his second and third degrees. He was called to the Bar in 1992 and holds a PhD in Comparative Constitutional Law, specialising in federalism and governance. He has lectured in UNIBEN's Faculty of Law since January 1998 and was made a Senior Advocate of Nigeria in 2021.",
+    "He is a professor of constitutional law and governance. Before becoming vice-chancellor he was Head of the Department of Private and Property Law at UNIBEN and, from 2019 to 2024, Director of the Department of Legislative Support Services at the Nigerian Institute for Democratic and Legislative Studies.",
+    "His five-point agenda covers making UNIBEN a postgraduate hub; turning it into a centre for capacity building and skills; improving staff and student welfare; upgrading infrastructure; and keeping good relations with host communities. In his tenure the university has gained approval for five new faculties and seventeen new programmes, full NUC accreditation for all programmes, and a Trust Development Fund. A ThisDay commentary described the fund as a ₦100 billion initiative modelled on Oxford University's endowment approach and formally launched on 4 July 2026, with Pastor Osagie Ize-Iyamu as chairman. He has also delivered an address at CERN in Geneva."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Edoba Omoregie",
+     "url": "https://en.wikipedia.org/wiki/Edoba_Omoregie"
+    },
+    {
+     "title": "National Daily: Omoregie assumes office",
+     "url": "https://nationaldailyng.com/prof-edoba-omoregie-assumes-office-as-11th-vice-chancellor-of-uniben/"
+    },
+    {
+     "title": "ThisDay: Edoba Omoregie's pragmatic vision for UNIBEN",
+     "url": "https://www.thisdaylive.com/2026/07/26/edoba-omoregies-pragmatic-vision-for-uniben/"
+    },
+    {
+     "title": "University of Benin: official website",
+     "url": "https://uniben.edu/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Benin City and the Kingdom of Benin",
+   "paragraphs": [
+    "Benin City is the capital and largest city of Edo State and the fourth-largest city in Nigeria. Its indigenous people are the Edo (Bini), who speak the Edo language and are known for their beadwork, which signifies royalty, as well as body marks, bangles, anklets and raffia work. Farming of yam, plantain and cassava is traditional in the area.",
+    "The city is the heart of one of Africa's oldest kingdoms. The earliest organised state in the area, Igodomigodo, formed from autonomous communities in the late first millennium CE under rulers called Ogiso, \"rulers of the sky\". Early in the thirteenth century, after the overthrow of Ogiso Owodo, the council of chiefs invited a prince of Ile-Ife to restore order. By the official tradition this was Oranmiyan, son of Oduduwa, whose son Eweka was crowned around 1200 and began the dynasty of rulers titled Oba.",
+    "The Portuguese reached Benin around 1485. The kingdom grew rich in the sixteenth and seventeenth centuries on trade with Europeans, chiefly in pepper and ivory, and an Oba sent an ambassador to Lisbon. In 1691 a Portuguese captain wrote that Great Benin was \"larger than Lisbon\", its streets straight and its people so secure that houses had no doors. On 17 February 1897 a 1,200-strong British force under Admiral Sir Harry Rawson captured, sacked and burned the city in the Punitive Expedition. The British allowed the monarchy to be restored in 1914, under Eweka II.",
+    "After independence, Benin City became capital of the Mid-Western Region when it was carved out of the Western Region in June 1963. It remained capital when the region was renamed Bendel State in 1976, and became capital of Edo State when Bendel was split into Edo and Delta in 1991."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Benin City",
+     "url": "https://en.wikipedia.org/wiki/Benin_City"
+    },
+    {
+     "title": "Wikipedia: Kingdom of Benin",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to UNIBEN",
+   "paragraphs": [
+    "UNIBEN's main campus is at Ugbowo in Benin City, with a second campus at Ekehuan. The Ugbowo campus's map coordinates are 6.3337°N, 5.6002°E. The College of Medical Sciences works with the University of Benin Teaching Hospital, so medical students should confirm which site their classes are held at.",
+    "By air, Benin Airport serves the city with domestic flights to other parts of Nigeria. From the airport, Ugbowo is reached by road.",
+    "By road, travel to Benin City and on to the Ugbowo campus, whose main gate is a campus landmark. Candidates attending computer-based screening are tested at designated centres on the Ugbowo campus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Benin (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/University_of_Benin_(Nigeria)"
+    },
+    {
+     "title": "Wikipedia: Benin City",
+     "url": "https://en.wikipedia.org/wiki/Benin_City"
+    },
+    {
+     "title": "uLearnGo: UNIBEN 2026/2027 screening",
+     "url": "https://ulearngo.com/blog/ng/uniben-post-utme-direct-entry-screening"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the UNIBEN cut-off mark?",
+   "a": "To be eligible for UNIBEN's 2026/2027 Post-UTME screening, you needed at least 200 in the UTME, with UNIBEN as your first choice. Admission to each course then depends on your combined UTME and screening results, so competitive courses need higher scores."
+  },
+  {
+   "q": "How much is the UNIBEN Post-UTME form?",
+   "a": "For 2026/2027, the screening fee was ₦2,000, excluding portal access charges."
+  },
+  {
+   "q": "How many O'Level sittings does UNIBEN accept?",
+   "a": "Candidates need at least five O'Level credit passes in relevant subjects, including English Language and Mathematics where required, in no more than two sittings (WAEC, NECO, GCE or equivalent)."
+  },
+  {
+   "q": "How much are UNIBEN school fees for freshers?",
+   "a": "According to Legit.ng, new students pay ₦95,000 for science courses or ₦85,000 for non-science courses, plus ₦20,000 in one-off charges (orientation brochure, certificate screening, gown rental and ID card)."
+  },
+  {
+   "q": "Can I pay UNIBEN school fees in instalments?",
+   "a": "According to Legit.ng, UNIBEN does not allow instalment payment unless a student's bursary or sponsorship is paid in instalments."
+  },
+  {
+   "q": "How much is UNIBEN hostel accommodation?",
+   "a": "Legit.ng lists Halls 1–4 at ₦31,000, Hall 5 at ₦46,000, Hall 6 at ₦73,000, the NDDC Hostel at ₦60,000, and the Akingbola and Intercontinental hostels at up to ₦100,000."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of UNIBEN?",
+   "a": "Professor Edoba Bright Omoregie, SAN, a professor of constitutional law and governance and a UNIBEN alumnus, who became the 11th substantive vice-chancellor on 2 December 2024."
+  },
+  {
+   "q": "Where is UNIBEN located?",
+   "a": "In Benin City, Edo State. The main campus is at Ugbowo and a second campus at Ekehuan."
+  },
+  {
+   "q": "When was UNIBEN established?",
+   "a": "In 1970, as an Institute of Technology. It became a full university on 1 July 1971 and a federal university on 1 April 1975."
+  },
+  {
+   "q": "Is UNIBEN accredited?",
+   "a": "Yes. After an NUC accreditation exercise in October and November 2025, UNIBEN announced that all its academic programmes had full accreditation."
+  },
+  {
+   "q": "Does UNIBEN offer Medicine and Dentistry?",
+   "a": "Yes. The College of Medical Sciences runs the six-year MBBS through its School of Medicine (founded 1973) and the BDS through its School of Dentistry, with clinical training at the University of Benin Teaching Hospital."
+  },
+  {
+   "q": "Who was the first female vice-chancellor in Nigeria?",
+   "a": "Grace Alele-Williams, who became vice-chancellor of the University of Benin in 1985 and served until 1991."
+  },
+  {
+   "q": "Which famous people studied at UNIBEN?",
+   "a": "Alumni include former Lagos Governor Babatunde Fashola, Access Bank co-founder Aigboje Aig-Imoukhuede, Aiteo founder Benedict Peters, NFF president Amaju Pinnick, actor Richard Mofe-Damijo, actress Omoni Oboli and comedian Basketmouth."
+  },
+  {
+   "q": "Is there an airport in Benin City?",
+   "a": "Yes. Benin Airport serves the city with domestic flights to other parts of Nigeria."
+  },
+  {
+   "q": "How many students graduated from UNIBEN at the last convocation?",
+   "a": "At the 2025/2026 convocation, UNIBEN graduated 11,357 students: 8,789 undergraduates and 2,568 postgraduates, including 140 with first-class honours."
+  }
+ ]
+}

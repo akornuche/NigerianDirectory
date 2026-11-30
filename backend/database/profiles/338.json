@@ -1,0 +1,395 @@
+{
+ "id": 338,
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "The University of Jos at a glance",
+   "paragraphs": [
+    "The University of Jos (UNIJOS) is a federal university in Jos, the capital of Plateau State, near the geographical centre of Nigeria. It began in November 1971 as a satellite campus of the University of Ibadan and became an independent university in October 1975. Its main campus and teaching hospital are in Jos North, and its library stands on Bauchi Road opposite the Federal College of Forestry.",
+    "UNIJOS is one of Nigeria's larger universities: Wikidata records 34,758 students in 2019. Its faculties, including those grouped under a College of Medical Sciences, span agriculture, the arts, education, engineering, environmental sciences, health sciences, law, management sciences, the natural sciences, pharmacy, the social sciences, veterinary medicine and computing.",
+    "On 12 November 2026 the university's Governing Council appointed Professor Patricia Mamko Lar as its 11th substantive vice-chancellor, the first woman to hold the post in the university's 55-year history."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Jos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Jos"
+    },
+    {
+     "title": "Wikidata: University of Jos (student count)",
+     "url": "https://www.wikidata.org/wiki/Q1412551"
+    },
+    {
+     "title": "BellaNaija: Professor Patricia Mamko Lar makes history as first female VC of UNIJOS",
+     "url": "https://www.bellanaija.com/?p=1790993"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the University of Jos",
+   "paragraphs": [
+    "The University of Jos grew out of a satellite campus of the University of Ibadan, set up in November 1971. Its first students were admitted in January 1972 as pre-degree students, and its first Bachelor of Arts programme began in October 1973. Its library goes back further: it was established at Ibadan in 1962 and later moved to Jos.",
+    "In October 1975 the military government of General Murtala Mohammed made the University of Jos a separate institution, with Professor Gilbert Onuaguluchi as its first vice-chancellor. Classes at the reorganised university began in October 1976 with 575 students in four faculties: Arts and Social Sciences, Education, Natural Sciences and Medical Sciences. Postgraduate programmes followed in 1977, and by 1978 the university had added faculties of Law and Environmental Sciences and split Arts from the Social Sciences.",
+    "In 2003 the Carnegie Corporation of New York gave UNIJOS a $2 million grant to build its own fundraising department. Professor Tanko Ishaya, a computer scientist and UNIJOS alumnus, served as the 10th vice-chancellor from December 2021. In March 2022, during the long ASUU strike, a 300-level student took his own life, reportedly leaving a note about his frustration with the strike.",
+    "The current era began on 12 November 2026, when the Pro-Chancellor, Senator Grace Folashade Bent, announced at a special meeting of the 15th Governing Council that Professor Patricia Mamko Lar would succeed Professor Ishaya. The university described her as its \"11th Substantive and 1st female Vice Chancellor\"."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Jos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Jos"
+    },
+    {
+     "title": "Wikipedia: Tanko Ishaya",
+     "url": "https://en.wikipedia.org/wiki/Tanko_Ishaya"
+    },
+    {
+     "title": "Blueprint: UNIJOS appoints first female Vice-Chancellor",
+     "url": "https://blueprint.ng/?p=862083"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "UNIJOS teaches through faculties covering agriculture, the arts, computing, education, engineering, environmental sciences, health sciences, law, management, the natural and social sciences, pharmacy, veterinary medicine and medicine, with the medical faculties grouped under the College of Medical Sciences. A Faculty of Computing offers newer degrees in Cyber Security Science, Data Science, Software Engineering and Information Technology alongside Computer Science. The programmes below are drawn from the university's 2026/2027 screening document and Wikipedia."
+   ],
+   "items": [
+    {
+     "name": "Agriculture",
+     "detail": "Agricultural Economics and Extension; Animal Production; Crop Production."
+    },
+    {
+     "name": "Arts",
+     "detail": "English; History and International Studies; Foreign Languages; Mass Communication; Religion and Philosophy; Theatre and Film Arts; Linguistics and Nigerian Languages; Archaeology and Heritage Studies; Music."
+    },
+    {
+     "name": "Computing",
+     "detail": "Computer Science; Computer Information Systems; Cyber Security Science; Data Science; Information Technology; Software Engineering."
+    },
+    {
+     "name": "Education",
+     "detail": "Educational Management; Arts Education; Educational Foundations; Science and Technology Education; Social Science Education; Special Education and Rehabilitation Sciences; Physical and Health Education."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Civil; Electrical and Electronic; Mechanical; Mining Engineering."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Architecture; Building; Estate Management; Fine and Applied Arts; Geography and Planning; Quantity Surveying; Urban and Regional Planning."
+    },
+    {
+     "name": "Law",
+     "detail": "Commercial Law; Public Law; Private Law; International Law and Jurisprudence."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Accounting; Actuarial Science; Banking and Finance; Business Administration; Business Management; Insurance; Marketing; Entrepreneurship Studies."
+    },
+    {
+     "name": "Natural Sciences",
+     "detail": "Including Microbiology, Forensic Science and Science Laboratory Technology."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Including Criminology, Economics, Psychology, Public Administration, and Social Work and Social Administration."
+    },
+    {
+     "name": "Pharmaceutical Sciences",
+     "detail": "Doctor of Pharmacy; Pharmacology."
+    },
+    {
+     "name": "Health Science and Technology",
+     "detail": "Medical Laboratory Science; Nursing Science; Radiography; Doctor of Physiotherapy."
+    },
+    {
+     "name": "Basic Medical and Clinical Sciences",
+     "detail": "Biochemistry; Medicine and Surgery."
+    },
+    {
+     "name": "Dental Sciences",
+     "detail": "Dentistry (no admission into Dentistry in the 2026/2027 screening)."
+    },
+    {
+     "name": "Veterinary Medicine",
+     "detail": "Veterinary Medicine."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNIJOS: 2026/2027 Post-UTME/DE screening procedure and cut-off marks (PDF)",
+     "url": "https://www.unijos.edu.ng/sites/default/files/2026-07/2026%20UTME%20AND%20DE%20SCREENING%20PROCEDURE.pdf"
+    },
+    {
+     "title": "Wikipedia: University of Jos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Jos"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "UNIJOS's official 2026/2027 screening notice invited candidates who chose the University of Jos as first choice in the 2026 UTME or Direct Entry and scored at least 180. Registration ran from Monday, 13 July to Saturday, 12 September 2026 at portal.unijos.edu.ng. Only candidates who had uploaded their O'Level results on JAMB CAPS were considered, and Direct Entry candidates had to meet the minimum requirements for their course. Candidates pay the screening fee through Remita and must accept any admission offer on JAMB CAPS within four weeks.",
+    "Many courses need more than 180. The university's published differential cut-off marks are: Medicine and Surgery 250; Law 240; Doctor of Pharmacy 230; Computer Science, Pharmacology, Criminology, Veterinary Medicine, Nursing, Medical Laboratory Science, Radiography and Doctor of Physiotherapy 220; Mass Communication, Theatre and Film Arts, Biochemistry, Cyber Security Science, Software Engineering, Architecture, Building, Accounting, Business Administration, Microbiology, Science Laboratory Technology, Economics and Psychology 200; and Civil, Electrical and Electronic, and Mechanical Engineering 190.",
+    "All Agriculture programmes, Philosophy, Mining Engineering, Data Science, Information Technology, Computer Information Systems, Forensic Science, Entrepreneurship, Public Administration, Social Work and most Education and Arts programmes require 180. The notice also states that Dentistry had no admission. Check the departmental mark before registering; if you fall short, change course on JAMB CAPS."
+   ],
+   "sources": [
+    {
+     "title": "UNIJOS: 2026/2027 Post-UTME/DE screening procedure and cut-off marks (PDF)",
+     "url": "https://www.unijos.edu.ng/sites/default/files/2026-07/2026%20UTME%20AND%20DE%20SCREENING%20PROCEDURE.pdf"
+    },
+    {
+     "title": "Legit.ng: UNIJOS releases 2026/2027 cut-off marks for Law, Pharmacy, Medicine",
+     "url": "https://www.legit.ng/people/1730305-university-jobs-unijos-releases-20262027-cut-marks-law-pharmacy-medicine-surgery/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "UNIJOS students do not pay tuition; they pay charges attached to university services. Legit.ng published the 2026/2027 undergraduate schedule as provided by the university's Senior Deputy Registrar, Abdullahi Abdullahi. Fees are paid in two instalments.",
+    "New students pay ₦140,000 (₦130,000 plus ₦10,000) for courses without a laboratory, studio or workshop, or ₦165,000 (₦130,000 plus ₦35,000) with one. Returning students pay between ₦105,000 and ₦135,000, depending on whether they are taking General Studies (GST) courses and whether their course has laboratory, studio or workshop work: ₦105,000 without GST or lab, ₦110,000 with GST but no lab, ₦130,000 with lab but no GST, and ₦135,000 with both. Hostel accommodation is paid for separately."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: University of Jos courses and school fees for 2026/2027",
+     "url": "https://www.legit.ng/1208145-university-jos-courses-full-list.html"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Hostels and campus life",
+   "paragraphs": [
+    "UNIJOS has student dormitories on its new campus, but we found no published 2026/2027 hostel schedule or fees from a source we could verify. Check with the Student Affairs Division after admission.",
+    "The university sits among many of the city's key institutions in Jos North, including the National Commission for Museums and Monuments and the Nigerian Film Institute.",
+    "The new vice-chancellor has campaigned for women's empowerment and received the He4She Certificate of Award for Women Empowerment Activism in 2019."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Jos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Jos"
+    },
+    {
+     "title": "Wikipedia: Jos",
+     "url": "https://en.wikipedia.org/wiki/Jos"
+    },
+    {
+     "title": "BellaNaija: Professor Patricia Mamko Lar",
+     "url": "https://www.bellanaija.com/?p=1790993"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "UNIJOS graduates include a Speaker of the House of Representatives, a Harvard law professor, a global business chief executive and some of Nigeria's best-known writers. Wikipedia lists the following among its alumni."
+   ],
+   "items": [
+    {
+     "name": "Yakubu Dogara",
+     "detail": "Former Speaker of the House of Representatives."
+    },
+    {
+     "name": "Pauline Tallen",
+     "detail": "Politician."
+    },
+    {
+     "name": "Viola Onwuliri",
+     "detail": "Professor of biochemistry; former Minister of Foreign Affairs and Minister of State for Education."
+    },
+    {
+     "name": "Edward David Onoja",
+     "detail": "Deputy Governor of Kogi State."
+    },
+    {
+     "name": "Solomon Dalung",
+     "detail": "Former Minister of Youth and Sports."
+    },
+    {
+     "name": "Musa Sani Nuhu",
+     "detail": "Nigeria's Permanent Representative to ECOWAS (2020–2025)."
+    },
+    {
+     "name": "Yonov Frederick Agah",
+     "detail": "Diplomat and former Deputy Director-General of the World Trade Organization."
+    },
+    {
+     "name": "Ruth L. Okediji",
+     "detail": "Jeremiah Smith, Jr. Professor of Law at Harvard University."
+    },
+    {
+     "name": "John O. Agwunobi",
+     "detail": "Chief executive of Herbalife Nutrition."
+    },
+    {
+     "name": "Andrew Agwunobi",
+     "detail": "Interim president of the University of Connecticut."
+    },
+    {
+     "name": "Helon Habila",
+     "detail": "Novelist."
+    },
+    {
+     "name": "Chukwuemeka Ike",
+     "detail": "Novelist."
+    },
+    {
+     "name": "Esther Ibanga",
+     "detail": "Pastor and peace prize winner."
+    },
+    {
+     "name": "Audu Maikori",
+     "detail": "Lawyer and entrepreneur."
+    },
+    {
+     "name": "Igho Sanomi",
+     "detail": "Businessman."
+    },
+    {
+     "name": "Saint Obi",
+     "detail": "Actor."
+    },
+    {
+     "name": "Charity Angya",
+     "detail": "Former vice-chancellor of Benue State University."
+    },
+    {
+     "name": "Tanko Ishaya",
+     "detail": "Professor of computer science and the university's 10th vice-chancellor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: University of Jos – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/University_of_Jos"
+    },
+    {
+     "title": "Wikipedia: Tanko Ishaya",
+     "url": "https://en.wikipedia.org/wiki/Tanko_Ishaya"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Patricia Mamko Lar",
+   "paragraphs": [
+    "Professor Patricia Mamko Lar is the 11th substantive vice-chancellor of the University of Jos and the first woman to hold the post. The Pro-Chancellor, Senator Grace Folashade Bent, announced and presented her letter of appointment on Thursday, 12 November 2026, at a special meeting of the 15th Governing Council. She serves a single five-year term and succeeds Professor Tanko Ishaya.",
+    "She was born on 1 January 1964 in Langtang, Plateau State. She earned a BSc in Microbiology at Ahmadu Bello University, Zaria, in 1986 and joined UNIJOS in 1987 as a Graduate Assistant in the Department of Medical Microbiology. She went on to earn her master's and doctoral degrees at the University of Lagos, became an associate professor in 2012, and was promoted to Professor of Medical Microbiology in October 2015.",
+    "Her research focuses on infectious diseases, including HIV/AIDS, malaria, antimicrobial resistance and phytomedicine, and she has more than 40 publications. At UNIJOS she has served as Head of the Department of Microbiology and Director of Linkages and Collaborations. Before returning as vice-chancellor, she spent six months as acting vice-chancellor of Yakubu Gowon University, Abuja, formerly the University of Abuja.",
+    "She is also an advocate for women's empowerment and received the He4She Certificate of Award for Women Empowerment Activism in 2019. With nearly four decades at UNIJOS, she brings long institutional experience to the post."
+   ],
+   "sources": [
+    {
+     "title": "The Sun: UNIJOS gets 1st female vice-chancellor",
+     "url": "https://thesun.ng/unijos-gets-1st-female-vice-chancellor/"
+    },
+    {
+     "title": "BellaNaija: Professor Patricia Mamko Lar makes history",
+     "url": "https://www.bellanaija.com/?p=1790993"
+    },
+    {
+     "title": "Blueprint: UNIJOS appoints first female Vice-Chancellor",
+     "url": "https://blueprint.ng/?p=862083"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Jos: Tin City and its history",
+   "paragraphs": [
+    "Jos, the capital of Plateau State, stands on the Jos Plateau almost at the geographical centre of Nigeria. The area's history is very old: the Nok people, skilled artisans active around Jos from about 1000 BC, are the earliest known settlers of the land that became Nigeria. The Berom, Anaguta and Afizere (Jere) peoples are regarded as the earliest settlers of Jos itself. The origin of the name is debated; some traditions link it to Jot, a Berom term, and others to Gwash or Gwosh, names attributed to the Afizere and Anaguta.",
+    "Unlike most of the north, the Plateau peoples, including the Berom, Ngas, Tiv, Jukun and Idoma, were never under the Fulani emirates, so the British ruled them directly rather than through emirs. Jos grew rapidly after the British discovered large tin deposits nearby. Tin and columbite were mined until the 1960s and sent by rail to Port Harcourt and Lagos for export, which is why Jos is still called \"Tin City\". The mines drew Hausa, Igbo, Yoruba and European migrants, who now make up more than half of the population and make Jos one of Nigeria's most cosmopolitan cities.",
+    "Jos became capital of Benue-Plateau State in 1967 and of the new Plateau State in 1975. The city is divided into Jos North, home to the University of Jos, its teaching hospital, the palace of the Gbong Gwom Jos (the traditional ruler) and the Nigerian Film Institute, and Jos South, headquartered at Bukuru. In 1956 Queen Elizabeth II and Prince Philip spent a weekend at Jishe, then known as Tudun Wada cottage, during her tour of Nigeria. Plateau State calls itself the \"home of peace and tourism\"."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Jos",
+     "url": "https://en.wikipedia.org/wiki/Jos"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to UNIJOS",
+   "paragraphs": [
+    "UNIJOS is in Jos North, Plateau State. Jos lies about 179 kilometres (111 miles) from Abuja.",
+    "By air, Jos is served by Yakubu Gowon Airport. The city's rail connections no longer operate, so travel to Jos is by air or road.",
+    "The university library is on Bauchi Road, opposite the Federal College of Forestry, a useful landmark. The teaching hospital is at Laminga in Jos North; check whether you need the main campus or the hospital site before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Jos",
+     "url": "https://en.wikipedia.org/wiki/Jos"
+    },
+    {
+     "title": "Wikipedia: University of Jos",
+     "url": "https://en.wikipedia.org/wiki/University_of_Jos"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the UNIJOS cut-off mark?",
+   "a": "The general minimum for 2026/2027 screening was 180, with UNIJOS as first choice. Many courses need more: Medicine and Surgery 250, Law 240, Pharmacy 230, Nursing and Computer Science 220, and Accounting and Economics 200."
+  },
+  {
+   "q": "What is the UNIJOS cut-off mark for Medicine?",
+   "a": "250, according to the university's 2026/2027 screening document."
+  },
+  {
+   "q": "What is the UNIJOS cut-off mark for Law?",
+   "a": "240, according to the university's 2026/2027 screening document."
+  },
+  {
+   "q": "Is UNIJOS admitting into Dentistry?",
+   "a": "The 2026/2027 screening document states \"No Admission\" for Dentistry."
+  },
+  {
+   "q": "When was the 2026/2027 UNIJOS Post-UTME registration?",
+   "a": "From Monday, 13 July to Saturday, 12 September 2026, at portal.unijos.edu.ng."
+  },
+  {
+   "q": "How much are UNIJOS school fees?",
+   "a": "According to the 2026/2027 schedule published by Legit.ng, new students pay ₦140,000 (no lab) or ₦165,000 (with lab, studio or workshop), in two instalments. Returning students pay ₦105,000 to ₦135,000."
+  },
+  {
+   "q": "Does UNIJOS charge tuition?",
+   "a": "No. UNIJOS students pay charges for university services, not tuition fees."
+  },
+  {
+   "q": "Who is the new Vice-Chancellor of UNIJOS?",
+   "a": "Professor Patricia Mamko Lar, a professor of medical microbiology from Langtang, appointed on 12 November 2026 as the 11th substantive and first female vice-chancellor."
+  },
+  {
+   "q": "Who was the previous Vice-Chancellor of UNIJOS?",
+   "a": "Professor Tanko Ishaya, a computer scientist and UNIJOS alumnus, who served as 10th vice-chancellor from December 2021."
+  },
+  {
+   "q": "When was the University of Jos founded?",
+   "a": "It began in November 1971 as a satellite campus of the University of Ibadan and became an independent university in October 1975."
+  },
+  {
+   "q": "Does UNIJOS offer Cyber Security and Data Science?",
+   "a": "Yes. The Faculty of Computing offers Cyber Security Science (cut-off 200), Data Science (180), Software Engineering (200), Information Technology (180), Computer Information Systems (180) and Computer Science (220)."
+  },
+  {
+   "q": "Which famous people studied at UNIJOS?",
+   "a": "Alumni include former Speaker Yakubu Dogara, Harvard law professor Ruth Okediji, Herbalife CEO John Agwunobi, novelist Helon Habila and actor Saint Obi."
+  },
+  {
+   "q": "How far is Jos from Abuja?",
+   "a": "About 179 kilometres (111 miles). Jos is served by Yakubu Gowon Airport."
+  },
+  {
+   "q": "Why is Jos called Tin City?",
+   "a": "Because tin and columbite were mined extensively around Jos until the 1960s and exported by rail through Port Harcourt and Lagos."
+  }
+ ]
+}
