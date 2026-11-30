@@ -131,6 +131,7 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 - `myschoolnews.ng` was intermittent: it failed in one batch and worked in the next, so retry once before giving up.
 - `adsu.edu.ng`: certificate host-name mismatch (and connection resets earlier). Do not disable verification.
 - `linkedin.com`: 999.
+- Node scripts (IndexNow, Google tool) fail with `ENOTFOUND` behind a proxy; run them with `NODE_USE_ENV_PROXY=1`.
 - `page_fetch.py --out DIR` writes to `DIR/pages/<key>.txt`; pass the research directory, not its `pages` folder, or the files land in `pages/pages/`.
 
 Add to this list whenever a site blocks you.
