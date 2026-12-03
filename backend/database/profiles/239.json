@@ -1,0 +1,295 @@
+{
+ "id": 239,
+ "kind": "university",
+ "name": "Chukwuemeka Odumegwu Ojukwu University",
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "COOU at a glance",
+   "paragraphs": [
+    "Chukwuemeka Odumegwu Ojukwu University (COOU) is a state university owned by the Anambra State Government, formerly called Anambra State University. Wikipedia says it has campuses at Uli, in Ihiala Local Government Area, and Igbariam, in Anambra East Local Government Area, with a College of Medicine and Teaching Hospital at Amaku, Awka. Its website is coou.edu.ng.",
+    "The university was named in 2014 after Chukwuemeka Odumegwu Ojukwu, the leader of the breakaway Republic of Biafra. Wikidata records 14,313 students for 2019. The university's own website names Professor Kate Azuka Omenugha as Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    },
+    {
+     "title": "Wikidata: Chukwuemeka Odumegwu Ojukwu University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q4751185"
+    },
+    {
+     "title": "COOU: Vice-Chancellor's page (coou.edu.ng)",
+     "url": "https://coou.edu.ng/?p=10690"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of COOU",
+   "paragraphs": [
+    "According to Wikipedia, the Anambra State University was established by Law No. 13 of 2000 and has a two-campus structure. The main campus was at Uli, on the former site of the Ekwenugo Okeke Polytechnic (formerly Anambra State Polytechnic), and the second at Igbariam, on the former site of the College of Agriculture. The law phased out the state polytechnic and the university inherited its assets and liabilities. The law did not repeal the edict that created the College of Agriculture, so the university and the college existed side by side at Igbariam until 2006, when the government moved the college to Mgbakwu, about fifteen kilometres away.",
+    "Wikipedia says an amendment law of 26 January 2006 provided for a three-campus structure: Uli, with Engineering, Environmental Sciences, Science and the pre-science programme; Igbariam, with Agriculture and Arts and Social Sciences; and Alor, which was to house the administrative headquarters and the Faculties of Law and Management Sciences, College of Health Sciences and a teaching hospital. Alor did not take off, and Law and Management Sciences are located at Igbariam. In 2010 the state assembly provided for a campus at Awka for the College of Medicine and teaching hospital, being built at the former Amaku General Hospital. Pre-clinical medicine programmes began at Uli in 2008/2009.",
+    "On 11 September 2014 a bill passed by the Anambra State House of Assembly renamed the university in honour of Chukwuemeka Odumegwu Ojukwu. Wikipedia says Professor Gregory Nwakoby was Vice-Chancellor from 2018 to 2023, and that Professor Kate Azuka Omenugha, a former Commissioner for Education in Anambra State, took over as acting Vice-Chancellor on 5 December 2023."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia describes the structure below, while the 2026/2027 screening notice names the faculties listed beside it. Programmes change, so confirm them on the university's website."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Wikipedia says Civil and Mechanical Engineering had full COREN accreditation and Chemical and Electrical Engineering interim accreditation at the time it was written; the 2026/2027 notice lists Chemical and Mechanical Engineering."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Architecture, Environmental Management, Estate Management and Urban and Regional Planning appear in the 2026/2027 notice."
+    },
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Agricultural Economics and Extension, Animal Science, Crop Science, Soil Science, Fisheries and Aquaculture appear in the 2026/2027 notice."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Biology, Chemistry, Computer Science, Economics, English, Physics and Political Science Education, Education Management, Business Education, Social Studies and Linguistics and Igbo appear in the notice."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "Music and Religion and Human Resources appear in the notice."
+    },
+    {
+     "name": "Faculty of Physical Sciences",
+     "detail": "Statistics, Mathematics, Geology, Industrial Physics, Industrial Chemistry and Guidance and Counselling appear in the notice."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Library and Information Science appears in the notice."
+    },
+    {
+     "name": "Faculty of Law and Faculty of Management Sciences",
+     "detail": "Located at Igbariam, according to Wikipedia; Management Sciences houses a capital market studies programme supported by the Securities and Exchange Commission. Accountancy programmes had full ICAN accreditation."
+    },
+    {
+     "name": "College of Medicine and Teaching Hospital (Amaku, Awka)",
+     "detail": "Medicine and surgery clinical programmes; the notice requires a minimum UTME score of 200 for Medicine, Nursing, Medical Laboratory Science, Pharmacy and Law."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    },
+    {
+     "title": "Myschoolnews: COOU opens 2026/2027 Post-UTME and Direct Entry screening (11 June 2026)",
+     "url": "https://myschoolnews.ng/coou-opens-20262027-post-utme-and-direct-entry-screening-releases-cut-off-marks-and-course-guidelines"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "A report of COOU's 2026/2027 notice says candidates for Law, Medicine, Nursing, Medical Laboratory Science and Pharmaceutical Science need a UTME score of at least 200 to qualify for screening, and candidates for other courses at least 150. Those who scored between 150 and 165 are encouraged to consider courses on a recommended list, such as Agricultural Economics, Animal Science, Chemical and Mechanical Engineering, Statistics, Mathematics and Library and Information Science. Candidates who did not choose COOU first but met the score could apply if they visited a JAMB CBT centre to change institution.",
+    "Direct Entry candidates who chose COOU first also register for screening, and must hold an NCE, OND, HND, first degree or A'Level in relevant subjects and have their transcripts sent to the Registrar by the screening deadline. Applicants had to be at least 16 years old by 30 September 2026, and paid a non-refundable ₦2,000 processing fee on the portal at apply.coou.edu.ng. Online registration ran from Monday 8 June to Tuesday 7 July 2026, and candidates who did not register online would not be considered. Uploading O'Level results, and A'Level results for Direct Entry candidates, was compulsory. Enquiries go to registrar@coou.edu.ng or admission@coou.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: COOU opens 2026/2027 Post-UTME and Direct Entry screening (11 June 2026)",
+     "url": "https://myschoolnews.ng/coou-opens-20262027-post-utme-and-direct-entry-screening-releases-cut-off-marks-and-course-guidelines"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The only fee we could verify is the ₦2,000 processing fee in the 2026/2027 notice. We could not find a published schedule of COOU tuition and other charges, so we do not quote any."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: COOU opens 2026/2027 Post-UTME and Direct Entry screening (11 June 2026)",
+     "url": "https://myschoolnews.ng/coou-opens-20262027-post-utme-and-direct-entry-screening-releases-cut-off-marks-and-course-guidelines"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus and student life",
+   "paragraphs": [
+    "Wikipedia says COOU has a main library on the Igbariam campus, a law library in the Faculty of Law, a medical library at the teaching hospital in Amaku, Awka, and another library at Uli. In a Premium Times report ahead of the 16th convocation, the Vice-Chancellor said the university needed more infrastructure, including hostels, for its growing student population, and mentioned a learning management system and a plan to plant 5,000 trees.",
+    "The same report says she planned to establish a faculty of communication and media studies and a business school. We could not verify hostel names, numbers or prices from a published source, so we do not list them. Wikipedia also says the Uli campus hosts the pre-science programme, which moved there in 2008, and that the Igbariam campus runs a part-time and weekend degree programme."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    },
+    {
+     "title": "Premium Times: Era of 'political' professorship over in Ojukwu varsity, says VC",
+     "url": "https://www.premiumtimesng.com/regional/ssouth-east/873695-era-of-political-professorship-over-in-ojukwu-varsity-says-vc.html"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia lists these alumni, with the descriptions it gives."
+   ],
+   "items": [
+    {
+     "name": "Bonaventure Enemali",
+     "detail": "Commissioner for Youth Empowerment and Creative Economy in Anambra State."
+    },
+    {
+     "name": "Nenny B",
+     "detail": "Media personality."
+    },
+    {
+     "name": "Simon Obi",
+     "detail": "Road safety advocate."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Kate Azuka Omenugha",
+   "paragraphs": [
+    "COOU's website describes Professor Kate Azuka Omenugha as Vice-Chancellor, with a career at Nnamdi Azikiwe University and service as Commissioner for Education. The site reported that on Monday 16 November 2026 she hosted a knowledge conference connected with the World Public Relations Forum in Abuja. Wikipedia says she took over as acting Vice-Chancellor on 5 December 2023, following Professor Gregory Nwakoby's tenure from 2018 to 2023, so the site's title and Wikipedia's 'acting' may differ; we could not verify the date of any confirmation.",
+    "In Premium Times she is quoted ahead of the 16th convocation as saying that promotions would be strictly on merit and that the university had produced over 200 professors; the report is not dated in our copy."
+   ],
+   "sources": [
+    {
+     "title": "COOU: Vice-Chancellor's page (coou.edu.ng)",
+     "url": "https://coou.edu.ng/?p=10690"
+    },
+    {
+     "title": "Premium Times: Era of 'political' professorship over in Ojukwu varsity, says VC",
+     "url": "https://www.premiumtimesng.com/regional/ssouth-east/873695-era-of-political-professorship-over-in-ojukwu-varsity-says-vc.html"
+    },
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Igbariam, Uli and Anambra State",
+   "paragraphs": [
+    "COOU's campuses are at Igbariam and Uli, with the teaching hospital at Awka. Wikipedia describes Igbariam as a semi-rural village in Anambra East Local Government Area, also called Okalakwu Kingdom. It is known for the Igbariam Farm Settlement, built when M. I. Okpara led the Eastern Region, and is seen as the state's breadbasket. The community has seven villages, Eziama, Ubaru, Irualor, Eziafor, Ifite, Anekwem and Ogugu-etiti, and the rivers Ezu, Oguu, Aguogba and Odulu; its neighbours are Nando, Achalla, Ukwullu, Awkuzu and Ayamelum, and the produce includes cassava, rice, corn, tomatoes and vegetables. Farming, fishing and palm oil production are the main occupations, and oral tradition traces its origin to Okpata Ezi-Agulu of Aguleri, to which it is blood-related.",
+    "Uli is described by Wikipedia as a town of historic importance in the south-east corner of Ihiala Local Government Area. Its closest neighbours include Amaofuo, Ihiala, Amorka, Ubulu, Ozara, Egbuoma and Ohakpu, and it extends west to the confluence of the Atamiri and Enyinja rivers and across Usham Lake to the lower Niger region. Its history is tied to the Nigerian Civil War: Wikipedia's article on Anambra State says Biafran engineers built a relief airstrip at Uli/Amorka, code-named 'Annabelle', where flights from São Tomé and elsewhere landed with food and medicine, and from which pilots such as Alex Nicoll flew. It adds that Carl Gustaf von Rosen helped Biafra form an air force of five light aircraft at the Uga airstrip.",
+    "The man the university is named for, Chukwuemeka Odumegwu Ojukwu, was born at Zungeru on 4 November 1933 and died in London on 26 November 2011. He led the breakaway Republic of Biafra from 30 May 1967 to 8 January 1970. Later he was associated with the NPN and APGA parties. Naming the university after him in 2014 reflected his importance in the state's history.",
+    "Anambra State, Wikipedia says, was formed from East Central State in 1976 as the old Anambra State, whose capital was Enugu; a 1991 reorganisation divided it into Anambra and Enugu, with Awka as the new capital. Its name comes from the Omambala River and means in effect 'Anam branch'. Onitsha is the most populous city and a historic port, and Nnewi is the second largest commercial and industrial city. The state has been the site of civilisations since at least the 9th century AD, including the Kingdom of Nri at Igbo-Ukwu, and Wikipedia says archaeology there and at Ezira reveals a sophisticated system of divine kingship from about 948 AD to 1911. The British recognised some traditional rulers in indirect rule and appointed warrant chiefs. Anambra is among the most urbanised states, and the second most densely populated after Lagos, with an average density of 1,500 to 2,000 people per square kilometre along the 45-kilometre stretch between Oba and Amorka. It borders Delta to the west across the Niger for about 97 kilometres, Enugu for 139 kilometres and Kogi for about 40 kilometres.",
+    "Wikipedia names the major urban centres as Onitsha, Nnewi, Ekwulobia, Ihiala, Aguleri and Awka. It says Awka was the craft and industrial centre of the Nri hegemony before colonial rule and that Onitsha developed as a river port and commercial centre, now a large conurbation with one of the largest markets in West Africa. In 2012 the Onitsha–Nnewi–Awka area was dubbed the ONA Industrial Axis, and Nnewi is sometimes called the 'Taiwan of Nigeria'. The state has a tropical wet-and-dry climate with an average annual temperature of about 29 °C, and was described in 2022 by the Climate Change Education and Action Programme as one of the places in Nigeria worst affected by climate change."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Igbariam",
+     "url": "https://en.wikipedia.org/wiki/Igbariam"
+    },
+    {
+     "title": "Wikipedia: Uli, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Uli,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Anambra State",
+     "url": "https://en.wikipedia.org/wiki/Anambra_State"
+    },
+    {
+     "title": "Wikipedia: Emeka Odumegwu Ojukwu",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to COOU",
+   "paragraphs": [
+    "COOU's campuses are at Igbariam in Anambra East LGA, at Uli in Ihiala LGA and, for medicine, at the teaching hospital at Amaku in Awka. Wikipedia says the main library and the university's permanent site are at Igbariam, while the 2026 Premium Times report is datelined Igbariam, so check which campus your programme uses before travelling.",
+    "We could not verify bus routes, fares or travel times from a published source, so we do not give any. Check coou.edu.ng for directions."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Chukwuemeka Odumegwu Ojukwu University",
+     "url": "https://en.wikipedia.org/wiki/Chukwuemeka_Odumegwu_Ojukwu_University"
+    },
+    {
+     "title": "Wikipedia: Igbariam",
+     "url": "https://en.wikipedia.org/wiki/Igbariam"
+    },
+    {
+     "title": "Premium Times: Era of 'political' professorship over in Ojukwu varsity, says VC",
+     "url": "https://www.premiumtimesng.com/regional/ssouth-east/873695-era-of-political-professorship-over-in-ojukwu-varsity-says-vc.html"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the COOU cut-off mark for 2026/2027?",
+   "a": "At least 200 for Law, Medicine, Nursing, Medical Laboratory Science and Pharmaceutical Science, and at least 150 for other courses."
+  },
+  {
+   "q": "How much is the COOU Post-UTME fee?",
+   "a": "A non-refundable ₦2,000, paid on the portal."
+  },
+  {
+   "q": "When did COOU registration open and close?",
+   "a": "It opened on Monday 8 June 2026 and ended on Tuesday 7 July 2026."
+  },
+  {
+   "q": "What is the COOU application portal?",
+   "a": "apply.coou.edu.ng."
+  },
+  {
+   "q": "Can I apply to COOU if it was not my first choice?",
+   "a": "Yes, if you met the required score and changed your institution at a JAMB CBT centre."
+  },
+  {
+   "q": "What is the minimum age for COOU admission 2026/2027?",
+   "a": "Applicants had to be at least 16 years old by 30 September 2026."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of COOU?",
+   "a": "The university's website names Professor Kate Azuka Omenugha. Wikipedia says she became acting Vice-Chancellor on 5 December 2023."
+  },
+  {
+   "q": "Why is it called Chukwuemeka Odumegwu Ojukwu University?",
+   "a": "It was renamed on 11 September 2014 to honour Chukwuemeka Odumegwu Ojukwu, the leader of the breakaway Republic of Biafra."
+  },
+  {
+   "q": "What was COOU called before?",
+   "a": "Anambra State University, established by Law No. 13 of 2000."
+  },
+  {
+   "q": "Where are COOU's campuses?",
+   "a": "At Igbariam and Uli, with a College of Medicine and Teaching Hospital at Amaku, Awka."
+  },
+  {
+   "q": "Does COOU have a College of Medicine?",
+   "a": "Yes. Wikipedia says clinical programmes are based at Awka, using the former Amaku General Hospital."
+  },
+  {
+   "q": "Who are famous COOU alumni?",
+   "a": "Wikipedia lists Bonaventure Enemali, Nenny B and Simon Obi."
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "id": 274,
+ "kind": "university",
+ "name": "Gombe State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Gombe State University at a glance",
+   "paragraphs": [
+    "Gombe State University (GSU) is a state government university in Gombe, the capital of Gombe State in north-eastern Nigeria. Wikipedia places it in the Tudun Wada area of Shamaki ward and gives its motto as \"Primus Inter Pares\". The same article says it is a member of the Association of Commonwealth Universities, has no religious affiliation and has a chancellor and an 11-member governing council. It gives the founding year as 2004 in its infobox and 2003 in its history section, and the Gombe page says the university was established in 2004 and is the first university in the state.",
+    "Wikidata records 11,565 students for 2019. In June 2026 the Vice-Chancellor, Professor Sani Ahmed Yauta, told Daily Trust that the university could admit up to 7,000 candidates in 2026/2027 and that more than 10,000 had applied. Its website is gsu.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    },
+    {
+     "title": "Wikidata: Gombe State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q5581122"
+    },
+    {
+     "title": "Daily Trust (20 June 2026): Over 10,000 candidates jostle for 7,000 slots at Gombe Varsity",
+     "url": "https://dailytrust.com/admission-over-10000-candidates-jostle-for-7000-slots-at-gombe-varsity"
+    },
+    {
+     "title": "Wikipedia: Gombe, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Gombe,_Nigeria"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says Gombe State University was set up under Governor Mohammed Danjuma Goje. The state ministry of education set up a 35-member committee of stakeholders that reported to the state executive council, which approved a 24-member technical planning committee to oversee the university at its inception. The article gives 2003 for that period in one place and 2004 as the year of establishment elsewhere. It says the Gombe State University Law of 2004 is the basis of the university's statutes.",
+    "The pioneer Vice-Chancellor, Professor Abdullahi Mahadi, had earlier been Vice-Chancellor of Ahmadu Bello University, Zaria, for four years, according to Wikipedia. The article says he led the university from its inception, which it dates to 2004 in one place and 2005 in another, until 2014. In 2014 Governor Ibrahim Dankwambo appointed Professor Ibrahim Umar, who had been Dean of the Faculty of Science and of the Postgraduate School and who was born in 1958 in Nafada local government area. Professor Aliyu Usman El-Nafaty became the third Vice-Chancellor after Umar's tenure ended in 2019, and Wikipedia says his own tenure expired in 2024.",
+    "The article records that Governor Muhammad Inuwa Yahaya appointed Professor Sani Ahmed Yauta as Acting Vice-Chancellor in October 2024. A Tribune report says the governor later approved Yauta as substantive Vice-Chancellor, on the recommendation of the Governing Council, to replace the outgoing holder, and Wikipedia dates that approval to 27 August 2025.",
+    "The School of Postgraduate Studies was established under section 7(i)(a) of the 2004 law, says Wikipedia. Work on setting it up began around 2008/2009, its first board was inaugurated on 30 July 2009, and the first three programmes began in 2012/2013: M.A. History, M.Sc. Physics and a Postgraduate Diploma in Education. By 2014/2015, the article says, it ran sixty-eight programmes under three faculties. The library is named after the first Vice-Chancellor, Professor Abdullahi Mahdi, and the article says it holds more than 52,000 volumes and 12,000 periodical titles."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    },
+    {
+     "title": "Tribune Online: Gov Inuwa approves appointment of GSU Vice Chancellor",
+     "url": "https://tribuneonlineng.com/gov-inuwa-approves-appointment-of-gsu-vice-chancellor"
+    },
+    {
+     "title": "Wikipedia: Sani Ahmed Yauta",
+     "url": "https://en.wikipedia.org/wiki/Sani_Ahmed_Yauta"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists the following faculties. Because new programmes are approved each year, confirm the course you want on the university's website or the JAMB brochure."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Arts and Social Sciences",
+     "detail": "Accounting, Business Administration, Political Science, Economics, International Relations, English Language, Religious Studies, Sociology, Library and Information Management, History, Public Administration, and Peace and Conflict Resolution."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Physics, Biology, Chemistry, Geography, Computer Science, Mathematics, Political Science and English education programmes."
+    },
+    {
+     "name": "Faculty of Environmental Science (Dukku Campus)",
+     "detail": "Architecture, Building Engineering, Quantity Surveying and Estate Management."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Biological Sciences, Biochemistry, Botany, Chemistry, Computer Science, Geography, Geology, Mathematics, Microbiology, Physics, Science Laboratory Technology and Zoology."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Shari'a law and public law."
+    },
+    {
+     "name": "Faculty of Pharmaceutical Sciences",
+     "detail": "Pharmacognosy and Drug Development, Pharmaceutics, Clinical Pharmacy, Pharmaceutical Chemistry, Pharmacology and Pharmaceutical Microbiology."
+    },
+    {
+     "name": "Faculty of Agriculture (Malam Sidi Campus)",
+     "detail": "Fisheries and Aquaculture, Forestry and Wildlife Management, Animal Science, Soil Science, Agricultural Economics and Extension, Crop Science, and Horticulture."
+    },
+    {
+     "name": "College of Medical Sciences",
+     "detail": "Three faculties: Basic Medical Sciences (including Anatomy, Physiology, Nursing Sciences and Nutrition and Dietetics), Basic Clinical Sciences and Clinical Sciences."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "Daily Trust reported on 20 June 2026 that the Vice-Chancellor said the university could admit up to 7,000 candidates in 2026/2027, while more than 10,000 had applied. He said Medicine and Surgery had 2,231 applicants for 100 places, Nursing Science 2,363 for 100, and Law 1,187 for 50. He said the national minimum is 150 and that the university keeps higher standards for competitive programmes, starting from the highest scores. He gave the allocation as 10 per cent for the highest scorers regardless of origin, 10 per cent for candidates from outside Gombe State, 10 per cent for special cases, and the remaining 70 per cent shared equally among the state's 11 local government areas.",
+    "MySchoolGist reported that a public notice from the Office of the Registrar, dated 29 July 2026, extended online Post-UTME registration from Friday 31 July 2026 to Monday 31 August 2026. It says only candidates who will be 16 on or before 30 September 2026 are considered, that no other eligibility rule changed, and that registration is through the university's online screening portal. We could not read the university's own notice, a Post-UTME fee, or an official programme cut-off table, so we do not quote any of them.",
+    "That registration deadline has passed. Use the GSU website for the next cycle."
+   ],
+   "sources": [
+    {
+     "title": "Daily Trust (20 June 2026): Over 10,000 candidates jostle for 7,000 slots at Gombe Varsity",
+     "url": "https://dailytrust.com/admission-over-10000-candidates-jostle-for-7000-slots-at-gombe-varsity"
+    },
+    {
+     "title": "MySchoolGist: GSU Post-UTME deadline 2026/2027 extended to 31 August",
+     "url": "https://myschoolgist.com/news/gsu-post-utme-deadline-189415/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule from the university or another verifiable source, so we do not quote a figure here. Wikipedia describes GSU as comparatively affordable, with low tuition and accommodation costs for a state university, but gives no amounts. Ask the Bursary or check the student portal for current charges."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the main campus is at Tudun Wada in Shamaki ward, with the Faculty of Environmental Science at a Dukku campus and the Faculty of Agriculture at the Malam Sidi campus. The same article says the main library is a two-storey building on the main campus with branch libraries in the Faculty of Law and the Faculty of Arts and Social Sciences.",
+    "We could not find a sourced list of hostels, halls or clubs, so we do not name any."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    },
+    {
+     "title": "Wikipedia: Sani Ahmed Yauta",
+     "url": "https://en.wikipedia.org/wiki/Sani_Ahmed_Yauta"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Sani Ahmed Yauta is Vice-Chancellor. Tribune reported that Governor Muhammadu Inuwa Yahaya approved his appointment as substantive Vice-Chancellor on the recommendation of the Governing Council, in a statement by the Director-General (Press Affairs), Government House, Gombe. Wikipedia dates the approval to 27 August 2025 and says he succeeded Abdullahi Mahmud Haruna. Daily Trust quoted him as Vice-Chancellor in June 2026.",
+    "Wikipedia says Yauta was born on 8 October 1974 in Malam Sidi, Kwami local government area, earned a B.Sc. in Economics from the University of Abuja in 2004, an M.Ed. in Educational Administration and Planning from the University of Maiduguri in 2012, and a PhD from the University of Colombo in 2015. It says he began as a Graduate Assistant at GSU in 2006 and rose to Professor of Educational Management and Finance, serving as Deputy Vice-Chancellor (Academic) and then Acting Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: Gov Inuwa approves appointment of GSU Vice Chancellor",
+     "url": "https://tribuneonlineng.com/gov-inuwa-approves-appointment-of-gsu-vice-chancellor"
+    },
+    {
+     "title": "Wikipedia: Sani Ahmed Yauta",
+     "url": "https://en.wikipedia.org/wiki/Sani_Ahmed_Yauta"
+    },
+    {
+     "title": "Daily Trust (20 June 2026): Over 10,000 candidates jostle for 7,000 slots at Gombe Varsity",
+     "url": "https://dailytrust.com/admission-over-10000-candidates-jostle-for-7000-slots-at-gombe-varsity"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Gombe: history of the city, emirate and state",
+   "paragraphs": [
+    "Gombe is the capital of Gombe State in north-eastern Nigeria. Wikipedia describes it as a city and a local government area with a 2006 census population of about 280,000 and a 2022 estimate of 446,800, and says Fulfulde and Hausa are the main languages. The local government area covers 52 square kilometres and has 11 wards. The city sits at an elevation of about 452 metres and has a tropical savanna climate.",
+    "The area's modern political history begins with the Gombe Emirate. Wikipedia says the emirate was founded in 1804 during the Fulani jihad by Buba Yero, a follower of Usman dan Fodio. He used Gombe Abba as his headquarters for a campaign against the Jukun settlements of Pindiga and Kalam, and raided as far as Adamawa across the Benue River. His son, Muhammadu Kwairanga, who was emir from 1844 to 1882, subdued more land. The emirate at one time stretched from Gombe Abba to Jalingo, but in 1833 the Muri Emirate was carved out of part of its territory for the emir's brother.",
+    "During the reign of Emir Zailani (1882–1888), says the article, a religious zealot called Mallam Jibril Gaini settled at Burmi on the border between Gombe and Fika and resisted the combined forces of Gombe and neighbouring emirates for years, until the British Royal Niger Company defeated and exiled him in 1902. The British conquered Gombe at the Battle of Tongo in 1902. They moved the capital to Nafada in 1913 and again in 1919 to the present Gombe Doma. Waja was separated from Gombe in 1930 to become an independent district.",
+    "After independence, the Gombe Native Authority system the British had set up continued until 1976, when the military government of Olusegun Obasanjo broke it into the Gombe, Akko and Dukku local government areas. In 2002 Governor Abubakar Habu Hashidu divided the emirate into parts ruled by second-class emirs and two senior district heads, and the next year Governor Mohammed Danjuma Goje created two more senior district heads. Wikipedia says this reduced the emir's authority at a time of growing conflict between farmers and nomadic herders. The current emir, Abubakar Shehu Abubakar III, acceded on 6 June 2014 after his father Shehu Usman Abubakar, who had been emir since 1984 and who built the present palace, which the article describes as a key tourist attraction.",
+    "Gombe State was formed in October 1996 from part of the old Bauchi State under the Abacha military government, according to the state article. It covers about 20,265 square kilometres, had around 2,365,000 people at the 2006 census, and is made up of 11 local government areas. It borders Borno, Yobe, Taraba, Adamawa and Bauchi. The landscape is described as undulating hills, sandy rocks and a few volcanic rocks within the Guinea and Sudan savanna belts.",
+    "Fulani people are more than half of the state's population, with the Tangale in Billiri and Kaltungo and the Bolewa, Tera, Waja, Lunguda, Hausa and other groups. The article gives 75 to 80 per cent of the population as Muslim and 20 to 25 per cent as Christian. Wikipedia also says that the Quran is an integral part of the culture, with children sent to Quranic schools from a young age.",
+    "Farming is the main source of income. The state article lists sorghum, maize, groundnuts, millet, beans, rice and tomatoes, and says cotton and groundnut feed local industries such as a groundnut oil mill, cotton gin and tomato plant. It reports uranium, gypsum and limestone among natural resources, and says petroleum deposits were recently reported. The city is also a centre for higher education: Wikipedia names the Federal College of Education (Technical), the College of Nursing and Midwifery and the Federal Teaching Hospital, and lists Federal University Kashere and North-Eastern University among the state's universities."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Gombe,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Gombe State",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State"
+    },
+    {
+     "title": "Wikipedia: Gombe Emirate",
+     "url": "https://en.wikipedia.org/wiki/Gombe_Emirate"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia says Gombe is served by the Gombe Lawanti International Airport and a station on the eastern mainline of the national railway network, with a line terminal in the city. It lists the A345 Gombe–Yola road to the south and east and a road north-west from Gombe about 80 kilometres to Dukku. The university's main campus is at Tudun Wada in Shamaki ward, in Gombe. We could not verify distances from the airport or station to the campus, current train services or transport fares, so we do not give them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gombe, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Gombe,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Gombe State",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State"
+    },
+    {
+     "title": "Wikipedia: Gombe State University",
+     "url": "https://en.wikipedia.org/wiki/Gombe_State_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How many students will GSU admit in 2026/2027?",
+   "a": "Up to 7,000, from more than 10,000 applicants, the Vice-Chancellor told Daily Trust on 20 June 2026."
+  },
+  {
+   "q": "What is the GSU cut-off mark?",
+   "a": "The Vice-Chancellor said the national minimum of 150 applies and that higher standards apply to competitive programmes. We could not find an official programme table."
+  },
+  {
+   "q": "When did GSU Post-UTME registration close for 2026/2027?",
+   "a": "On 31 August 2026, extended from 31 July, according to MySchoolGist's report of the Registrar's notice of 29 July 2026."
+  },
+  {
+   "q": "What is the GSU minimum age for admission?",
+   "a": "Candidates must be 16 on or before 30 September 2026, according to the reported notice."
+  },
+  {
+   "q": "How competitive is Medicine at GSU?",
+   "a": "The Vice-Chancellor said 2,231 applied for 100 places in Medicine and Surgery, according to Daily Trust."
+  },
+  {
+   "q": "How does GSU share admission places?",
+   "a": "10 per cent for the highest scores, 10 per cent for outside Gombe, 10 per cent for special cases and 70 per cent shared across the 11 local governments, he said."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of GSU?",
+   "a": "Professor Sani Ahmed Yauta, approved as substantive Vice-Chancellor, according to Tribune; Wikipedia dates this to 27 August 2025."
+  },
+  {
+   "q": "Who was the first GSU Vice-Chancellor?",
+   "a": "Professor Abdullahi Mahadi, who had earlier been Vice-Chancellor of Ahmadu Bello University, according to Wikipedia."
+  },
+  {
+   "q": "When was GSU established?",
+   "a": "Wikipedia's infobox says 2004; its history section refers to 2003. It is described as the state's first university."
+  },
+  {
+   "q": "Does GSU offer Medicine, Law and Pharmacy?",
+   "a": "Yes. Wikipedia lists a College of Medical Sciences, a Faculty of Law and a Faculty of Pharmaceutical Sciences."
+  },
+  {
+   "q": "What is the GSU motto?",
+   "a": "\"Primus Inter Pares\", according to Wikipedia."
+  },
+  {
+   "q": "Where is GSU located?",
+   "a": "In the Tudun Wada area of Shamaki ward, Gombe, Gombe State, according to Wikipedia."
+  },
+  {
+   "q": "How many students does GSU have?",
+   "a": "Wikidata records 11,565 for 2019. We could not find a current official figure."
+  },
+  {
+   "q": "When was Gombe State created?",
+   "a": "In October 1996, from part of the old Bauchi State, according to Wikipedia."
+  },
+  {
+   "q": "Which airport serves Gombe?",
+   "a": "The Gombe Lawanti International Airport, according to Wikipedia."
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "id": 330,
+ "kind": "university",
+ "name": "Taraba State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Taraba State University at a glance",
+   "paragraphs": [
+    "Taraba State University (TSU) is a state government university in Jalingo, the capital of Taraba State in north-eastern Nigeria. Wikipedia says the Taraba State Government established it in 2008 to widen access to university education and promote economic growth and development, gives its motto as \"Harnessing Nature's Gift\", and describes its campus as urban. The university's website is tsuniversity.edu.ng.",
+    "Student numbers differ by source and year. Wikidata records 8,165 students for 2019. In September 2026 Nigerian Tribune reported that 17,759 undergraduates were due to be presented at the university's 10th to 13th convocation ceremonies, which are a count of graduating students and not of the whole student body. We found no current total enrolment figure published by the university. Tribune names Professor Sunday Paul Bako as Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    },
+    {
+     "title": "Wikidata: Taraba State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q7685179"
+    },
+    {
+     "title": "Tribune Online (September 2026): What Taraba varsity has achieved under my watch, Prof Bako",
+     "url": "https://tribuneonlineng.com/what-taraba-varsity-has-achieved-under-my-watch-prof-bako/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, Taraba State University was established by the Taraba State Government in 2008. The state itself had been created only 17 years earlier, on 27 August 1991, when the former Gongola State was split into Adamawa and Taraba.",
+    "Wikipedia's article lists the university's heads. The first Vice-Chancellor, Ahmed Usman Jalingo, served from 2008 to 2010 and died in March 2011. Michael Noku then served as Acting Vice-Chancellor until January 2012, when Mohammed Sani Yahaya became the second Vice-Chancellor. Catherine Musa Ashashim was Acting Vice-Chancellor from October 2016 to 28 February 2017. Vincent Ado Tenebe became the third Vice-Chancellor on 1 March 2017, and Sunday Paul Bako took office on 1 March 2022.",
+    "The article records the university's convocations. The first, in 2018, covered the first five sets of graduates, 5,900 students in all: 29 with First Class honours, 1,006 with Second Class Upper, 2,083 with Second Class Lower, 1,850 with Third Class and 32 with passes. By 2022 the university had held a combined 6th to 9th convocation for 8,585 graduates, of whom 49 took First Class and 2,416 Second Class Upper. At that ceremony honorary doctorates went to four people, including Senator Ifeanyi Okowa, then Governor of Delta State, and the former Chief Justice of Nigeria, Mahmud Mohammed.",
+    "In September 2026 Tribune reported that the university was preparing a further combined ceremony, covering the 10th to 13th convocations, for Saturday 12 September 2026, and that 17,759 undergraduates, 74 of them with First Class degrees, were due to be presented. The Vice-Chancellor said the National Universities Commission (NUC) had fully accredited 72 programmes."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    },
+    {
+     "title": "Tribune Online (September 2026): What Taraba varsity has achieved under my watch, Prof Bako",
+     "url": "https://tribuneonlineng.com/what-taraba-varsity-has-achieved-under-my-watch-prof-bako/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia says the university's academic structure rests on faculties, with the department as the basic unit, under a Council that decides policy and finance and a Senate that decides academic matters. It does not list the faculties. The reviewed admission requirements table that Myschool News published for 2026 groups the university's programmes under twelve faculty headings, which we reproduce below with a few programmes from each. Treat it as a guide and confirm the current list with the university, because programmes are approved in stages."
+   ],
+   "items": [
+    {
+     "name": "Agriculture",
+     "detail": "Agricultural Economics and Extension, Agronomy, Animal Science, and Forestry and Wildlife Management."
+    },
+    {
+     "name": "Arts",
+     "detail": "Arabic, English Language, French, Hausa, History and Diplomatic Studies, Linguistics, and Theatre and Film Studies."
+    },
+    {
+     "name": "Communication and Media Studies",
+     "detail": "Advertising, Broadcasting, Journalism and Media Studies, Mass Communication, and Public Relations."
+    },
+    {
+     "name": "Computing",
+     "detail": "Computer Science, Data Science, Information and Communication Technology, and Software Engineering."
+    },
+    {
+     "name": "Education",
+     "detail": "A long list of education combinations (Biology, Chemistry, Economics, English, Mathematics, Physics and others), plus Guidance and Counselling, Human Kinetics, Library and Information Science, Primary Education and Special Needs Education."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Agricultural and Bio-Resources Engineering, Civil Engineering, Electrical/Electronics Engineering, Mechanical Engineering, and Mining and Mineral Processing Engineering."
+    },
+    {
+     "name": "Health Sciences",
+     "detail": "Environmental Health Science, Human Anatomy, Human Physiology, Nursing Science, Public Health, and Radiology."
+    },
+    {
+     "name": "Law",
+     "detail": "Law."
+    },
+    {
+     "name": "Management",
+     "detail": "Accounting, Banking and Finance, Business Administration, Entrepreneurship, Public Administration, and Tourism Studies."
+    },
+    {
+     "name": "Religion and Philosophy",
+     "detail": "Sharia, Christian Religious Studies, Christian Theology, Classics, Islamic Studies, Philosophy and Religious Studies."
+    },
+    {
+     "name": "Science",
+     "detail": "Biochemistry, Biotechnology, Botany, Chemistry, Industrial Chemistry, Mathematics, Microbiology, Physics, Statistics and Zoology."
+    },
+    {
+     "name": "Social Science",
+     "detail": "Geography, Meteorology and Climate Studies, Peace Studies and Conflict Resolution, Political Science and International Relations, and Sociology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    },
+    {
+     "title": "Myschool News: TASU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/taraba-state-university-opens-2026-2027-post-utme-direct-entry-screening"
+    },
+    {
+     "title": "Tribune Online (September 2026): What Taraba varsity has achieved under my watch, Prof Bako",
+     "url": "https://tribuneonlineng.com/what-taraba-varsity-has-achieved-under-my-watch-prof-bako/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "For 2026/2027, according to the university's notice as reproduced by Myschool News, online screening ran from 24 July 2026 to 23 September 2026. Candidates register at apply.tsuniversity.edu.ng, create an account, fill in the online form, upload their credentials and pay by card (Mastercard, Visa or Verve), then print the payment receipt and acknowledgement slip.",
+    "Only candidates who chose Taraba State University, Jalingo as their first choice are eligible. UTME candidates must have scored 150 or above in the 2026 UTME and hold five relevant O'Level credits, including Mathematics and English, in not more than two sittings. Direct Entry candidates need at least a Lower Credit at Diploma, NCE or IJMB, with the same five O'Level credits. The notice, signed by the Registrar, Dr Joseph U. Bibinu, says only candidates who take part in the screening will be considered for admission, and that a false declaration can lead to disqualification at any stage. Enquiries go to admissions@tsuniversity.edu.ng.",
+    "The same page carries a table of reviewed minimum UTME scores by programme. Most programmes are listed at 150 and above. Higher marks listed include 230 for Law, 210 for Nursing Science, 180 for Computer Science, Mass Communication and Public Health, 170 for Civil, Electrical/Electronics and Mechanical Engineering, Accounting and Business Administration, and 160 for Environmental Health Science, Public Administration, Microbiology and Political Science and International Relations. These figures come from an aggregator's copy of the table, not from a page we could read on the university's own site, so confirm them on the university portal before you choose a course. The 2026 screening window has closed."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: TASU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/taraba-state-university-opens-2026-2027-post-utme-direct-entry-screening"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule for Taraba State University from the university or another verifiable source, so we do not quote a figure. We also did not find the amount of the screening fee in the notice we read. Check the Bursary, the application portal or the university's website for the current charges before you pay anything, and pay only through the official portal."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: TASU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/taraba-state-university-opens-2026-2027-post-utme-direct-entry-screening"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "According to Professor Bako, as reported by Tribune in September 2026, the university has improved power and energy supply with the support of Governor Agbu Kefas, and the state's investment has produced a multipurpose theatre with a capacity of 700 and a female hostel, which he said would be commissioned soon. He added that the university has free internet WiFi, has improved students' access to healthcare, counselling and hostels, and has set up mini factories that contribute to its internally generated revenue.",
+    "Wikipedia's gallery for the university shows a library, a theatre arena and a gym unit. We could not find a sourced list of hostels by name, clubs or sports facilities beyond these, so we do not list any. The Vice-Chancellor also thanked the North East Development Commission (NEDC) and the Tertiary Education Trust Fund (TETFund) for infrastructure support. These are the Vice-Chancellor's own statements to journalists, and we have not verified them independently."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online (September 2026): What Taraba varsity has achieved under my watch, Prof Bako",
+     "url": "https://tribuneonlineng.com/what-taraba-varsity-has-achieved-under-my-watch-prof-bako/"
+    },
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Sunday Paul Bako is the Vice-Chancellor. Wikipedia says he took office on 1 March 2022, and Nigerian Tribune quoted him as Vice-Chancellor in September 2026, when he addressed journalists ahead of the convocation. The directory row carries the same name.",
+    "In that interview Professor Bako said the university had presented 53 programmes for approval and that the NUC approved them after Senate approval and resource verification, but that approval does not mean they have started. He said one, the BSc in Mineral Resources and Mining, had already begun. He also said the university was among the top 100 of 380 universities in Nigeria and among the top 9,000 in the world, and that he wants it in the top ten in Nigeria and the top 1,000 worldwide. These are his claims, and we have not checked them against a published ranking. Wikipedia names the Chancellor as Jeremiah Useni."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    },
+    {
+     "title": "Tribune Online (September 2026): What Taraba varsity has achieved under my watch, Prof Bako",
+     "url": "https://tribuneonlineng.com/what-taraba-varsity-has-achieved-under-my-watch-prof-bako/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Jalingo and Taraba State: history of the city and state",
+   "paragraphs": [
+    "Jalingo is the capital of Taraba State in north-eastern Nigeria. Wikipedia says the name is a Fulfulde word that means \"Superior Place\", that the city was estimated at 418,000 people in 2018 and about 581,000 by November 2022, and that it has drawn many migrants from Kano, Borno, Gombe and neighbouring Cameroon. It has ten wards: Abbare Yelwa, Barade, Kachalla Sembe, Kona, Majidadi, Mayo Goi, Sarkin Dawaki, Sintali, Turaki 'A' and Turaki 'B'.",
+    "The article describes Jalingo as the seat of the Muri Emirate and a town founded in the era of the Fulani jihad. It says the city is dominated and ruled by Fulani, who settled during the jihad of Usman dan Fodio, and gives rough shares of 60 per cent Fulani, with Mumuye, Kuteb and Kona as large minorities of 25, 15 and 10 per cent. Wikipedia's article on the Gombe Emirate adds that the Muri Emirate was created in 1833 out of part of Gombe's territory to form a state for the Emir's brother, and that at one time the Gombe emirate extended from Gombe Abba to Jalingo. Fulfulde, Mumuye and Hausa are the main languages heard in the city.",
+    "The state around it is younger than most of the country's states. Taraba was created on 27 August 1991 by the military government of General Ibrahim Babangida, out of the former Gongola State. Wikipedia says Gongola had itself been formed on 3 February 1976 from the Adamawa and Sardauna Provinces of the old North State together with the Wukari Division of the then Benue-Plateau State, and had its capital at Yola. When it was divided in 1991 it became Adamawa and Taraba. The state article says Taraba is an amalgamation of three former divisions: Wukari, Mambilla and Muri.",
+    "Taraba takes its name from the Taraba River, which crosses the southern part of the state. Its nickname is \"Nature's Gift to the Nation\". Wikipedia says it covers 54,473 square kilometres, the third largest of Nigeria's 36 states by area, and that the 2006 census counted 2,294,800 people, with an estimate of 3,609,800 for 2022. It has 16 local government areas and is home to about 80 distinct ethnic groups and their languages. The state borders Nasarawa and Benue to the west, Plateau to the north-west, Bauchi and Gombe to the north, Adamawa to the north-east, and the North-West Region of Cameroon to the south for about 525 kilometres. The Benue, Donga and Taraba are its main rivers.",
+    "The southeast of the state holds the Mambilla Plateau, which Wikipedia says averages about 1,600 metres above sea level and is the highest plateau in Nigeria. Chappal Waddi, at 2,419 metres, is described as the highest mountain in Nigeria and in West Africa. The plateau's largest town is Gembu, and the Donga and Taraba rivers both rise there. Daytime temperatures hardly exceed 25 degrees Celsius, which makes it the coolest region in Nigeria, according to the article, and the Kakara tea farm is described as West Africa's only highland tea plantation. The Gashaka/Gumti Game Reserve, said to be Nigeria's largest, lies north of Chappal Waddi.",
+    "Jalingo itself has a tropical savanna climate. Wikipedia reports temperatures that typically range from about 16 to 37 degrees Celsius, with a record high of 42.5 degrees recorded in the 1991 to 2020 normals, and average yearly rainfall of about 1,179 millimetres, with most of it falling between May and October and the wettest month being September. The state article also records recurrent flooding, citing floods in April 2023 and a widespread flood in Jalingo in April 2026.",
+    "Agriculture is the main occupation across the state. Wikipedia lists coffee, tea, groundnuts and cotton as cash crops, and maize, rice, sorghum, millet, cassava and yam as crops grown in commercial quantity, with cattle, sheep and goats reared especially on the Mambilla Plateau and along the Benue and Taraba valleys. It also lists minerals including barytes, bauxite, graphite, limestone, gypsum, kaolin, feldspar, mica, pyrite, uranium and gemstones. Jalingo's recognised markets include the Main Market, Kasuwan Yelwa, the Grain Market and Mile Six Market. Other institutions the state article lists include Federal University, Wukari, the Federal Polytechnic, Bali, the College of Education, Zing, and the Taraba State Polytechnic, Suntai. The state article lists Jalingo Airport in its transport section, and its healthcare list includes the Federal Medical Centre."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Jalingo",
+     "url": "https://en.wikipedia.org/wiki/Jalingo"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    },
+    {
+     "title": "Wikipedia: Mambilla Plateau",
+     "url": "https://en.wikipedia.org/wiki/Mambilla_Plateau"
+    },
+    {
+     "title": "Wikipedia: Gongola State",
+     "url": "https://en.wikipedia.org/wiki/Gongola_State"
+    },
+    {
+     "title": "Wikipedia: Gombe Emirate",
+     "url": "https://en.wikipedia.org/wiki/Gombe_Emirate"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places the university in Jalingo, and the Taraba State article lists the A4 federal highway, which it says runs north from Benue State and crosses the Taraba River at Tella and then Jalingo on its way to Adamawa State, and Jalingo Airport among the state's transport links. We could not verify the campus street address, the distance from the airport or the town centre, or taxi and motorbike fares from a source we fetched, so we do not give them. The university's admissions e-mail is admissions@tsuniversity.edu.ng, and its website is tsuniversity.edu.ng. Confirm the address with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State University",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State_University"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    },
+    {
+     "title": "Myschool News: TASU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/taraba-state-university-opens-2026-2027-post-utme-direct-entry-screening"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When was Taraba State University established?",
+   "a": "In 2008, by the Taraba State Government, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Taraba State University?",
+   "a": "Professor Sunday Paul Bako, who Wikipedia says took office on 1 March 2022 and whom Nigerian Tribune quoted as Vice-Chancellor in September 2026."
+  },
+  {
+   "q": "What is the TSU motto?",
+   "a": "\"Harnessing Nature's Gift\", according to Wikipedia."
+  },
+  {
+   "q": "What is the 2026 UTME score for TSU admission?",
+   "a": "UTME candidates must have scored 150 or above, and have five relevant O'Level credits including Mathematics and English in not more than two sittings, according to the university's 2026 screening notice. Some programmes list higher marks, for example 230 for Law."
+  },
+  {
+   "q": "When did TSU Post-UTME screening run for 2026?",
+   "a": "From 24 July 2026 to 23 September 2026, according to the notice reproduced by Myschool News. It has now closed."
+  },
+  {
+   "q": "Where do I apply for TSU screening?",
+   "a": "At apply.tsuniversity.edu.ng, the portal named in the notice. Only candidates who chose TSU as their first choice are eligible."
+  },
+  {
+   "q": "What do Direct Entry candidates need for TSU?",
+   "a": "A minimum of Lower Credit at Diploma, NCE or IJMB, with five relevant O'Level credits in not more than two sittings, according to the 2026 notice."
+  },
+  {
+   "q": "What is the TSU admissions e-mail address?",
+   "a": "admissions@tsuniversity.edu.ng, according to the 2026 screening notice."
+  },
+  {
+   "q": "How many programmes has the NUC fully accredited at TSU?",
+   "a": "72, according to the Vice-Chancellor, as reported by Nigerian Tribune in September 2026."
+  },
+  {
+   "q": "How many students were due to graduate at TSU's 2026 convocation?",
+   "a": "Tribune reported that 17,759 undergraduates, 74 with First Class degrees, were due to be presented at the 10th to 13th convocation, scheduled for 12 September 2026."
+  },
+  {
+   "q": "Does TSU offer Law and Nursing?",
+   "a": "Yes. The 2026 admission requirements table lists Law and Nursing Science, with listed minimum UTME scores of 230 and 210."
+  },
+  {
+   "q": "Where is Taraba State University?",
+   "a": "In Jalingo, the capital of Taraba State in north-eastern Nigeria."
+  },
+  {
+   "q": "When was Taraba State created?",
+   "a": "On 27 August 1991, out of the former Gongola State, according to Wikipedia."
+  },
+  {
+   "q": "What does Jalingo mean?",
+   "a": "Wikipedia says it is a Fulfulde word meaning \"Superior Place\"."
+  },
+  {
+   "q": "What is the highest point in Taraba State?",
+   "a": "Chappal Waddi on the Mambilla Plateau, at 2,419 metres, which Wikipedia describes as the highest mountain in Nigeria."
+  }
+ ]
+}

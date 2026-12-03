@@ -1,0 +1,304 @@
+{
+ "id": 217,
+ "kind": "university",
+ "name": "Akwa Ibom State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Akwa Ibom State University at a glance",
+   "paragraphs": [
+    "Akwa Ibom State University (AKSU) is a public university owned by the Akwa Ibom State Government. According to Wikipedia, its main campus is at Ikot Akpaden in the Mkpat Enin Local Government Area, in the south-south of Nigeria, and it opened its doors to its pioneer students in the 2010/2011 academic year. The university's website is aksu.edu.ng. It started life as the Akwa Ibom State University of Technology, and its name was later changed as its focus widened beyond technology and applied science to include the arts.",
+    "Enrolment figures differ by source and year. Wikidata records 8,160 students for 2019. We found no more recent total published by the university. In February 2026 a Myschoolnews report on the appointment of a substantive Vice-Chancellor named Professor Otoabasi Etim Akpan as the head of the university, and Wikipedia's article on him confirms the appointment."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    },
+    {
+     "title": "Wikidata: Akwa Ibom State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q4702002"
+    },
+    {
+     "title": "Myschoolnews (24 February 2026): Gov. Eno appoints new Chancellor, substantive VC and governing council for AKSU",
+     "url": "https://myschoolnews.ng/gov-eno-appoints-new-chancellor-substantive-vc-and-governing-council-for-aksu"
+    },
+    {
+     "title": "Wikipedia: Otoabasi Akpan",
+     "url": "https://en.wikipedia.org/wiki/Otoabasi_Akpan"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia traces the university to 18 October 2000, when Governor Victor Attah inaugurated a committee at Uyo to plan the establishment of Akwa Ibom State University of Technology. The committee's members included Professor Ephraim E. Okon, Professor Ekong E. Ekong, Professor Ulo K. Enyenihi, Professor Reuben K. Udo and a number of engineers. The project was later embraced by Governor Godswill Akpabio, and the Akwa Ibom State House of Assembly enacted the university's law on 15 September 2009.",
+    "The article says the university was first meant to stand in the state's Technology Triangle at University Town. The state government later changed the law to make it a multi-campus institution, with the main campus at Ikot Akpaden in Mkpat Enin and a second campus at Obio Akpa in Oruk Anam, known as the Abak campus. The goals were revised so that the university would be a conventional one, with arts as well as technology and applied science, and the name changed from Akwa Ibom State University of Technology to Akwa Ibom State University. Wikipedia adds that the Obio Akpa campus later became the Federal University of Agriculture and Technology, Obio Akpa, Akwa Ibom State.",
+    "Wikipedia lists four holders of the Vice-Chancellor's office: Professor Sunday Petters, the pioneer, who served until 2015; Professor Eno James Ibanga from 2015 to 2020; Professor Nse Essien from 2020 to 2025; and Otoabasi Akpan from 2025. Akpan's own article says the Governing Council appointed him acting Vice-Chancellor on 5 to 6 August 2025, succeeding Essien, and that the Akwa Ibom State Government confirmed his substantive appointment on 23 February 2026. It also says he presided over a combined convocation covering the 2021/2022 to 2024/2025 sessions.",
+    "On staff development, the Wikipedia article says more than 60 faculty members were undergoing postgraduate training sponsored by the university in Europe, North America and Singapore, and that the university had identified other centres in South America, Japan and elsewhere in Asia for collaboration. The article does not date this statement, so treat it as background and not as a current figure."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    },
+    {
+     "title": "Wikipedia: Otoabasi Akpan",
+     "url": "https://en.wikipedia.org/wiki/Otoabasi_Akpan"
+    },
+    {
+     "title": "Myschoolnews (24 February 2026): Gov. Eno appoints new Chancellor, substantive VC and governing council for AKSU",
+     "url": "https://myschoolnews.ng/gov-eno-appoints-new-chancellor-substantive-vc-and-governing-council-for-aksu"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists the following faculties and departments. The list may be out of date: the February 2026 Myschoolnews report says the state government wants the university to expand professional courses in health, medical and environmental fields, and Wikipedia's list does not include a faculty of those fields. Confirm the current list with the university."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Chemical/Petrochemical, Mechanical/Aerospace, Civil, Marine/Naval Architecture, Agricultural and Electrical/Electronic Engineering."
+    },
+    {
+     "name": "Faculty of Physical Science",
+     "detail": "Physics, Chemistry, Mathematics and Statistics, Geology and Computer Science."
+    },
+    {
+     "name": "Faculty of Biological Sciences",
+     "detail": "Biological Science, Zoology, Botany, Microbiology, Marine Biology, and Genetics and Biotechnology."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Mathematics, Chemistry, Biology, Integrated Science and Physics Education."
+    },
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Agricultural Economics and Extension, Soil Science, Crop Science and Animal Science."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Mass Communication, Economics and Political Studies."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "English and Literary Studies, Religious and Cultural Studies, Performing Art (Theatre Art), History and International Studies, and Philosophy."
+    },
+    {
+     "name": "Faculty of Management Science",
+     "detail": "Accounting, Marketing and Business Administration."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    },
+    {
+     "title": "Myschoolnews (24 February 2026): Gov. Eno appoints new Chancellor, substantive VC and governing council for AKSU",
+     "url": "https://myschoolnews.ng/gov-eno-appoints-new-chancellor-substantive-vc-and-governing-council-for-aksu"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "According to the university's notice as reproduced by Myschool News, online registration for the 2026/2027 Post-UTME and Direct Entry screening opened on Wednesday 19 August 2026 and closed on Tuesday 22 September 2026. Candidates who did not register within that period would not be considered for admission. The registration period has ended.",
+    "The screening fee was ₦2,000, excluding bank charges, payable by debit card or bank transfer. Candidates applied through the university's application portal at aksu.edu.ng/app: click \"Start Now\", select \"Enrol\", choose \"PUTME\", enter the JAMB registration number, pay and upload documents. The documents named were the 2026 UTME result slip, birth certificate, certificate of origin and the AKSU Post-UTME/DE registration confirmation slip, with Direct Entry candidates also supplying their DE registration slip and HND, ND, NCE or A-Level certificates.",
+    "Candidates with O'Level results still awaited could apply, but their WAEC or NECO results had to be properly uploaded to the JAMB portal (CAPS). The university also warned candidates against anyone claiming to sell admission slots and said it has no individual or sales agents for admission. The page we read carries a cut-off mark in its title, but we could not read a programme cut-off table in it, so we quote none. The university publishes its own admission requirements, so check them before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: AKSU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/aksu-opens-2026-2027-post-utme-and-direct-entry-screening-registration"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule for AKSU from the university or another verifiable source, so we do not quote a figure. The only fee we could verify is the ₦2,000 screening fee in the 2026 notice, which excluded bank charges. Check the Bursary or the student portal for tuition and other charges, and pay only through official channels."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: AKSU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/aksu-opens-2026-2027-post-utme-and-direct-entry-screening-registration"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "We could not find a sourced list of hostels, halls, clubs or sports facilities for the Ikot Akpaden campus, so we do not name any. The Myschoolnews report says the state government's stated aims for the university include a renewed focus on staff welfare and renovation of key campus infrastructure.",
+    "Akpan's Wikipedia article says that, as head of the university's Directorate of International Collaborations and Linkages, he coordinated academic partnerships, including agreements with the University of Innsbruck in Austria (2018), Temple University in the United States (2018) and the South China Sea Institute of Oceanology in Guangzhou, China (2019). The page does not say what exchange or research activity followed."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews (24 February 2026): Gov. Eno appoints new Chancellor, substantive VC and governing council for AKSU",
+     "url": "https://myschoolnews.ng/gov-eno-appoints-new-chancellor-substantive-vc-and-governing-council-for-aksu"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    },
+    {
+     "title": "Wikipedia: Otoabasi Akpan",
+     "url": "https://en.wikipedia.org/wiki/Otoabasi_Akpan"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Otoabasi Etim Akpan is the Vice-Chancellor. Myschoolnews reported on 24 February 2026 that Governor Umo Eno had approved his confirmation as substantive Vice-Chancellor, after he had served in an acting capacity since 2 August 2025 in succession to Professor Nse Essien. Wikipedia gives the dates of his acting appointment as 5 to 6 August 2025 and the state government's confirmation as 23 February 2026. The two sources differ on the exact day in August, so we give both.",
+    "Wikipedia describes him as a historian and scholar of international relations and diplomacy, born on 15 June 1964, and says he joined AKSU in 2013 as Head of the Department of History and International Studies, later became Dean of the Faculty of Arts, and held office as a Deputy Vice-Chancellor before taking the top post. It adds that he is National President of the College of Professors in Nigeria. The directory row still shows Professor Nse U. Essien, who the sources above say left office in 2025, so the row needs updating."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews (24 February 2026): Gov. Eno appoints new Chancellor, substantive VC and governing council for AKSU",
+     "url": "https://myschoolnews.ng/gov-eno-appoints-new-chancellor-substantive-vc-and-governing-council-for-aksu"
+    },
+    {
+     "title": "Wikipedia: Otoabasi Akpan",
+     "url": "https://en.wikipedia.org/wiki/Otoabasi_Akpan"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ikot Akpaden, Mkpat Enin and Akwa Ibom State: history of the area",
+   "paragraphs": [
+    "Akwa Ibom State University's main campus is at Ikot Akpaden, one of the villages of the Mkpat Enin Local Government Area, according to Wikipedia. The article on Mkpat-Enin describes it as a town and local government area in the South-South region of Nigeria, at about 185 metres above sea level. The local government area has four clans and 87 villages, and Ikot Akpaden is listed among the 31 villages of the Ikpa Ibom clan. Its people are traditionally Ibibio speakers, and the 2006 census counted 178,036 people, with an estimate of 226,200 for 2022.",
+    "The article gives two different figures for the area of Mkpat Enin, 322.352 square kilometres in the text and 397.2 in the infobox, so we do not rely on either. It calls the local government area the second largest in Akwa Ibom State, and says it lies within the industrial belt that stretches from Eastern Obolo, Etinan, Oruk Anam, Onna and Ikot Abasi down to the Atlantic Ocean. The area is rich in oil and natural gas, and oil was discovered at Ikot Akpa/Ekop as early as 1953, according to the article. It also lists forest reserves with timber and palm produce, and says one of the campuses of Akwa Ibom State University is in the community.",
+    "The state around it is one of the newer ones. Wikipedia says Akwa Ibom was split from Cross River State on 23 September 1987 by the military administration of General Ibrahim Babangida, and that Uyo was chosen as the state capital to encourage development in all regions. The state has 31 local government areas and an estimated population of over 8.5 million. It borders Cross River State to the east, Rivers and Abia states to the west and north-west, and the Atlantic Ocean to the south, and takes its name from the Qua Iboe River, which the article says bisects the state before flowing into the Bight of Bonny.",
+    "The article's history section says that in the pre-colonial period the area was divided into city-states such as the Ibom Kingdom and Akwa Akpa, and that no central government existed among its people, who were organised into clan communities based on kinship. It became part of the Oil Rivers Protectorate in 1884. Scottish missionaries reached Calabar in 1848 and Ibono in 1887. The British organised the Enyong Division, covering the area of present-day Akwa Ibom and headquartered at Ikot Ekpene, in 1904, and the social organisation that grew out of it, the Ibibio Welfare Union, was later renamed the Ibibio State Union. Wikipedia says much of the area later became a centre of anti-colonial resistance, citing the Women's War.",
+    "After independence in 1960 the area was part of the Eastern Region until 1967, when it became part of the South-Eastern State, which was renamed Cross River State in 1976. Wikipedia says the area was hard fought over in the Nigerian Civil War, and that people from Akwa Ibom were persecuted by Biafran forces because they were mainly not Igbo. The state is home to more than one ethnic group, mainly the Ibibio, Annang and Oro, and the article says the Ibibio are the majority.",
+    "Economically, according to the article, the state rests on the production of crude oil and natural gas and produces more oil than any other state in the country. The oil-producing local government areas it lists include Mkpat Enin itself, along with Eket, Esit Eket, Onna, Ikot Abasi, Ibeno, Mbo and Eastern Obolo. Smaller industries are agricultural, with cocoyam, yam and plantain crops, fishing and snail farming. The article adds that, despite large oil revenues, the state ranks seventeenth among the states in a 2019 Human Development Index ranking, and that revenue has been diverted from infrastructure, education and welfare.",
+    "On education, Wikipedia says the part of Akwa Ibom within the former Calabar Kingdom was an early site of Western education in Nigeria, with the Hope Waddell Training Institute founded at Calabar in 1895 and the Methodist Boys' High School at Oron in 1905. It lists the University of Uyo, the Federal University of Technology, Ikot Abasi, Akwa Ibom State Polytechnic at Ikot Osurua, the Federal Polytechnic, Ukana, the Maritime Academy of Nigeria at Oron and Obong University among the institutions in the state."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mkpat-Enin",
+     "url": "https://en.wikipedia.org/wiki/Mkpat-Enin"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places the university's main campus at Ikot Akpaden in Mkpat Enin, and its state article lists Victor Attah International Airport, 24 kilometres south-east of Uyo, with services to Abuja and Lagos, as the state's main airport. It also lists the A342 federal highway, which runs east from Aba in Abia State through Uyo to Oron. We could not verify the campus street address, the distance from Uyo to the campus, or transport fares from a source we fetched, so we do not give them. Confirm the address and the route with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akwa Ibom State University",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State_University"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State"
+    },
+    {
+     "title": "Wikipedia: Mkpat-Enin",
+     "url": "https://en.wikipedia.org/wiki/Mkpat-Enin"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Akwa Ibom State University?",
+   "a": "The main campus is at Ikot Akpaden in the Mkpat Enin Local Government Area of Akwa Ibom State, according to Wikipedia."
+  },
+  {
+   "q": "When did AKSU admit its first students?",
+   "a": "In the 2010/2011 academic year, according to Wikipedia."
+  },
+  {
+   "q": "Was AKSU formerly a university of technology?",
+   "a": "Yes. Wikipedia says it was planned as Akwa Ibom State University of Technology and was renamed Akwa Ibom State University as it widened its goals to include the arts."
+  },
+  {
+   "q": "When was the AKSU law passed?",
+   "a": "The Akwa Ibom State House of Assembly enacted the university's law on 15 September 2009, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of AKSU?",
+   "a": "Professor Otoabasi Etim Akpan, whose substantive appointment was confirmed by the Akwa Ibom State Government on 23 February 2026, according to Wikipedia and Myschoolnews."
+  },
+  {
+   "q": "Who was the AKSU Vice-Chancellor before Professor Akpan?",
+   "a": "Professor Nse Essien, who served from 2020 to 2025 according to Wikipedia."
+  },
+  {
+   "q": "When did AKSU Post-UTME registration run for 2026?",
+   "a": "From Wednesday 19 August 2026 to Tuesday 22 September 2026, according to the university's notice. It has now closed."
+  },
+  {
+   "q": "How much was the AKSU Post-UTME fee for 2026?",
+   "a": "₦2,000, excluding bank charges, payable by debit card or bank transfer, according to the university's notice."
+  },
+  {
+   "q": "Where do I apply for AKSU Post-UTME?",
+   "a": "Through the university's application portal at aksu.edu.ng/app, where you choose \"Enrol\" and then \"PUTME\", according to the notice."
+  },
+  {
+   "q": "Can I apply to AKSU while awaiting O'Level results?",
+   "a": "Yes, but the WAEC or NECO results must be uploaded to the JAMB portal (CAPS), according to the notice."
+  },
+  {
+   "q": "Does AKSU sell admission slots through agents?",
+   "a": "No. The university's notice says it has no individual or sales agents for admission and warns candidates against such offers."
+  },
+  {
+   "q": "What faculties does AKSU have?",
+   "a": "Wikipedia lists faculties of Engineering, Physical Science, Biological Sciences, Education, Agriculture, Social Sciences, Arts and Management Science. The list may be out of date."
+  },
+  {
+   "q": "Which state is AKSU in and when was it created?",
+   "a": "Akwa Ibom State, which was created on 23 September 1987 out of Cross River State, according to Wikipedia."
+  },
+  {
+   "q": "What is the capital of Akwa Ibom State?",
+   "a": "Uyo, according to Wikipedia."
+  },
+  {
+   "q": "How many students does AKSU have?",
+   "a": "Wikidata records 8,160 students for 2019. We found no more recent figure published by the university."
+  }
+ ]
+}

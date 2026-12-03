@@ -1,0 +1,312 @@
+{
+ "id": 326,
+ "kind": "university",
+ "name": "Sule Lamido University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Sule Lamido University at a glance",
+   "paragraphs": [
+    "Sule Lamido University (SLU), Kafin Hausa, is a state-owned public university in Jigawa State, north-western Nigeria. Its own About page says the Jigawa State Government established it on 13 May 2013 as Jigawa State University, that it received its operating licence from the National Universities Commission in July 2013, and that academic activities fully began in September 2014. The page gives its location as 2 kilometres along the Jahun-Kano Road in Kafin Hausa. The university's website is slu.edu.ng.",
+    "Enrolment figures differ by source and year. Wikidata records 3,071 students for 2019. We found no more recent total published by the university. The Vice-Chancellor is Professor Muhammad Ibrahim Yakasai, who chaired the university's 16th Congregation Meeting on 4 February 2026 according to Myschoolnews."
+   ],
+   "sources": [
+    {
+     "title": "Sule Lamido University: About the University",
+     "url": "https://www.slu.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Sule Lamido University",
+     "url": "https://en.wikipedia.org/wiki/Sule_Lamido_University"
+    },
+    {
+     "title": "Wikidata: Sule Lamido University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q30265305"
+    },
+    {
+     "title": "Myschoolnews (11 February 2026): Sule Lamido University Vice-Chancellor chairs 16th Congregation Meeting",
+     "url": "https://myschoolnews.ng/sule-lamido-university-vice-chancellor-chairs-16th-congregation-meeting"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to the university's About page, Sule Lamido University was established on 13 May 2013 by the Jigawa State Government as Jigawa State University, with the aims of widening access to higher education for the indigenes of Jigawa State and producing highly skilled, entrepreneurial graduates. Wikipedia gives the same date and adds that in December 2014 a bill passed by the Jigawa State House of Assembly effectively renamed the university to its current name. Wikipedia names Abdullahi Yusuf Ribadu as pioneer Vice-Chancellor.",
+    "Leadership reported, ahead of the university's second convocation, that the Vice-Chancellor gave the university's year of establishment as 2012, which differs from the 2013 date on the university's About page. We use the About page date. The same report says the maiden convocation was held six years earlier, and that the second, a combined ceremony for six academic sessions, would graduate 4,109 students: 154 with first-class degrees, 2,326 with second-class upper, 1,954 with second-class lower, 649 with third-class and 26 with passes.",
+    "Myschoolnews reported on 17 March 2026 that the 2nd Combined Convocation Ceremony, covering the university's 3rd to 8th graduating sets, would open on Friday 10 April 2026 with a convocation lecture by Professor Abdullahi Yusufu Ribadu, Executive Secretary of the National Universities Commission, and would end on Saturday 11 April 2026 with the investiture of the university's second Chancellor, the Emir of Katagum, Alhaji Umar Faruk II, and the award of first degrees. That report is a pre-event announcement, and we have not seen a report of the ceremony itself.",
+    "The Vice-Chancellor told journalists, as Leadership reports, that the university had introduced postgraduate diplomas, master's degrees and PhD programmes, had restructured its preliminary studies courses and was preparing for the take-off of a College of Medicine. He listed a modern library, additional students' hostels, road networks, a special research centre and a solar power plant among infrastructure projects, and credited the state governor, Umar Namadi, for support. These are the Vice-Chancellor's statements and we have not inspected the facilities."
+   ],
+   "sources": [
+    {
+     "title": "Sule Lamido University: About the University",
+     "url": "https://www.slu.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Sule Lamido University",
+     "url": "https://en.wikipedia.org/wiki/Sule_Lamido_University"
+    },
+    {
+     "title": "Leadership: Sule Lamido University set to hold convocation for 4,109 graduates",
+     "url": "https://leadership.ng/sule-lamido-university-set-to-hold-convocation-for-4109-graduates/"
+    },
+    {
+     "title": "Myschoolnews (17 March 2026): Sule Lamido University announces 2nd Combined Convocation Ceremony and investiture of new Chancellor",
+     "url": "https://myschoolnews.ng/sule-lamido-university-announces-2nd-combined-convocation-ceremony-and-investiture-of-new-chancellor"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "MySchoolGist's 2026/2027 guide says SLU has listed 35 undergraduate programmes across six faculties, shown below with the UTME cut-off marks the guide gives. Wikipedia's shorter list also names a Faculty of Computer and postgraduate programmes in Computer Science, Education, Islamic Studies, Physics and Mathematics. The guide is from an aggregator, so confirm the programme list and marks with the university."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture and Natural Resource Management",
+     "detail": "Agricultural Economics and Extension, Animal Science, Crop Science, and Soil and Land Management Science, each listed at 150."
+    },
+    {
+     "name": "Faculty of Computing and Information Technology",
+     "detail": "Computer Science, Cyber Security, Information Technology and Software Engineering, each listed at 160."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Arabic, English, Hausa, History, Chemistry, Mathematics, Physics and Library and Information Science education programmes at 150, and Islamic Studies, Biology and Computer Science education programmes at 160."
+    },
+    {
+     "name": "Faculty of Humanities",
+     "detail": "Arabic, English, Hausa and History at 150, and Islamic Studies at 160."
+    },
+    {
+     "name": "Faculty of Natural and Applied Sciences",
+     "detail": "Chemistry, Mathematics and Physics at 150, and Biology at 160."
+    },
+    {
+     "name": "Faculty of Social and Management Sciences",
+     "detail": "Accounting, Business Management, Geography, Political Science and Sociology at 150, and Economics at 160."
+    }
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: SLU Post-UTME/DE form 2026/2027, cut-off marks, fee and registration steps",
+     "url": "https://myschoolgist.com/news/slu-post-utme-form/"
+    },
+    {
+     "title": "Wikipedia: Sule Lamido University",
+     "url": "https://en.wikipedia.org/wiki/Sule_Lamido_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "According to MySchoolGist's guide, online registration for the 2026/2027 screening opened on Monday 27 July 2026 and closed at midnight on Sunday 30 August 2026. The screening fee is ₦2,000, excluding Remita charges. Candidates who did not register in that period will not be considered for admission in the 2026/2027 session. The registration window has now closed.",
+    "Eligible applicants are UTME candidates who chose SLU first, Direct Entry candidates who chose SLU first, and UTME candidates who scored at least 150 and are ready to change their first choice to SLU through JAMB. UTME candidates need at least five relevant credits in the SSCE or an equivalent examination, including English Language and Mathematics, obtained in no more than two sittings, and must meet the UTME cut-off for the chosen programme. The minimum UTME cut-off is 150, and some programmes require 160. Direct Entry candidates need a Lower Credit in a National Diploma, a Merit in NCE or seven points in the IJMB advanced level, and the Direct Entry cut-off is seven points for every programme.",
+    "Candidates register through the admissions section of the university's website, choosing UTME or Direct Entry, uploading a passport photograph and a scanned SSCE result, adding O'Level details, paying the screening fee and printing the acknowledgement slip. The guide's cut-off marks come from an aggregator and should be checked on the university's own portal."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: SLU Post-UTME/DE form 2026/2027, cut-off marks, fee and registration steps",
+     "url": "https://myschoolgist.com/news/slu-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule for SLU from the university or another verifiable source, so we do not quote a figure. The only fee we could verify is the ₦2,000 screening fee, excluding Remita charges, in the guide above. The Vice-Chancellor said, as Leadership reports, that over ₦194 million had been paid to 6,279 students through NELFUND, the federal student loan scheme. That is his own statement. Check the Bursary or the student portal for tuition and other charges."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: SLU Post-UTME/DE form 2026/2027, cut-off marks, fee and registration steps",
+     "url": "https://myschoolgist.com/news/slu-post-utme-form/"
+    },
+    {
+     "title": "Leadership: Sule Lamido University set to hold convocation for 4,109 graduates",
+     "url": "https://leadership.ng/sule-lamido-university-set-to-hold-convocation-for-4109-graduates/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "We could not find a sourced list of hostel names, clubs or sports facilities, so we name none. The Vice-Chancellor, as quoted by Leadership, said the university had built a modern library, additional hostels, road networks, a special research centre and a solar power plant with the backing of the state government. Myschoolnews reports that the university's 16th Congregation Meeting on 4 February 2026 included briefings on recent TETFund-sponsored projects and infrastructural developments, staff welfare and strategic planning for the 2025/2026 session.",
+    "The university's About page lists seven core values: dedication, entrepreneurship, collaboration, fairness, integrity, transparency and responsibility. Its stated vision is to be a top class university that provides a stimulating teaching, learning and research environment in pursuit of solutions to societal problems. Those are the university's own statements."
+   ],
+   "sources": [
+    {
+     "title": "Leadership: Sule Lamido University set to hold convocation for 4,109 graduates",
+     "url": "https://leadership.ng/sule-lamido-university-set-to-hold-convocation-for-4109-graduates/"
+    },
+    {
+     "title": "Myschoolnews (11 February 2026): Sule Lamido University Vice-Chancellor chairs 16th Congregation Meeting",
+     "url": "https://myschoolnews.ng/sule-lamido-university-vice-chancellor-chairs-16th-congregation-meeting"
+    },
+    {
+     "title": "Sule Lamido University: About the University",
+     "url": "https://www.slu.edu.ng/about/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sule Lamido University",
+     "url": "https://en.wikipedia.org/wiki/Sule_Lamido_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Muhammad Ibrahim Yakasai, FCASSON, MNAE, is the Vice-Chancellor. Myschoolnews names him as Vice-Chancellor and chair of the 16th Congregation Meeting on 4 February 2026, and in March 2026 as the person inviting the public to the second convocation. Leadership quotes him as Vice-Chancellor at the pre-convocation briefing, and the university's own About page lists him as Vice Chancellor. Wikipedia also names him. The directory row carries the same name.",
+    "The sources we fetched do not give his appointment date, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews (11 February 2026): Sule Lamido University Vice-Chancellor chairs 16th Congregation Meeting",
+     "url": "https://myschoolnews.ng/sule-lamido-university-vice-chancellor-chairs-16th-congregation-meeting"
+    },
+    {
+     "title": "Myschoolnews (17 March 2026): Sule Lamido University announces 2nd Combined Convocation Ceremony and investiture of new Chancellor",
+     "url": "https://myschoolnews.ng/sule-lamido-university-announces-2nd-combined-convocation-ceremony-and-investiture-of-new-chancellor"
+    },
+    {
+     "title": "Leadership: Sule Lamido University set to hold convocation for 4,109 graduates",
+     "url": "https://leadership.ng/sule-lamido-university-set-to-hold-convocation-for-4109-graduates/"
+    },
+    {
+     "title": "Sule Lamido University: About the University",
+     "url": "https://www.slu.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Sule Lamido University",
+     "url": "https://en.wikipedia.org/wiki/Sule_Lamido_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Kafin Hausa, Jahun and Jigawa State: history of the area",
+   "paragraphs": [
+    "Sule Lamido University stands in the Kafin Hausa Local Government Area of Jigawa State. The university's About page places the campus 2 kilometres along the Jahun-Kano Road in Kafin Hausa and gives its coordinates as about 11 degrees 58 minutes north and 8 degrees 29 minutes east. Wikipedia's article on Kafin Hausa gives the town's coordinates as about 12.16 degrees north and 10.00 degrees east, which are about 1.5 degrees of longitude further east, so we cannot reconcile the two and do not give a distance to the town centre. Wikipedia's articles on Kafin Hausa and Jahun both give the same area, 1,172 square kilometres, and the same 2006 census population, 229,094, so we do not rely on them for either local government area.",
+    "Wikipedia describes Jahun as a town and local government area of Jigawa State inhabited primarily by Fulani people, with temperatures ranging from 13 to 40 degrees Celsius and two hot, humid, mostly cloudy wet seasons and a scorching, partly cloudy dry season. Its article on Kafin Hausa notes that the area is subject to particulate matter and desert dust forecasts, a serious public health concern. The Hadejia-Kafin Hausa river, according to the Jigawa State article, traverses the state from west to east through the Hadejia-Nguru wetlands and empties into the Lake Chad Basin. The main rivers it names are the Hadejia, Kafin Hausa and Iggi.",
+    "Jigawa State was created out of the old Kano State on 27 August 1991, according to Wikipedia, and the agitation for the new state was led by Malam Inuwa Dutse, a former commissioner under the governor of the old Kano State, Audu Bako. The state has 27 local government areas, its capital is Dutse, it is nicknamed \"The New World\", and it covers 23,154 square kilometres, ranking 18th of 36 states. The 2006 census counted 4,361,002 people and the 2022 estimate is 7,499,100.",
+    "The article says Jigawa lies in the north-west, bordering Kano State for 355 kilometres and Katsina State for 164 kilometres to the west, Bauchi State to the east and Yobe State for 193 kilometres to the north-east, with an international border with the Zinder Region of Niger for 70 kilometres. A free trade zone has been established at Maigatari on the border. The state's topography is undulating land with sand dunes, and most of it lies in the Sudan Savannah, with elements of Guinea Savannah in the south. The article says forest cover is below the national average, that the state is struggling with desertification, and that it is prone to perennial floods.",
+    "On history, Wikipedia says Jigawa State is famous for the Dutsen Habude cave paintings in Birnin Kudu, which have been dated to the Neolithic period, and that Hadejia, formerly Biram, is notable as one of the traditional seven true Hausa states. The people are mostly Hausa and Fulani, with Kanuri largely in the Hadejia Emirate, and about 99 per cent of the population practise Islam according to the article. Hausa, Kanuri and Fula are the major languages, and the Bade, Manga, Warji and Duwai languages are also spoken in parts of the state.",
+    "The economy is largely informal, with agriculture as the major activity and over 80 per cent of the population engaged in subsistence farming and animal husbandry, according to the article. Blacksmithing, leatherwork, tailoring, dyeing and tanning are among the informal activities. It adds that, because of the semi-arid climate, workers often migrate to neighbouring states such as Kano for off-season work, that arable land is increasingly scarce, and that tensions between farmers and nomadic herders over land have turned violent in recent years.",
+    "Wikipedia lists the state's tertiary institutions as Federal University Dutse, the Jigawa State Polytechnic at Dutse, Sule Lamido University at Kafin Hausa, the Jigawa State Institute of Information Technology at Kazaure and Khadija University at Majia, and its Schools section also names Federal University of Technology Babura, the Federal Polytechnic at Kazaure and the Binyaminu Usman Polytechnic at Hadejia. Federal highways it lists include the A2, part of the Trans-Sahara Highway, running north from Kano State via Kazaure to Katsina State, and the A237, running east from Kano State via Birnin Kudu to Bauchi State."
+   ],
+   "sources": [
+    {
+     "title": "Sule Lamido University: About the University",
+     "url": "https://www.slu.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Kafin Hausa",
+     "url": "https://en.wikipedia.org/wiki/Kafin_Hausa"
+    },
+    {
+     "title": "Wikipedia: Jahun",
+     "url": "https://en.wikipedia.org/wiki/Jahun"
+    },
+    {
+     "title": "Wikipedia: Jigawa State",
+     "url": "https://en.wikipedia.org/wiki/Jigawa_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "The university's About page places the campus 2 kilometres along the Jahun-Kano Road, in Kafin Hausa. Wikipedia's Jigawa State article lists the A237 federal highway running east from Kano State via Birnin Kudu to Bauchi State and the A2 north from Kano State via Kazaure. It does not say which roads serve Kafin Hausa. We could not verify the distance from Kano, Dutse or the nearest airport, the journey time or transport fares from a source we fetched, so we do not give them. The university's e-mail address is info@slu.edu.ng. Confirm the route and address with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Sule Lamido University: About the University",
+     "url": "https://www.slu.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Jigawa State",
+     "url": "https://en.wikipedia.org/wiki/Jigawa_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When was Sule Lamido University established?",
+   "a": "On 13 May 2013, as Jigawa State University, according to the university's About page and Wikipedia."
+  },
+  {
+   "q": "Was Sule Lamido University formerly Jigawa State University?",
+   "a": "Yes. Wikipedia says a bill passed in December 2014 by the Jigawa State House of Assembly effectively renamed it."
+  },
+  {
+   "q": "Where is Sule Lamido University?",
+   "a": "In Kafin Hausa, Jigawa State, 2 kilometres along the Jahun-Kano Road, according to the university's About page."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Sule Lamido University?",
+   "a": "Professor Muhammad Ibrahim Yakasai, named as Vice-Chancellor by Myschoolnews on 11 February 2026 and by the university's own website."
+  },
+  {
+   "q": "Who is the Chancellor of Sule Lamido University?",
+   "a": "Myschoolnews reported in March 2026 that the Emir of Katagum, Alhaji Umar Faruk II, was to be invested as the university's second Chancellor on 11 April 2026."
+  },
+  {
+   "q": "When did SLU 2026 screening registration run?",
+   "a": "From Monday 27 July 2026 to midnight on Sunday 30 August 2026, according to MySchoolGist's guide. It has closed."
+  },
+  {
+   "q": "How much is the SLU screening fee?",
+   "a": "₦2,000, excluding Remita charges, according to the guide."
+  },
+  {
+   "q": "What is the minimum UTME score for SLU?",
+   "a": "The guide gives 150, with some programmes requiring 160. Check the university's portal for the mark for your programme."
+  },
+  {
+   "q": "What do Direct Entry candidates need for SLU?",
+   "a": "A Lower Credit in ND, a Merit in NCE or seven points in the IJMB advanced level, and the cut-off is seven points, according to the guide."
+  },
+  {
+   "q": "Can I change my first choice to SLU?",
+   "a": "Yes, if you scored at least 150 in the 2026 UTME and complete the change through JAMB within the registration period, according to the guide."
+  },
+  {
+   "q": "How many students graduated at SLU's second convocation?",
+   "a": "Leadership reported 4,109 graduates, 154 with first-class degrees, ahead of a ceremony scheduled for April 2026."
+  },
+  {
+   "q": "What faculties does SLU have?",
+   "a": "Agriculture and Natural Resource Management, Computing and Information Technology, Education, Humanities, Natural and Applied Sciences, and Social and Management Sciences, according to the guide."
+  },
+  {
+   "q": "When was Jigawa State created?",
+   "a": "On 27 August 1991, out of the old Kano State, according to Wikipedia."
+  },
+  {
+   "q": "What is the capital of Jigawa State?",
+   "a": "Dutse, according to Wikipedia."
+  },
+  {
+   "q": "Who was SLU's pioneer Vice-Chancellor?",
+   "a": "Wikipedia names Abdullahi Yusuf Ribadu as the pioneer Vice-Chancellor."
+  }
+ ]
+}

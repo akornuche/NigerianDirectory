@@ -1,0 +1,304 @@
+{
+ "id": 325,
+ "kind": "university",
+ "name": "Sokoto State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Sokoto State University at a glance",
+   "paragraphs": [
+    "Sokoto State University (SSU) is a state-owned public university in Sokoto, the capital of Sokoto State in north-western Nigeria. According to Wikipedia, it was established in 2009 under the administration of Governor Aliyu Wamakko, and its Arabic motto means \"It all begins here!\". Its website is ssu.edu.ng. The Governor of Sokoto State is the university's Visitor, according to ThisDay and New Telegraph.",
+    "Enrolment figures differ by source and year. Wikidata records 6,061 students for 2019. In June 2026, New Telegraph reported that the university planned to confer degrees on no fewer than 6,000 graduands from its five faculties at its 8th combined convocation, ending a backlog of about seven years. We found no current total enrolment figure published by the university. The Vice-Chancellor is Professor Mohammed Bello Yerima, whose name some reports spell Yarima."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sokoto State University",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_State_University"
+    },
+    {
+     "title": "Wikidata: Sokoto State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q16962164"
+    },
+    {
+     "title": "New Telegraph (30 June 2026): Sokoto varsity to confer degrees on 6,000 graduates",
+     "url": "https://newtelegraphng.com/sokoto-varsity-to-confer-degrees-on-6000-graduates/"
+    },
+    {
+     "title": "ThisDay (30 June 2026): Sokoto, Turkish varsities partner on transnational education",
+     "url": "https://www.thisdaylive.com/2026/06/30/sokoto-turkish-varsities-partner-on-transnational-education/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the idea of a Sokoto State University was conceived by Governor Aliyu Wamakko, who set up the Sokoto State University Implementation Committee in 2008. The committee was charged with planning the structure and facilities, with seeking Federal Government approval for Sokoto State to run its own university alongside the federally owned Usmanu Danfodiyo University, in which the article says indigenes of the state had been marginally placed under the federal character principle, and with establishing a School of Developmental Studies to run a one-year pre-degree programme. The article says approval was granted in 2009.",
+    "The Wikipedia infobox lists the university's Vice-Chancellors as Professor Nuhu Yaqub (2013 to 2017), Sani Muhammad Dangogo (2017 to 2022), Bashir Garba (2022 to 2024) and M. B. Yerima (2024 to present). It names the Chancellor as Alhaji Nuhu Sanusi, the Emir of Dutse. Tribune Online quotes Professor Yerima as saying that the governor expedited the appointment of the university's new Chancellor, Muhammadu Nuhu Sanusi.",
+    "In June 2026, ThisDay reported the Vice-Chancellor as saying the university was \"birthed about 12 years ago\" and as saying the university had made breakthroughs in research and staff development. That is his own assessment and we have not tested it against any ranking. His count of years differs from Wikipedia's 2009 establishment date, which we give above, and we cannot reconcile the two from the pages we read.",
+    "The Vice-Chancellor told journalists at a pre-convocation briefing that, when he took office, the last convocation had been held for the 2019/2020 academic session, and that the university's regulations allow certificates to be issued only after a convocation. According to Tribune Online, the combined 4th, 5th, 6th, 7th and 8th convocation was meant to clear that backlog, with graduates to receive their certificates immediately after the ceremony. ThisDay and New Telegraph call it the 8th combined convocation, scheduled for the Saturday of the week of 29 June 2026, with honorary doctorates for people who have contributed to the development of Sokoto, Zamfara, Kebbi and other states."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sokoto State University",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_State_University"
+    },
+    {
+     "title": "Tribune Online: Sokoto varsity set to clear convocation backlog, begin immediate certificate issuance",
+     "url": "https://tribuneonlineng.com/sokoto-varsity-set-to-clear-convocation-backlog-begin-immediate-certificate-issuance/"
+    },
+    {
+     "title": "ThisDay (30 June 2026): Sokoto, Turkish varsities partner on transnational education",
+     "url": "https://www.thisdaylive.com/2026/06/30/sokoto-turkish-varsities-partner-on-transnational-education/"
+    },
+    {
+     "title": "New Telegraph (30 June 2026): Sokoto varsity to confer degrees on 6,000 graduates",
+     "url": "https://newtelegraphng.com/sokoto-varsity-to-confer-degrees-on-6000-graduates/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "New Telegraph reports that the graduating students at the 2026 convocation came from the university's five faculties, and Wikipedia does not name them. Wikipedia instead lists courses the university offers, which we reproduce below in groups. The list may not be complete or current, so confirm the programmes and their faculties with the university."
+   ],
+   "items": [
+    {
+     "name": "Languages and humanities",
+     "detail": "Arabic Studies, English Language, Hausa, History and Islamic Studies."
+    },
+    {
+     "name": "Sciences",
+     "detail": "Biochemistry, Biotechnology, Biology, Chemistry, Industrial Chemistry, Mathematics, Industrial Mathematics, Microbiology, Physics, Plant Biology and Statistics."
+    },
+    {
+     "name": "Computing",
+     "detail": "Computer Science and Information Technology."
+    },
+    {
+     "name": "Social sciences and economics",
+     "detail": "Economics, Geography, Political Science and Sociology."
+    },
+    {
+     "name": "Education",
+     "detail": "Education Economics, Education and Biology, Education and Chemistry, Education and Computer Science, Education and Mathematics, Education and Physics, Educational Management, and Guidance and Counselling."
+    },
+    {
+     "name": "Integrated Science",
+     "detail": "Integrated Science."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sokoto State University",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_State_University"
+    },
+    {
+     "title": "New Telegraph (30 June 2026): Sokoto varsity to confer degrees on 6,000 graduates",
+     "url": "https://newtelegraphng.com/sokoto-varsity-to-confer-degrees-on-6000-graduates/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "According to the Registrar's notice for 2026, as reproduced by Myschool News on 6 August 2026, SSU's Post-UTME and Direct Entry screening for 2026 is done entirely online, and no Post-UTME examination is required of applicants at any time. Only candidates who complete the screening process will be considered for admission. Candidates apply through the university's application portal at applicant.safapply.com/ssu, enter their JAMB registration number to check their eligibility and course, review the course requirements under \"More information\", and then apply with a Google account or an e-mail account.",
+    "The application fee is ₦2,000, excluding transaction charges, paid on the portal before the application form opens. After completing the form the applicant previews it, can update it, and submits it. Enquiries go to info@ssu.edu.ng or admissions@ssu.edu.ng, or to the telephone numbers +234 806 901 7000 and +234 803 589 6931 given in the notice, which is signed by the Registrar, K. A. Nuhu. The notice also points candidates to the JAMB CAPS portal or a JAMB-accredited CBT centre.",
+    "The part of the notice we could read does not state the minimum UTME score or a programme cut-off table, so we quote none. The university sets and publishes its own requirements on the portal, so check them for your course. Myschool News's related-post list for the university also mentions notices from late October and early November 2026 about registration for new students and about certificate, diploma and part-time admission forms, which we did not read."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News (6 August 2026): SSU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/ssu-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule for SSU from the university or another verifiable source, so we do not quote a figure. The only fee we could verify is the ₦2,000 application fee in the 2026 notice, which excludes transaction charges. Check the Bursary or the student portal for tuition and other charges, and pay only through the official portal."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News (6 August 2026): SSU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/ssu-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "We could not find a sourced list of hostels, halls, clubs or sports facilities, so we name none. New Telegraph reports that the Vice-Chancellor praised the university's founder, Senator Aliyu Magatakarda Wamakko, for a constituency project to expand the university library, which he said would soon be completed, and that his vision is to turn the university into an entrepreneurship hub within ten years.",
+    "ThisDay reports the Vice-Chancellor as saying that a partnership with a Turkish university would open research and transnational education programmes to students and lecturers, including joint degrees certified by both institutions and faculty exchange. Tribune Online adds that talks with several diplomatic missions, including the Turkish Embassy, could open doors to academic collaboration and student exchange. These are plans announced by the Vice-Chancellor, and we have not seen the agreement itself."
+   ],
+   "sources": [
+    {
+     "title": "New Telegraph (30 June 2026): Sokoto varsity to confer degrees on 6,000 graduates",
+     "url": "https://newtelegraphng.com/sokoto-varsity-to-confer-degrees-on-6000-graduates/"
+    },
+    {
+     "title": "ThisDay (30 June 2026): Sokoto, Turkish varsities partner on transnational education",
+     "url": "https://www.thisdaylive.com/2026/06/30/sokoto-turkish-varsities-partner-on-transnational-education/"
+    },
+    {
+     "title": "Tribune Online: Sokoto varsity set to clear convocation backlog, begin immediate certificate issuance",
+     "url": "https://tribuneonlineng.com/sokoto-varsity-set-to-clear-convocation-backlog-begin-immediate-certificate-issuance/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. Tribune Online records one anecdote from the Vice-Chancellor, of a Political Science graduate who almost lost an admission to a United Kingdom university because he could not present his certificate before the university confirmed his graduation in writing. The report does not name him. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: Sokoto varsity set to clear convocation backlog, begin immediate certificate issuance",
+     "url": "https://tribuneonlineng.com/sokoto-varsity-set-to-clear-convocation-backlog-begin-immediate-certificate-issuance/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Mohammed Bello Yerima is the Vice-Chancellor. ThisDay (30 June 2026) and New Telegraph (30 June 2026) quote him as Vice-Chancellor at the pre-convocation briefing, with New Telegraph spelling his name Yarima, and Tribune Online carries his remarks in a similar report. Wikipedia lists M. B. Yerima as Vice-Chancellor from 2024, after Professor Bashir Garba. The directory row carries the same name.",
+    "We did not fetch a page that confirms the exact date of his appointment or whether he was first appointed in an acting capacity, so we give no date beyond the year 2024 that Wikipedia states."
+   ],
+   "sources": [
+    {
+     "title": "ThisDay (30 June 2026): Sokoto, Turkish varsities partner on transnational education",
+     "url": "https://www.thisdaylive.com/2026/06/30/sokoto-turkish-varsities-partner-on-transnational-education/"
+    },
+    {
+     "title": "New Telegraph (30 June 2026): Sokoto varsity to confer degrees on 6,000 graduates",
+     "url": "https://newtelegraphng.com/sokoto-varsity-to-confer-degrees-on-6000-graduates/"
+    },
+    {
+     "title": "Tribune Online: Sokoto varsity set to clear convocation backlog, begin immediate certificate issuance",
+     "url": "https://tribuneonlineng.com/sokoto-varsity-set-to-clear-convocation-backlog-begin-immediate-certificate-issuance/"
+    },
+    {
+     "title": "Wikipedia: Sokoto State University",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Sokoto and Sokoto State: history of the city and state",
+   "paragraphs": [
+    "Sokoto is a major city in the extreme north-west of Nigeria, near the confluence of the Sokoto and Rima rivers, according to Wikipedia. It is the modern capital of Sokoto State and was previously the capital of the north-western states. The article gives Sokoto's population as over 427,760 in 2006 and describes the city as known for trading sheepskins, cattle hides, leather crafts, kola nuts and goatskins. It is predominantly Muslim and an important seat of Islamic learning, and the Sultan who heads the caliphate is described as effectively the spiritual leader of Nigerian Muslims.",
+    "The article says the name Sokoto is the anglicised form of the local name Sakkwato, which it says is of Arabic origin and represents the word for market. The city is also known as Birnin Shaihu da Bello, \"City of Shaihu and Bello\", Shaihu being Sheikh Usman dan Fodio, founder of the Sokoto Caliphate, and Bello being his son and successor, Sultan Muhammad Bello.",
+    "Wikipedia says Sokoto had been used as early as October 1804 by Shehu Usmanu dan Fodio as the venue for a meeting with the vizier of King Yunfa, and that it was founded as a ribat, a military camp or frontier, in 1809, becoming the capital of the caliphate after the Shehu's death. A separate Wikipedia article says the caliphate was founded by Usman dan Fodio in 1804 during the Fulani jihads, that by 1837 it had a population of 10 to 20 million people, and that it was dissolved in 1903 when the British conquered the area and annexed it to the Northern Nigeria Protectorate. It says the last caliph, Attahiru, was killed by British forces that year.",
+    "According to the city article, Sokoto was at its peak of prosperity in the 1820s, when the explorer Hugh Clapperton visited in 1827 and was impressed. By the time Heinrich Barth arrived in 1853 the city was thinly inhabited and dilapidated, and Barth estimated the population in 1857 at only 20,000 to 22,000, though the market was still supplied. The article says the town dominates the broad lowland where the Rima and Sokoto rivers meet, at the junction of roads from Gobir in the north, Kebbi in the south and Zamfara in the east. In the early nineteenth century it was divided into wards such as Magajin Gari, Waziri, Sarkin Musulmi, Sarkin Adar, Magajin Rafi and Sarkin Zamfara, and the wall was extended in 1818.",
+    "On the state, Wikipedia says Sokoto State was created in 1976 from the bifurcation of the former North-Western State into Sokoto and Niger states, and that from about 1900 the British made Sokoto a province of the protectorate, with Gando later added as a sub-province, covering about 90,000 square kilometres and including the former Zamfara and Argungu or Kebbi kingdoms. The state article describes Sokoto as in the dry Sahel, with an annual average temperature of 28.3 degrees Celsius, the warmest months from February to April, when the city article says daytime temperatures can exceed 40 degrees, a rainy season from June to October, and a cold season from late October to February dominated by the harmattan wind.",
+    "Sokoto State is mainly populated by Hausa people, with Gobirawa found in Gobir and Isa, and most residents are Sunni Muslims with a Shia minority, according to the state article. Hausa and Fulani are the dominant languages, and over 80 per cent of the people practise agriculture. The city article lists millet, guinea corn, maize, rice, cassava, groundnuts and beans as subsistence crops and wheat, cotton and vegetables as cash crops, and mentions local crafts such as blacksmithing, weaving, dyeing, carving and leatherwork. It also says Eid-el-Fitri and Eid-el-Kabir are the two major festivals, and that traditional wrestling (Kokawa) and boxing (Dambe) are popular sports.",
+    "The state article says Sokoto is one of the poorest states in Nigeria, with about 80 per cent of the population in extreme poverty according to World Bank data from 2018. It lists Sokoto State University alongside Usmanu Danfodiyo University, the Shehu Shagari College of Education, Shehu Shagari University of Education, Umaru Ali Shinkafi Polytechnic and Northwest University as tertiary institutions in the state, and names Sadiq Abubakar III International Airport near Sokoto."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sokoto (city)",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_(city)"
+    },
+    {
+     "title": "Wikipedia: Sokoto State",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_State"
+    },
+    {
+     "title": "Wikipedia: Sokoto Caliphate",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia says an international airport lies about 10 kilometres south of Sokoto with regular connections to Abuja, Kano and Lagos, and that the city has no public transport system: most local travel is by moped taxis and, sometimes, tricycles, while buses and taxis are infrequent and used mainly between cities. The state article lists the A1 and A126 federal highways, the latter running south from Sokoto towards Gusau in Zamfara State. We could not verify the campus street address, the distance from the airport or the city centre, or transport fares from a source we fetched, so we do not give them. The university's e-mail addresses are info@ssu.edu.ng and admissions@ssu.edu.ng; confirm the address with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sokoto (city)",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_(city)"
+    },
+    {
+     "title": "Wikipedia: Sokoto State",
+     "url": "https://en.wikipedia.org/wiki/Sokoto_State"
+    },
+    {
+     "title": "Myschool News (6 August 2026): SSU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/ssu-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When was Sokoto State University established?",
+   "a": "Wikipedia says 2009, under Governor Aliyu Wamakko, after an implementation committee was set up in 2008."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Sokoto State University?",
+   "a": "Professor Mohammed Bello Yerima, quoted as Vice-Chancellor by ThisDay and New Telegraph in June 2026. Some reports spell the surname Yarima."
+  },
+  {
+   "q": "Is the SSU Post-UTME screening online?",
+   "a": "Yes. The 2026 notice says the screening is strictly online and no Post-UTME examination is required of applicants."
+  },
+  {
+   "q": "How much is the SSU application fee for 2026?",
+   "a": "₦2,000, excluding transaction charges, according to the Registrar's notice reproduced by Myschool News."
+  },
+  {
+   "q": "Where do I apply to SSU?",
+   "a": "Through the application portal at applicant.safapply.com/ssu, according to the 2026 notice."
+  },
+  {
+   "q": "How can I contact SSU admissions?",
+   "a": "By e-mail at info@ssu.edu.ng or admissions@ssu.edu.ng, according to the 2026 notice."
+  },
+  {
+   "q": "What was SSU's 8th combined convocation?",
+   "a": "A ceremony meant to clear a backlog of about seven years, with at least 6,000 graduands from five faculties expected, according to New Telegraph in June 2026."
+  },
+  {
+   "q": "When was SSU's last convocation before the backlog was cleared?",
+   "a": "The Vice-Chancellor told Tribune Online that the last one was held for the 2019/2020 academic session."
+  },
+  {
+   "q": "Who founded Sokoto State University?",
+   "a": "Senator Aliyu Magatakarda Wamakko, the governor in 2008 and 2009, according to Wikipedia and the Vice-Chancellor's remarks reported by New Telegraph."
+  },
+  {
+   "q": "Who is the Chancellor of SSU?",
+   "a": "Wikipedia names Alhaji Nuhu Sanusi, the Emir of Dutse. Tribune Online refers to the new Chancellor as Muhammadu Nuhu Sanusi."
+  },
+  {
+   "q": "What is the SSU motto?",
+   "a": "The Arabic motto means \"It all begins here!\", according to Wikipedia."
+  },
+  {
+   "q": "Where is Sokoto State University?",
+   "a": "In Sokoto, the capital of Sokoto State in north-western Nigeria."
+  },
+  {
+   "q": "What does the name Sokoto mean?",
+   "a": "Wikipedia says it is the anglicised form of Sakkwato, of Arabic origin and representing the word for market."
+  },
+  {
+   "q": "Who founded the Sokoto Caliphate?",
+   "a": "Usman dan Fodio, in 1804, according to Wikipedia."
+  },
+  {
+   "q": "When was Sokoto State created?",
+   "a": "In 1976, from the former North-Western State, which was split into Sokoto and Niger states, according to Wikipedia."
+  }
+ ]
+}

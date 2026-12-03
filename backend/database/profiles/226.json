@@ -1,0 +1,336 @@
+{
+ "id": 226,
+ "kind": "university",
+ "name": "Babcock University",
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Babcock University at a glance",
+   "paragraphs": [
+    "Babcock University is a private, Christian, co-educational university owned and run by the Seventh-day Adventist Church in Nigeria. Its main campus is at Ilishan-Remo in Ogun State, roughly halfway between Lagos and Ibadan, and it has a mini campus at Iperu, Remo. It is part of the Seventh-day Adventist education system, which Wikipedia describes as the world's second-largest Christian school system.",
+    "Babcock was among the first three private universities approved in Nigeria, announced on 20 April 1999, and traces its roots to the Adventist College of West Africa, founded in 1959. It runs undergraduate schools, a postgraduate school (from 2010) and a medical school (from January 2012), whose first doctors graduated in 2017 from what is now the Benjamin S. Carson (Snr) College of Health and Medical Sciences. Wikidata records 20,000 students (undated). The President and Vice-Chancellor is Professor Afolarin Olutunde Ojewole, inaugurated after his predecessor's tenure ended on 1 December 2025."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Babcock University",
+     "url": "https://en.wikipedia.org/wiki/Babcock_University"
+    },
+    {
+     "title": "Babcock University: Our History",
+     "url": "https://babcock.edu.ng/our-history"
+    },
+    {
+     "title": "Wikidata: Babcock University",
+     "url": "https://www.wikidata.org/wiki/Q653638"
+    },
+    {
+     "title": "New Telegraph: Babcock's new President unveils agenda",
+     "url": "https://newtelegraphng.com/babcocks-new-president-unveils-agenda-to-transform-varsity/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of Babcock University",
+   "paragraphs": [
+    "Babcock began on 17 September 1959 as the Adventist College of West Africa (ACWA), a senior college set up by the Seventh-day Adventist Church to train church workers from across West Africa. It opened with only seven ministerial students, who, according to Wikipedia, were hosted at the home of Chief Olufemi Okulaja. In 1966 it graduated its first Bachelor of Arts holders in its own name, by which time it also taught business administration and two-year pre-nursing courses. The university is named after David C. Babcock, the American missionary who pioneered the Adventist Church's work in Nigeria in 1914 from Erunmu in Oyo State.",
+    "In 1975 the college was renamed the Adventist Seminary of West Africa (ASWA). In 1983 local constraints forced it to phase out its bachelor's programmes in biology and business administration. In 1988 an affiliation with the Seventh-day Adventist Theological Seminary of Andrews University allowed it to offer a Master of Arts in Pastoral Ministry, and a Master of Arts in Religion followed in 1990. To gain national recognition it began seeking affiliation with the University of Ibadan as 'Babcock College'.",
+    "Before that affiliation was complete, the Federal Government named Babcock University one of Nigeria's first three private universities on 20 April 1999. On 10 May 1999, at a ceremony at the National Universities Commission in Abuja presided over by the Minister of Education, Sam Olaiya Oni, its Certificate of Registration No. 002 was handed over. The first 1,006 students arrived on 13 September 1999. The postgraduate school began in 2010 and the medical school in January 2012. Professor Ademola Tayo led the university for a decade before Professor Afolarin Ojewole succeeded him."
+   ],
+   "sources": [
+    {
+     "title": "Babcock University: Our History",
+     "url": "https://babcock.edu.ng/our-history"
+    },
+    {
+     "title": "Wikipedia: Babcock University – history",
+     "url": "https://en.wikipedia.org/wiki/Babcock_University"
+    },
+    {
+     "title": "New Telegraph: Babcock's new President unveils agenda",
+     "url": "https://newtelegraphng.com/babcocks-new-president-unveils-agenda-to-transform-varsity/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Schools and colleges",
+   "paragraphs": [
+    "Babcock organises its teaching into schools, which replaced its earlier faculty structure, plus a college for health and medical sciences and a postgraduate school. Its undergraduate pages name the schools listed below. The university keeps adding programmes in line with market demand. Recent additions include the Music and Creative Arts and Educational Foundations departments in the School of Education and Humanities. Babcock also runs entrepreneurship and innovation programmes, and a JUPEB foundation programme. Confirm current programmes on the admissions portal."
+   ],
+   "items": [
+    {
+     "name": "Benjamin S. Carson (Snr) College of Health and Medical Sciences",
+     "detail": "Including the medical school, whose first doctors graduated in 2017."
+    },
+    {
+     "name": "School of Nursing Sciences",
+     "detail": ""
+    },
+    {
+     "name": "School of Public and Allied Health",
+     "detail": ""
+    },
+    {
+     "name": "School of Computing and Engineering Sciences",
+     "detail": ""
+    },
+    {
+     "name": "School of Science and Technology",
+     "detail": ""
+    },
+    {
+     "name": "School of Education and Humanities",
+     "detail": ""
+    },
+    {
+     "name": "Veronica Adeleke School of Social Sciences",
+     "detail": "One of three schools created from the old faculty structure."
+    },
+    {
+     "name": "School of Management Sciences",
+     "detail": ""
+    },
+    {
+     "name": "School of Law and Security Studies",
+     "detail": ""
+    },
+    {
+     "name": "School of Postgraduate Studies",
+     "detail": "Began in the third quarter of 2010."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Babcock University: Undergraduate schools",
+     "url": "https://legacy.babcock.edu.ng/undergraduate"
+    },
+    {
+     "title": "Babcock University: Our History",
+     "url": "https://babcock.edu.ng/our-history"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "Admission to Babcock's undergraduate programmes is strictly through JAMB, by UTME or Direct Entry. For 2026/2027 the screening was open to candidates who chose Babcock as their first choice in the 2026 UTME, with a minimum cut-off of 170, as reported by Myschoolnews. Candidates who chose another institution may apply only after changing their first choice to Babcock at an accredited JAMB CBT centre. Applications are made on the admissions portal (admissions.babcock.edu.ng).",
+    "The minimum requirement for a first degree is five credits at GCE, SSCE, NECO or an equivalent, from no more than two sittings; Medicine requires one sitting only. The university advises candidates under 16 not to apply. Babcock also accepts inter-university transfer candidates, who must present their JAMB admission letter, academic transcript and an attestation letter from their previous institution, and foreign applicants who meet the general requirements and JAMB guidelines."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: Babcock releases 2026/2027 Post-UTME and DE screening form, cut-off 170",
+     "url": "https://myschoolnews.ng/babcock-university-releases-20262027-post-utme-and-direct-entry-screening-form-sets-cut-off-mark-at-170"
+    },
+    {
+     "title": "Legit.ng: Babcock unveils admission guidelines for 2026 UTME candidates",
+     "url": "https://www.legit.ng/people/1710530-babcock-university-unveils-admission-guidelines-2026-utme-candidates-warns-16-applicants/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "Babcock is a private university and charges tuition, but we could not find a published 2026/2027 fee schedule from the university or another verifiable source, so we do not quote a figure here. Ask the university's admissions office for the current schedule for your programme before accepting an offer."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Babcock University (private university)",
+     "url": "https://en.wikipedia.org/wiki/Babcock_University"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and the Adventist way of life",
+   "paragraphs": [
+    "Campus life at Babcock follows Seventh-day Adventist principles. The university community observes the Sabbath from sunset on Friday to sunset on Saturday, and its philosophy of education is described as Christ-centred, aiming at whole-person development, Bible-based values and selfless service. The new President's agenda promises holistic education that develops 'body, soul and mind' and builds character.",
+    "The main campus is at Ilishan-Remo and a mini campus operates at Iperu. The university library is the Laz Otti Library. A community leader from Ilishan made the 1982 appeal to the Seventh-day Adventist Mission that, according to Wikipedia, led to the establishment of Babcock University Teaching Hospital. We could not verify hostel names or prices from a reliable published source."
+   ],
+   "sources": [
+    {
+     "title": "Babcock University: About (Sabbath, philosophy of education)",
+     "url": "https://legacy.babcock.edu.ng/about"
+    },
+    {
+     "title": "Wikipedia: Ilishan-Remo",
+     "url": "https://en.wikipedia.org/wiki/Ilishan-Remo"
+    },
+    {
+     "title": "New Telegraph: Babcock's new President unveils agenda",
+     "url": "https://newtelegraphng.com/babcocks-new-president-unveils-agenda-to-transform-varsity/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia lists the following notable Babcock alumni. We include only people named there."
+   ],
+   "items": [
+    {
+     "name": "Davido",
+     "detail": "Musician and performer."
+    },
+    {
+     "name": "Shola Akinlade",
+     "detail": "Co-founder and CEO of Paystack and owner of Sporting Lagos Football Club."
+    },
+    {
+     "name": "Beverly Osu",
+     "detail": "Actress and model."
+    },
+    {
+     "name": "Olumide Oworu",
+     "detail": "Actor."
+    },
+    {
+     "name": "Debo Ogundoyin",
+     "detail": "Speaker of the Oyo State House of Assembly."
+    },
+    {
+     "name": "Adenike Akinsemolu",
+     "detail": "Environmental sustainability advocate, educator, author and social entrepreneur."
+    },
+    {
+     "name": "Aisha Ochuwa",
+     "detail": "Lawyer and entrepreneur."
+    },
+    {
+     "name": "Olamide Samuel",
+     "detail": "International security expert."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Babcock University – notable alumni",
+     "url": "https://en.wikipedia.org/wiki/Babcock_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The President and Vice-Chancellor: Professor Afolarin Olutunde Ojewole",
+   "paragraphs": [
+    "Professor Afolarin Olutunde Ojewole is Babcock's President and Vice-Chancellor. He was inaugurated at a ceremony at the Babcock Sports Complex, succeeding Professor Ademola Tayo, whose tenure ended on Monday 1 December 2025 after a decade of leadership in various roles at the university.",
+    "Ojewole is a pastor-scholar whose background spans estate management, religious studies, theology, biblical exegesis and ethics. He is a graduate of the University of Ife (now Obafemi Awolowo University) and of Andrews University in the United States. In his inaugural address he set out a five-pillar agenda, GRACE: Global relevance, Research focus, Adventist-rooted, Competent community and Entrepreneurship. He promised a revamped admissions system, faster transcripts, better meals, more international students, smart classrooms, renewable energy and stronger industry links, describing his mission as to 'build people'."
+   ],
+   "sources": [
+    {
+     "title": "New Telegraph: Babcock's new President unveils agenda to transform varsity",
+     "url": "https://newtelegraphng.com/babcocks-new-president-unveils-agenda-to-transform-varsity/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ilishan-Remo and the Remo Kingdom",
+   "paragraphs": [
+    "Ilishan-Remo (also spelled Ilisan) is a town in the Irepodun district of Ikenne Local Government Area, Ogun State, in Nigeria's rainforest belt. People here speak Yoruba, specifically the Ijebu dialect, and also their own very similar dialect, Ede Remo. The town's traditional ruler is the Olofin, and the community celebrates an annual Isanbi Day. Ilishan's notable sons include Professor John Olubi Sodipo, pioneer Vice-Chancellor of Ogun State University (now Olabisi Onabanjo University).",
+    "Ilishan is one of the towns of the Remo people, a distinct sub-group of the Yoruba who live in the Remo region of Ogun State, in towns such as Makun, Offin, Emuren and Ikenne and about 29 others. According to Wikipedia, Remoland was first settled in roughly the second half of the 15th century by people who trace their ancestry to Iremo in Ile-Ife. They share much of their culture with the neighbouring Ijebu Kingdom but have long seen themselves as separate, with their own kingdom and ruling dynasty since around the early 16th century.",
+    "The king of Remo is the Akarigbo. Four ruling families are eligible to wear his beaded crown, all descended from the first Akarigbo, a prince of the house of Oduduwa, and the current Akarigbo was crowned in 2017. His seat is in Sagamu, the Remo capital, a conurbation of 13 towns, including Makun, Offin, Epe, Ijoku and Latawa, on the Ibu River between Lagos and Ibadan. Sagamu was formed in the mid-19th century, and according to the Remo people's history in 1872, when small towns united for defence during the wars that followed the fall of the Oyo Empire. It controlled trade routes between the coast and the Yoruba interior until the British occupied it at the end of the 19th century.",
+    "Since the 1950s Sagamu has grown with its position between Ibadan and Lagos, from 114,300 people in 1995 to an estimated 228,382 in 2007, a figure some stakeholders say is too low. The region sits on large limestone deposits that supply its main industry, cement. It is also Nigeria's largest kola-nut collecting centre, supporting basket- and rope-making, and local farms grow cocoa and kola. For administration, the old Sagamu Local Government has been split into three council development areas, Sagamu West, Central and South, with 15 political wards. The climate is generally rainy and humid, with temperatures in the high 20s to low 30s °C and a sunnier dry season from January to April.",
+    "Ilishan lies in Ikenne Local Government Area, whose headquarters town, Ikenne, is the birthplace of the educator and social critic Tai Solarin. In 1956 he founded Mayflower School there, which today has about 15,000 students, boarding for about 5,000 and its own farm. After independence the Yoruba region, and Ogun in particular, was caught up in the conflict between the Obafemi Awolowo and Samuel Ladoke Akintola factions of the Action Group, the unrest known as 'Operation Wetie'. In July 1966 Nigeria's ruler, General Johnson Aguiyi-Ironsi, was assassinated in Ibadan in the second coup of that year, a prelude to the civil war.",
+    "Ogun State, created on 3 February 1976 from part of the old Western State, is nicknamed the 'Gateway State'. Its peoples are mainly Yoruba sub-groups, including the Egba, Ijebu, Remo, Awori and Yewa. Parts of the present state once lay within the Benin, Ijebu and Oyo kingdoms, and the western portion, home to the Egba and Yewa, belonged to Oyo until it sank into civil war. After the Berlin Conference of 1885, British control spread inland from Lagos, and the area became part of the Southern Nigeria Protectorate. Today Ogun is a major industrial hub, especially along the Lagos–Ibadan Expressway corridor, and it is known for crafts, textiles and the indigenous Ofada rice. With an estimated 6.4 million people in 2020, it is among Nigeria's fifteen most populous states."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ilishan-Remo",
+     "url": "https://en.wikipedia.org/wiki/Ilishan-Remo"
+    },
+    {
+     "title": "Wikipedia: Remo people",
+     "url": "https://en.wikipedia.org/wiki/Remo_people"
+    },
+    {
+     "title": "Wikipedia: Sagamu",
+     "url": "https://en.wikipedia.org/wiki/Sagamu"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to Babcock University",
+   "paragraphs": [
+    "Babcock's main campus is at Ilishan-Remo in Ikenne Local Government Area, Ogun State, roughly equidistant between Lagos and Ibadan. The mini campus is at Iperu, Remo. The nearby Remo capital, Sagamu, lies between Lagos and Ibadan, and the Lagos–Ibadan Expressway corridor runs through Ogun State.",
+    "Note that the university community observes the Sabbath from sunset on Friday to sunset on Saturday, so plan visits to offices for screening or transfers accordingly."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Babcock University",
+     "url": "https://en.wikipedia.org/wiki/Babcock_University"
+    },
+    {
+     "title": "Wikipedia: Sagamu",
+     "url": "https://en.wikipedia.org/wiki/Sagamu"
+    },
+    {
+     "title": "Babcock University: About",
+     "url": "https://legacy.babcock.edu.ng/about"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the Babcock University cut-off mark for 2026/2027?",
+   "a": "170. Candidates had to choose Babcock as first choice in the 2026 UTME, according to Myschoolnews."
+  },
+  {
+   "q": "Can I apply to Babcock if it was not my first choice?",
+   "a": "Yes, but you must first change your first-choice institution to Babcock at an accredited JAMB CBT centre."
+  },
+  {
+   "q": "What are Babcock's O'Level requirements?",
+   "a": "Five credits at GCE, SSCE, NECO or equivalent from no more than two sittings. Medicine requires one sitting only."
+  },
+  {
+   "q": "What is the minimum age for Babcock admission?",
+   "a": "Babcock advises candidates under 16 not to apply."
+  },
+  {
+   "q": "Does Babcock accept transfer students?",
+   "a": "Yes. Inter-university transfer candidates must present their JAMB admission letter, academic transcript and an attestation letter from their previous institution."
+  },
+  {
+   "q": "Does Babcock University offer Medicine?",
+   "a": "Yes. Its medical school began in January 2012 and produced its first graduates in 2017, within the Benjamin S. Carson (Snr) College of Health and Medical Sciences."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Babcock University?",
+   "a": "Professor Afolarin Olutunde Ojewole, President and Vice-Chancellor, who succeeded Professor Ademola Tayo after Tayo's tenure ended on 1 December 2025."
+  },
+  {
+   "q": "Who owns Babcock University?",
+   "a": "The Seventh-day Adventist Church in Nigeria. Babcock is a private Christian university."
+  },
+  {
+   "q": "When was Babcock University founded?",
+   "a": "It began on 17 September 1959 as the Adventist College of West Africa, and became one of Nigeria's first three private universities on 20 April 1999."
+  },
+  {
+   "q": "How much are Babcock University school fees?",
+   "a": "We could not verify a published 2026/2027 fee schedule. Ask the admissions office for the current schedule for your programme."
+  },
+  {
+   "q": "Which famous people attended Babcock University?",
+   "a": "Alumni include the musician Davido, Paystack co-founder Shola Akinlade, actress Beverly Osu and actor Olumide Oworu."
+  },
+  {
+   "q": "Does Babcock observe the Sabbath?",
+   "a": "Yes. The university community observes the Sabbath from sunset on Friday to sunset on Saturday."
+  },
+  {
+   "q": "Where is Babcock University located?",
+   "a": "At Ilishan-Remo, Ikenne LGA, Ogun State, roughly halfway between Lagos and Ibadan, with a mini campus at Iperu."
+  }
+ ]
+}

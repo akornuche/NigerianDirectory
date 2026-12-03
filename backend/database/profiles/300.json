@@ -1,0 +1,293 @@
+{
+ "id": 300,
+ "kind": "university",
+ "name": "Modibbo Adama University, Yola",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Modibbo Adama University, Yola at a glance",
+   "paragraphs": [
+    "Modibbo Adama University, Yola (MAU) is a federal university in Adamawa State, in north-eastern Nigeria. It was long known as Modibbo Adama University of Technology (MAUTECH), and Wikipedia says it was established in 1981 as one of four federal universities of technology set up to advance science-based research. Wikipedia places the campus at Girei, a town in Adamawa State, while the directory and many news reports call it by the name of the state capital, Yola. Its website is mau.edu.ng.",
+    "Wikidata records 13,181 students for 2019. A January 2026 report from the News Agency of Nigeria names Ibrahim Umar as Vice-Chancellor, speaking at a news conference to mark the 29th and 30th combined convocation ceremony."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    },
+    {
+     "title": "Wikidata: Modibbo Adama University, Yola (student count)",
+     "url": "https://www.wikidata.org/wiki/Q5440484"
+    },
+    {
+     "title": "Peoples Gazette (NAN, 28 January 2026): TETFund sponsored 185 staff in MAU Yola, says VC",
+     "url": "https://gazettengr.com/tetfund-sponsored-185-staff-in-mau-yola-says-vc/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university was established in 1981, and that its library was founded the same year by the civilian administration of President Shehu Shagari, with no books or journals inherited. The library began serving the university from a temporary building in April 1983.",
+    "In 1984 the university was merged with the University of Maiduguri and became that university's Modibbo Adama Campus (MACUM), and the library became a college library under the Ramat Library of Maiduguri. According to Wikipedia, the merger was reversed in 1988, when the university regained its autonomy and the library became a full university library.",
+    "Wikipedia says the name was changed to Modibbo Adama University of Technology, Yola (MAUTECH) in 2011, with the approval of President Goodluck Jonathan, effective 1 October 2011. It adds that President Muhammadu Buhari assented to the Modibbo Adama University Yola establishment bill on 6 January 2021. The university is named after Modibbo Adama, whom Wikipedia describes as a scholar, educator and the founder of the Fombina Kingdom, which is the present Adamawa Emirate.",
+    "Wikipedia says the university offers associate, bachelor's, master's and doctoral degrees and runs distance-learning programmes, as well as diploma and certificate programmes through its Consultancy Services Unit. The article describes seven faculties and a College of Medical Sciences, with the School of General Studies and School of Postgraduate Studies. A 2026 report quotes the Vice-Chancellor on 185 members of staff sponsored by the Tertiary Education Trust Fund for training."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    },
+    {
+     "title": "Peoples Gazette (NAN, 28 January 2026): TETFund sponsored 185 staff in MAU Yola, says VC",
+     "url": "https://gazettengr.com/tetfund-sponsored-185-staff-in-mau-yola-says-vc/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists the following academic groupings and programmes. Departments are added as new programmes are approved, so confirm yours on the university's website or JAMB brochure."
+   ],
+   "items": [
+    {
+     "name": "Social and Management Sciences",
+     "detail": "Accounting, Banking and Finance, Business Management, Management, Information Communication Technology and Artificial Intelligence."
+    },
+    {
+     "name": "Education",
+     "detail": "Agricultural, Biology, Business, Chemistry, Construction Technology, Electrical and Electronics Technology, Geography, Home Economics, Mathematics, Mechanical Technology, Physics and Statistics Education."
+    },
+    {
+     "name": "Physical Sciences",
+     "detail": "Industrial Chemistry, Geology, Mathematics, Physics, Chemistry, Statistics and Mathematics with Economics."
+    },
+    {
+     "name": "Life Sciences",
+     "detail": "Biochemistry, Microbiology, Zoology and Biotechnology."
+    },
+    {
+     "name": "Agriculture",
+     "detail": "Agriculture, Forestry and Wildlife Management, Fisheries and Soil Science."
+    },
+    {
+     "name": "Computing",
+     "detail": "Computer Science, Operations Research, Information Management Technology, Information Technology, and Library and Information Science."
+    },
+    {
+     "name": "Environmental Science",
+     "detail": "Architecture, Building, Industrial Design, Surveying and Geo-Informatics, and Urban and Regional Planning."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Agricultural, Chemical, Civil, Electrical and Electronic, and Mechanical Engineering, plus Food Science Technology."
+    },
+    {
+     "name": "Law",
+     "detail": "Common Law and Sharia Law."
+    },
+    {
+     "name": "College of Medical Sciences",
+     "detail": "Medicine and Surgery, and Nursing."
+    },
+    {
+     "name": "Other units",
+     "detail": "School of Postgraduate Studies and Centre for Distance Learning."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "MySchoolGist reports that MAU invited UTME and Direct Entry candidates to register for its 2026/2027 online screening from Monday 20 July 2026 to Thursday 10 September 2026. This is a news site's summary of the university's notice, not the notice itself, so read the portal's own instructions before you pay.",
+    "According to that report, a UTME applicant must have chosen MAU as first choice, scored at least 160 in the 2026 UTME, hold the O'Level subjects the programme requires in no more than two sittings, and have uploaded the SSCE result to the JAMB portal. Direct Entry applicants must also have chosen MAU as first choice and upload their A'Level and SSCE results to the JAMB profile. The report says candidates who chose another university may change to MAU through JAMB before registering. The screening fee was ₦2,000, not counting Remita, VAT and other charges.",
+    "Registration closed on 10 September 2026. We could not read an official programme-by-programme cut-off table, so we quote only the general UTME minimum from this report."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: MAU Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/mautech-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule from the university or another verifiable source, so we do not quote a figure here. The only fee we could verify is the ₦2,000 screening fee reported by MySchoolGist. Check the Bursary or the student portal for tuition and other charges."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: MAU Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/mautech-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the university library, founded in 1981, offers print and electronic resources, online databases, open educational resources and open-access journals, and runs branch libraries for the faculties of Agriculture, Engineering, Environmental Sciences, Management Sciences and Medical Sciences.",
+    "We could not find a sourced list of hostels, halls or clubs, so we do not name any. Wikipedia adds that the university's work is mostly in science and technology and that it has partnerships with foreign universities, companies, government bodies and non-governmental organisations, but it does not name them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Ibrahim Umar is named as Vice-Chancellor of Modibbo Adama University in a News Agency of Nigeria report published on 28 January 2026, which quotes him at the 29th and 30th combined convocation news conference in Yola. Wikipedia's infobox also names him.",
+    "MySchoolNews reports that the university elected Professor Ibrahim Umar, from the Faculty of Agriculture, as its new Vice-Chancellor. That article carries no date in the text we could read, so we cannot give the start of his tenure. The directory row carries the same name."
+   ],
+   "sources": [
+    {
+     "title": "Peoples Gazette (NAN, 28 January 2026): TETFund sponsored 185 staff in MAU Yola, says VC",
+     "url": "https://gazettengr.com/tetfund-sponsored-185-staff-in-mau-yola-says-vc/"
+    },
+    {
+     "title": "MySchoolNews: Professor Ibrahim Umar emerges as Modibbo Adama University new Vice Chancellor",
+     "url": "https://myschoolnews.ng/professor-ibrahim-umar-emerges-as-modibbo-adama-university-new-vice-chancellor"
+    },
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Yola and Adamawa: history of the area",
+   "paragraphs": [
+    "Yola, from the Fulfulde word that Wikipedia translates as \"Great Plain\" or \"Vast Plain Land\", is the capital and administrative centre of Adamawa State. The article says it stands on the Benue River and had 392,854 people at the 2006 census. It is split into two parts: the old town of Yola, where the Lamido of Adamawa lives, and Jimeta, about five kilometres to the north-west, which is the administrative and commercial centre. To the north lie the Mandara Mountains and to the south the Shebshi Mountains and Mount Dimlang, also called Vogel Peak.",
+    "Wikipedia says Yola was established in 1841, and the Adamawa State article states the same year for its founding by Modibbo Adama, a Fulani leader. Modibbo Adama, the article explains, was a regional leader of the Fulani jihad organised by Usman dan Fodio of Sokoto in 1804. He came from the region of Gurin, received a green flag for leading the jihad in his own country in 1806, and conquered many lands and peoples in the following years. In 1838 he moved his capital to Ribadu and in 1839 to Joboliwo, and in 1841 he founded Yola, where Wikipedia says he died in 1848. The university's article gives his dates as 1809–1847, so the two articles differ on the year of his death.",
+    "Before it became a state, Wikipedia says, Adamawa was a subordinate kingdom of the Sultanate of Sokoto that also included much of northern Cameroon. The rulers bear the title of emir, called lamido in Fulfulde. The article says forces from Germany and the British Empire defeated the emirate in the Adamawa Wars about ninety years after the jihad and divided the area. The British-controlled part, much of the west of present Adamawa, joined the Northern Nigeria Protectorate, while the German-controlled part became part of German Kamerun until Allied forces occupied it in the First World War. Eastern Adamawa then became part of the Northern Cameroons within the British Cameroons until a 1961 referendum led to a merger with Nigeria.",
+    "The Yola article says Yola was the capital of the Adamawa Emirate until the British took it over in 1901, and that the explorer Heinrich Barth was the first European to visit, in 1851, travelling by the Sahara route through Kukawa near Lake Chad. In 1893 a German explorer, Herr von Uechtritz, visited and wrote that the town stood on a level sandstone ridge with between twelve and fifteen thousand inhabitants. The article notes that Yola lay a little under 30 kilometres from the capital of the Bagale Chiefdom, which attacked it repeatedly.",
+    "After Nigerian independence in 1960, Wikipedia says the area was part of the Northern Region until 1967, when it became part of the North-Eastern State. When that state was split, Gongola State was formed on 3 February 1976. Fifteen years later Gongola was divided, with the south becoming Taraba State and the north becoming Adamawa State; the Yola article dates Adamawa's formation to 1991.",
+    "Geographically, the Adamawa State article says the state is one of the largest in Nigeria, about 36,917 square kilometres, bordered by Borno to the north-west, Gombe to the west and Taraba to the south-west, with its eastern border forming part of the national border with Cameroon. It is mountainous and crossed by the valleys of the Benue, Gongola and Yedsarem rivers. The Yola article says that the city has a tropical savanna climate with a wet season from May to October and an average annual rainfall of 872.4 millimetres, and that March and April are the hottest months.",
+    "Wikipedia describes the state economy as built on agriculture and livestock, with cash crops such as groundnut and beans and food crops such as rice, maize and sorghum, and vegetable gardening in the dry season around the River Yedseram. It says Adamawa has around 1.5 million cattle in one passage and 2.5 million in another, with cattle markets such as the Mubi International cattle market, so we do not give a single herd figure. The article also records that the Dangote group operates a sugar factory at Numan.",
+    "Yola is also the access point, Wikipedia says, to the Gashaka Gumpti Nature Reserve, the Mambilla Plateau and the Sukur cultural landscape, which it describes as Africa's first cultural landscape on the UNESCO World Heritage List. The article on Adamawa State records that the state has been badly affected by the Boko Haram insurgency, with attacks on Gombi, Mubi and Yola in January 2012, and that by 2014 it housed camps for an estimated 35,000 displaced people."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yola",
+     "url": "https://en.wikipedia.org/wiki/Yola,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Adamawa State",
+     "url": "https://en.wikipedia.org/wiki/Adamawa_State"
+    },
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia says the university is at Girei in Adamawa State, and the Yola article says the state is served by the Yola International Airport, which it describes as among the first airports built in Nigeria. We could not verify the distance from the airport or the city to the campus, or any transport fares, so we do not give them. Confirm the campus location and routes with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Modibbo Adama Federal University of Technology, Yola",
+     "url": "https://en.wikipedia.org/wiki/Modibbo_Adama_Federal_University_of_Technology,_Yola"
+    },
+    {
+     "title": "Wikipedia: Yola",
+     "url": "https://en.wikipedia.org/wiki/Yola,_Nigeria"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the MAU cut-off mark for 2026/2027?",
+   "a": "MySchoolGist reports a minimum of 160 in the 2026 UTME for screening. We could not read an official programme-by-programme table."
+  },
+  {
+   "q": "How much is the MAU Post-UTME form?",
+   "a": "₦2,000, not counting Remita, VAT and other charges, according to MySchoolGist's report on the 2026/2027 screening."
+  },
+  {
+   "q": "When did MAU Post-UTME registration run?",
+   "a": "From Monday 20 July 2026 to Thursday 10 September 2026, according to MySchoolGist."
+  },
+  {
+   "q": "Can I change to MAU if it was not my first choice?",
+   "a": "Yes. The report says candidates may change university and programme through JAMB before registering for MAU screening."
+  },
+  {
+   "q": "What are the MAU O'Level requirements?",
+   "a": "The relevant O'Level subjects for the programme, in no more than two sittings, with the SSCE result uploaded to the JAMB portal, according to the report."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of MAU?",
+   "a": "Professor Ibrahim Umar, named in a News Agency of Nigeria report of 28 January 2026. We could not verify when he took office."
+  },
+  {
+   "q": "When was MAU established?",
+   "a": "Wikipedia says 1981. It was merged with the University of Maiduguri in 1984 and regained autonomy in 1988."
+  },
+  {
+   "q": "Why is it called MAUTECH?",
+   "a": "The name became Modibbo Adama University of Technology in 2011, according to Wikipedia, which also records that the Modibbo Adama University Yola establishment bill was assented to on 6 January 2021."
+  },
+  {
+   "q": "Who was Modibbo Adama?",
+   "a": "A Fulani leader, scholar and founder of the Fombina Kingdom, now the Adamawa Emirate, after whom the university is named, according to Wikipedia."
+  },
+  {
+   "q": "Does MAU offer Medicine and Law?",
+   "a": "Yes. Wikipedia lists a College of Medical Sciences with Medicine and Surgery and Nursing, and Law with Common Law and Sharia Law."
+  },
+  {
+   "q": "How many students does MAU have?",
+   "a": "Wikidata records 13,181 students for 2019. We could not find a current figure."
+  },
+  {
+   "q": "Where is MAU located?",
+   "a": "Wikipedia places it at Girei, Adamawa State, near the state capital Yola."
+  },
+  {
+   "q": "When was Yola founded?",
+   "a": "1841, by Modibbo Adama, according to Wikipedia's articles on Yola and Adamawa State."
+  },
+  {
+   "q": "How many people live in Yola?",
+   "a": "392,854 at the 2006 census, according to Wikipedia."
+  },
+  {
+   "q": "What airport serves Yola?",
+   "a": "The Yola International Airport, which Wikipedia says is among the first airports built in Nigeria."
+  }
+ ]
+}

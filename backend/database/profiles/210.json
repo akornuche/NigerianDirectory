@@ -1,0 +1,288 @@
+{
+ "id": 210,
+ "kind": "university",
+ "name": "Achievers University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Achievers University at a glance",
+   "paragraphs": [
+    "Achievers University is a private university in Owo, Ondo State, in south-western Nigeria. Wikipedia says it was established in 2007, is accredited by the National Universities Commission, has the motto \"Knowledge, Integrity and Leadership\", and sprang from the Achievers Group of Education and Training Organization, which was based in Ibadan and owned and run by Hon. (Dr) Bode Ayorinde. It lists Mr Ayorinde as chairman, and the Guardian calls him Pro-Chancellor. The university's website is achievers.edu.ng.",
+    "Myschoolnews's 2026 admission report describes the university as the first private university in Ondo and Ekiti States. The Vice-Chancellor named in 2026 reports is Professor Omolola Irinoye. We could not find a published student-population figure, so we give none; Wikipedia says only that the university had graduated 14 sets of students as at 2025."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    },
+    {
+     "title": "The Guardian Nigeria: Achievers varsity Pro-Chancellor, returning VC commend Aremu, vow to sustain excellence",
+     "url": "https://guardian.ng/education/achievers-varsity-pro-chancellor-returning-vc-commend-aremu-vow-to-sustain-excellence/"
+    },
+    {
+     "title": "Myschoolnews (16 May 2026): Achievers University opens 2026/2027 UTME/Direct Entry admissions, releases full course list",
+     "url": "https://myschoolnews.ng/achievers-university-opens-20262027-utmedirect-entry-admissions-releases-full-course-list"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, the university is a private-sector initiative that commenced academic activities in the 2007–2008 session. It stands on land in the Idasen community of Owo, which the article says consists of Ulale 1, Ulale 11, Ulema, Ijegunma, Isijogun and Amurin Elegba. Wikipedia says it is owned by Hon. (Dr) Bode Ayorinde and other personalities among about 90 shareholders, and that its mission is to provide a supportive physical and academic environment for producing graduates who are self-reliant and productive.",
+    "The article records a setback in 2012. In July 2012, it says, the university was one of seven private universities whose operating licence was suspended in a clampdown on institutions offering unapproved or low-quality courses and substandard facilities, and the licence was restored on 17 July 2012 after an inspection by the National Universities Commission. It also reports that the College of Law commenced academic activities in 2018 and later secured accreditation from the Council of Legal Education, and that the College of Medicine began academic activities after NUC approval in October 2023.",
+    "Recent milestones are reported by the press. ThisDay reported on 30 April 2026 that the NUC granted full accreditation to seven programmes, following an assessment exercise in October and November 2025, in a letter dated 7 April 2026 signed by the Commission's Director of Accreditation, Engr. Abraham Chundusu, and that full accreditation is valid for five years. The Guardian reports that, during Professor Oyesoji Aremu's period as Acting Vice-Chancellor, from 1 December 2025 to 31 July 2026, the MBBS programme was accredited with an approved admission quota of 120 students, the inaugural lecture series was revived after a three-year hiatus, and the university began its registration process for the Times Higher Education World University Rankings. Wikipedia adds that in 2025 the university signed a memorandum of understanding with the Federal Medical Centre Owo and the Federal Ministry of Health designating the centre as a teaching hospital."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    },
+    {
+     "title": "ThisDay (30 April 2026): VC applauds NUC's accreditation of seven courses for Achievers University",
+     "url": "https://www.thisdaylive.com/2026/04/30/vc-applauds-nucs-accreditation-of-seven-courses-for-achievers-university/"
+    },
+    {
+     "title": "The Guardian Nigeria: Achievers varsity Pro-Chancellor, returning VC commend Aremu, vow to sustain excellence",
+     "url": "https://guardian.ng/education/achievers-varsity-pro-chancellor-returning-vc-commend-aremu-vow-to-sustain-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia lists the colleges below and sample programmes, while the 2026/2027 admission notice from Myschoolnews lists the programmes open for admission under faculty headings, including Basic Medical Sciences, Engineering and Technology, Medical Laboratory Science, Natural and Applied Sciences, and Social and Management Sciences. The two sources use \"college\" and \"faculty\" differently, so treat this as a guide and confirm the current structure with the university."
+   ],
+   "items": [
+    {
+     "name": "Medicine and health sciences",
+     "detail": "MBBS (Medicine and Surgery), Doctor of Physiotherapy, Pharm.D., Nursing Science, Medical Laboratory Science, Human Anatomy, Human Physiology, Public Health and Health Information Management, according to Wikipedia and the 2026/2027 notice."
+    },
+    {
+     "name": "Engineering and Technology",
+     "detail": "Electrical and Electronics, Computer, Mechanical, Mechatronics, Biomedical and Civil and Environmental Engineering, according to Wikipedia and the notice; Computer, Mechanical and Civil and Environmental Engineering were among the seven programmes fully accredited in 2026."
+    },
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Microbiology, Industrial Chemistry, Biochemistry, Computer Science, Geology, Plant Science and Biotechnology, and Remote Sensing and Geoscience Information System, according to Wikipedia and the notice."
+    },
+    {
+     "name": "Social and Management Sciences",
+     "detail": "Accounting, Business Administration, Banking and Finance, Economics, Political Science, International Relations, Public Administration, Sociology, Criminology and Security Studies and History, according to Wikipedia and the notice."
+    },
+    {
+     "name": "Law",
+     "detail": "LL.B. (Bachelor of Laws), a five-year programme according to Wikipedia, which says the College of Law began in 2018."
+    },
+    {
+     "name": "Education and Library Science",
+     "detail": "B.Ed. Guidance and Counselling and B.LIS. Library and Information Science, according to the 2026/2027 notice."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    },
+    {
+     "title": "Myschoolnews (16 May 2026): Achievers University opens 2026/2027 UTME/Direct Entry admissions, releases full course list",
+     "url": "https://myschoolnews.ng/achievers-university-opens-20262027-utmedirect-entry-admissions-releases-full-course-list"
+    },
+    {
+     "title": "ThisDay (30 April 2026): VC applauds NUC's accreditation of seven courses for Achievers University",
+     "url": "https://www.thisdaylive.com/2026/04/30/vc-applauds-nucs-accreditation-of-seven-courses-for-achievers-university/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "Myschoolnews reported on 16 May 2026 that Achievers University had opened undergraduate admissions for 2026/2027 to UTME and Direct Entry candidates nationwide. Admission requires a minimum UTME score of 150 as approved by JAMB and at least five credit passes in relevant subjects, including English Language and Mathematics, with Medicine and Surgery requiring the credits in a single sitting. Direct Entry applicants may qualify through A-Level, IJMB, JUPEB, ND, NCE, ATS, HND and relevant professional certificates, depending on the programme.",
+    "The application is online through the university's admission portal, with a non-refundable application fee of ₦25,000 paid through designated bank channels. The notice says screening was scheduled across centres in Owo, Ibadan, Ado-Ekiti, Abuja and Lagos, with a second screening on 21 August 2026 at the main centre; that date has passed, so check the portal for any later exercise. It also announces scholarships for early applicants in Education, Engineering, Basic Medical Sciences, Natural and Applied Sciences, and Social and Management Sciences."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews (16 May 2026): Achievers University opens 2026/2027 UTME/Direct Entry admissions, releases full course list",
+     "url": "https://myschoolnews.ng/achievers-university-opens-20262027-utmedirect-entry-admissions-releases-full-course-list"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 tuition schedule for Achievers University from the university or another verifiable source, so we quote no tuition figure. The one fee we can source is the non-refundable application fee of ₦25,000, reported by Myschoolnews on 16 May 2026. The same notice mentions scholarship opportunities for early applicants in several faculties, but gives no amounts. Confirm current charges with the Bursary and pay only through channels the university itself confirms."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews (16 May 2026): Achievers University opens 2026/2027 UTME/Direct Entry admissions, releases full course list",
+     "url": "https://myschoolnews.ng/achievers-university-opens-20262027-utmedirect-entry-admissions-releases-full-course-list"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia describes an urban campus in Owo. It says the library is in the main building and gives lending rules, four books for four weeks for staff and two books for two weeks for students, and opening hours of 8:00am to 7:00pm on weekdays; these details may have changed. It also says the sporting facilities include a main football field, a mini football field, two main basketball courts, two tennis courts and two volleyball courts, and that the hostels were built with their own sport facilities, including an extra basketball court, volleyball court and badminton court.",
+    "The Guardian's report on the end of the Acting Vice-Chancellor's tenure mentions a Green Care Initiative under which more than 130 trees were planted on campus, and the university's core values of Knowledge, Integrity and Leadership. These are statements by the university's leaders and the article's writer, and we have not inspected the campus. We could not find a sourced list of clubs or hostel names, so we name none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    },
+    {
+     "title": "The Guardian Nigeria: Achievers varsity Pro-Chancellor, returning VC commend Aremu, vow to sustain excellence",
+     "url": "https://guardian.ng/education/achievers-varsity-pro-chancellor-returning-vc-commend-aremu-vow-to-sustain-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not name individuals. Wikipedia says only that the university had graduated 14 sets of students as at 2025, and that it matriculated 1,133 newly admitted students, about 145 of them in MBBS, at its 18th matriculation ceremony on 31 January 2025. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Omolola Irinoye is the Vice-Chancellor. The Guardian reports that the returning Vice-Chancellor, Professor Irinoye, and the Pro-Chancellor, Professor Bode Ayorinde, praised Professor Oyesoji Aremu at a reception marking the end of his eight-month tenure as Acting Vice-Chancellor, which the article dates from 1 December 2025 to 31 July 2026, and that she resumed office after concluding official engagements at Obafemi Awolowo University, Ile-Ife. Wikipedia's infobox lists Professor Irinoye as Vice-Chancellor, with Professor Aremu as Acting Vice-Chancellor, and its text names her at the January 2025 matriculation. This directory's record carries the same name.",
+    "ThisDay's report of 30 April 2026 quotes Professor Aremu as Acting Vice-Chancellor when the seven programmes were accredited, so the Vice-Chancellor's title changed hands between the April and August 2026 reports. We did not find a page giving Professor Irinoye's date of appointment. Wikipedia lists Yakubu Dogara, the 14th Speaker of the House of Representatives, as Chancellor; we could not confirm this from a 2026 source."
+   ],
+   "sources": [
+    {
+     "title": "The Guardian Nigeria: Achievers varsity Pro-Chancellor, returning VC commend Aremu, vow to sustain excellence",
+     "url": "https://guardian.ng/education/achievers-varsity-pro-chancellor-returning-vc-commend-aremu-vow-to-sustain-excellence/"
+    },
+    {
+     "title": "ThisDay (30 April 2026): VC applauds NUC's accreditation of seven courses for Achievers University",
+     "url": "https://www.thisdaylive.com/2026/04/30/vc-applauds-nucs-accreditation-of-seven-courses-for-achievers-university/"
+    },
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Owo and Ondo State: history of the area",
+   "paragraphs": [
+    "Achievers University is in Owo, which Wikipedia describes as a city and local government area in Ondo State that, between 1400 and 1600 CE, was the capital of a Yoruba city-state. The local government area had a population of 222,262 at the 2006 census. In its oral tradition, according to the article, Owo traces its origins to Ile-Ife, and the founders were the sons of Odudua, the first ruler of Ile-Ife. Owo maintained virtual independence from the neighbouring kingdom of Benin, though it was on occasion required to give tribute, and the article says courtly culture flowed both ways between the two kingdoms, with Owo's ivory carvers appreciated at the Benin court and Benin's rulers importing Owo art objects in the seventeenth and eighteenth centuries.",
+    "Owo came under British rule in 1893, according to the article. In the 1947 Richards Constitution regions were established and Owo became part of the Western Region, and in 1951 the Action Group, led by Obafemi Awolowo, was inaugurated at the palace of the Olowo of Owo. After independence in 1960 it remained in the Western Region until 1967, when it became part of the Western State, and in 1976 it became part of the newly created Ondo State. The article says that in June 2022 at least 50 worshippers were killed in an attack on St Francis Catholic Church in Owo.",
+    "On culture, Wikipedia says Owo has the largest palace in Africa, the Aghofen, declared a national monument, built by Olowo Rerengejen in the fourteenth century with as many as 100 courtyards, each dedicated to a particular function and deity. The current Olowo is Ajibade Gbadegesin Ogunoye III, who has reigned since 12 July 2019, after Folagbade Olateru Olagbegi III (1999 to April 2019). The archaeology section says the Owo site was first excavated in 1969 to 1971 by Ekpo Eyo, that important discoveries include fifteenth-century terracotta sculptures, and that the Owo Museum, founded in 1968, houses many artefacts, reflecting the town's position between the art centres of Ife and Benin.",
+    "Geographically, Owo lies at the southern edge of the Yoruba Hills, at the intersection of roads from Akure, Kabba, Benin City and Siluko, around the halfway point between Ile-Ife and Benin City. The economy is agricultural, with yams, cassava, maize, okra, peppers, cocoa and cotton, along with timber, sawmilling and soya bean processing. Wikipedia describes a hot, muggy dry season and a warm, overcast wet season, with temperatures usually between about 18 and 32 degrees Celsius, and says the best time to visit is from early November to mid-February. The article names Achievers University and Rufus Giwa Polytechnic as higher institutions in the town, and schools such as Imade College, Owo High School, Methodist High School and St Louis Grammar School.",
+    "The Ondo State article says the state was created on 3 February 1976 from the former Western State, is nicknamed the Sunshine State, and has its capital at Akure. It borders Ekiti State to the north, Kogi State to the north-east, Edo State to the east, Delta State to the south-east, Ogun State to the south-west, Osun State to the north-west and the Atlantic Ocean to the south, and includes mangrove-swamp forest near the Bight of Benin. It says Ondo has eighteen local government areas, is predominantly Yoruba and that the vast majority of its people are Christians. Its economy includes cocoa, farming, asphalt mining and coastal activities, and it is home to the Idanre hills, the highest point in the western half of Nigeria at over 1,000 metres. Wikipedia lists tertiary institutions in the state including the Federal University of Technology Akure, Adekunle Ajasin University, the University of Medical Sciences in Ondo, Elizade University and Wesley University."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Owo",
+     "url": "https://en.wikipedia.org/wiki/Owo"
+    },
+    {
+     "title": "Wikipedia: Ondo State",
+     "url": "https://en.wikipedia.org/wiki/Ondo_State"
+    },
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places the university in Owo at about 7.174° N, 5.583° E, in the Idasen community. The Owo article says the town is at the intersection of roads from Akure, Kabba, Benin City and Siluko, and the Ondo State article describes the A122 highway running south-east from Osun State via Akure to Edo State, with the Owo–Emure road and the Owo–Obra road leaving it near Owo. It names Akure Airport as the state's airport. We could not verify the distance from Akure, the fare, or whether the university runs transport, so we give none. Confirm the route and campus entrance with the university before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Achievers University",
+     "url": "https://en.wikipedia.org/wiki/Achievers_University"
+    },
+    {
+     "title": "Wikipedia: Owo",
+     "url": "https://en.wikipedia.org/wiki/Owo"
+    },
+    {
+     "title": "Wikipedia: Ondo State",
+     "url": "https://en.wikipedia.org/wiki/Ondo_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Achievers University?",
+   "a": "In Owo, Ondo State, in the Idasen community, according to Wikipedia."
+  },
+  {
+   "q": "When was Achievers University established?",
+   "a": "In 2007, with academic activities starting in the 2007–2008 session, according to Wikipedia."
+  },
+  {
+   "q": "Who owns Achievers University?",
+   "a": "Wikipedia says it is owned by Hon. (Dr) Bode Ayorinde and other personalities among about 90 shareholders."
+  },
+  {
+   "q": "Is Achievers University a private university?",
+   "a": "Yes. Wikipedia calls it a private-sector initiative, and Myschoolnews describes it as the first private university in Ondo and Ekiti States."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Achievers University?",
+   "a": "Professor Omolola Irinoye, who resumed office after Professor Oyesoji Aremu's acting tenure ended on 31 July 2026, according to The Guardian."
+  },
+  {
+   "q": "Does Achievers University offer Medicine and Surgery?",
+   "a": "Yes. The Guardian reports MBBS accreditation with an approved admission quota of 120 students."
+  },
+  {
+   "q": "What programmes got full NUC accreditation in 2026?",
+   "a": "Medical Laboratory Science, Civil and Environmental Engineering, Computer Engineering, Mechanical Engineering, Microbiology, Criminology and Security Studies and Sociology, according to ThisDay."
+  },
+  {
+   "q": "What is the Achievers University UTME cut-off mark?",
+   "a": "A minimum UTME score of 150 as approved by JAMB, according to the 2026/2027 notice."
+  },
+  {
+   "q": "How much is the Achievers University application form?",
+   "a": "₦25,000, non-refundable, according to the 2026/2027 notice."
+  },
+  {
+   "q": "Where is Achievers University screening held?",
+   "a": "The notice lists Owo, Ibadan, Ado-Ekiti, Abuja and Lagos, with a second screening on 21 August 2026, which has passed."
+  },
+  {
+   "q": "How much are Achievers University school fees?",
+   "a": "We could not find a published tuition schedule, so we quote no figure."
+  },
+  {
+   "q": "Does Achievers University offer scholarships?",
+   "a": "Myschoolnews reports scholarships for early applicants in Education, Engineering, Basic Medical Sciences, Natural and Applied Sciences, and Social and Management Sciences."
+  },
+  {
+   "q": "What is the Achievers University motto?",
+   "a": "\"Knowledge, Integrity and Leadership\", according to Wikipedia."
+  },
+  {
+   "q": "Which teaching hospital does Achievers University use?",
+   "a": "Wikipedia says a 2025 memorandum of understanding designated the Federal Medical Centre Owo as a teaching hospital."
+  },
+  {
+   "q": "What is Owo known for?",
+   "a": "Wikipedia describes it as a former Yoruba city-state capital with the Aghofen palace, said to be the largest in Africa, and an archaeological record of fifteenth-century terracotta sculptures."
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "id": 303,
+ "kind": "university",
+ "name": "Nasarawa State University",
+ "updated": "2026-11-30",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Nasarawa State University at a glance",
+   "paragraphs": [
+    "Nasarawa State University, Keffi (NSUK) is a state government university in Keffi, Nasarawa State, in north-central Nigeria. Wikipedia says it was established under Nasarawa State Law No. 2 of 2001 and began work in February 2002 at the former College of Arts, Science and Technology (CAST), Keffi. Its website is nsuk.edu.ng.",
+    "The university has four campuses: the main campus at Keffi, a Lafia campus for agriculture, a Gudi campus for engineering and a Pyanku campus for continuing studies and IJMB. Wikidata records 22,148 students for 2019. According to a report on its March 2026 congregation, Professor Sa'adatu Hassan Liman is Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    },
+    {
+     "title": "Wikidata: Nasarawa State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q6966612"
+    },
+    {
+     "title": "Myschoolnews: NSUK Vice-Chancellor reports ₦2.4 billion revenue surge at 2nd University Congregation",
+     "url": "https://myschoolnews.ng/nsuk-vice-chancellor-reports-24-billion-revenue-surge-and-top-global-rankings-at-2nd-university-congregation"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of NSUK",
+   "paragraphs": [
+    "Wikipedia says the university was created by Nasarawa State Law No. 2 of 2001, passed by the State House of Assembly under the state's first democratically elected governor, Dr Abdullahi Adamu, but was 'born and sited' in February 2002 at the defunct College of Arts, Science and Technology in Keffi. It was founded with the aim of giving Nasarawa State indigenes a route to tertiary education, and it takes both full-time and part-time students. The state itself had been created on 1 October 1996, so the university is among the institutions the new state established soon after.",
+    "Wikipedia's article records a postgraduate faculty offering an MBA under the Department of Business Administration. A report on the university's second congregation, held on Wednesday 4 March 2026, says the Vice-Chancellor described a rise in internally generated revenue from ₦5.8 billion in 2024 to over ₦8.2 billion in 2025, announced the creation of NSUK Holdings Limited to manage its commercial ventures, and reported rankings that she said placed NSUK 8th in Nigeria and 2nd among state universities in the 2024 Times Higher Education table. These figures are the university's own claims as reported by Myschoolnews; we have not checked them against the rankings."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    },
+    {
+     "title": "Myschoolnews: NSUK Vice-Chancellor reports ₦2.4 billion revenue surge at 2nd University Congregation",
+     "url": "https://myschoolnews.ng/nsuk-vice-chancellor-reports-24-billion-revenue-surge-and-top-global-rankings-at-2nd-university-congregation"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and departments",
+   "paragraphs": [
+    "Wikipedia lists the faculties and departments below. The admission notice for 2026/2027 says Mass Communication has been unbundled into Journalism and Media Studies, Broadcasting and Public Relations, that the university does not offer Estate Management, and that Agriculture applicants must choose a specialised option, so check the current list before applying."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Administration",
+     "detail": "Business Administration, Public Administration, Accounting, Banking and Finance, Taxation, Marketing, Entrepreneurial Studies, Security and Investment Management."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "History, English Language, Linguistics, Religious Studies, French, Arabic, Theatre and Cultural Studies."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Mass Communication, Political Science, Economics, Sociology, Psychology."
+    },
+    {
+     "name": "Faculty of Natural and Applied Sciences",
+     "detail": "Biochemistry and Molecular Biology, Physics, Biological Sciences, Chemistry, Geology and Mining, Mathematical Sciences, Computer Science, Zoology, Plant Science, Statistics, Science Laboratory Technology."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Arts and Social Sciences, Educational Foundation, Science Technology and Mathematics, Special Education."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Private and Business Law, Public and International Law, Islamic Law and Jurisprudence."
+    },
+    {
+     "name": "Faculty of Environmental Science",
+     "detail": "Geography, Urban and Regional Planning, Architecture, Building Technology."
+    },
+    {
+     "name": "Faculty of Health Science",
+     "detail": "Community Health Science, Health Information Management, Environmental Health Science, Nutrition and Dietetics."
+    },
+    {
+     "name": "Faculty of Agriculture (Lafia campus)",
+     "detail": "Agronomy, Agricultural Economics and Extension, Animal Science, Home Science and Management, Forestry and Wildlife, Fisheries."
+    },
+    {
+     "name": "Faculty of Engineering (Gudi campus)",
+     "detail": "Civil, Chemical, Electrical and Electronics, Mechanical and Mining Engineering."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    },
+    {
+     "title": "Myschool News: NSUK Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/news/nsuk-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and cut-off marks",
+   "paragraphs": [
+    "The university's 2026/2027 Post-UTME/DE notice, signed by the Registrar, Dr Bala I. Ahmed II, says UTME candidates must have sat the 2026 UTME and chosen NSUK as first choice. The minimum UTME scores it sets are: Law 200; Civil, Chemical and Electrical Electronics Engineering and Community Health Science 180; Accounting, Business Administration, Environmental Health Management, Health Information Management, Nutrition and Dietetics, Computer Science, Cyber Security, Microbiology and Science Laboratory Technology 170; and 160 for all other programmes.",
+    "Candidates need at least five O'Level credits, including English and Mathematics, in not more than two sittings; Mathematics and French credits are waived for those applying for French. Direct Entry candidates need at least a Lower Credit in the National Diploma or the Nasarawa State University Diploma, a Merit in the NCE, or eight points in IJMB, plus the same O'Level credits. Direct Entry applicants for Community Health, Environmental Health Science and Health Information Management must be licensed by their professional bodies. The notice also requires all candidates to upload O'Level or A'Level results to their JAMB profile at an accredited CBT centre.",
+    "Applicants pay a ₦2,000 processing fee, create an account at ug.nsuk.edu.ng/application, select the 2026/2027 Post-UTME application, and enter their result scratch card details. The notice says to check back after 24 hours for the result and to print the application summary, that only candidates whose online screening succeeds will be considered, and that admissions must be accepted on the JAMB portal within four weeks or may be cancelled. We could not find the registration dates in the notice."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: NSUK Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/news/nsuk-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The only fee we could verify is the ₦2,000 Post-UTME processing fee in the 2026/2027 notice. We could not find a published schedule of NSUK tuition and other charges from the university, so we do not quote any."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: NSUK Post-UTME/DE 2026 cut-off mark, eligibility and registration details (reproducing the university's notice)",
+     "url": "https://myschool.ng/news/nsuk-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus and student life",
+   "paragraphs": [
+    "Wikipedia says the Keffi campus is the administrative headquarters, housing the Senate, the governing body, the Vice-Chancellor, the senior members of Senate and most faculties. Lafia, the state capital, has the Faculty of Agriculture; Gudi has the Faculty of Engineering; and Pyanku is the centre for continuing studies and IJMB. The March 2026 congregation report mentions NSUK Integrated Farms, NSUK Microfinance Bank and the Jose A. Centeno International Centre for Medical Geology Research, described there as the first facility of its kind globally; we have not verified that claim.",
+    "We could not verify hostel names, numbers or prices from a published source, so we do not list them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    },
+    {
+     "title": "Myschoolnews: NSUK Vice-Chancellor reports ₦2.4 billion revenue surge at 2nd University Congregation",
+     "url": "https://myschoolnews.ng/nsuk-vice-chancellor-reports-24-billion-revenue-surge-and-top-global-rankings-at-2nd-university-congregation"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni and staff",
+   "paragraphs": [
+    "Wikipedia lists these notable alumni. It also lists the writer Zaynab Alkali, who taught creative writing there, and Epiphany Azinge, who taught law, among its staff."
+   ],
+   "items": [
+    {
+     "name": "Sani Abdullahi Shinkafi",
+     "detail": "Politician."
+    },
+    {
+     "name": "Hajiya Hama Ali Muhammad",
+     "detail": "Public administrator."
+    },
+    {
+     "name": "Winifred Ekanem Oyo-Ita",
+     "detail": "Former Head of the Civil Service of the Federation."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor: Professor Sa'adatu Hassan Liman",
+   "paragraphs": [
+    "Professor Sa'adatu Hassan Liman is named as Vice-Chancellor of Nasarawa State University, Keffi, in Wikipedia and in a Myschoolnews report dated 7 March 2026 on the second University Congregation meeting, which she presided over on Wednesday 4 March 2026. In the report she calls her leadership a 'Sacred Trust'. She reported a rise in internally generated revenue and announced NSUK Holdings Limited.",
+    "The same report says the congregation observed a minute's silence for Ahmed Sarki Buhari, Managing Director of NSUK Microfinance Bank, who died on 2 March 2026. We could not verify the date she took office from a published source, so we do not state it."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: NSUK Vice-Chancellor reports ₦2.4 billion revenue surge at 2nd University Congregation",
+     "url": "https://myschoolnews.ng/nsuk-vice-chancellor-reports-24-billion-revenue-surge-and-top-global-rankings-at-2nd-university-congregation"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Keffi and Nasarawa State",
+   "paragraphs": [
+    "NSUK's main campus is in Keffi, a town and local government area in Nasarawa State, about 50 kilometres from Abuja. Wikipedia says the university lies along the Keffi–Akwanga expressway. The local government area covers 138 square kilometres and had 92,664 people at the 2006 census. Wikipedia lists its emir, Dr Shehu Cindo Yamusa III.",
+    "According to Wikipedia, Keffi was founded around 1802 by a Fulani warrior-leader, Abdu Zanga, who took the title of emir; his small dominion was subject to the Zaria emirate and paid it an annual tribute of slaves. In 1902 Keffi was the location of an incident that led to the British invasion of Northern Nigeria: the magaji, a representative of the Zaria sultan, killed a British officer, and when he found refuge in Kano, that became the pretext for Frederick Lugard to invade the northern caliphate.",
+    "Wikipedia's Nasarawa State article places this in a longer story. Before the early 1800s the area was split between small village-based states and parts of larger empires; the Fulani jihad then annexed the region and placed it under the Sokoto Caliphate as the vassal states of Keffi, Lafia and Nassarawa. British expeditions occupied it in the 1890s and 1900s and incorporated it into the Northern Nigeria Protectorate, which merged into British Nigeria in 1914. The area was in the Northern Region until 1967, then Benue-Plateau State, then Plateau State after 1976, until western Plateau was broken off to create Nasarawa State on 1 October 1996, under the Sani Abacha government. The state is named for the historic Nassarawa Emirate.",
+    "Nasarawa State has thirteen local government areas and its capital is Lafia, in the east; Wikipedia calls the Karu urban area, in the suburbs of Abuja along the western border with the Federal Capital Territory, a key economic centre. It estimates the population at about 2.5 million in 2016, making it the second least populous of the 36 states. The state is home to many ethnic groups, including the Eggon, Gwandara, Mada, Alago, Tiv, Idoma, Gbagyi, Bassa and Eloyi, with Hausa and Fulani living throughout; Islam and Christianity both have large followings. Farming is the base of the economy, with sesame, soybeans, groundnut, millet, maize and yam, and Wikipedia notes the ongoing conflict between herders and farmers, mainly over land.",
+    "Keffi's own economy, per Wikipedia, includes tin and columbite, crops such as millet, sorghum, yams and cotton, animal husbandry and handicrafts. The Keffi Cattle Market is described as drawing hundreds of thousands of buyers from across the country each year. The climate is tropical wet and dry (savanna), with an average annual temperature of about 30 °C; March is the hottest month and December the coolest, and the year divides into dry and wet seasons.",
+    "On the map, Wikipedia says Nasarawa State is bordered to the north by Kaduna State for 169 kilometres, to the east by Taraba (109 kilometres) and Plateau (219 kilometres), to the south by Benue (231 kilometres, mostly across the Benue River) and Kogi (83 kilometres across the river), and to the west by Kogi (68 kilometres) and the Federal Capital Territory (156 kilometres). The River Benue forms much of the southern border, the far north-east contains a small part of the Jos Plateau, and most of the state lies in the Guinean forest-savanna mosaic. It is the fifteenth largest state by area and, per Wikipedia, ranks nineteenth in the Human Development Index. For Keffi, Wikipedia's weather summary gives a hot season from late January to mid-April, a cool season from about 20 June to 11 October, and May as the cloudiest month, with the clearest skies in December."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Keffi",
+     "url": "https://en.wikipedia.org/wiki/Keffi"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "How to get to NSUK",
+   "paragraphs": [
+    "The main campus is in Keffi, along the Keffi–Akwanga expressway and about 50 kilometres from Abuja, according to Wikipedia. The Lafia, Gudi and Pyanku campuses are separate sites, so check which campus your programme uses: agriculture is at Lafia and engineering at Gudi.",
+    "We could not verify bus routes, fares or travel times from a published source, so we do not give any. Ask for Nasarawa State University, Keffi."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Keffi",
+     "url": "https://en.wikipedia.org/wiki/Keffi"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State University",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the NSUK cut-off mark for 2026/2027?",
+   "a": "It depends on the programme: 200 for Law, 180 for Civil, Chemical and Electrical Electronics Engineering and Community Health Science, 170 for programmes such as Accounting, Computer Science and Microbiology, and 160 for all others."
+  },
+  {
+   "q": "Must NSUK be my first choice?",
+   "a": "Yes. The 2026/2027 notice says UTME candidates must have chosen NSUK as first choice."
+  },
+  {
+   "q": "How much is the NSUK Post-UTME fee?",
+   "a": "₦2,000, according to the university's notice."
+  },
+  {
+   "q": "Where do I register for NSUK Post-UTME?",
+   "a": "At ug.nsuk.edu.ng/application, by creating an account and selecting the 2026/2027 Post-UTME application."
+  },
+  {
+   "q": "What Direct Entry qualifications does NSUK accept?",
+   "a": "A Lower Credit in the National Diploma or NSUK Diploma, a Merit in NCE, or eight points in IJMB, plus five O'Level credits."
+  },
+  {
+   "q": "Does NSUK offer Estate Management?",
+   "a": "No. The notice says it does not, and advises affected candidates to change to Building Technology or Architecture."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of NSUK?",
+   "a": "Professor Sa'adatu Hassan Liman, who presided over the second University Congregation on 4 March 2026. We could not verify when she took office."
+  },
+  {
+   "q": "When was NSUK established?",
+   "a": "Under Nasarawa State Law No. 2 of 2001, according to Wikipedia, and it began in February 2002 at the former College of Arts, Science and Technology, Keffi."
+  },
+  {
+   "q": "How many campuses does NSUK have?",
+   "a": "Four: Keffi, Lafia, Gudi and Pyanku."
+  },
+  {
+   "q": "Where is the Faculty of Engineering at NSUK?",
+   "a": "On the Gudi campus, according to Wikipedia."
+  },
+  {
+   "q": "How far is Keffi from Abuja?",
+   "a": "About 50 kilometres, according to Wikipedia."
+  },
+  {
+   "q": "Who are famous NSUK alumni?",
+   "a": "Wikipedia lists Sani Abdullahi Shinkafi, Hajiya Hama Ali Muhammad and Winifred Ekanem Oyo-Ita."
+  }
+ ]
+}
