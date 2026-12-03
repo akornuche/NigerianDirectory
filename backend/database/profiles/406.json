@@ -1,0 +1,279 @@
+{
+ "id": 406,
+ "kind": "university",
+ "name": "Coal City University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Coal City University at a glance",
+   "paragraphs": [
+    "Coal City University, abbreviated CCU, is a private, non-profit, co-educational university in Enugu, the capital of Enugu State in south-eastern Nigeria. Its homepage describes it as a not-for-profit private university established in 2016 and says it aims to give education of international standard at a significantly lower cost than studying abroad. Wikipedia says the university has two campuses, one at Emene and one at Independence Layout, spread over 432 acres, and lists its faculties as Natural and Applied Sciences, Education, and Arts, Social and Management Sciences.",
+    "In June 2026 the university's Vice-Chancellor told journalists, as reported by the Guardian, that all 26 academic programmes the university currently offers have received the appropriate approvals and accreditation from the National Universities Commission (NUC). The homepage carries a notice, for the 2026/2027 admission exercise, warning applicants against people who claim to facilitate or guarantee admission."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Coal City University",
+     "url": "https://en.wikipedia.org/wiki/Coal_City_University"
+    },
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    },
+    {
+     "title": "Guardian (22 June 2026): VC urges FG to rethink policies on private universities",
+     "url": "https://guardian.ng/education/vc-urges-fg-to-rethink-policies-on-private-universities/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Coal City University takes its name from Enugu's nickname, the Coal City, which Wikipedia's article on the city says comes from the coal mining that drove the city's growth in the early twentieth century. The university says it was established in 2016, and Wikipedia gives the same year. The university's Vice-Chancellor's office page describes the current Vice-Chancellor as the second holder of the post. We did not read a source on the first Vice-Chancellor, so we name nobody and give no tenure.",
+    "Allschool.ng reported that the NUC confirmed full accreditation of six programmes on 25 April 2022, following an accreditation exercise in October and November 2021: Public Administration, Microbiology, International Relations, Mass Communication, Psychology and Sociology. Wikipedia says the Social Science and Political Science programmes were given full accreditation in 2024 with a score of 84.40 per cent, in a letter dated between 10 and 12 December 2024. We could not read the NUC's own notices, so we attribute both claims to those sources.",
+    "In June 2026 the university was in the news. The university's homepage lists a press statement responding to a Sahara Reporters publication about it, and New Telegraph and the Guardian reported that at a press conference in Enugu the Vice-Chancellor rejected allegations that staff salaries were unpaid and that staff had gone on strike, saying the university had a stable academic calendar and had never had a staff strike. The Vice-Chancellor also said management had suspended staff and students involved in an incident on 10 June 2026 and set up a review committee. We have not read the original allegations and take no position on them; the points above are the university's own account."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Coal City University",
+     "url": "https://en.wikipedia.org/wiki/Coal_City_University"
+    },
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    },
+    {
+     "title": "Allschool.ng: Coal City University obtains NUC full accreditation for programmes (April 2022)",
+     "url": "https://allschool.ng/coal-city-university-obtains-nuc-full-accreditation-for-programmes/"
+    },
+    {
+     "title": "New Telegraph (23 June 2026): Coal City Varsity Clarifies Media Reports, Strengthens Transparency Framework",
+     "url": "https://newtelegraphng.com/coal-city-varsity-clarifies-media-reports-strengthens-transparency-framework/"
+    },
+    {
+     "title": "Guardian (22 June 2026): VC urges FG to rethink policies on private universities",
+     "url": "https://guardian.ng/education/vc-urges-fg-to-rethink-policies-on-private-universities/"
+    },
+    {
+     "title": "Coal City University: Office of the Vice-Chancellor",
+     "url": "https://ccu.edu.ng/?p=1819"
+    },
+    {
+     "title": "Wikipedia: Enugu (city)",
+     "url": "https://en.wikipedia.org/wiki/Enugu_(city)"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists three academic divisions, the Faculty of Natural and Applied Sciences, the Faculty of Education and the Faculty of Arts, Social and Management Sciences, but also says the university has 'over 800 students in its 10 faculties', which the two statements do not reconcile, so we take the three-faculty list as the working structure and ask applicants to confirm it with the university. The homepage advertises Health Sciences programmes in Nursing, Medical Laboratory Science and Radiography and Radiation Science."
+   ],
+   "items": [
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Wikipedia lists Biochemistry, Biology, Chemistry, Computer Science, Mathematics, Microbiology, Physics and Statistics among the courses."
+    },
+    {
+     "name": "Arts, Social and Management Sciences",
+     "detail": "Accounting, Business Administration, Criminology and Security Studies, Economics, English and Literary Studies, History and Diplomatic Studies, International Relations, Marketing, Mass Communication, Political Science, Psychology, Public Administration, Religious Studies, Sociology and Taxation, according to Wikipedia."
+    },
+    {
+     "name": "Education",
+     "detail": "Early Childhood Education, Primary Education Studies, Educational Management, Guidance and Counselling, Business Education and a series of 'Education and' subject combinations in Biology, Chemistry, Computer Science, Economics, English, History, Mathematics, Physics, Political Science, Religious Studies and Social Studies, according to Wikipedia."
+    },
+    {
+     "name": "Health Sciences",
+     "detail": "The homepage lists Nursing, Medical Laboratory Science and Radiography and Radiation Science in a Health Sciences announcement."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Coal City University",
+     "url": "https://en.wikipedia.org/wiki/Coal_City_University"
+    },
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The homepage tells candidates to choose Coal City University as their first choice when registering for JAMB's Universal Tertiary Matriculation Examination (UTME), and says admission is communicated through the university's designated admission portal and the applicant's registered email address. We could not find a published list of subject requirements, UTME cut-off marks or Direct Entry rules that we could read, so we state none.",
+    "The 2026/2027 notice on the homepage tells applicants not to pay anyone on the basis of a personal request, phone call, WhatsApp message or social media message, not to share admission credentials with unauthorised persons, and to verify any information about admission or fees through official channels. That is useful advice for any applicant to a Nigerian private university."
+   ],
+   "sources": [
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule for Coal City University on the pages we could read, so we state none. The homepage says the university aims to cost significantly less than studying abroad but gives no figures. The Guardian report quotes the Vice-Chancellor as saying private universities do not receive TETFund support and that the university's students are not eligible for NELFUND student loans, which matters for students who plan to rely on those funds. Ask the Bursary for a written schedule for your programme before paying."
+   ],
+   "sources": [
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    },
+    {
+     "title": "Guardian (22 June 2026): VC urges FG to rethink policies on private universities",
+     "url": "https://guardian.ng/education/vc-urges-fg-to-rethink-policies-on-private-universities/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The homepage describes small class sizes, hands-on workshops from the first day, and a result validation window in which students can request remarking of scripts if there is a misunderstanding. These are the university's own claims, and we found no independent account of campus life. The homepage also lists an alumni dinner lecture by Frank Nweke Jr, and a notice about its 2026/2027 admission process. We found no sourced detail on hostels, clubs or sports, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. The homepage mentions an alumni dinner, with a lecture by Frank Nweke Jr, but does not name graduates. The Vice-Chancellor told the Guardian that many graduates were already doing postgraduate study at universities abroad, which is the university's own statement and carries no names."
+   ],
+   "sources": [
+    {
+     "title": "Coal City University website (homepage and notices, read December 2026)",
+     "url": "https://www.ccu.edu.ng"
+    },
+    {
+     "title": "Guardian (22 June 2026): VC urges FG to rethink policies on private universities",
+     "url": "https://guardian.ng/education/vc-urges-fg-to-rethink-policies-on-private-universities/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Afam Icha Ituma, who is also written Afam Icha-Ituma. The university's Office of the Vice-Chancellor page describes him as the second Vice-Chancellor, with a B.Sc. from the Enugu State University of Science and Technology, an MBA from Leicester and a PhD from Brunel, and says that before his appointment he was Dean of the Faculty of Management and Social Sciences at Alex Ekwueme Federal University, Ndufu-Alike in Ebonyi State. New Telegraph (23 June 2026) and the Guardian (22 June 2026) both report him addressing journalists in Enugu as Vice-Chancellor, which is the dated evidence that he was in post in mid-2026. Wikipedia also names him as Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Coal City University: Office of the Vice-Chancellor",
+     "url": "https://ccu.edu.ng/?p=1819"
+    },
+    {
+     "title": "New Telegraph (23 June 2026): Coal City Varsity Clarifies Media Reports, Strengthens Transparency Framework",
+     "url": "https://newtelegraphng.com/coal-city-varsity-clarifies-media-reports-strengthens-transparency-framework/"
+    },
+    {
+     "title": "Guardian (22 June 2026): VC urges FG to rethink policies on private universities",
+     "url": "https://guardian.ng/education/vc-urges-fg-to-rethink-policies-on-private-universities/"
+    },
+    {
+     "title": "Wikipedia: Coal City University",
+     "url": "https://en.wikipedia.org/wiki/Coal_City_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Enugu: history of the area",
+   "paragraphs": [
+    "Coal City University is in Enugu, which Wikipedia describes as the capital of Enugu State, in the south-east of Nigeria, with an estimated population of 876,000 in 2024 across the Enugu East, Enugu North and Enugu South local government areas. The name comes from the Igbo words Enu Ugwu, meaning hill top, which describes the hilly setting. The city acquired township status in 1917 and was called Enugwu-Ngwo, then renamed Enugu in 1928 as it expanded into land owned by other communities.",
+    "The article says the first settlement in the area was the small Nike village of Ogui, and that the Nike were allied to the Aro, whose confederacy (1690 to 1901) controlled the slave trade in the area. A British campaign against Arochukwu began on 1 December 1901 and ended with the Aro defeat on 24 March 1902. Europeans first arrived in 1903 under the geologist Albert Ernest Kitson, who found coal by 1909 under the village of Enugwu Ngwo, and by 1913 the coal was confirmed to be commercially viable.",
+    "In 1915 the British began talks to acquire the land for the Eastern Line railway and a colliery. The first mine, at Udi, opened in 1915 and closed two years later, to be replaced by the Iva Valley mine, and the railway linking Enugu to Port Harcourt was completed in 1916 so that coal could be exported through that port. Wikipedia says Enugu became one of the few cities in West Africa created explicitly through contact with Europeans, and that in 1916 the colonial government reserved parts of it for Europeans. That area, north of the Ogbete River, became the Government Reserved Area, while the African section lay to the south, and the city gained township status in 1917.",
+    "Enugu became a municipality in 1956. On 27 May 1967 it became the capital of East Central State, and on 30 May 1967 it was declared the capital of the short-lived Republic of Biafra. It resumed as the capital of East Central State in 1970, became capital of Anambra State in 1976 and then, on 27 August 1991, capital of the newly created Enugu State when Anambra was divided.",
+    "Culture and education add to the picture. The article names two annual Igbo festivals in Enugu, the Mmanwu masquerade festival in November at the Nnamdi Azikiwe Stadium and the new yam festival, iwa ji, between August and October. It names Enugu Rangers as the city's Nigerian Premier League club and says Enugu co-hosted the 2009 FIFA U-17 World Cup. It lists the Enugu State University of Science and Technology, the University of Nigeria's Enugu campus and the Institute of Management and Technology as the three main tertiary institutions, with Godfrey Okoye University, Caritas University, Renaissance University and Coal City University also in the area.",
+    "On economy, Wikipedia says coal mining in the Udi plateau drove the city's growth and that the Nigerian Coal Corporation has been based in Enugu since 1950, but that by 2005 coal mining was no longer the main source of income and mines lay unused. It lists three main markets, Ogbete, Awkunanaw and New Market, and local industries including brewing, soft-drink bottling, a Mercedes assembly plant and steel and cement production. Wikipedia describes the city's early architecture as very European, with English cottage and Victorian houses for Europeans and colonial civil servants, and cites the Holy Ghost Cathedral among colonial-era churches. Its tallest building in the central business district is the six-storey African Continental Bank tower, opened on 30 April 1959, and the seven-storey Hotel Presidential in the Independence Layout opened in August 1963 with 100 rooms. The article says most of the coal mines on the city's outskirts, such as those in the Iva Valley, are closed, and that the former Onyeama and Okpara mines are open to public visits. It says Enugu has a tropical savanna climate with about 2,000 millimetres of rain a year and a dusty Harmattan wind in December and January, and that the city's tech ecosystem is rated fourth in Nigeria and ninth in West Africa, though it does not say by whom."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Enugu (city)",
+     "url": "https://en.wikipedia.org/wiki/Enugu_(city)"
+    },
+    {
+     "title": "Wikipedia: Coal City University",
+     "url": "https://en.wikipedia.org/wiki/Coal_City_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to Coal City University",
+   "paragraphs": [
+    "Wikipedia says the university has two campuses, at Emene and at Independence Layout, both in Enugu. We did not find a sourced street address, route description, fares or university transport, so we give none; ask the university which campus your programme uses before you travel. For context on the city, Wikipedia says the Eastern Line railway connected Enugu to Port Harcourt in 1916 and later to Kaduna, and lists Ogbete Market among the busiest commercial areas."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Coal City University",
+     "url": "https://en.wikipedia.org/wiki/Coal_City_University"
+    },
+    {
+     "title": "Wikipedia: Enugu (city)",
+     "url": "https://en.wikipedia.org/wiki/Enugu_(city)"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Coal City University?",
+   "a": "In Enugu, Enugu State, with campuses at Emene and Independence Layout, according to Wikipedia."
+  },
+  {
+   "q": "Is Coal City University private?",
+   "a": "Yes. Its homepage describes it as a not-for-profit private university established in 2016."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Coal City University?",
+   "a": "Professor Afam Icha Ituma, reported as Vice-Chancellor by New Telegraph on 23 June 2026 and the Guardian on 22 June 2026."
+  },
+  {
+   "q": "Is the current Vice-Chancellor the first at Coal City University?",
+   "a": "No. The university's Office of the Vice-Chancellor page describes the current office-holder as the second Vice-Chancellor."
+  },
+  {
+   "q": "Is Coal City University accredited by the NUC?",
+   "a": "The Vice-Chancellor told the Guardian in June 2026 that all 26 programmes have NUC approval and accreditation."
+  },
+  {
+   "q": "What courses does Coal City University offer?",
+   "a": "Wikipedia lists courses in Natural and Applied Sciences, Education and Arts, Social and Management Sciences; the homepage adds Nursing, Medical Laboratory Science and Radiography."
+  },
+  {
+   "q": "Does Coal City University offer Nursing?",
+   "a": "Its homepage announces Nursing, Medical Laboratory Science, and Radiography and Radiation Science."
+  },
+  {
+   "q": "How do I apply to Coal City University?",
+   "a": "Choose it as your first choice in JAMB UTME, and check the admission portal and your registered email for admission communication, according to the homepage."
+  },
+  {
+   "q": "How much are Coal City University school fees?",
+   "a": "We could not find a published schedule, so we state none. Ask the Bursary in writing."
+  },
+  {
+   "q": "Can Coal City University students use NELFUND?",
+   "a": "The Vice-Chancellor told the Guardian that the university was told students of private institutions are not eligible for NELFUND, and that this is discouraging."
+  },
+  {
+   "q": "Why is Enugu called the Coal City?",
+   "a": "Wikipedia says its economy in the early twentieth century depended on coal mining on the Udi plateau."
+  },
+  {
+   "q": "When was Enugu State created?",
+   "a": "On 27 August 1991, when Anambra State was divided, according to Wikipedia."
+  }
+ ]
+}

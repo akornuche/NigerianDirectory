@@ -1,0 +1,287 @@
+{
+ "id": 321,
+ "kind": "university",
+ "name": "Ritman University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Ritman University at a glance",
+   "paragraphs": [
+    "Ritman University is a privately owned and managed university in Ikot Ekpene, Akwa Ibom State, in the south-south of Nigeria. Wikipedia says the National Universities Commission granted it an operational licence on 5 March 2015 and that it began academic activities on 23 November 2015. It was founded by Emmanuel Ibok Essien, a former senator who represented the North West Senatorial District of Akwa Ibom State in the fourth National Assembly, between 1999 and 2003. Wikipedia describes it as an entrepreneurship university and gives its colours as orange and black.",
+    "Two sources give the motto in slightly different words. Wikipedia's infobox gives 'Knowledge for Development', while a news report on the October 2025 change of management quotes the new Vice-Chancellor pledging to uphold the university's motto, 'Building Knowledge for Development'. We show both and have not seen the motto on an official crest. Wikipedia estimates the student population at about 1,000 students, but the article does not date that estimate, so treat it as approximate.",
+    "The university's own website describes Ritman University in Ikot Ekpene, Akwa Ibom, as having six faculties and 40 areas of study. That is how the site describes itself in its page metadata, which is the only part of the site our tools could read because its pages are built by scripts. Wikipedia, by contrast, says the university has three faculties. We report both figures and explain the difference in the faculties section below. This page is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Daybreak: Ritman varsity appoints new mgt team as pioneer VC bows out (published 13 October 2025)",
+     "url": "https://daybreak.ng/ritman-varsity-appoints-new-mgt-team-as-pioneer-vc-bows-out/"
+    },
+    {
+     "title": "Ritman University website (page metadata, read December 2026)",
+     "url": "https://ritmanuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, the National Universities Commission granted Ritman University its operational licence on 5 March 2015, and academic activities began on 23 November 2015. A news report on the October 2025 change of management says the university's pioneer Vice-Chancellor, Professor Celestine A. Ntuen, steered it from its inception in November 2015 to the date of that report.",
+    "Wikipedia says the founder, Senator Emmanuel Ibok Essien, established the university in what he described as a response to the yearning of renascent Africans for an entrepreneurial university that develops the mind for total productivity, inculcates positive values and offers resources for navigating the world with ease. The October 2025 reports name Senator Emmanuel Ibok-Essien as the Visitor of the university, and the June 2026 Blueprint report calls him the Founder and Visitor.",
+    "The October 2025 reports describe a change of leadership. Professor Akan Williams was welcomed at an inauguration ceremony as the second substantive Vice-Chancellor, succeeding Professor Ntuen. Deaconess Faith Emmanuel was introduced as the first female and second substantive Registrar, and Dr Joseph U. Igligli as the second substantive University Librarian. The Visitor was reported to have commended the outgoing management and to have expressed confidence that the new team would consolidate the gains already made.",
+    "The Blueprint report of 29 June 2026 adds a further governance change. It says Professor Stephen Sinikiem Azaiki was appointed Pro-Chancellor and Chairman of the Governing Council of Ritman University for a four-year tenure, in a letter dated 24 June 2026 that the Founder and Visitor conveyed after approval by the university's Board of Trustees. It reports that the Pro-Chancellor presides over the Governing Council and answers to the Board of Trustees. The same report says Professor Azaiki earlier served as Pro-Chancellor of Niger Delta University and as a member of the governing council of the Federal University of Technology, Akure. This is the Azaiki Foundation's account, as relayed by the newspaper."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Daybreak: Ritman varsity appoints new mgt team as pioneer VC bows out (published 13 October 2025)",
+     "url": "https://daybreak.ng/ritman-varsity-appoints-new-mgt-team-as-pioneer-vc-bows-out/"
+    },
+    {
+     "title": "Blueprint: Jonathan, others praise Azaiki over appointment as Ritman university pro-chancellor (published 29 June 2026)",
+     "url": "https://blueprint.ng/?p=823120"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "We could not read a faculty-by-faculty list because the university's own pages are built by scripts and return almost no text to our tools. The sources we did read disagree on the number of faculties. Wikipedia says the university has three faculties and offers undergraduate programmes, and that its courses are accredited by the National Universities Commission. The university's website metadata says it has six faculties and 40 areas of study. We do not know which figure is current, because Wikipedia's article is undated and the site gave no list.",
+    "Wikipedia also describes the university as an entrepreneurship university. We could not find an official programme list, so we name no departments and no accredited course counts. Before applying, ask the admissions office for the current list of programmes and check each programme's accreditation status with the National Universities Commission."
+   ],
+   "items": [
+    {
+     "name": "Faculties",
+     "detail": "Three, according to Wikipedia; six, according to the university's website metadata. We could not read a list of names."
+    },
+    {
+     "name": "Areas of study",
+     "detail": "40, according to the university's website metadata. Not confirmed by any list we could read."
+    },
+    {
+     "name": "Accreditation",
+     "detail": "Wikipedia says the courses are fully accredited by the National Universities Commission. Confirm the status of your chosen programme directly."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Ritman University website (page metadata, read December 2026)",
+     "url": "https://ritmanuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read the university's admission requirements, so we give no UTME cut-off, O'Level subject combination or application deadline. The university's website metadata says it covers admissions, but the pages themselves did not return readable text. Wikipedia lists the courses as undergraduate programmes.",
+    "A news item dated 18 February 2026 announced a matriculation ceremony for Saturday, 21 February 2026 at 10:00 AM at the Ritman University Auditorium on the Ikot Ekpene–Umuahia Road, which shows that the university holds matriculation ceremonies to induct newly admitted students. The notice does not state how many students matriculated. For application dates, requirements and the admission portal, contact the university directly and use only the official website address."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Myschool News: Ritman University to Hold Matriculation Ceremony on February 21, 2026 (dated 18 February 2026)",
+     "url": "https://myschool.ng/index.php/news/ritman-university-to-hold-matriculation-ceremony-on-february-21-2026"
+    },
+    {
+     "title": "Ritman University website (page metadata, read December 2026)",
+     "url": "https://ritmanuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule that we could read, so we state no figures. Private universities usually charge fees that differ by programme and level, but that general remark is not a figure for Ritman University. Ask the bursary for a written schedule for your programme, and confirm the official payment account with the university by phone before paying anything. Do not rely on fee figures quoted on third-party websites, which are often out of date."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Ritman University website (page metadata, read December 2026)",
+     "url": "https://ritmanuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "We could not find a detailed description of hostels, sports facilities or student organisations. Wikipedia says only that the university is on Umuahia Road, Ikot Ekpene. The matriculation notice gives the venue as the Ritman University Auditorium at 104B Ikot Ekpene–Umuahia Road, so the campus has an auditorium for large events.",
+    "The university's own news pages, which we could not read, carry items whose headlines in search results mention the inauguration of a third governing council, the commissioning of a solar independent power plant, a courtesy visit by the new management team to the Ikot Ekpene Area Commander and a visit by the Akwa Ibom axis of the National Association of University Students. We know these only from their headlines, so we do not describe them further. For accommodation and student life, ask the university for its current student handbook."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Myschool News: Ritman University to Hold Matriculation Ceremony on February 21, 2026 (dated 18 February 2026)",
+     "url": "https://myschool.ng/index.php/news/ritman-university-to-hold-matriculation-ceremony-on-february-21-2026"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. Wikipedia says the university began academic activities in November 2015, and its article does not list alumni."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Akan Bassey Williams was reported in October 2025 as the second substantive Vice-Chancellor of Ritman University, succeeding the pioneer Vice-Chancellor, Professor Celestine A. Ntuen. Two news sites published reports of the appointment on 12 and 13 October 2025. Wikipedia's infobox still lists Professor Celestine Ntuen, which is out of date.",
+    "The reports describe him as a Professor of Analytical and Environmental Chemistry. MySchoolGist says he holds a B.Sc. in Chemistry from the University of Calabar (1991), an M.Sc. in Petroleum Chemistry from the University of Port Harcourt (2001) and a Ph.D. in Environmental Chemistry from Covenant University (2011). It says he began teaching at the University of Uyo, joined Covenant University as an Assistant Lecturer on 1 September 2004 and was promoted to professor in December 2017, effective from 1 January 2018. It says he served at Covenant as Director of the Central Instrumentation Research Facility, Dean of the School of Postgraduate Studies and Chairman of the Committee of Deans, and was appointed the sixth Vice-Chancellor of Covenant University in 2020. We report these as that site's account.",
+    "Our sources for the appointment are dated October 2025, which is more than 12 months before this page was written, and the later items we read, a matriculation notice of February 2026 and a Pro-Chancellor report of June 2026, do not name the Vice-Chancellor. We therefore cannot confirm from a recent dated source that he is still in office. Confirm the current office-holder with the university before relying on this."
+   ],
+   "sources": [
+    {
+     "title": "Daybreak: Ritman varsity appoints new mgt team as pioneer VC bows out (published 13 October 2025)",
+     "url": "https://daybreak.ng/ritman-varsity-appoints-new-mgt-team-as-pioneer-vc-bows-out/"
+    },
+    {
+     "title": "MySchoolGist: Prof. Akan Bassey Williams Named Ritman University VC (published 12 October 2025)",
+     "url": "https://myschoolgist.com/news/ritman-university-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Blueprint: Jonathan, others praise Azaiki over appointment as Ritman university pro-chancellor (published 29 June 2026)",
+     "url": "https://blueprint.ng/?p=823120"
+    },
+    {
+     "title": "Myschool News: Ritman University to Hold Matriculation Ceremony on February 21, 2026 (dated 18 February 2026)",
+     "url": "https://myschool.ng/index.php/news/ritman-university-to-hold-matriculation-ceremony-on-february-21-2026"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ikot Ekpene and Akwa Ibom State: history of the area",
+   "paragraphs": [
+    "Ritman University is in Ikot Ekpene, which Wikipedia describes as a historic town in Akwa Ibom State, in the south-south of Nigeria. It is also known as the Raffia City, or IK for short, and Wikipedia calls it the political and cultural capital of the Annang ethnic group in Nigeria. The town lies on the A342 highway that parallels the coast, between Calabar to the southeast and Aba to the west, with the state capital, Uyo, on the same road just to the east. Umuahia is the next major town to the north. The article estimates the population of the Ikot Ekpene Local Government Area at 180,500 in 2022.",
+    "Wikipedia says oral history indicates that the Annang first settled the area in the sixteenth century. Most inhabitants did not have direct contact with European traders, whom they called Mbakara, until early in the twentieth century, although the article says European articles of trade are believed to have reached the people from the seventeenth century. British troops arrived from Calabar in November 1903 and established a garrison in January 1904, placing Umoren Eyenobong from Ukana in charge of the immediate Annang people. From Ikot Ekpene the troops marched to Uyo, Abak and Opobo, now Ikot Abasi.",
+    "According to the article, between 1904 and 1910 Ikot Ekpene became part of the Enyong District, and in 1914 the district was broken up into Enyong and Ikot Ekpene Districts, the new Ikot Ekpene District including Uyo and Abak with its headquarters in Ikot Ekpene town. By 1919 trade with Europeans had opened up as the town became an administrative centre, and John Holt's, the Cooperative Wholesale Society, Paterson Zochonis, G. B. Ollivant and the Compagnie Francaise de l'Afrique Occidentale had posts and stores there. In 1937 the colonial administration built the main market and separated those who sold imported European goods from those who sold indigenous articles, and added a slaughterhouse for the inspection of meat.",
+    "Wikipedia says the town was so important to the British that when a proposed road linking Owerri and Calabar in the late 1920s was to bypass it, the administrators abandoned the idea in favour of one linking Eket and Owerri, to bring the town into the route. It became the site of an experiment in local self-governance by the British in 1951, and it was the birthplace of the Ibibio Welfare Union, formed when James Udo Eka teamed up with Udosen Obot at a Methodist school in Ikot Obong Edong. Under the British the town became the seat of both the Annang Division and the Ikot Ekpene County Council. The article says the town was seriously affected by the Nigerian civil war, because of its strategic military and political importance to both sides, and that the town and its area changed hands at least three times.",
+    "On the economy, Wikipedia says Ikot Ekpene is a regional centre of commerce, with notable exports of palm products, especially palm oil and kernels, raffia products including raffia fibre and wine, and ground crops such as yams, cassava, taro and corn. The population is described as made up primarily of the Annang with a small number of Igbo traders and Hausa suya vendors. The article says the town is known for basket weaving, sculpture and above all raffia cane furniture, which gives it the colloquial name Raffia City, and that raffia fibre has long been made into cloth used in shoes, hats, handbags and mats, alongside distinctive carvings made from wood. It adds that the town has an innovation hub called FutureLabs, which trains young technical talent in partnership with organisations such as NITDA and JICA.",
+    "Wikipedia says the town is the headquarters of some notable seminaries and of a Catholic diocese in the south-south region, and names four institutions of higher learning there: the Akwa Ibom State Polytechnic at Ikot Osurua, the School of Nursing, the St Joseph Major Theological Seminary and Ritman University. It lists the Ikot Ekpene Township Stadium and plaza among notable places and says the stadium hosts the Nigerian National League side Ibom Youth FC and was once the ground of Akwa Starlet, now Dakkada FC. On climate, it says the town is sunnier from December to February, that rainfall is most frequent from May to October and least frequent from December to February, and that the best time of year for hot-weather activities is from late November to early February.",
+    "For the wider state, Wikipedia says Akwa Ibom borders Cross River State to the east, Rivers State and Abia State to the west and north-west, and the Atlantic Ocean to the south. It takes its name from the Qua Iboe River, which bisects the state before flowing into the Bight of Bonny, has 31 local government areas, and has Uyo as its capital. The article says the state has an estimated population of over 8.5 million and is inhabited primarily by the closely related Ibibio, Annang and Oron peoples. In the pre-colonial period the area was divided into city-states such as the Ibom Kingdom and Akwa Akpa, which became a British protectorate in 1884 as part of the Oil Rivers Protectorate. Wikipedia says the British organised the Enyong Division in 1904, with headquarters at Ikot Ekpene, and that this encouraged collaboration among the many minority groups, who created the Ibibio Welfare Union, later renamed the Ibibio State Union.",
+    "Akwa Ibom was split from Cross River State on 23 September 1987 under the military administration of General Ibrahim Babangida, and Uyo was chosen as the capital to encourage development in all regions of the state. Wikipedia describes the state's economy as based on crude oil and natural gas, saying it produces the most oil of any state in the country, with agriculture including cocoyam, yam and plantain, fishing and heliciculture as minor industries. It also says the state ranks seventeenth in the Human Development Index among the states, and attributes the gap between oil revenue and development to years of systemic corruption, which is that article's judgement and not ours. It describes a tropical monsoon climate with high temperatures and heavy rain through the year and a short dry season."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikot Ekpene",
+     "url": "https://en.wikipedia.org/wiki/Ikot_Ekpene"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to Ritman University",
+   "paragraphs": [
+    "The Myschool News notice gives the venue address as the Ritman University Auditorium, 104B Ikot Ekpene–Umuahia Road, Ikot Ekpene, Akwa Ibom State, and Wikipedia gives the location as Umuahia Road, Ikot Ekpene. Wikipedia says Ikot Ekpene lies on the A342 highway between Calabar to the southeast and Aba to the west, with Uyo just to the east and Umuahia the next major town to the north. We could not find a sourced timetable for public transport, so we give none. Confirm directions and the gate to use with the university before travelling, especially on matriculation or examination days."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: Ritman University to Hold Matriculation Ceremony on February 21, 2026 (dated 18 February 2026)",
+     "url": "https://myschool.ng/index.php/news/ritman-university-to-hold-matriculation-ceremony-on-february-21-2026"
+    },
+    {
+     "title": "Wikipedia: Ritman University",
+     "url": "https://en.wikipedia.org/wiki/Ritman_University"
+    },
+    {
+     "title": "Wikipedia: Ikot Ekpene",
+     "url": "https://en.wikipedia.org/wiki/Ikot_Ekpene"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Ritman University?",
+   "a": "In Ikot Ekpene, Akwa Ibom State, on Umuahia Road, according to Wikipedia. A February 2026 notice gives the address as 104B Ikot Ekpene–Umuahia Road."
+  },
+  {
+   "q": "Is Ritman University private?",
+   "a": "Yes. Wikipedia describes it as privately owned and managed."
+  },
+  {
+   "q": "Who founded Ritman University?",
+   "a": "Emmanuel Ibok Essien, a former senator for the North West Senatorial District of Akwa Ibom State, according to Wikipedia."
+  },
+  {
+   "q": "When did Ritman University start?",
+   "a": "Wikipedia says the National Universities Commission granted its operational licence on 5 March 2015 and academic activities began on 23 November 2015."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Ritman University?",
+   "a": "Two news reports published in October 2025 say Professor Akan Bassey Williams was welcomed as the second substantive Vice-Chancellor, succeeding Professor Celestine A. Ntuen. We found no source dated within the last 12 months that names the office-holder, so confirm with the university."
+  },
+  {
+   "q": "Who is the Pro-Chancellor of Ritman University?",
+   "a": "A Blueprint report of 29 June 2026 says Professor Stephen Sinikiem Azaiki was appointed Pro-Chancellor and Chairman of the Governing Council for four years, in a letter dated 24 June 2026."
+  },
+  {
+   "q": "How many faculties does Ritman University have?",
+   "a": "Sources differ. Wikipedia says three. The university's website metadata says six faculties and 40 areas of study."
+  },
+  {
+   "q": "What is the motto of Ritman University?",
+   "a": "Wikipedia gives 'Knowledge for Development'. A report on the 2025 leadership change quotes the motto as 'Building Knowledge for Development'."
+  },
+  {
+   "q": "What are the colours of Ritman University?",
+   "a": "Orange and black, according to Wikipedia."
+  },
+  {
+   "q": "How much are Ritman University school fees?",
+   "a": "We could not find a published schedule, so we state no figure. Ask the bursary in writing."
+  },
+  {
+   "q": "Why is Ikot Ekpene called the Raffia City?",
+   "a": "Wikipedia says the town is known for raffia products, including raffia fibre, wine and above all raffia cane furniture, which gave it the name."
+  },
+  {
+   "q": "Who first settled the Ikot Ekpene area?",
+   "a": "Wikipedia says oral history indicates the Annang first settled it in the sixteenth century."
+  },
+  {
+   "q": "When was Akwa Ibom State created?",
+   "a": "On 23 September 1987, when it was split from Cross River State, according to Wikipedia."
+  }
+ ]
+}

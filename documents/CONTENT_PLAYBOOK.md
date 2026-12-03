@@ -152,6 +152,17 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 - `vanguardngr.com` AMP and `?p=` addresses also return 403; use the search summary only to find another source.
 - Aggregator pages (MySchoolGist, Myschool News, Legit.ng) are acceptable for admission notices and fee reports when they reproduce a signed university notice; say which source is quoted.
 
+- **Batch 5 traps (templated and blocked university sites):**
+  - Next.js or JavaScript shell sites return near-zero words (Ritman). Some are an unfinished template: the NDU homepage still shows placeholder text such as "University of Excellence" and a `mailto:undefined` link. Treat template text as no source; use the dated news and publication pages instead.
+  - `wesleyuni.edu.ng` returned 502 and `summituniversity.edu.ng` returned 403 through the proxy. Do not bypass; write "the university's site could not be read" and use Wikipedia and dated news.
+  - `dui.edu.ng` returns 406 to plain `curl` and works with the browser-style user agent in `page_fetch.py`. Use `page_fetch.py` for it. Its home page lists the other pages' addresses in `href` attributes, which is the quickest way to find the fees, requirements and officers pages.
+  - A `www` host can serve only the home page (Clifford): use the bare host. Official admin pages can sit on a subdomain (Evangel `official.`).
+  - The Wikipedia article title can differ from the institution name (Evangel University, Okpoto). Search before concluding that the article is missing.
+  - Infobox heads on Wikipedia are often stale (Obong, Ritman, Dominican "senior personnel"). Never use them for a current head. Use a university page dated within 12 months.
+  - Heads can be disputed: Summit's extension notice and its vacancy advertisement disagree. Give both and say which is dated later.
+  - Fee tables: parse them with a colspan-aware script and add the line items up. Dominican's "LS" Philosophy table prints a subtotal that exceeds its itemised lines by one fee; report the printed figure and flag the mismatch. Never copy bank account numbers.
+  - `load_profiles.mjs` loads in one transaction. A single name mismatch (the message reads `id N is "<database name>", not "<file name>"`) rolls back all 20 profiles, so check the tail of the output for "profiles loaded" and then count loaded rows in the database.
+
 Add to this list whenever a site blocks you.
 
 ### 5.4 Research checklist per institution (tick every line)

@@ -1,0 +1,314 @@
+{
+ "id": 314,
+ "kind": "university",
+ "name": "Paul University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Paul University, Awka at a glance",
+   "paragraphs": [
+    "Paul University, Awka, is a private Christian university owned by the Church of Nigeria (Anglican Communion) in Awka, the capital of Anambra State in south-eastern Nigeria. Wikipedia gives its motto as 'Ecce Ego Mite Me', Latin for 'Here I am; send me', and says it was founded in 2009 by the bishops of the five ecclesiastical provinces of the Anglican Church east of the Niger. The university's own pages describe it as a Christian university established in 2009 and fully accredited by the National Universities Commission (NUC).",
+    "The university's admissions page says it has 1,191 students, 136 programmes and 302 courses, which are its own figures. Wikipedia's older figure of around 400 students, with an expected rise to 3,500, comes from an earlier period, so the two differ. The university's news page, whose latest items are dated November 2026, reports a second-place finish in a maiden South-East debate championship on 8 November 2026 and a Students' Representative Council election for 2026/2027 on 7 November 2026."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Paul University",
+     "url": "https://en.wikipedia.org/wiki/Paul_University"
+    },
+    {
+     "title": "Paul University, Awka website (homepage, read December 2026)",
+     "url": "https://pauluniversity.edu.ng"
+    },
+    {
+     "title": "Paul University, Awka: Admissions",
+     "url": "https://pauluniversity.edu.ng/admissions"
+    },
+    {
+     "title": "Paul University, Awka: News and Stories (read December 2026)",
+     "url": "https://pauluniversity.edu.ng/news"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says Paul University replaced St Paul's University College, which the Church Missionary Society of the Church of England founded in 1904 to train church workers and teachers, and that its first Board of Trustees was headed by the former Vice President of Nigeria, Dr Alex Ekwueme, who built the administrative offices that house the Senate Chamber. The Awka article says the university was founded in 2009 to provide undergraduate training in Theology, Natural and Applied Sciences, Social Sciences and Management, and that it is fully residential.",
+    "The university's history page says it received its operating licence from the NUC and began with a small group of students and staff, and lists milestones including NUC accreditation of all programmes, the creation of a School of Postgraduate Studies and the launch of a JUPEB programme. It says the university has grown to seven faculties and over 35 departments, while its Vice-Chancellor page says the university expanded from four faculties to nine, and its faculties page lists nine faculties under a heading that says seven; we therefore treat the number of faculties as uncertain and list the nine named faculties below. We could not find a dated account of the licence or of the first intake."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Paul University",
+     "url": "https://en.wikipedia.org/wiki/Paul_University"
+    },
+    {
+     "title": "Wikipedia: Awka",
+     "url": "https://en.wikipedia.org/wiki/Awka"
+    },
+    {
+     "title": "Paul University, Awka: Paul University History",
+     "url": "https://pauluniversity.edu.ng/about/paul-university-history"
+    },
+    {
+     "title": "Paul University, Awka: The Vice Chancellor",
+     "url": "https://pauluniversity.edu.ng/about/the-vice-chancellor"
+    },
+    {
+     "title": "Paul University, Awka: Our Faculties",
+     "url": "https://pauluniversity.edu.ng/academics/faculties"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's faculties page lists nine faculties, most with between two and six departments, and says no dean is assigned to them, so we name no deans. The VC page says the expansion introduced Law, Education, Health and Allied Sciences, Engineering, and Computing Science and Technology. The undergraduate page says that applicants should check each department's page for specific requirements."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Six departments; the faculty's description mentions clinical training in modern facilities."
+    },
+    {
+     "name": "Faculty of Arts and Humanities",
+     "detail": "Five departments covering languages, literature, history, religion and the performing arts."
+    },
+    {
+     "name": "Faculty of Computing Sciences",
+     "detail": "Three departments, with programmes in software engineering, cybersecurity and artificial intelligence."
+    },
+    {
+     "name": "Faculty of Education and Faculty of Engineering",
+     "detail": "Three and two departments respectively."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Listed on the faculties page without a department count."
+    },
+    {
+     "name": "Faculties of Management Sciences, Natural and Applied Sciences, and Social Sciences",
+     "detail": "Four, six and six departments respectively, according to the faculties page. Its history page also says the university set up a School of Postgraduate Studies."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Paul University, Awka: Our Faculties",
+     "url": "https://pauluniversity.edu.ng/academics/faculties"
+    },
+    {
+     "title": "Paul University, Awka: The Vice Chancellor",
+     "url": "https://pauluniversity.edu.ng/about/the-vice-chancellor"
+    },
+    {
+     "title": "Paul University, Awka: Undergraduate Admission",
+     "url": "https://pauluniversity.edu.ng/study/undergraduate"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The undergraduate admission page lists two main routes: the UTME for 100-level entry and Direct Entry for 200-level entry. For UTME it lists a minimum JAMB score of 150, at least five O'Level credit passes in relevant subjects including English Language and Mathematics, obtained in not more than two sittings, and any departmental requirements. For Direct Entry it asks for two A-Level passes or equivalent, which it gives as OND at upper credit, NCE at merit, or JUPEB with a minimum of three points.",
+    "The admissions page says applications for undergraduate programmes opened on 15 January 2026 and close on 31 December 2026, with JUPEB and CEP/HND upgrade routes marked closed after 31 August 2026 and postgraduate applications open until 3 March 2027. The application process is online: sit JAMB if required, create an applicant account, pay the non-refundable application fee online, complete the form, upload documents and submit. The university's scam alert page says it does not offer admission through agents and never asks anyone to pay to 'secure a slot'."
+   ],
+   "sources": [
+    {
+     "title": "Paul University, Awka: Undergraduate Admission",
+     "url": "https://pauluniversity.edu.ng/study/undergraduate"
+    },
+    {
+     "title": "Paul University, Awka: Admissions",
+     "url": "https://pauluniversity.edu.ng/admissions"
+    },
+    {
+     "title": "Paul University, Awka: Scam Alerts",
+     "url": "https://pauluniversity.edu.ng/scam-alerts"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule for Paul University on its website, so we state none. The admissions page mentions a non-refundable application fee but gives no figure. Fees at faith-based private universities can differ by programme, and the university's scam alert says payments should go only through official channels, so ask the bursary for a written schedule and confirm payment details with the university before you pay."
+   ],
+   "sources": [
+    {
+     "title": "Paul University, Awka: Admissions",
+     "url": "https://pauluniversity.edu.ng/admissions"
+    },
+    {
+     "title": "Paul University, Awka: Scam Alerts",
+     "url": "https://pauluniversity.edu.ng/scam-alerts"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The university's campus page lists a main lecture theatre complex with a 500-seat auditorium and four 120-seat halls, science laboratories, a two-storey library said to hold over 50,000 volumes, an ICT resource centre with 200 workstations, a male hostel named Faith Hall, a female hostel named Grace Hall and staff quarters. These are the university's own descriptions and we could not verify them independently. The site also describes a feeding arrangement with a main cafeteria, a Student Support Programme with counsellors, mentors and chaplains operating under the Office of Student Affairs, and a chaplaincy.",
+    "The news page reports a Students' Representative Council general election for 2026/2027 on 7 November 2026 and the debate championship result on 8 November 2026. We did not read any independent account of student life."
+   ],
+   "sources": [
+    {
+     "title": "Paul University, Awka: Campus and Facilities",
+     "url": "https://pauluniversity.edu.ng/campus-life/campus-and-facilities"
+    },
+    {
+     "title": "Paul University, Awka: News and Stories (read December 2026)",
+     "url": "https://pauluniversity.edu.ng/news"
+    },
+    {
+     "title": "Paul University, Awka website (homepage, read December 2026)",
+     "url": "https://pauluniversity.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. The university's homepage carries a testimonial from a Computer Science graduate of 2023, identified only by a first name and initial, and its history page says alumni serve in various sectors without naming any."
+   ],
+   "sources": [
+    {
+     "title": "Paul University, Awka website (homepage, read December 2026)",
+     "url": "https://pauluniversity.edu.ng"
+    },
+    {
+     "title": "Paul University, Awka: Paul University History",
+     "url": "https://pauluniversity.edu.ng/about/paul-university-history"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The university's Vice Chancellor page and its Principal Officers page both list Venerable Professor Obiora Cyril Nwosu as Acting Vice-Chancellor, saying he was appointed in May 2021 and is an Anglican priest and scholar, and the homepage, whose news is dated to November 2026, shows him under the same title. A 6 September 2024 Myschoolnews report also names Venerable Professor Obiora Nwosu as Vice-Chancellor, while the same article calls Professor Carol Arinze-Umobi Acting Vice-Chancellor, so the titles in that report are not consistent with the university's own pages. Wikipedia's infobox lists the Vice-Chancellor as Venerable (Prof) Obiora Nwosu and the Chancellor as the Most Revd Henry Chukwudum Ndukuba, Primate of the Church of Nigeria, which we could not date. We use the university's own pages and ask readers to confirm the title and tenure with the university."
+   ],
+   "sources": [
+    {
+     "title": "Paul University, Awka: The Vice Chancellor",
+     "url": "https://pauluniversity.edu.ng/about/the-vice-chancellor"
+    },
+    {
+     "title": "Paul University, Awka: Principal Officers",
+     "url": "https://pauluniversity.edu.ng/about/principal-officers"
+    },
+    {
+     "title": "Paul University, Awka website (homepage, read December 2026)",
+     "url": "https://pauluniversity.edu.ng"
+    },
+    {
+     "title": "Myschoolnews (6 September 2024): Governing Council of Paul University visits Acting Vice-Chancellor Prof. Carol Arinze-Umobi",
+     "url": "https://myschoolnews.ng/governing-council-of-paul-university-visits-acting-vice-chancellor-prof-carol-arinze-umobi"
+    },
+    {
+     "title": "Wikipedia: Paul University",
+     "url": "https://en.wikipedia.org/wiki/Paul_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Awka and Anambra State: history of the area",
+   "paragraphs": [
+    "Paul University is in Awka, which Wikipedia describes as the capital city of Anambra State, declared capital on 21 August 1991 when the old Anambra State was divided into the new Anambra and Enugu states. The article estimates the city's population at 301,657 at the 2006 census, and places it about 199 kilometres by road north of Port Harcourt in the densely populated Igbo heartland, midway between Onitsha and Enugu, with the West–East Federal highway linking it to Lagos, Benin City, Asaba, Onitsha and Enugu.",
+    "The article calls Awka one of the oldest settlements in Igboland, at the centre of the Nri civilisation, which it says produced the earliest documented bronze works in sub-Saharan Africa, around 800 AD. Its earliest settlers were the Ifiteana people, farmers, hunters and ironworkers on the banks of the Ogwugwu stream, and the town became known for blacksmiths who made farming implements, dane guns and ceremonial staffs. In pre-colonial times, the article says, Awka was famous for the Agbala oracle, which Chinua Achebe used as inspiration for Things Fall Apart, until colonial authorities destroyed it in the early twentieth century. Before British rule the town was governed by titled men, the Ozo and Ndichie, and today it keeps a paramount cultural representative, the Eze Uzu, alongside its administration by Awka South Local Government Area.",
+    "On geography, Wikipedia says Awka lies in a valley on the plains of the Mamu River below 300 metres, between two north–south ridges, and that most of the original rainforest has been cleared for farming. Its climate has two seasons: heavy rain from April to July with a short dry spell in August, rain again in September and October, and then five dry months, November to March, with the Harmattan wind. Temperatures run 27 to 30 degrees Celsius from June to December and rise to 32 to 34 degrees between January and April.",
+    "The Awka economy, the article says, revolves mainly around government, since the state governor's lodge, the State Assembly, state ministries and the judiciary headquarters are there, together with the Anambra Broadcasting Service and federal institutions including a Central Bank of Nigeria currency centre. It names the Imo-Oka festival, a two-week festival of masquerades and dances held in May at the start of the farming season, and says Christianity is the main religion, with the Church Missionary Society establishing a teachers' training college in Awka in 1904 and the Church of the Holy Spirit, completed in 1930, believed to be the oldest church in the town. The article says Awka's university community can make up about 15 per cent of the town's population and names Nnamdi Azikiwe University and Paul University as its two main universities; it should not be confused with Awka-Etiti, a different town in Idemili South.",
+    "The Anambra State article says the present state inherits its name from the former Anambra State, formed in 1976 from East Central State, and is named after the Omambala River, with Awka as capital and Onitsha as the most populous city. It describes the area as the site of civilisations since at least the ninth century AD, including the Kingdom of Nri, whose capital was Igbo-Ukwu, and says archaeological excavations at Igbo-Ukwu and Ezira reveal works in iron, bronze, copper and pottery. During the Nigerian Civil War, the article says, Anambra was part of Biafra and was severely affected, and Biafran engineers built a relief airstrip at Uli. The state is nicknamed the 'Light of the Nation', and Nnewi is described as its second largest commercial and industrial city. We did not read a source on road conditions or security in the city, so check current travel advice before visiting."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Awka",
+     "url": "https://en.wikipedia.org/wiki/Awka"
+    },
+    {
+     "title": "Wikipedia: Anambra State",
+     "url": "https://en.wikipedia.org/wiki/Anambra_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to Paul University",
+   "paragraphs": [
+    "Wikipedia gives the university's address as opposite the Federal Science and Technical College on Zik's Avenue, Ugwuoji, in Awka. The Awka article says the West–East Federal highway links Lagos, Benin City, Asaba, Onitsha and Enugu to Awka and that local roads link it to Oko, Ekwulobia, Agulu, Enugwu-Ukwu, Abagana and Nnewi. We found no sourced fares or university transport, so we give none. The university's admissions office lists a campus visit booking facility on its admissions page, so confirm arrival arrangements there."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Paul University",
+     "url": "https://en.wikipedia.org/wiki/Paul_University"
+    },
+    {
+     "title": "Wikipedia: Awka",
+     "url": "https://en.wikipedia.org/wiki/Awka"
+    },
+    {
+     "title": "Paul University, Awka: Admissions",
+     "url": "https://pauluniversity.edu.ng/admissions"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Paul University?",
+   "a": "In Awka, Anambra State, opposite the Federal Science and Technical College on Zik's Avenue, Ugwuoji, according to Wikipedia."
+  },
+  {
+   "q": "Who owns Paul University, Awka?",
+   "a": "The Church of Nigeria (Anglican Communion), according to the university's About page."
+  },
+  {
+   "q": "When was Paul University founded?",
+   "a": "2009, according to Wikipedia and the university's own pages."
+  },
+  {
+   "q": "What is Paul University's motto?",
+   "a": "'Ecce Ego Mite Me', Latin for 'Here I am; send me', according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Paul University?",
+   "a": "Venerable Professor Obiora Cyril Nwosu, listed on the university's own pages as Acting Vice-Chancellor."
+  },
+  {
+   "q": "Is Paul University accredited by the NUC?",
+   "a": "The university's website says it is fully accredited by the NUC."
+  },
+  {
+   "q": "What faculties does Paul University have?",
+   "a": "Its faculties page lists nine, including Allied Health Sciences, Law, Engineering, Computing Sciences, Education and Management Sciences."
+  },
+  {
+   "q": "Does Paul University offer Law?",
+   "a": "Yes. The faculties page lists a Faculty of Law."
+  },
+  {
+   "q": "What is the minimum JAMB score for Paul University?",
+   "a": "The undergraduate admission page lists 150 and above, together with five O'Level credits including English Language and Mathematics."
+  },
+  {
+   "q": "When is the application deadline for Paul University?",
+   "a": "The admissions page lists 31 December 2026 for undergraduate applications and 3 March 2027 for postgraduate."
+  },
+  {
+   "q": "Does Paul University admit through agents?",
+   "a": "No. Its scam alert page says admission is never offered through agents and no one should pay to 'secure a slot'."
+  },
+  {
+   "q": "How much are Paul University school fees?",
+   "a": "We could not find a published schedule, so we state none. Ask the bursary."
+  },
+  {
+   "q": "When was Awka made the capital of Anambra State?",
+   "a": "On 21 August 1991, according to Wikipedia."
+  }
+ ]
+}

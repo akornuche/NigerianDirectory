@@ -1,0 +1,394 @@
+{
+ "id": 304,
+ "kind": "university",
+ "name": "Niger Delta University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Niger Delta University at a glance",
+   "paragraphs": [
+    "Niger Delta University, usually shortened to NDU, is a state government university in Bayelsa State, in the Niger Delta region of southern Nigeria. Wikipedia says it was established in 2000 by Chief D.S.P. Alamieyeseigha, then governor of Bayelsa State, and that it is funded by the state government. Its main campus, called Gloryland, is on Wilberforce Island at Amassoma, and the university's own news pages place events at the Main Auditorium, Gloryland Campus, Niger Delta University, Wilberforce Island, Bayelsa State. Wikipedia gives the postal address as PMB 071 and the motto as 'Creativity, Excellence and Service'.",
+    "The university has more than one site. Wikipedia describes a campus at Amassoma and another in the state capital, Yenagoa, which houses the Faculty of Law, and says the university's teaching hospital, the Niger Delta University Teaching Hospital, is at Okolobiri. It says the university teaches at bachelor's, master's and doctoral level, belongs to the Association of Commonwealth Universities and is accredited by the National Universities Commission. Its infobox gives a student population of 'above 20,000' and names the Shehu of Borno, Dr Abubakar Ibn Umar Garbai El-Kanemi, as Chancellor, but that page is undated, so confirm both figures with the university before relying on them.",
+    "In July 2026 the Vice-Chancellor told a gathering on campus that the university had recently marked its 26th anniversary, had grown to 14 faculties and 71 academic programmes, and had obtained full accreditation of its programmes from the National Universities Commission. Wikipedia lists 13 faculties, so the two counts differ by one, probably because of newer additions; this page uses the university's own figure and lists the Wikipedia faculties separately. This page is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    },
+    {
+     "title": "Niger Delta University: Hosts NAAT 63rd National Executive Council Meeting (8 July 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/zbb4he8420ju7btm9ld52o6b"
+    },
+    {
+     "title": "Niger Delta University: Events (read December 2026)",
+     "url": "https://www.ndu.edu.ng/events"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the establishment of the university through a law in 2000 was a significant turning point in the educational and socio-economic history of Bayelsa State. The state itself was young: Bayelsa had been created out of Rivers State on 1 October 1996, so the new university arrived only four years after the state gained its own government and capital. The article credits Chief D.S.P. Alamieyeseigha, who was then the state's governor, with establishing the institution.",
+    "According to Wikipedia, the university started academic activities in the 2001/2002 session and graduated its pioneer set of students in 2004/2005. The same article gives enrolment figures of 1,039 students at inception, 4,636 in 2003/2004 and 10,294 in 2006/2007, and says the university keeps to the quota set by the National Universities Commission. Those figures are historical and undated beyond the sessions named, so they describe the first years rather than the present size.",
+    "The list of former Vice-Chancellors on Wikipedia names Professor John Cecil Buseri as the pioneer Vice-Chancellor, followed by Professor Chris Ikporukpo, Professor Humphrey Ogoni and Professor Samuel Gowon Edoumiekumor, with Professor Allen Aziba-Odumosi Agih as the current holder. That sequence matches MySchoolGist's report, published in June 2023, that Agih was the fifth substantive Vice-Chancellor. Recent university news gives a sense of its present activity: it hosted the 63rd National Executive Council meeting of the National Association of Academic Technologists on 8 and 9 July 2026, held the 10th Faculty of Education International Conference from 4 August 2026, listed a 15th induction and oath-taking ceremony for medical doctors on 4 November 2026, and listed its 74th inaugural lecture for 18 November 2026."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    },
+    {
+     "title": "Wikipedia: Bayelsa State",
+     "url": "https://en.wikipedia.org/wiki/Bayelsa_State"
+    },
+    {
+     "title": "MySchoolGist: Prof. Allen Agih appointed as NDU's 5th Vice-Chancellor (June 2023)",
+     "url": "https://myschoolgist.com/news/ndu-vice-chancellor/"
+    },
+    {
+     "title": "Niger Delta University: Hosts NAAT 63rd National Executive Council Meeting (8 July 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/zbb4he8420ju7btm9ld52o6b"
+    },
+    {
+     "title": "Niger Delta University: 10th Faculty of Education International Conference (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/w95f5juj9tnd5ahmue6mmxst"
+    },
+    {
+     "title": "Niger Delta University: Events (read December 2026)",
+     "url": "https://www.ndu.edu.ng/events"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Vice-Chancellor's July 2026 statement says NDU has 14 faculties and 71 academic programmes, all accredited by the National Universities Commission. Wikipedia lists thirteen faculties with their departments, shown below. The university's homepage also names a Faculty of Agriculture, a Faculty of Arts and a General Studies Unit, so the structure has changed over time and you should confirm a programme's current faculty before applying. The homepage template on the university's site is partly unfinished, so this page relies on Wikipedia's department list and on the faculty pages that were readable.",
+    "Three faculty pages on the university's site were readable, and they carry welcome text and programme headings rather than entry requirements. The Faculty of Law page names two departments, Private and Property Law, and Jurisprudence and Public Law. The Faculty of Pharmacy page names Clinical Pharmacy and Pharmacy Practice, Pharmacology and Toxicology, Pharmaceutical Chemistry, and Pharmaceutical Microbiology and Biotechnology. The Faculty of Nursing Sciences page names Community Health Nursing, Medical-Surgical Nursing, Maternal and Child Health Nursing, and Mental Health and Psychiatric Nursing."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agricultural Technology",
+     "detail": "Wikipedia lists the departments of Agricultural Economics and Rural Sociology, Crop Production, Fisheries and Livestock Production."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "English and Literary Studies, History/Diplomacy, Philosophy, Religious Studies and Theatre Arts."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Architecture, Fine and Applied Arts, Quantity Surveying, Environmental Management, Urban and Regional Planning, and Building."
+    },
+    {
+     "name": "Faculty of Basic Medical Sciences",
+     "detail": "Biochemistry, Medical Laboratory Science, Anatomy, Physiology, Pathology and Pharmacology."
+    },
+    {
+     "name": "Faculty of Clinical Sciences",
+     "detail": "Community Medicine and Public Health, Family Medicine, Radiology, Dentistry, Surgery, Medicine, Obstetrics and Gynaecology, and Paediatrics."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Agricultural, Chemical/Petroleum/Petrochemical, Civil, Electrical/Electronic, Marine and Mechanical Engineering."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Curriculum and Instruction, Educational Foundations, and Vocational/Industrial Education, each with several teaching options."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Private and Property Law, and Jurisprudence and Public Law, with the faculty's temporary campus in Yenagoa according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Accountancy; Banking, Finance and Insurance; Business Administration; Marketing; and Office Management Technology."
+    },
+    {
+     "name": "Faculty of Nursing Sciences",
+     "detail": "Community Health, Medical-Surgical, Maternal and Child Health, and Mental Health and Psychiatric Nursing, according to the faculty page."
+    },
+    {
+     "name": "Faculty of Pharmacy",
+     "detail": "Clinical Pharmacy and Pharmacy Practice; Pharmaceutical and Medicinal Chemistry; Pharmacognosy and Herbal Medicine; Pharmaceutics and Pharmaceutical Technology; Pharmaceutical Microbiology and Biotechnology; and Pharmacology and Toxicology."
+    },
+    {
+     "name": "Faculty of Sciences",
+     "detail": "Biological Science, Computer Science, Geology, Mathematics, Microbiology, Physics, and Pure and Applied Chemistry."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Economics, Geography and Environmental Management, Political Science, Sociology and Mass Communication."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    },
+    {
+     "title": "Niger Delta University: Hosts NAAT 63rd National Executive Council Meeting (8 July 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/zbb4he8420ju7btm9ld52o6b"
+    },
+    {
+     "title": "Niger Delta University: Faculty of Law page (read December 2026)",
+     "url": "https://www.ndu.edu.ng/faculty/faculty-of-law"
+    },
+    {
+     "title": "Niger Delta University: Faculty of Pharmacy page (read December 2026)",
+     "url": "https://www.ndu.edu.ng/faculty/faculty-of-pharmacy"
+    },
+    {
+     "title": "Niger Delta University: Faculty of Nursing Sciences page (read December 2026)",
+     "url": "https://www.ndu.edu.ng/faculty/faculty-of-nursing"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read an admission page that lists entry requirements, cut-off marks or application dates for Niger Delta University, so none are given here. The faculty pages that were readable carry an 'Apply Now' button but no requirement text, and the university's homepage template is partly unfinished. Check the admission notices on the university's official website and the JAMB portal, which publish the programme lists and deadlines for each session, before you apply.",
+    "We found no page stating which UTME subject combinations, Direct Entry qualifications or O'Level credits a given programme needs, so we state none. Ask the faculty you plan to join, because requirements are set by programme. The university's news page also lists a notice for a diploma, advanced diploma or certificate in tax administration and forensic investigation, which shows it advertises short professional courses alongside its degree programmes; we did not read the notice itself, so its dates and fees are unknown."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    },
+    {
+     "title": "Niger Delta University: Faculty of Law page (read December 2026)",
+     "url": "https://www.ndu.edu.ng/faculty/faculty-of-law"
+    },
+    {
+     "title": "Niger Delta University: Faculty of Pharmacy page (read December 2026)",
+     "url": "https://www.ndu.edu.ng/faculty/faculty-of-pharmacy"
+    },
+    {
+     "title": "Niger Delta University: News and articles (read December 2026)",
+     "url": "https://www.ndu.edu.ng/news"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published, dated fee schedule for Niger Delta University, so no figure appears on this page. A number quoted by a third party for an earlier session could mislead you, so ask the Bursar's office, or the faculty you plan to join, for the current schedule in writing.",
+    "The university's own August 2026 news page names Dr Numuworimi Yeitaribo as Bursar, which gives you the office to contact. The same page records a visitor's pledge to support students who cannot pay their fees, but that is an individual's charity and not a fee waiver or scholarship scheme. Pay only into accounts that the university's own notices name, and keep your receipt."
+   ],
+   "sources": [
+    {
+     "title": "Niger Delta University: Project New Nigeria convener pledges hostel (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/ss7i5d3jvlmtmpvn9zxswfm8"
+    },
+    {
+     "title": "Niger Delta University: News and articles (read December 2026)",
+     "url": "https://www.ndu.edu.ng/news"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's own news shows a campus with an active programme of academic and student events. On 4 and 5 August 2026 the Faculty of Education held its 10th Annual International Conference at the University Auditorium on the Main Campus, on the theme of repositioning education for moral development, peace building and entrepreneurial growth in Africa; the Dean of the faculty, Professor Nanighe B. Major, welcomed participants and the Vice-Chancellor opened the event. The events page lists a two-day workshop on sustainable agriculture and water management in climate- and flood-vulnerable regions of the Caribbean and the Niger Delta in August 2026, held at the Main Auditorium, and a 16th induction and oath-taking ceremony scheduled for 24 September 2026.",
+    "The news page lists headlines on the induction of economics students into the Nigerian Economic Society, the 13th ISCEST annual international scientific conference, a Nursing entrepreneurship practical display, the 15th induction ceremony for medical doctors, a Medical Students' Association quiz win, and the university's 74th inaugural lecture, delivered by Prof. Jackson Godwin on state laws against heavy metal pollution. The page also lists a launch of a partnership and investment prospectus with a research and development endowment fund, and the induction of 106 into the nursing profession. We read these headlines only, so details beyond them are not given.",
+    "On accommodation, a visit on 5 August 2026 by Mr Samuel Kaley Ndizee, convener of Project New Nigeria, ended with a pledge to build a hostel suited to students with physical disabilities on campus. That is a pledge, not a completed building. The Vice-Chancellor also invited the visitor to an NDU Alumni Dinner on 7 November 2026. We could not read a page describing the hostels, sports facilities, clinic or student societies, so we say nothing about them."
+   ],
+   "sources": [
+    {
+     "title": "Niger Delta University: 10th Faculty of Education International Conference (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/w95f5juj9tnd5ahmue6mmxst"
+    },
+    {
+     "title": "Niger Delta University: Events (read December 2026)",
+     "url": "https://www.ndu.edu.ng/events"
+    },
+    {
+     "title": "Niger Delta University: News and articles (read December 2026)",
+     "url": "https://www.ndu.edu.ng/news"
+    },
+    {
+     "title": "Niger Delta University: Project New Nigeria convener pledges hostel (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/ss7i5d3jvlmtmpvn9zxswfm8"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia's alumni list for the university contains one name, the musician Idyl, described as the winner of The Voice in 2017. We could not find a second source for that entry, so treat it as Wikipedia's claim rather than a confirmed fact. The university's own news says an alumni dinner was planned for 7 November 2026, and the Vice-Chancellor mentioned a Nursing graduate now living in the United States who donated equipment to the institution, without naming that person. We name no further alumni."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    },
+    {
+     "title": "Niger Delta University: Project New Nigeria convener pledges hostel (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/ss7i5d3jvlmtmpvn9zxswfm8"
+    },
+    {
+     "title": "Niger Delta University: Hosts NAAT 63rd National Executive Council Meeting (8 July 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/zbb4he8420ju7btm9ld52o6b"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Allen Aziba-Odumosi Agih, often written Prof. Allen A. Agih. Four pages on the university's own site, dated 17 June, 24 June, 8 July and 5 August 2026, name Agih as Vice-Chancellor, and Wikipedia's infobox lists the same name. The 5 August 2026 page quotes the Vice-Chancellor as saying two more years remained in office.",
+    "MySchoolGist, in a report published in June 2023, says the Governing Council announced Agih as substantive Vice-Chancellor after approval by the Governor of Bayelsa State, who is the Visitor, on the recommendation of a joint Council and State selection committee. The same report says the appointment began on 19 June 2023 for a single five-year term and that Agih is a specialist in educational management who joined the university as an Assistant Lecturer in 2002, became a professor in 2017, was Deputy Vice-Chancellor (Academics) from 2019 to 2021 and Deputy Vice-Chancellor (Administration) from 2021 to 2023, and directed the Advancement and Linkages Centre from 2012 to 2019. That report is more than 12 months old, so we use it only for the appointment history; the current role rests on the 2026 university pages.",
+    "Other officers named on the university's 2026 pages are the Pro-Chancellor and Chairman of the Governing Council, Engr. Emeritus Prof. Steven Odi-Owei, described on 24 June 2026 as newly appointed; the Registrar, Dr Emmanuel Amaegbe; the Deputy Vice-Chancellor (Administration), Prof. Tonbarapagha Kingdom; the Bursar, Dr Numuworimi Yeitaribo; and the University Librarian, Prof. Pereware Aghwotu Tiemo, who is called Acting Librarian on the June page and Librarian in August."
+   ],
+   "sources": [
+    {
+     "title": "Niger Delta University: Pro-Chancellor celebrates 81st birthday (24 June 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/tyc6zxppi2cqt3c7ht4ubuj0"
+    },
+    {
+     "title": "Niger Delta University: Hosts NAAT 63rd National Executive Council Meeting (8 July 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/zbb4he8420ju7btm9ld52o6b"
+    },
+    {
+     "title": "Niger Delta University: NIM delegation visits NDU (17 June 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/q50i7tb9cgiijh68q7h6l8gn"
+    },
+    {
+     "title": "Niger Delta University: Project New Nigeria convener pledges hostel (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/ss7i5d3jvlmtmpvn9zxswfm8"
+    },
+    {
+     "title": "Niger Delta University: 10th Faculty of Education International Conference (5 August 2026)",
+     "url": "https://www.ndu.edu.ng/publication/null/w95f5juj9tnd5ahmue6mmxst"
+    },
+    {
+     "title": "MySchoolGist: Prof. Allen Agih appointed as NDU's 5th Vice-Chancellor (June 2023)",
+     "url": "https://myschoolgist.com/news/ndu-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Wilberforce Island and Bayelsa State",
+   "paragraphs": [
+    "Niger Delta University stands on Wilberforce Island, an island in Bayelsa State. Wikipedia says the island covers about 23,197 hectares, of which about 447 hectares is water, and that the rest is made up of residential areas, farmland, forest, beaches and vegetation. It stretches across two local government areas, Southern Ijaw and Yenagoa, and includes towns such as Amassoma, Agudama and Oguobiri. Wikipedia's article on Bayelsa State names Amassoma and Ogobiri as the host communities of the university. Wikipedia's page on the university puts it about 32 km from the state capital, Yenagoa, and gives coordinates of about 4.97 degrees north and 6.10 degrees east.",
+    "Bayelsa State sits in the core of the Niger Delta. Wikipedia says it was created out of Rivers State on 1 October 1996 under the military government of Sani Abacha, and that its name comes from the first letters of three of the local government areas that formed it: Brass, Yenagoa and Sagbama. It covers 10,773 square kilometres, has eight local government areas, and had an estimated population of more than 3.7 million in 2024, which makes it the least populous state in Nigeria on that account. It borders Rivers State to the east and Delta State to the north, across the Niger River and the Forcados River, and the Atlantic Ocean forms its southern edge. The Ijaw people regard the state as their primary ancestral home, and Wikipedia lists Ijaw, Ogbia, Nembe and Epie-Atissa among its languages, with English as the official language.",
+    "The state's history is tied to a long campaign for an Ijaw-majority state. Wikipedia says Ijaw nationalist groups pressed for one between 1941 and 1956, and that Isaac Adaka Boro, an Ijaw rights activist born in Oloibiri, tried to proclaim a 'Niger Delta Peoples Republic' in 1966. Oloibiri is also where oil was first found in Nigeria, according to the same article, and petroleum dominates the state's economy; as of 2015 the state was estimated to produce 30 to 40 per cent of the country's oil, and it holds the country's largest gas reservoir by Wikipedia's account, at 18 trillion cubic feet. The article adds that the state remains affected by poverty and by pollution from oil spills, that it has been described as one of the most polluted places on earth, and that in 2019 the state government opened its first formal inquiry into oil pollution. On 20 November 1999 the military killed civilians at Odi, an event now called the Odi massacre, and Wikipedia notes that the death toll is disputed.",
+    "The land and water shape daily life. Wikipedia describes a riverine and estuarine setting in which many communities are almost surrounded by water and cannot be reached by road. Flooding is a yearly problem: Wikipedia says Ekeremor, Southern Ijaw, Sagbama, Kolokuma/Opokuma and Yenagoa areas are the most prone, and that a flood in August 2022 displaced over 1.3 million people. Yenagoa itself, the state capital and a local government area of about 706 square kilometres, is described as lying in swamps and mangrove tropical rainforest, with an estimated population of 798,466 in 2024. For climate, the Bayelsa article gives an average yearly temperature of about 28.6 degrees Celsius and around 2,900 millimetres of rain a year, and the Yenagoa article puts the wetter season between 20 March and 11 November and the drier season between 11 November and 20 March, with September the wettest month and January the driest.",
+    "Wikipedia lists six major tertiary institutions in the state: Bayelsa Medical University, Federal Polytechnic Ekeowe, Federal University Otuoke, Isaac Adaka Boro College of Education, Niger Delta University and the University of Africa, Toru-Orua. Yenagoa also hosts Bayelsa United, a men's football club in the second-tier Nigeria National League, and Bayelsa Queens, a women's club in the NWFL Premiership; both won the Aiteo Cup in 2021, according to Wikipedia. The Akassa Lighthouse, in the state, has stood since 1910."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wilberforce Island",
+     "url": "https://en.wikipedia.org/wiki/Wilberforce_Island"
+    },
+    {
+     "title": "Wikipedia: Bayelsa State",
+     "url": "https://en.wikipedia.org/wiki/Bayelsa_State"
+    },
+    {
+     "title": "Wikipedia: Yenagoa",
+     "url": "https://en.wikipedia.org/wiki/Yenagoa"
+    },
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia places the university on Wilberforce Island, about 32 km from Yenagoa, with its main Gloryland campus at Amassoma and the Faculty of Law on a temporary campus in Yenagoa. Wikipedia's transport section says the Isaac Adaka Boro Expressway runs about 17 km north from Yenagoa to join the East-West Road, which runs east to Rivers State at Mbiama and north-west to Delta State over an 850-metre bridge, built in 2014, across the Forcados River at Patani. It adds that waterways are essential for transport because many communities cannot be reached by road.",
+    "Bayelsa Airport opened in 2019, with international flights approved in 2021. Wikipedia's articles disagree about its exact place: the Yenagoa article says it is in the state capital, while the Wilberforce Island article says it is on the island but not in Amassoma, where the university is. We could not read a transport timetable, so we cannot give a fare, journey time or the best road route from Port Harcourt or Warri; confirm the route with the university or a local driver before you travel, and allow for flooding in the wet season, as the Bayelsa article notes yearly floods in the Yenagoa and Southern Ijaw areas."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Niger Delta University",
+     "url": "https://en.wikipedia.org/wiki/Niger_Delta_University"
+    },
+    {
+     "title": "Wikipedia: Bayelsa State",
+     "url": "https://en.wikipedia.org/wiki/Bayelsa_State"
+    },
+    {
+     "title": "Wikipedia: Yenagoa",
+     "url": "https://en.wikipedia.org/wiki/Yenagoa"
+    },
+    {
+     "title": "Wikipedia: Wilberforce Island",
+     "url": "https://en.wikipedia.org/wiki/Wilberforce_Island"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Niger Delta University?",
+   "a": "It is on Wilberforce Island at Amassoma in Bayelsa State, in the Niger Delta region of southern Nigeria, according to Wikipedia and the university's own event pages. Wikipedia says the Faculty of Law has a temporary campus in the state capital, Yenagoa."
+  },
+  {
+   "q": "When was Niger Delta University established?",
+   "a": "Wikipedia says it was established in 2000 through a law of the state, by Chief D.S.P. Alamieyeseigha, then governor of Bayelsa State. Academic activities began in the 2001/2002 session."
+  },
+  {
+   "q": "Is Niger Delta University a state or federal university?",
+   "a": "Wikipedia describes it as funded by the Bayelsa State government, so it is a state university."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Niger Delta University?",
+   "a": "Professor Allen Aziba-Odumosi Agih, also written Prof. Allen A. Agih. Pages on the university's own site dated June, July and August 2026 name Agih in that role."
+  },
+  {
+   "q": "How many faculties does Niger Delta University have?",
+   "a": "The Vice-Chancellor said in July 2026 that the university has 14 faculties and 71 academic programmes. Wikipedia lists 13 faculties, so check the current structure with the university."
+  },
+  {
+   "q": "Are Niger Delta University's programmes accredited?",
+   "a": "In July 2026 the Vice-Chancellor said the university had obtained full accreditation of its programmes from the National Universities Commission. Confirm a specific programme's status with the Commission before applying."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "Wikipedia gives the motto as 'Creativity, Excellence and Service'."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published, dated fee schedule, so we give no figure. Ask the university's Bursar's office or your faculty for the current schedule in writing."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "We could not read an admission page with entry requirements or cut-off marks. Check the university's official admission notices and the JAMB portal for each session's requirements."
+  },
+  {
+   "q": "Does the university have a teaching hospital?",
+   "a": "Wikipedia says its teaching hospital, the Niger Delta University Teaching Hospital, is at Okolobiri. It lists clinical sciences and basic medical sciences among the university's faculties."
+  },
+  {
+   "q": "How far is Niger Delta University from Yenagoa?",
+   "a": "Wikipedia says about 32 km. We could not read a timetable, so confirm the journey time and the route before you travel."
+  },
+  {
+   "q": "Is there an airport near the university?",
+   "a": "Bayelsa Airport opened in 2019 and has had approval for international flights since 2021, according to Wikipedia. Its articles differ on whether it lies in Yenagoa or on Wilberforce Island away from Amassoma, so check the airport's location before you plan the final leg."
+  },
+  {
+   "q": "Is there accommodation on campus?",
+   "a": "The university's news refers to a planned hostel: a visitor pledged in August 2026 to build a hostel for students with physical disabilities. We could not read a page describing the existing hostels, so ask the university how rooms are allocated."
+  },
+  {
+   "q": "Who are Niger Delta University's notable alumni?",
+   "a": "Wikipedia lists the musician Idyl, said to have won The Voice in 2017, as the only name. We found no second source, so we name nobody else."
+  }
+ ]
+}

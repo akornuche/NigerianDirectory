@@ -1,0 +1,323 @@
+{
+ "id": 395,
+ "kind": "university",
+ "name": "Obong University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Obong University at a glance",
+   "paragraphs": [
+    "Obong University is a private, faith-based university in Obong Ntak, in the Etim Ekpo Local Government Area of Akwa Ibom State, in the south-south of Nigeria. Wikipedia says it is associated with the Churches of Christ and that its sponsoring congregation is the Rivergate Church of Christ in Madison, Tennessee. The university's own website says it began as the African College of Management in 1997, established by the Raleigh Group of Institutions, and became a full university in 2007 after accreditation by the National Universities Commission.",
+    "The website describes Obong Ntak as a quiet country town and says the university offers degree programmes in the sciences, arts, social sciences and management sciences, with technology-driven learning and moral instruction. It calls itself one of the first private universities in Akwa Ibom State. That is the university's own claim and we have not checked it against a list of private universities in the state. A Christian Standard organization profile repeats the 1997 and 2007 dates and the faith-based description, but it appears to draw on the university's own materials.",
+    "The founders named on the university's website are Professor Moses Akpanudo and Adiahaobong (Mrs) Jessie M. Akpanudo, who attended the inauguration of the fourth Governing Council on 8 June 2026. The Chairman of the Board of Trustees is Mrs Uto Ukpanah, and the Chairman of Council and Pro-Chancellor is Dr Eno-Obong Bassey Akpan, according to the university's June 2026 governance report. This page is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Obong University",
+     "url": "https://en.wikipedia.org/wiki/Obong_University"
+    },
+    {
+     "title": "Obong University: About (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/about.html"
+    },
+    {
+     "title": "Christian Standard: Obong University organization profile",
+     "url": "https://christianstandard.com/organizations/obong-university/"
+    },
+    {
+     "title": "Obong University: Governing Council inauguration, 8 June 2026",
+     "url": "https://obonguniversity.edu.ng/event-governing-council.html"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to the university's website, Obong University began in 1997 as the African College of Management in Obong Ntak, established by the Raleigh Group of Institutions to provide education rooted in Christian values. It says the institution became a full university in 2007 after receiving accreditation from the National Universities Commission. Wikipedia says the university was established in 2007 in Obong Ntak by the Churches of Christ and that, following approval by the commission, it began admitting undergraduates in several programmes in the late 2000s. Wikipedia also says the institution was founded in 1997 as the African College of Management and that the following year it gave rise to the University of Africa, the name it says Obong University was formerly known by. The university's website does not mention that name, so we report it only as Wikipedia's account.",
+    "Wikipedia lists the university's Vice-Chancellors as Ime N. Umanah (2007 to 2012), Moses E. Ekpenyong (2012 to 2017), David S. Udofia (2017 to 2021) and Francisca Bassey (2021 to present). That last entry is out of date, because the university's own pages from 2026 name a different Vice-Chancellor, as set out below.",
+    "The university's website reports two governance events in 2026. On Monday, 8 June 2026, the Chairman of the Board of Trustees, Mrs Uto Ukpanah, inaugurated the fourth Governing Council at a hybrid ceremony at the campus in Etim Ekpo. The report says the Board of Trustees appointed thirteen members, led by Dr Eno-Obong Bassey Akpan as Chairman of Council and Pro-Chancellor. On Wednesday, 8 July 2026, the council held its first meeting in person at the campus in Obong Ntak, where, according to the report, members walked the grounds, inspected facilities and proposed projects on infrastructure renewal, the modernisation of ICT and learning facilities, and initiatives to enrich the student experience. The reports describe these as proposals, not completed works.",
+    "The website's news list also records that the university announced a new Nursing Science programme in June 2025, and a September 2025 item reporting that its Board of Trustees Chairman, Mrs Uto Ukpanah, had been appointed the 30th Chairman of the Institute of Chartered Secretaries and Administrators of Nigeria."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Obong University",
+     "url": "https://en.wikipedia.org/wiki/Obong_University"
+    },
+    {
+     "title": "Obong University: About (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/about.html"
+    },
+    {
+     "title": "Obong University: Governing Council inauguration, 8 June 2026",
+     "url": "https://obonguniversity.edu.ng/event-governing-council.html"
+    },
+    {
+     "title": "Obong University: Governing Council first meeting, 8 July 2026",
+     "url": "https://obonguniversity.edu.ng/event-governing-council-first-meeting.html"
+    },
+    {
+     "title": "Obong University: Academic programmes (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/academic.html"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's academic page lists five faculties and a School of Continuing Education, and its departments page says the university offers accredited undergraduate programmes across six faculties. The page shows a few programmes under each heading, which we list below as shown. It does not give a complete department list for every faculty, so confirm the full list and each programme's accreditation status with the university and the National Universities Commission.",
+    "The fee schedule for 2026/2027 names a wider set of programmes: Computer Science, Medical Laboratory Science, Nursing Science, Business Administration and Marketing, Political Science, International Relations, Peace and Security Studies, Accounting, Economics, Sociology and Social Work, Biochemistry and Microbiology, Mass Communication, English and Literary Studies, and Christian and Religious Studies. Treat the schedule as the best available indication of what fresh students can currently choose."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Nursing Science (B.NSc) and Medical Laboratory Science (BMLS) are listed."
+    },
+    {
+     "name": "Faculty of Arts and Communications",
+     "detail": "English (B.A.), Christian and Religious Studies (B.A.) and Mass Communication (B.Sc.) are listed."
+    },
+    {
+     "name": "Faculty of Natural and Applied Sciences",
+     "detail": "Computer Science, Biochemistry and Microbiology (B.Sc.) are listed."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Accounting, Business Administration and Public Administration (B.Sc.) are listed."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Economics, International Relations, Political Science and Sociology and Social Work (B.Sc.) are listed."
+    },
+    {
+     "name": "School of Continuing Education",
+     "detail": "Accounting, Economics and English and Literary Studies are listed as examples."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Academic programmes (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/academic.html"
+    },
+    {
+     "title": "Obong University: Tuition and fees 2026/2027 (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/tuition-fee.html"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's admission page says applicants should select Obong University as their first choice during JAMB UTME or Direct Entry registration, or change to it afterwards through the JAMB portal. It says successful candidates should check their status on the JAMB CAPS portal and accept the offer, then attend the campus for physical verification and screening, submit academic transcripts, O'Level results (WAEC, NECO or equivalent), a birth certificate, the JAMB admission letter and other documents, pay the required fees and finish registration at the ICT unit. For transfer students it describes a separate route through the nearest JAMB state office: print the transfer approval and admission letter, report for verification, pay fees and register at the ICT unit, and make sure the transcript from the previous institution is sent and acknowledged, because the transfer is not complete until then.",
+    "The page publishes a timetable for the 2026/2027 admission cycle: JAMB UTME registration from 26 January to 28 February 2026 and Direct Entry registration from 2 March to 25 April 2026, the JAMB examination from 16 to 25 April 2026, admission notifications from August to October 2026, screening and verification from October to December 2026, and student resumption from 10 October 2026 to 31 January 2027. It says applicants are limited to three applications for undergraduate admission in total and that the university reserves the right to a final decision on any application. We did not find published UTME cut-off marks or subject combinations, so we give none. For the admissions office, the page lists admissions@obonguniversity.edu.ng and gives the address 1 University Way, Obong Ntak."
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Admission (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/admission.html"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The university's fee page says its 2026/2027 fees for fresh 100-level students were approved by university management on 30 September 2026, are charged per session, and carry the university's own description of it as one of Nigeria's most affordable private universities. We report that as the university's claim, not as a comparison we have checked. The page lists totals per session and a fixed 'other charges' amount of 380,000 naira for every programme.",
+    "Computer Science and Medical Laboratory Science are listed at 1,200,000 naira per session in total, made up of 820,000 naira tuition and 380,000 naira other charges. Nursing Science is listed at 1,500,000 naira, made up of 1,120,000 naira tuition and 380,000 naira other charges. For these three programmes the page says tuition is payable 60 percent in the first semester and 40 percent in the second. A group of programmes that includes Business Administration and Marketing, Political Science, International Relations, Peace and Security Studies, Accounting, Economics, Sociology and Social Work, and Biochemistry and Microbiology is listed at 720,000 naira, made up of 340,000 naira tuition and 380,000 naira other charges. Mass Communication, English and Literary Studies, and Christian and Religious Studies are listed at 670,000 naira, made up of 290,000 naira tuition and 380,000 naira other charges. For these two groups the tuition is split 50 percent and 50 percent between the semesters, and other charges are paid with the first semester.",
+    "On-campus hostel accommodation is described as optional, at 100,000 naira per session, with bedding listed at 45,000 naira for new bedding or 25,000 naira for refurbished bedding. The page says fees must be paid through the university portal or directly at the Bursary into the university's official account, and that payments to any other account will not be recognised. We do not reproduce any account number here. Fees for returning students and postgraduates were not on the page, and fees can change, so confirm in writing before paying."
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Tuition and fees 2026/2027 (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/tuition-fee.html"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's campus page describes a residential campus with hostel accommodation and a cafeteria, and says the campus has free high-speed Wi-Fi and a 24-hour power supply. Those are the university's own statements and we have not verified them. The same page lists clubs, faith groups and societies, and a campus radio station. The athletics page describes football pitches with an intra-campus league, basketball courts, athletics and track facilities, fitness and wellness programmes, table tennis and indoor games, and participation in inter-varsity competitions.",
+    "The scholarship page lists a Mission Scholarship made possible by the Church of Christ Mission and awarded on the recommendation of the School Governing Council, government scholarships awarded under the criteria of the awarding bodies, innovation scholarships for students with exceptional innovative achievements, and specialised scholarships including a financial excellence scholarship. The amounts are described only as set by the council or the awarding body, so we state no figures. The contact page gives the main campus as 1 University Way, Obong Ntak, with office hours of Monday to Friday, 9:00 AM to 6:00 PM. Because the university is Church of Christ-affiliated, expect Christian values and moral instruction to feature in campus life, as the website describes."
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Campus life (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/campus-life.html"
+    },
+    {
+     "title": "Obong University: Athletics (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/athletics.html"
+    },
+    {
+     "title": "Obong University: Scholarships (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/scholarship.html"
+    },
+    {
+     "title": "Obong University: Contact (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/contact.html"
+    },
+    {
+     "title": "Wikipedia: Obong University",
+     "url": "https://en.wikipedia.org/wiki/Obong_University"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The university's alumni page speaks of more than two decades of graduates and invites former students to update their details and take part in reunions, mentoring and homecomings. It does not name any individual alumni, and neither does Wikipedia, so we name nobody. Its website lists a Director of Alumni and Development, Mr Imo Akpanudo."
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Alumni (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/alumni.html"
+    },
+    {
+     "title": "Wikipedia: Obong University",
+     "url": "https://en.wikipedia.org/wiki/Obong_University"
+    },
+    {
+     "title": "Obong University: Administrative structure (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/faculty-sub.html"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The university's website names Professor Emmanuel Umana as Vice-Chancellor. Its administrative structure page lists him as Vice Chancellor with the post-nominals Ph.D, LLB, BL, FCIArb, FCIMC, FCTI and FNIM and a legal specialisation, and its Vice-Chancellor's desk page carries a welcome message. The university's report on the inauguration of the fourth Governing Council on 8 June 2026 names him as attending, and its report on the council's first meeting on 8 July 2026 lists him among those present. Both reports are dated within the last twelve months, so we treat this as current, but confirm with the university before relying on it.",
+    "Two other sources disagree. Wikipedia lists Francisca Bassey as Vice-Chancellor from 2021 to present, and the Committee of Vice Chancellors of Nigerian Universities directory entry says Professor Udoudo Ekanemesang is the Vice-Chancellor of Obong University. Neither page is dated, and the university's own 2026 pages name Professor Umana, so we have not used them. The university's other principal officers, as listed on its administrative structure page, include Mr Emmanuel A. George Imeh as Registrar, Mr Thompson Obot as Bursar and Mrs Uduak George as Librarian."
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Administrative structure (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/faculty-sub.html"
+    },
+    {
+     "title": "Obong University: Governing Council inauguration, 8 June 2026",
+     "url": "https://obonguniversity.edu.ng/event-governing-council.html"
+    },
+    {
+     "title": "Obong University: Governing Council first meeting, 8 July 2026",
+     "url": "https://obonguniversity.edu.ng/event-governing-council-first-meeting.html"
+    },
+    {
+     "title": "Wikipedia: Obong University",
+     "url": "https://en.wikipedia.org/wiki/Obong_University"
+    },
+    {
+     "title": "Committee of Vice Chancellors of Nigerian Universities: Obong University entry (undated)",
+     "url": "https://cvcnigeria.org/university-details/?uni=146"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Obong Ntak, Etim Ekpo and Akwa Ibom State: history of the area",
+   "paragraphs": [
+    "Obong University is in Obong Ntak, in the Etim Ekpo Local Government Area of Akwa Ibom State. Wikipedia describes Etim Ekpo as a town and Local Government Area with 11 wards, bordering Abia State and the Abak, Ukanafun and Ika local government areas. It says the area was created from the former Abak division and is one of the Annang-speaking areas, that the seat of the local government council is at Utu Etim Ekpo, and that it is made up of four districts of seventy-four communities and villages. It gives the population as 108,418 in the 2006 census and says the people are predominantly subsistence farmers, traders and craftsmen. It names sharp sand, gravel, timber and oil palm as natural resources and says the area is home to one private university, Obong University, at Obong Ntak.",
+    "The article describes two seasons, a dry season and a rainy season, a normal temperature of 25 degrees Celsius and about 3,250 millimetres of rainfall a year. It says fishing is a significant local activity, with rivers and tributaries rich in fish, and that other occupations include canoe making, farming and trade. It also says the area has substantial crude oil and natural gas reserves, which is that article's claim and is not something we have checked.",
+    "The people of the area are Annang. Wikipedia's article on the Anaang people, as it spells the name, says their area formerly included the Abak and Ikot Ekpene Divisions of the Anaang Province, that they are related to the Ibibio and Efik communities, and that their political capital is Ikot Ekpene Local Government Area. It says very little was written about the Anaang before the mid-nineteenth century, and records that the first written mention of them is in Sigismund Koelle's account of liberated slaves in Sierra Leone, in which a man named Ebengo from Nkwot in Abak is mentioned. It describes a traditional lineage structure in which people who trace descent to the same mother or father form a house or compound, several of which make an extended family, several extended families make a village and several villages a clan, and it says society was originally semi-matrilineal.",
+    "The same article says the Anaang have a reputation for villages and clans binding together to resist a common enemy, and says the Anaang lost a significant number of people during the Nigerian civil war of 1967 to 1970. These are the Wikipedia article's accounts, and we have not checked them independently.",
+    "For the wider state, Wikipedia says Akwa Ibom borders Cross River State to the east, Rivers State and Abia State to the west and north-west, and the Atlantic Ocean to the south. It takes its name from the Qua Iboe River, has 31 local government areas and has Uyo as its capital. The article says the state has an estimated population of over 8.5 million, inhabited primarily by the closely related Ibibio, Annang and Oron peoples. It says that in the pre-colonial period the area was divided into city-states such as the Ibom Kingdom and Akwa Akpa, and that these became a British protectorate in 1884 as part of the Oil Rivers Protectorate. It adds that the British organised the Enyong Division in 1904 with headquarters at Ikot Ekpene, and that people in the area created the Ibibio Welfare Union, later renamed the Ibibio State Union.",
+    "Akwa Ibom was split from Cross River State on 23 September 1987 under General Ibrahim Babangida's military administration, and Uyo was chosen as capital to encourage development in all regions of the state. Wikipedia says the state's economy is based on crude oil and natural gas, that it produces the most oil of any state in the country, and that cocoyam, yam and plantain farming, fishing and heliciculture are minor industries. It describes a tropical monsoon climate with high temperatures and heavy rain through the year and a short dry season, and says the state ranks seventeenth among the states in the Human Development Index, a gap between oil revenue and development that it attributes to years of corruption. That is the article's judgement, not ours.",
+    "Ikot Ekpene, which Wikipedia calls the political and cultural capital of the Annang, is known as the Raffia City. Wikipedia says it lies on the A342 highway between Calabar and Aba, with the state capital, Uyo, just to the east, and that it is a regional centre of commerce with exports of palm products, raffia products and food crops. It says oral history indicates the Annang first settled the area in the sixteenth century, that British troops arrived from Calabar in November 1903 and set up a garrison in January 1904, and that the town became a centre of colonial administration. The article does not give the distance between Ikot Ekpene and Obong Ntak, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Etim Ekpo",
+     "url": "https://en.wikipedia.org/wiki/Etim_Ekpo"
+    },
+    {
+     "title": "Wikipedia: Anaang people",
+     "url": "https://en.wikipedia.org/wiki/Anaang_people"
+    },
+    {
+     "title": "Wikipedia: Akwa Ibom State",
+     "url": "https://en.wikipedia.org/wiki/Akwa_Ibom_State"
+    },
+    {
+     "title": "Wikipedia: Ikot Ekpene",
+     "url": "https://en.wikipedia.org/wiki/Ikot_Ekpene"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to Obong University",
+   "paragraphs": [
+    "The university's contact page gives the main campus address as 1 University Way, Obong Ntak, Etim Ekpo LGA, Akwa Ibom State. It lists the telephone numbers +234 803 506 0178 and +234 902 459 1614, the general address info@obonguniversity.edu.ng and office hours of Monday to Friday, 9:00 AM to 6:00 PM. We could not find a sourced description of public transport or the road distance from Uyo or Ikot Ekpene, so we give none. Wikipedia does not give directions to the campus. Confirm the route and the visitors' gate with the university before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Obong University: Contact (read December 2026)",
+     "url": "https://obonguniversity.edu.ng/contact.html"
+    },
+    {
+     "title": "Wikipedia: Etim Ekpo",
+     "url": "https://en.wikipedia.org/wiki/Etim_Ekpo"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Obong University?",
+   "a": "In Obong Ntak, Etim Ekpo Local Government Area, Akwa Ibom State. The university gives its address as 1 University Way, Obong Ntak."
+  },
+  {
+   "q": "Is Obong University private?",
+   "a": "Yes. Wikipedia and the university's own website describe it as a private university associated with the Churches of Christ."
+  },
+  {
+   "q": "When was Obong University established?",
+   "a": "The university says it began as the African College of Management in 1997 and became a university in 2007 after National Universities Commission accreditation. Wikipedia gives 2007."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Obong University?",
+   "a": "The university's own pages dated June and July 2026 name Professor Emmanuel Umana. Wikipedia lists a different, undated entry, so confirm with the university."
+  },
+  {
+   "q": "Who is the Pro-Chancellor of Obong University?",
+   "a": "Dr Eno-Obong Bassey Akpan, Chairman of Council and Pro-Chancellor, according to the university's report on the inauguration of the fourth Governing Council on 8 June 2026."
+  },
+  {
+   "q": "Who founded Obong University?",
+   "a": "The university's website names Professor Moses Akpanudo and Adiahaobong (Mrs) Jessie M. Akpanudo as the founders."
+  },
+  {
+   "q": "What courses does Obong University offer?",
+   "a": "Its fee schedule lists Computer Science, Medical Laboratory Science, Nursing Science, Accounting, Economics, Mass Communication, Political Science, Sociology and Social Work, Biochemistry and Microbiology and others."
+  },
+  {
+   "q": "How much are Obong University school fees?",
+   "a": "For fresh 100-level students in 2026/2027 the university lists 670,000 to 1,500,000 naira per session depending on the programme. Confirm current figures in writing."
+  },
+  {
+   "q": "Does Obong University have hostels?",
+   "a": "The university says it has on-campus hostel accommodation, which is optional and listed at 100,000 naira per session in 2026/2027."
+  },
+  {
+   "q": "How do I apply to Obong University?",
+   "a": "The admission page says to choose Obong University as your first choice on the JAMB portal, accept your offer on CAPS, then attend verification with your documents and pay fees."
+  },
+  {
+   "q": "Which church is Obong University linked to?",
+   "a": "Wikipedia says it is associated with the Churches of Christ, and names the Rivergate Church of Christ in Madison, Tennessee as its sponsoring congregation."
+  },
+  {
+   "q": "Who are the Annang people?",
+   "a": "Wikipedia describes them as an Akwa Ibom people related to the Ibibio and Efik, whose political capital is Ikot Ekpene Local Government Area."
+  },
+  {
+   "q": "When was Akwa Ibom State created?",
+   "a": "On 23 September 1987, when it was split from Cross River State, according to Wikipedia."
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "id": 247,
+ "kind": "university",
+ "name": "Dominican University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Dominican University Ibadan at a glance",
+   "paragraphs": [
+    "Dominican University Ibadan is a private Catholic university at Samonda, in Ibadan North Local Government Area of Oyo State, in south-west Nigeria. Wikipedia says the Order of Preachers, the Dominican Order, established it through its Province of St Joseph the Worker in Nigeria and Ghana, and records its motto as 'In veritate libertas', which the university's anniversary notice translates as 'in truth, freedom'. The university's own history page calls it the first university of the Order of Preachers on the African continent.",
+    "Wikipedia records the date of the National Universities Commission licence as 22 November 2016 and lists the Master of the Order of Preachers, Gerard Timoner III, as Visitor. The university's history page says the National Universities Commission wrote on 10 June 2020 to confirm that the university, having passed its probationary stage, held a full statutory licence. The programme pages for 2026/2027 list seven undergraduate degrees: Accounting, Business Administration, Chemistry, Computer Science, Economics, Mass Communication and Philosophy.",
+    "The university's Key Institutional Data page reports 450 undergraduate and 8 postgraduate students, but the page carries no date, so treat the figures as an indication and not a current count. In November 2026 the university announced a programme to celebrate its tenth anniversary together with its 5th and 6th convocation ceremonies. This page is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dominican University Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Dominican_University_Ibadan"
+    },
+    {
+     "title": "Dominican University Ibadan: Our history (read December 2026)",
+     "url": "https://dui.edu.ng/our-history"
+    },
+    {
+     "title": "Dominican University Ibadan: Undergraduate programmes 2026/2027 (read December 2026)",
+     "url": "https://dui.edu.ng/undergraduate"
+    },
+    {
+     "title": "Dominican University Ibadan: Key institutional data (undated page, read December 2026)",
+     "url": "https://dui.edu.ng/key-institutional-data.php"
+    },
+    {
+     "title": "Dominican University Ibadan: 10th anniversary and 5th and 6th convocation programme (November 2026)",
+     "url": "https://dui.edu.ng/news-details?sn=47"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's history page begins with the Order of Preachers, founded by the Spanish priest Dominic de Guzman in 1216 with the approval of Pope Innocent III, and says the university was established on the 800th anniversary of that foundation. It says three Dominican friars, Edward Lawton, Michael Dempsey and Arthur Kinsella, arrived in Lagos from Chicago in 1951 with a mandate from the Holy See to found the Order in Nigeria and to run a Catholic prefecture in Sokoto, and that in Lagos they took charge of a church in Yaba and ran a Thomistic institute for young Nigerians.",
+    "The page says that in 1968 the Dominicans chose Ibadan as the place to train Nigerian and Ghanaian candidates for the Order, partly because Ibadan was home to the University of Ibadan and to the Seminary of Saints Peter and Paul at Bodija. An umbrella body, the Inter-African Order of Preachers, decided to set up the Dominican Institute in Ibadan as a centre of philosophical studies, with Professor Joseph Kenny as its pioneer Director. In 1993 the Institute became an affiliate of the University of Ibadan for a bachelor's degree in philosophy, with Father Iheanyi Enwerem as its pioneer President; it also ran a Bachelor of Theology as an affiliate of the Angelicum in Rome and a Master of Arts in Theology as an affiliate of Duquesne University in the United States, according to the same page.",
+    "The history page says the Dominican Order in Nigeria applied for a university licence in 2006, that the federal government approved a provisional licence on 2 November 2016, and that the licence was granted on 22 November 2016. On 22 August 2017 the Board of Trustees appointed Professor Anthony Akinwale, a professor of systematic theology who had presided over the Dominican Institute for three terms, as the pioneer Vice-Chancellor, and the university opened to its pioneer students with an inaugural Mass on 2 October 2017. Wikipedia agrees on the 2016 licence and the 1993 affiliation. In November 2026 the university announced that it would celebrate its tenth anniversary from 18 November to 12 December 2026, with its 5th and 6th convocation ceremonies set for 5 December 2026."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: Our history (read December 2026)",
+     "url": "https://dui.edu.ng/our-history"
+    },
+    {
+     "title": "Wikipedia: Dominican University Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Dominican_University_Ibadan"
+    },
+    {
+     "title": "Dominican University Ibadan: 10th anniversary and 5th and 6th convocation programme (November 2026)",
+     "url": "https://dui.edu.ng/news-details?sn=47"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's undergraduate page lists seven degree programmes for the 2026/2027 session. The site also carries pages for a Faculty of Humanities, Management and Social Sciences, a Faculty of Sciences and, in its requirements links, a Faculty of Communication and Media Studies. We did not read a page that assigns every programme to a faculty, so we list the programmes without matching them. The faculty pages we read contain welcome addresses and general statements and do not give course lists.",
+    "The Faculty of Humanities, Management and Social Sciences page carries a welcome address from its dean, Rev. Fr. Prof. Dokun Oyeshola O.P., and the Faculty of Sciences page carries one from its acting dean, Dr Juliet Adamma Shenge. Both pages are undated, so confirm the current deans with the university. Each page says every programme has its own student handbook with course descriptions, examination regulations and information on prizes and awards. The university's homepage also lists a postgraduate school site and says it has suspended admission into HND-to-BSc conversion programmes on the directive of the National Universities Commission; we did not read the postgraduate pages."
+   ],
+   "items": [
+    {
+     "name": "Accounting (BSc)",
+     "detail": "The page says the programme covers cost accounting, managerial accounting, budgeting, cost-volume-profit analysis, taxation and financial market projections."
+    },
+    {
+     "name": "Business Administration (BSc)",
+     "detail": "The page describes the organising, planning, directing and controlling of business functions and the application of managerial principles to human resources."
+    },
+    {
+     "name": "Chemistry (BSc)",
+     "detail": "Described as covering matter, analytical skills and research, with routes into materials science and academia."
+    },
+    {
+     "name": "Computer Science (BSc)",
+     "detail": "The page describes theoretical principles and engineering practice applied to computing problems in Nigeria."
+    },
+    {
+     "name": "Economics (BSc)",
+     "detail": "The page describes modern principles of economics and advising within financial and managerial ethics."
+    },
+    {
+     "name": "Mass Communication (BSc)",
+     "detail": "The page lists communication skills, media expertise and critical thinking."
+    },
+    {
+     "name": "Philosophy (BA)",
+     "detail": "The page lists epistemology, metaphysics, African philosophy, ethics, logic, philosophy of law and philosophy of language."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: Undergraduate programmes 2026/2027 (read December 2026)",
+     "url": "https://dui.edu.ng/undergraduate"
+    },
+    {
+     "title": "Dominican University Ibadan: Faculty of Humanities, Management and Social Sciences",
+     "url": "https://dui.edu.ng/faculty-of-humanities-management-social-sciences.php"
+    },
+    {
+     "title": "Dominican University Ibadan: Faculty of Sciences",
+     "url": "https://dui.edu.ng/faculty-of-sciences.php"
+    },
+    {
+     "title": "Dominican University Ibadan: Home page and notices (read December 2026)",
+     "url": "https://dui.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's general requirements page says admission is open regardless of sex, religion, ethnicity, race or political conviction, that candidates must be at least 16 years old by October of the admission year, and that all undergraduate admission goes through the Joint Admissions and Matriculation Board. For 100 level, a candidate must hold five credit passes at SSCE or its equivalent, including English and Mathematics, in no more than two sittings, and must score a satisfactory mark in UTME in relevant subjects.",
+    "For direct entry into 200 level, the page asks for the same five credits plus either a General Certificate of Education pass at A level in at least two approved subjects, a credit-level pass in the Ordinary National Diploma, a merit pass in the National Certificate in Education, or a first degree or Higher National Diploma from an approved institution. All candidates must also sit post-UTME screening and meet the special requirements of the programme; the site has separate departmental requirement pages for the Faculty of Sciences, the Faculty of Humanities, Management and Social Sciences and the Faculty of Communication and Media Studies, which we did not read in full.",
+    "The homepage carries a disclaimer warning that individuals and groups are impersonating university officials, and says the university has authorised no agent or third party to process admissions. It says applications are made only through the university's own application portal, and that admissions into HND-to-BSc conversion programmes have been suspended on a directive of the National Universities Commission. Because the page is undated, check the website before applying and apply only through the official portal."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: General requirements (read December 2026)",
+     "url": "https://dui.edu.ng/general-requirement"
+    },
+    {
+     "title": "Dominican University Ibadan: Home page and notices (read December 2026)",
+     "url": "https://dui.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The university publishes an undergraduate fees schedule for the 2026/2027 session. It lists a set of charges payable once by new students: ₦10,000 for result verification, ₦10,000 for admission processing, ₦40,000 as acceptance fee and ₦35,000 for a medical examination, a subtotal of ₦95,000. The page says these must be paid before registration, that full registration is required to attend lectures, and that 60 per cent of tuition and other fees must be paid before course registration. It adds that continuing students from 200 level pay 'tuition and other fees' only; the page we read shows tables for 100 level.",
+    "For 100-level students the sessional charges, before the once-only charges and the optional hostel, are as follows. Accounting, Business Administration and Economics are each ₦725,550, of which tuition is ₦340,000. Computer Science is ₦785,550, with tuition of ₦340,000. Mass Communication is ₦795,550, with tuition of ₦340,000. Chemistry is ₦900,550, with tuition of ₦425,000. Philosophy appears in two tables labelled 'RS' and 'LS' on the page, which does not explain the labels: the RS table shows tuition of ₦270,550 and a subtotal of ₦646,100, and the LS table shows tuition of ₦340,000 and a subtotal of ₦715,550. The itemised lines in the LS table add to ₦700,400, which is less than its printed subtotal, so confirm that figure before paying.",
+    "The tables list a bed space in the hostel as optional at ₦300,000, and give grand totals that add the ₦95,000 once-only charges and the hostel: for example ₦1,120,550 for Accounting and ₦1,295,550 for Chemistry. The sessional lines include tuition, course registration, examination, library, laboratory, utilities, medical insurance and health services, departmental, ICT, development, sports, faculty, matriculation and identity-card fees, and a charge for the student handbook and a university T-shirt. We do not reproduce the bank account details printed on the page; check them on the university's own site. The separate Key Institutional Data page, which is undated, also lists short ICT certification courses of 12 to 16 weeks with their own prices; we do not quote them."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: Undergraduate fees schedule, 2026/2027 session",
+     "url": "https://dui.edu.ng/fees-schedule"
+    },
+    {
+     "title": "Dominican University Ibadan: Key institutional data (undated page, read December 2026)",
+     "url": "https://dui.edu.ng/key-institutional-data.php"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's news shows an active programme of events in late 2026. On 6 November 2026 it hosted an inter-secondary school quiz and debate competition at the university's Multipurpose Hall, in which International School Ibadan placed first, Bodija International College second, Kingston College third and Immanuel College fourth; the debate motion was that examination results are an unreliable measure of intelligence. On 25 November 2026 students and staff took an awareness walk through the city, with a stop at Sango Market, as part of the tenth anniversary. The anniversary programme also lists a press conference on 18 November, an anniversary Mass on 22 November, a sports and health day, an anniversary luncheon and fundraising on 28 November and an anniversary lecture and exhibition on 1 December.",
+    "The university also reports that a team of its students won the 2026 national University Risk Management Competition organised by the Chartered Risk Management Institute of Nigeria, in a field of more than ten universities of which four reached the final. The homepage headlines mention a spelling bee for SS2 students, calls for papers for the Dominican University Journal of Humanities and the Dominican Journal of Science and Technology, a memorandum of understanding with Kyungdong University in South Korea, membership of the Uniservitate network and a partnership with the Nigerian Institute of Science Laboratory Technology; we read the headlines for most of these and not the full texts.",
+    "The student hostels page describes hostel rooms with internet access, study desks and communal kitchens, and the fees schedule prices a bed space at ₦300,000 as optional. The sports page and the health services page describe a sports unit and a health centre in general terms without listing specific facilities, so we say only that those units exist according to the site. The chaplaincy page carries a welcome note addressed to freshers, which fits the university's Catholic identity. We could not read a page naming student societies or clubs."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: Inter-secondary school quiz and debate, 6 November 2026",
+     "url": "https://dui.edu.ng/news-details?sn=46"
+    },
+    {
+     "title": "Dominican University Ibadan: Awareness walk, 25 November 2026",
+     "url": "https://dui.edu.ng/news-details?sn=49"
+    },
+    {
+     "title": "Dominican University Ibadan: 10th anniversary and 5th and 6th convocation programme (November 2026)",
+     "url": "https://dui.edu.ng/news-details?sn=47"
+    },
+    {
+     "title": "Dominican University Ibadan: 2026 CRMI University Risk Management Competition (read December 2026)",
+     "url": "https://www.dui.edu.ng/news-details?sn=44"
+    },
+    {
+     "title": "Dominican University Ibadan: Home page and notices (read December 2026)",
+     "url": "https://dui.edu.ng"
+    },
+    {
+     "title": "Dominican University Ibadan: Student hostels (read December 2026)",
+     "url": "https://dui.edu.ng/student_hostels.php"
+    },
+    {
+     "title": "Dominican University Ibadan: Sports and recreation facilities (read December 2026)",
+     "url": "https://dui.edu.ng/sports_and_recreation_facilities.php"
+    },
+    {
+     "title": "Dominican University Ibadan: University health services centre (read December 2026)",
+     "url": "https://dui.edu.ng/university_health_service_center.php"
+    },
+    {
+     "title": "Dominican University Ibadan: Chaplaincy (read December 2026)",
+     "url": "https://dui.edu.ng/chaplaincy.php"
+    },
+    {
+     "title": "Dominican University Ibadan: Undergraduate fees schedule, 2026/2027 session",
+     "url": "https://dui.edu.ng/fees-schedule"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. The university's homepage shows a '3rd and 4th Convocation Ceremonies' gallery, and its November 2026 programme sets the 5th and 6th convocation ceremonies for 5 December 2026, which shows that it has already graduated several sets of students."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: Home page and notices (read December 2026)",
+     "url": "https://dui.edu.ng"
+    },
+    {
+     "title": "Dominican University Ibadan: 10th anniversary and 5th and 6th convocation programme (November 2026)",
+     "url": "https://dui.edu.ng/news-details?sn=47"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Jacinta A. Opara. The university's November 2026 announcement of its tenth anniversary and convocation programme names Professor Jacinta A. Opara as Vice-Chancellor, writing on behalf of the Proprietor, the Board of Trustees, the Governing Council and the Senate. Wikipedia's infobox lists the same name and says Opara was appointed in 2024 as the university's first female and second substantive Vice-Chancellor. Wikipedia's senior-personnel line also names a different person as Vice-Chancellor, which does not match the university's own 2026 page, so we rely on the university's page.",
+    "The university's history page says the pioneer Vice-Chancellor was Professor Anthony Akinwale, appointed on 22 August 2017. The principal officers page, which is undated, lists Rev. Fr Samuel Onyiba OP as acting Registrar, Rev. Fr Lazarus Iwueke CM as acting Bursar and Miss Hannah Okon Anwana as acting Librarian. Confirm those posts with the university, because the page does not say when it was last updated."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: 10th anniversary and 5th and 6th convocation programme (November 2026)",
+     "url": "https://dui.edu.ng/news-details?sn=47"
+    },
+    {
+     "title": "Wikipedia: Dominican University Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Dominican_University_Ibadan"
+    },
+    {
+     "title": "Dominican University Ibadan: Our history (read December 2026)",
+     "url": "https://dui.edu.ng/our-history"
+    },
+    {
+     "title": "Dominican University Ibadan: Principal officers (undated page, read December 2026)",
+     "url": "https://dui.edu.ng/principal-officers"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Samonda, Ibadan and Oyo State",
+   "paragraphs": [
+    "Dominican University Ibadan stands on the hill at Samonda, in Ibadan North Local Government Area, according to the university's page on its surroundings. That page says Ibadan lies about 128 km inland to the north-east of Lagos and about 530 km south-west of Abuja. Wikipedia gives somewhat different figures, about 120 km north-east of Lagos and 440 km south-west of Abuja, with the city 120 km east of the border with the Republic of Benin, so treat any distance as approximate. Wikipedia lists Highland College of Technology, in Samonda, among the other higher institutions in the city, and the university's own page notes that students can reach the University of Ibadan, Cocoa House, Agodi Gardens and the Premier Hotel from the campus.",
+    "Ibadan is the capital of Oyo State and, according to Wikipedia, the most populous city in the state, with about 4.3 million people in its metropolitan area. It covers 3,080 square kilometres, which Wikipedia says makes it the country's largest city by land area, and at independence in 1960 it was the largest city in Nigeria. The name comes from the phrase 'Eba-Odan', meaning 'by the edge of the meadow', and the city came into being in 1829 during a period of turmoil in Yorubaland, when Old Oyo, Ijaye and Owu had been abandoned. Local historians credit Lagelu with founding it, as a war camp. It stands on a site of hills between 150 and 275 metres above sea level, and it grew into a military state that governed much of northern and eastern Yorubaland between the 1860s and 1890s, which is why Wikipedia calls it a military republic. Ibadan became a British Protectorate on 15 August 1893 under a treaty with Fijabi, the Baale of Ibadan, and was later the headquarters of the Western Provinces.",
+    "Education runs deep in the city. Wikipedia says the first Europeans to settle in Ibadan, the Reverend David Hinderer and his wife Anna, opened its first Western schools in 1853. The University of Ibadan began in 1948 as a college of the University of London and became an autonomous university in 1962, and the University College Hospital, the first teaching hospital in Nigeria, is in the city. The International Institute of Tropical Agriculture, set up in 1967, has its headquarters there. Other universities in Oyo State, as Wikipedia lists them, include Lead City University, Ajayi Crowther University in Oyo, Kola Daisi University and Ladoke Akintola University of Technology in Ogbomoso, alongside Dominican University.",
+    "Several landmarks Wikipedia lists will help a visitor place the city. Cocoa House at Dugbe, the commercial district, is described as the first skyscraper in West Africa. Bower's Tower, built in 1936 on Oke Aare, is visible from most parts of the city, and Mapo Hall is the colonial-style city hall on Mapo Hill. Agodi Gardens contains a botanical garden and a zoo, and the Obafemi Awolowo Stadium, formerly the Liberty Stadium, is the city's first standard stadium. The article also says the city hosted the first television station in Africa, Western Nigeria Television, in 1959, and that the oldest surviving Nigerian newspaper, the Ibadan Tribune, was founded there.",
+    "Oyo State was formed in 1976 out of the old Western State and covers about 28,454 square kilometres, according to Wikipedia. It borders Kwara State to the north, Osun State to the south-east, Ogun State to the south and the Republic of Benin to the west, and had a projected 2022 population of 7,976,100. Its economy is largely agricultural, with cassava, cocoa and tobacco among the key crops, and Ibadan is described as a major trading centre for cassava, cocoa, cotton, timber, rubber and palm oil. For climate, Wikipedia gives Ibadan a tropical wet and dry climate, with a wet season from March to October, two rainfall peaks in June and September, and a dry season from November to February in which the harmattan blows, and a mean annual rainfall of about 1,230 millimetres. The university's page on its surroundings describes the area as quiet and the city as easy to move around in, which is the university's own account and not an independent assessment."
+   ],
+   "sources": [
+    {
+     "title": "Dominican University Ibadan: DU environs (read December 2026)",
+     "url": "https://dui.edu.ng/du-environs"
+    },
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Wikipedia: Oyo State",
+     "url": "https://en.wikipedia.org/wiki/Oyo_State"
+    },
+    {
+     "title": "Wikipedia: Dominican University Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Dominican_University_Ibadan"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia describes Ibadan as a major transport hub linked by dual carriageways to Lagos, Ijebu-Ode, Sagamu, Abeokuta, Oyo, Ogbomoso, Ilorin, Ife, Osogbo, Akure and other cities, and as a terminus on the railway line between Lagos and Kano. It says Ibadan Airport operates flights to Abuja, Lagos, Kano and Ilorin, and that a standard-gauge rail link opened in 2021 that reaches Lagos in under three hours, with departures at 08:00 and 16:00 daily. Those service details come from an undated Wikipedia article, so check the current timetable before travelling.",
+    "Local transport in the city includes taxis, minibuses called danfos, mass-transit buses, motorcycle taxis called okadas and long-distance coach services, according to Wikipedia. We could not read a page giving directions to the Samonda campus, a fare or a journey time from the airport or railway station, so ask the university's admissions office or a local driver for the route. The Vice-Chancellor's visit report says the Nigerian Institute of Science Laboratory Technology is close to the university, which may help as a landmark; confirm its location before relying on it."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Dominican University Ibadan: Vice-Chancellor's visit to the Nigerian Institute of Science Laboratory Technology (read December 2026)",
+     "url": "https://dui.edu.ng/news-details?sn=21"
+    },
+    {
+     "title": "Dominican University Ibadan: DU environs (read December 2026)",
+     "url": "https://dui.edu.ng/du-environs"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Dominican University Ibadan?",
+   "a": "It is at Samonda, in Ibadan North Local Government Area of Ibadan, the capital of Oyo State in south-west Nigeria, according to the university's own page on its surroundings and Wikipedia."
+  },
+  {
+   "q": "Is Dominican University Ibadan a private or public university?",
+   "a": "It is private. Wikipedia says the Dominican Order's Province of St Joseph the Worker in Nigeria and Ghana established it as a Catholic university."
+  },
+  {
+   "q": "When was Dominican University Ibadan licensed?",
+   "a": "The university's history page and Wikipedia both give 22 November 2016 as the date the licence was granted. The history page says it received a full statutory licence in a letter dated 10 June 2020."
+  },
+  {
+   "q": "When did the first students enrol?",
+   "a": "The university's history page says it opened to its pioneer students with an inaugural Mass on 2 October 2017."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Jacinta A. Opara. The university's November 2026 programme for its tenth anniversary names her as Vice-Chancellor, and Wikipedia says she was appointed in 2024."
+  },
+  {
+   "q": "What courses can I study as an undergraduate?",
+   "a": "The 2026/2027 undergraduate page lists Accounting, Business Administration, Chemistry, Computer Science, Economics and Mass Communication as BSc programmes and Philosophy as a BA programme."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "The general requirements page asks for five credit passes at SSCE or equivalent, including English and Mathematics, in no more than two sittings, plus a satisfactory UTME score for 100 level, and post-UTME screening. Direct entry candidates need an additional qualification such as A level passes, an OND or NCE pass or a degree or HND. Applicants must be at least 16 by October of the admission year."
+  },
+  {
+   "q": "How do I apply, and how do I avoid scams?",
+   "a": "The university's homepage notice says applications go only through its own application portal and that it has authorised no agent or third party to process admissions. Use the portal named on the official website."
+  },
+  {
+   "q": "How much are the fees?",
+   "a": "For the 2026/2027 session the schedule lists once-only charges of ₦95,000 for new students and 100-level sessional totals of ₦725,550 for Accounting, Business Administration and Economics, ₦785,550 for Computer Science, ₦795,550 for Mass Communication and ₦900,550 for Chemistry, with an optional hostel bed space at ₦300,000. Confirm the latest figures with the university."
+  },
+  {
+   "q": "Does the university have hostels?",
+   "a": "Yes, according to the university. Its fees schedule lists a bed space in the hostel as optional at ₦300,000, and its hostel page describes rooms with internet access, study desks and communal kitchens."
+  },
+  {
+   "q": "How many students does the university have?",
+   "a": "The Key Institutional Data page reports 450 undergraduate and 8 postgraduate students, but it is undated, so treat it as an indication only."
+  },
+  {
+   "q": "Is the university celebrating an anniversary?",
+   "a": "Yes. In November 2026 it announced a tenth-anniversary programme running from 18 November to 12 December 2026, with the 5th and 6th convocation ceremonies on 5 December 2026."
+  },
+  {
+   "q": "How far is Ibadan from Lagos and Abuja?",
+   "a": "The university's page says about 128 km from Lagos and 530 km from Abuja; Wikipedia says about 120 km and 440 km. The figures differ, so treat them as approximate."
+  },
+  {
+   "q": "Does the university run HND-to-BSc conversion programmes?",
+   "a": "The homepage notice says admissions into HND-to-BSc conversion programmes have been suspended on a directive of the National Universities Commission. Check the website for any change."
+  }
+ ]
+}
