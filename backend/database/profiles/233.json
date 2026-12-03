@@ -1,0 +1,344 @@
+{
+ "id": 233,
+ "kind": "university",
+ "name": "Bingham University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Bingham University at a glance",
+   "paragraphs": [
+    "Bingham University is a private, faith-based university at Karu, in Nasarawa State, on the Abuja–Keffi Expressway, close to the Federal Capital Territory. Wikipedia gives its address as Km 26 Abuja–Keffi Expressway, Kodape, Karu, says it was established in 2005, and gives the motto \"Mission for Service\". MySchoolGist, describing the 2026/2027 admission exercise, says it was established in 2005 by the Evangelical Church Winning All (ECWA), and the university's Board of Trustees is chaired by the ECWA President, according to the 2026 convocation reports. The university's website is binghamuni.edu.ng.",
+    "At the seventh convocation in 2026 the Vice-Chancellor, Professor Haruna Kuje Ayuba, said the university had grown to 15 faculties, one College of Medical Sciences, a teaching hospital and 63 departments, with 48 undergraduate and 69 postgraduate programmes, according to MySchoolGist. Wikipedia's article is older and says 12 faculties; a 2025 anniversary report in Leadership quoted the Vice-Chancellor as saying 15 faculties, 51 departments and more than 104 programmes. The figures differ between these sources, so we give each with its date."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    },
+    {
+     "title": "MySchoolGist: Bingham University honours 1,919 at seventh convocation (2026)",
+     "url": "https://myschoolgist.com/news/bingham-seventh-convocation-graduands-195930/"
+    },
+    {
+     "title": "Leadership: Bingham University marks 20 years of service",
+     "url": "https://leadership.ng/bingham-university-marks-20-years-of-service"
+    },
+    {
+     "title": "MySchoolGist: Bingham University Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/bingham-university-post-utme/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, Bingham University was established on 5 January 2005 after it received its National Universities Commission charter, with planning that began in 2003. Lectures began in 2006, and the university has occupied its permanent campus in New Karu since 3 March 2008. The article adds that the university's teaching hospital is in Jos, Plateau State. Wikipedia's sentence that the university was \"founded by the National Universities Commission\" is not consistent with the ECWA founding reported by MySchoolGist, and the NUC is the regulator that licenses universities, so we treat ECWA as the founding church and the NUC as the body that granted the licence.",
+    "A report in Leadership on the university's twentieth anniversary, whose date we could not read from the page (it says \"1 year ago\" when read in December 2026), quotes the Vice-Chancellor as saying the university had grown from a modest beginning to a comprehensive institution, and that the NUC had approved 24 additional programmes, six undergraduate and eighteen postgraduate. Wikipedia says that in 2024 the university earned a Gold Tier certification from the Global Grant Community and the African Academy of Sciences, and that it was planning a joint Master of Public Health with the Liverpool School of Tropical Medicine.",
+    "The most recent milestone we could verify is the seventh convocation of November 2026. The News Agency of Nigeria reports that it carried the theme \"Faith, Excellence and Impact: Building the Future Through Innovation and Service\", and that the Vice-Chancellor said the Zankli Research Centre had secured additional Gates Foundation research funding in 2026 for a project on near point-of-care tuberculosis diagnosis, running from July 2026 to December 2027. He also announced a university-wide peer-reviewed journal, The Bingham Journal, and said the university had fenced 3.18 kilometres of its land and built an 800-capacity computer-based test centre."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    },
+    {
+     "title": "MySchoolGist: Bingham University Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/bingham-university-post-utme/"
+    },
+    {
+     "title": "Leadership: Bingham University marks 20 years of service",
+     "url": "https://leadership.ng/bingham-university-marks-20-years-of-service"
+    },
+    {
+     "title": "News Agency of Nigeria: Bingham University graduates 1,895 students, 71 bag First Class degrees (seventh convocation, 2026)",
+     "url": "https://nannews.ng/bingham-university-graduates-1895-students-71-bag-first-class-degrees/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The faculty structure has changed over time and the sources disagree on its size. Wikipedia lists twelve faculties, including a Faculty of Communication and a Faculty of Entrepreneurship, but its table repeats Mass Communication under two faculties, which suggests it is out of date or not carefully compiled. The 2026 convocation reports speak of 15 faculties, a College of Medical Sciences and 63 departments, and the 2026/2027 admission notice groups its undergraduate list under the Faculty of Allied Health Sciences, the College of Medical Sciences, the Faculty of Communication and Media Studies, the Faculty of Environmental Sciences, the Faculty of Pharmaceutical Sciences, the Faculty of Science and Technology and the Faculty of Social Sciences, among others. We list examples of programmes the sources name; confirm the current list with the university."
+   ],
+   "items": [
+    {
+     "name": "College of Medical Sciences",
+     "detail": "Medicine and Surgery (MBBS); the university's teaching hospital is in Jos, Plateau State, and 74 MBBS graduates were inducted by the Medical and Dental Council in 2026, according to the News Agency of Nigeria."
+    },
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Medical Laboratory Science and Nursing are named in the 2026 reports; 83 Medical Laboratory Science graduates and 76 Nursing graduates were reported as inducted."
+    },
+    {
+     "name": "Faculty of Pharmaceutical Sciences",
+     "detail": "Pharmacy (B.Pharm); Wikipedia also lists Pharmacology."
+    },
+    {
+     "name": "Faculty of Communication and Media Studies",
+     "detail": "Film and Multimedia Studies, and Journalism and Media Studies, according to the 2026/2027 admission notice."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Library and Information Science is listed in the 2026/2027 notice; Wikipedia lists Sociology, Political Science and Mass Communication."
+    },
+    {
+     "name": "Faculty of Science and Technology",
+     "detail": "Computer Science, Cyber Security and Physics, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Architecture, Quantity Surveying and Estate Management, according to Wikipedia; the 2026/2027 notice adds Interior Architecture and Design."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "LL.B. Law. The admission notice says there is no Direct Entry admission to Law for 2026/2027."
+    },
+    {
+     "name": "Optometry",
+     "detail": "The News Agency of Nigeria says two pioneer Optometry graduates were inducted in 2026."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    },
+    {
+     "title": "MySchoolGist: Bingham University Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/bingham-university-post-utme/"
+    },
+    {
+     "title": "News Agency of Nigeria: Bingham University graduates 1,895 students, 71 bag First Class degrees (seventh convocation, 2026)",
+     "url": "https://nannews.ng/bingham-university-graduates-1895-students-71-bag-first-class-degrees/"
+    },
+    {
+     "title": "MySchoolGist: Bingham University honours 1,919 at seventh convocation (2026)",
+     "url": "https://myschoolgist.com/news/bingham-seventh-convocation-graduands-195930/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "MySchoolGist reported that Bingham University opened applications for its undergraduate programmes for the 2026/2027 session. UTME candidates must have sat the 2026 UTME and scored at least 150, and must hold five relevant O'Level credits including Mathematics and English at no more than two sittings. Direct Entry candidates must have completed the JAMB Direct Entry form, hold the same O'Level credits and have an accepted A'Level qualification, such as a National Diploma with at least a Lower Credit. Candidates who did not choose Bingham University as first choice must apply for a Change of Institution on the JAMB portal. Wikipedia also reports a UTME score of 150 for the 2024/2025 cycle.",
+    "The application is online. The notice says candidates create an account on the university's portal, activate it from the email link, and pay the application fee of ₦2,000 through Remita, then complete and submit the form. MySchoolGist says no physical screening will be held for 2026/2027: uploaded documents will be used for screening and scoring, and false documents lead to automatic disqualification. Some aggregator pages elsewhere describe a screening timetable in August 2026, and we could not reconcile that with this notice, so confirm the process on the university's portal. The notice describes Bingham as a faith-based university and says that, if admitted, compliance with school regulations, including chapel attendance, is mandatory."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Bingham University Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/bingham-university-post-utme/"
+    },
+    {
+     "title": "Myschool News (25 June 2026): Bingham University Post-UTME/DE 2026, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/bingham-university-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    },
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 tuition schedule from the university, so we quote no tuition figure. The only fee we can source is the application fee of ₦2,000 for the 2026/2027 form, paid through Remita, according to MySchoolGist. The News Agency of Nigeria reports that the Vice-Chancellor said the university had subsidised tuition for 779 beneficiaries among ECWA members, namely staff, ECWA executives, pastors, members and indigent students. That is a statement about subsidies, not a fee table. Confirm the current charges with the Bursary and pay only through the university's official channels."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Bingham University Post UTME/DE Form 2026/2027",
+     "url": "https://myschoolgist.com/news/bingham-university-post-utme/"
+    },
+    {
+     "title": "News Agency of Nigeria: Bingham University graduates 1,895 students, 71 bag First Class degrees (seventh convocation, 2026)",
+     "url": "https://nannews.ng/bingham-university-graduates-1895-students-71-bag-first-class-degrees/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia describes an urban campus with a library, sports complex, lecture halls and on-campus accommodation, and says a residential policy requires exit permits for leaving the campus. The 2026 convocation reports say the Vice-Chancellor described Green and Clean Campus initiatives, 190 additional solar lights, an 800-capacity computer-based test centre, shuttle buses and tricycles for campus transport, and a land-fencing project. These are statements by university leadership, and we have not inspected the campus.",
+    "The university describes itself as faith-based, and its values, as the Vice-Chancellor listed them at the convocation, are fear of God, integrity, stewardship and excellence. The university also has the Ambassador Bulus Lolo Centre for Diplomacy, Conflict, Peace and Plural Studies and the Zankli Research Centre. We could not find a sourced list of individual hostels or student clubs, so we name none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    },
+    {
+     "title": "MySchoolGist: Bingham University honours 1,919 at seventh convocation (2026)",
+     "url": "https://myschoolgist.com/news/bingham-seventh-convocation-graduands-195930/"
+    },
+    {
+     "title": "News Agency of Nigeria: Bingham University graduates 1,895 students, 71 bag First Class degrees (seventh convocation, 2026)",
+     "url": "https://nannews.ng/bingham-university-graduates-1895-students-71-bag-first-class-degrees/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not name individuals. Wikipedia says only that the university has graduated over 7,000 students by 2024 and that its alumni include medical practitioners and entrepreneurs, without naming anyone. The News Agency of Nigeria reports that 1,895 students graduated at the seventh convocation in 2026: 1,315 undergraduates and 580 postgraduates, with 71 First Class degrees among the undergraduates. MySchoolGist gives 1,919 for the same convocation, so the two reports differ. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    },
+    {
+     "title": "News Agency of Nigeria: Bingham University graduates 1,895 students, 71 bag First Class degrees (seventh convocation, 2026)",
+     "url": "https://nannews.ng/bingham-university-graduates-1895-students-71-bag-first-class-degrees/"
+    },
+    {
+     "title": "MySchoolGist: Bingham University honours 1,919 at seventh convocation (2026)",
+     "url": "https://myschoolgist.com/news/bingham-seventh-convocation-graduands-195930/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Haruna Kuje Ayuba is the Vice-Chancellor. The Sun reported on 8 January 2024 that he assumed duty that day at Bingham University, replacing Professor William Qurix, whose tenure ended that Monday. It said he had been Deputy Vice-Chancellor at Nasarawa State University, Keffi, and is a Professor of Biogeography and Environmental Science, with a BSc in Geography from Bayero University, Kano and an MSc and PhD from the University of Ibadan. MySchoolGist's report on the 2026 convocation confirms him in office, calling him the fifth substantive Vice-Chancellor and saying the seventh convocation was the third under his leadership. The News Agency of Nigeria writes his name as \"Prof. Ayuba Haruna\", so the order of his names varies between reports.",
+    "Other office-holders differ between sources. Wikipedia lists Professor Andrew Haruna as Chancellor, but the MySchoolGist convocation report names the Chancellor as His Royal Highness Pharm. Luka Panya Baba and describes Professor Andrew Haruna as the Pro-Chancellor and Chairman of the Governing Council. We follow the 2026 report. The Board of Trustees is chaired by the ECWA President, Rev. (Dr) Job Ayuba Bagat Mallam."
+   ],
+   "sources": [
+    {
+     "title": "The Sun Nigeria (8 January 2024): Prof. Ayuba assumes duty as Bingham varsity VC",
+     "url": "https://thesun.ng/prof-ayuba-assumes-duty-as-bingham-varsity-vc/"
+    },
+    {
+     "title": "MySchoolGist: Bingham University honours 1,919 at seventh convocation (2026)",
+     "url": "https://myschoolgist.com/news/bingham-seventh-convocation-graduands-195930/"
+    },
+    {
+     "title": "News Agency of Nigeria: Bingham University graduates 1,895 students, 71 bag First Class degrees (seventh convocation, 2026)",
+     "url": "https://nannews.ng/bingham-university-graduates-1895-students-71-bag-first-class-degrees/"
+    },
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Karu and Nasarawa State: history of the area",
+   "paragraphs": [
+    "Bingham University is in Karu, in Nasarawa State, on the western edge of the state where it meets the Federal Capital Territory. Wikipedia describes Karu as a Local Government Area close to the FCT with an area of 2,640 square kilometres and its headquarters in New Karu town. The article says New Karu was originally built to house the capital's civil servants and lower-income families, but had no running water or good sanitation system, and that Karu has grown in population beyond its original planned capacity. At the 2006 census, mainly the population of New Karu town was given as 205,477. The article says the local government area is home mainly to the Gbagyi and Bassa people, and that Karshi Development Area was created with its secretariat at Uke to bring government closer to the grassroots.",
+    "Mararaba, a neighbouring town in the same local government area, is described by Wikipedia as one of the towns of the Karu urban area, a conurbation stretching to the FCT. The article says New Karu and Koroduma grew as a result of the rapid expansion of administrative and economic activity in Abuja, coupled with the evacuation of tens of thousands of people from Abuja by the FCT administration, and that Mararaba is believed to be one of the most densely populated suburbs around Abuja, with traffic jams that have stretched as much as eleven kilometres from the A.Y.A. junction at rush hour. It names three major markets, Mararaba Market, Orange Market and Muhammadu Buhari International Market. The Karu article adds that most people work in agriculture, growing yam, maize, salad greens and tomatoes, that Karu International Market is well known, and that hunting and leather work are also significant.",
+    "The article on Nasarawa State says the state was formed from the west of Plateau State on 1 October 1996 and is named for the historic Nassarawa Emirate. It has thirteen local government areas, with its capital at Lafia in the east, while a key economic centre of the state is the Karu urban area, the suburbs of Abuja along the western border with the FCT. Nasarawa is the second least populous state, with 1,869,377 residents at the 2006 census. The state is bounded by Kaduna State to the north, Taraba and Plateau to the east, Benue and Kogi to the south, and the FCT and Kogi to the west.",
+    "Wikipedia says that in the pre-colonial period the area was divided among various states, some tiny and village-based and others part of larger empires, until the Fulani jihad of the early 1800s annexed the region and placed it under the Sokoto Caliphate as the vassal states of Keffi, Lafia and Nassarawa. British expeditions occupied the area in the 1890s and 1900s. The state is ethnically varied: the article lists the Koro and Yeskwa, Kofyar, Eggon, Gwandara, Mada, Buh, Ninzo, Nungu, Alago, Goemai, Megili, Eloyi, Tiv, Idoma, Bassa, Gade and Gbagyi, with Hausa and Fulani throughout, and says Islam and Christianity are both widely followed. Another passage in the same article says there are 25 ethnic groups.",
+    "On climate, the Karu article describes a hot season from late January to mid April, with March the hottest month at an average high of 95 degrees Fahrenheit, and a cool season from late June to early October, with December the coldest month at average lows of 62 degrees Fahrenheit. It gives an average annual rainfall of 1,250 millimetres. The Nasarawa State article describes a tropical wet and dry climate, with the state mostly within the Guinean forest–savanna mosaic ecoregion and the River Benue forming much of its southern border. For schools in the area, Wikipedia names Loyola Jesuit College at Gidan Mangoro, K-Bols International School at Auta Balefi, and St Augustine's College in New Karu."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Karu, Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Karu,_Nasarawa_State"
+    },
+    {
+     "title": "Wikipedia: Mararaba",
+     "url": "https://en.wikipedia.org/wiki/Mararaba"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State"
+    },
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia gives the campus address as Km 26 Abuja–Keffi Expressway, Kodape, Karu, Nasarawa State, with coordinates of about 8.8497° N, 7.6525° E, and says the university is located 26 kilometres from Abuja. The Nasarawa State article describes the A234 federal highway running east from Abuja as the Keffi–Akwanga road, and the Karu article says an expressway connects the Karu urban area with Abuja and other parts of the country. We could not verify the fare, the travel time in traffic, or whether the university runs transport to the campus from Abuja, so we give none. Given the reported congestion on the Karu–Mararaba corridor, allow extra time and confirm the route with the university."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bingham University",
+     "url": "https://en.wikipedia.org/wiki/Bingham_University"
+    },
+    {
+     "title": "Wikipedia: Karu, Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Karu,_Nasarawa_State"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Bingham University?",
+   "a": "Km 26 Abuja–Keffi Expressway, Kodape, Karu, Nasarawa State, about 26 kilometres from Abuja, according to Wikipedia."
+  },
+  {
+   "q": "When was Bingham University established?",
+   "a": "On 5 January 2005, according to Wikipedia. Lectures began in 2006."
+  },
+  {
+   "q": "Who owns Bingham University?",
+   "a": "MySchoolGist says it was established in 2005 by the Evangelical Church Winning All (ECWA). The Board of Trustees is chaired by the ECWA President, according to 2026 convocation reports."
+  },
+  {
+   "q": "Is Bingham University a private university?",
+   "a": "Yes. Wikipedia describes it as a private university, and the admission notice calls it a faith-based university."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Bingham University?",
+   "a": "Professor Haruna Kuje Ayuba, who took office on 8 January 2024 and is named in the 2026 convocation reports."
+  },
+  {
+   "q": "What is the Bingham University UTME cut-off mark?",
+   "a": "The 2026/2027 notice says UTME candidates must have scored at least 150 and hold five O'Level credits including Mathematics and English."
+  },
+  {
+   "q": "How much is the Bingham University application form?",
+   "a": "₦2,000, paid through Remita, according to the 2026/2027 notice."
+  },
+  {
+   "q": "Will Bingham University hold physical screening for 2026/2027?",
+   "a": "MySchoolGist says no. Screening is based on uploaded documents. Other sites describe a timetable, so confirm on the university's portal."
+  },
+  {
+   "q": "Does Bingham University offer Direct Entry?",
+   "a": "Direct Entry candidates may apply with five O'Level credits and an accepted A'Level qualification, but the 2026/2027 notice says there is no Direct Entry admission for LL.B. Law."
+  },
+  {
+   "q": "Does Bingham University offer Medicine and Surgery?",
+   "a": "Yes. It has a College of Medical Sciences, and 74 MBBS graduates were inducted in 2026, according to the News Agency of Nigeria."
+  },
+  {
+   "q": "Where is Bingham University Teaching Hospital?",
+   "a": "In Jos, Plateau State, according to Wikipedia, which says it began as Evangel Hospital in 1959."
+  },
+  {
+   "q": "How many students graduated at Bingham's 2026 convocation?",
+   "a": "The News Agency of Nigeria says 1,895, with 71 First Class degrees. MySchoolGist says 1,919. The two reports differ."
+  },
+  {
+   "q": "How many faculties does Bingham University have?",
+   "a": "The Vice-Chancellor said 15 faculties, one College of Medical Sciences and 63 departments at the 2026 convocation. Wikipedia's older article says 12."
+  },
+  {
+   "q": "Is chapel attendance compulsory at Bingham University?",
+   "a": "Yes. The admission notice says that, as a faith-based university, compliance with school regulations including chapel attendance is mandatory."
+  },
+  {
+   "q": "Is Karu part of Abuja?",
+   "a": "No. Karu is in Nasarawa State, but Wikipedia describes it as close to the Federal Capital Territory and part of a conurbation stretching to Abuja."
+  }
+ ]
+}

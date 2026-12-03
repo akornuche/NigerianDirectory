@@ -1,0 +1,338 @@
+{
+ "id": 316,
+ "kind": "university",
+ "name": "Plateau State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Plateau State University at a glance",
+   "paragraphs": [
+    "Plateau State University (PLASU) is a state government university in Bokkos, Plateau State, in Nigeria's north-central region. Wikipedia says it was established in 2005, that the National Universities Commission recognised it on 29 April 2005 as the 66th university in Nigeria and the 24th state-owned one, and that its motto is \"Knowledge, Diligence and Integrity\". The university's website is plasu.edu.ng. Its Visitor is the Governor of Plateau State, Caleb Mutfwang, according to the allAfrica report on its 2026 convocation.",
+    "Enrolment figures differ by source and year. Wikidata records 3,825 students for 2019, and Wikipedia's infobox lists 540 administrative staff. We found no current total enrolment published by the university. At the 8th and 9th combined convocation in February 2026, the Vice-Chancellor said 2,485 students were graduating, 22 of them with first-class honours. The Vice-Chancellor is Professor Shedrack Gaya Best."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Plateau State University",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State_University"
+    },
+    {
+     "title": "Wikidata: Plateau State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q7202223"
+    },
+    {
+     "title": "allAfrica / Leadership (15 February 2026): Governor Mutfwang charges Plateau varsity graduates on good conduct",
+     "url": "https://allafrica.com/stories/202602160503.html"
+    },
+    {
+     "title": "PLASU: Easter message from the Vice-Chancellor (2 April 2026)",
+     "url": "https://plasu.edu.ng/easter-message-from-the-vice-chancellor-plateau-state-university-bokkos/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, the university's establishing law is Law No. 4 of 2005, dated 7 March 2005, as contained in the Plateau State Gazette. It stands in Diram village, on the Butura to Tarangol axis in Bokkos Local Government Area, about 70 kilometres from Jos, the state capital. Academic activities began in May 2007 with 480 students, but were suspended on 10 September 2007 and the students were transferred to the University of Jos.",
+    "Wikipedia says the university re-opened in October 2010 for the 2010/2011 session, with lectures commencing in January 2011, while its article on Bokkos says it reopened in 2012. The two articles differ, so we give both. In March 2016, the National Universities Commission accredited the first 17 programmes, which Wikipedia says gave the university \"full university\" status.",
+    "In February 2026 Governor Mutfwang told graduates at the 8th and 9th combined convocation that the state had invested nearly ₦1 billion in programme accreditation, had funded the Faculty of Law, and had supported the take-off of the College of Medicine and Health Sciences and the Faculty of Pharmacy and Pharmaceutical Sciences. The report names the Pro-Chancellor and chairman of the 6th Governing Council as Professor Barnabas Qurix.",
+    "Wikipedia says Professor Best was appointed on 8 February 2024, soon after the Governor dismissed the previous Vice-Chancellor, Professor Bernard Matur, and the heads of four other state-owned tertiary institutions. A separate announcement says the Governor approved his appointment as the 6th substantive Vice-Chancellor with effect from 24 July 2025, for a single five-year tenure."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Plateau State University",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State_University"
+    },
+    {
+     "title": "Wikipedia: Bokkos",
+     "url": "https://en.wikipedia.org/wiki/Bokkos"
+    },
+    {
+     "title": "allAfrica / Leadership (15 February 2026): Governor Mutfwang charges Plateau varsity graduates on good conduct",
+     "url": "https://allafrica.com/stories/202602160503.html"
+    },
+    {
+     "title": "Wikipedia: Shedrack Best",
+     "url": "https://en.wikipedia.org/wiki/Shedrack_Best"
+    },
+    {
+     "title": "Allschool.ng: PLASU appoints Prof. Shedrack Gaya Best as 6th Vice-Chancellor",
+     "url": "https://allschool.ng/plasu-appoints-prof-shedrack-gaya-best-as-6th-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists eight faculties: Arts, Social Sciences, Natural and Applied Sciences, Law, Health Sciences, Education, Agricultural Sciences and Building Engineering. The university's own admission page for 2026/2027 lists thirteen groupings with programmes and cut-off scores, shown below, and a set of new programmes for 2026, including Cyber Security and Data Science in the Faculty of Computing, several education programmes, Quantity Survey, Broadcasting and Journalism and Media Studies, and Physiotherapy, Nutrition and Dietetics, Optometry and Radiography in the Faculty of Medical Sciences. Candidates wanting a new programme must apply for a change of course on the JAMB portal before the screening."
+   ],
+   "items": [
+    {
+     "name": "Agricultural Sciences",
+     "detail": "Crop Production, Animal Production, and Agricultural Economics and Extension."
+    },
+    {
+     "name": "Arts",
+     "detail": "English Language, History and International Studies, Religion and Cultural Studies, and Theatre Arts."
+    },
+    {
+     "name": "Communication and Media Studies",
+     "detail": "Mass Communication, Strategic Communication, Broadcasting, Development Communication Studies, and Journalism and Media Studies."
+    },
+    {
+     "name": "Computing",
+     "detail": "Computer Science, Data Science, Cyber Security and Information Technology."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Architecture, Building, Geography and Quantity Surveying."
+    },
+    {
+     "name": "Education",
+     "detail": "Biology, Mathematics, Chemistry, Physics, English Language, Christian Religious Studies, Economics and Social Studies Education, plus Educational Management, Early Childhood Education, and Guidance and Counselling."
+    },
+    {
+     "name": "Health Sciences",
+     "detail": "Nursing Science, Medical Laboratory Science, Public Health, Radiography, Physiotherapy, Optometry, and Nutrition and Dietetics."
+    },
+    {
+     "name": "Law",
+     "detail": "Law."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Accounting, Management Studies and Entrepreneurial Science."
+    },
+    {
+     "name": "Medicine",
+     "detail": "Medicine and Surgery."
+    },
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Biochemistry, Chemistry, Mathematics, Microbiology, Physics, Plant Science and Biotechnology, Zoology and Statistics."
+    },
+    {
+     "name": "Pharmaceutical Sciences",
+     "detail": "Pharmacy."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Political Science, Sociology, Psychology, Economics, and Library and Information Science."
+    }
+   ],
+   "sources": [
+    {
+     "title": "PLASU: Post-UTME and Direct Entry screening, 2026/2027 admission cycle",
+     "url": "https://plasu.edu.ng/post-utme-and-direct-entry-de-screening-exercise-for-2026-admission-cycle/"
+    },
+    {
+     "title": "Wikipedia: Plateau State University",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "According to the university's own page, PLASU is running an online Post-UTME and Direct Entry screening for the 2026/2027 session. Registration opened on Tuesday 14 July 2026 and closes on Sunday 20 September 2026, and late applications will not be accepted. Applicants must have chosen Plateau State University, Bokkos as their first choice on JAMB and must have uploaded their O'Level results to the JAMB CAPS portal. The application portal is postutme.plasu.edu.ng.",
+    "UTME candidates are eligible if they chose PLASU first and scored 160 or above in the 2026 UTME. Direct Entry candidates must have chosen PLASU first in the 2026 Direct Entry application and hold a first degree, an HND, an ND with at least a Lower Credit, an NCE with at least a Merit, or an IJMB or JUPEB result of at least 6 points, and must also meet the requirements of their programme.",
+    "The page publishes cut-off marks. The general cut-off is 160. Law, Medicine and Surgery and Nursing Science require 200, and Pharmacy and Medical Laboratory Science require 190. The page lists 160 for every other programme. Applicants create an account with their JAMB registration number, pay the screening fee through Remita, upload a passport photograph and signature, enter O'Level results from no more than two sittings, supply scratch card details, and upload an indigene letter and a birth certificate or declaration of age. Candidates offered admission must accept it on JAMB CAPS within two weeks. The page does not state the screening fee, so we quote none."
+   ],
+   "sources": [
+    {
+     "title": "PLASU: Post-UTME and Direct Entry screening, 2026/2027 admission cycle",
+     "url": "https://plasu.edu.ng/post-utme-and-direct-entry-de-screening-exercise-for-2026-admission-cycle/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule for Plateau State University from the university or another verifiable source, so we do not quote a figure. The admission page refers to a prescribed screening fee paid through Remita without stating an amount. Check the Bursary or the student portal for tuition and other charges, and pay only through official channels."
+   ],
+   "sources": [
+    {
+     "title": "PLASU: Post-UTME and Direct Entry screening, 2026/2027 admission cycle",
+     "url": "https://plasu.edu.ng/post-utme-and-direct-entry-de-screening-exercise-for-2026-admission-cycle/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's 2026/2027 academic calendar, published on its website, sets out the first semester. Online registration for fresh students begins on Monday 24 August 2026, lectures for fresh students commence on Monday 14 September 2026, orientation for fresh students runs from 29 September to 1 October 2026, and matriculation is on Friday 2 October 2026. First-semester lectures end on Friday 18 December 2026, there is a Christmas break from 18 December to 1 January, school reopens on 4 January 2027, and first-semester examinations start on Monday 11 January 2027.",
+    "Wikipedia reports that Vice-Chancellor Best told a state commissioner about the university's challenges, including a borehole for water supply, a lack of developed staff housing and a lack of on-campus student housing, with 95 per cent of students living off campus, and that 17 local governments of the state are co-owners of the university. That passage is undated, and we have not checked the figure against the university. We could not find a sourced list of hostels, clubs or sports facilities, so we name none.",
+    "In his Easter message of 2 April 2026 on the university's website, the Vice-Chancellor closed academic and administrative activities on 3 and 6 April for the public holidays and thanked the Governor for his commitment to restoring peace in the state, after what he called recent security breaches in parts of the state capital. Prospective students and parents should read current security advice for the area before they travel."
+   ],
+   "sources": [
+    {
+     "title": "PLASU: 2026/2027 academic calendar",
+     "url": "https://plasu.edu.ng/?p=4101"
+    },
+    {
+     "title": "Wikipedia: Shedrack Best",
+     "url": "https://en.wikipedia.org/wiki/Shedrack_Best"
+    },
+    {
+     "title": "PLASU: Easter message from the Vice-Chancellor (2 April 2026)",
+     "url": "https://plasu.edu.ng/easter-message-from-the-vice-chancellor-plateau-state-university-bokkos/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Plateau State University",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Shedrack Gaya Best is the Vice-Chancellor. The university's website carries an Easter message signed by him as Vice-Chancellor on 2 April 2026, and the allAfrica report of 15 February 2026 quotes him in that role at the convocation. An announcement says the Governor approved his appointment as the 6th substantive Vice-Chancellor with effect from 24 July 2025, for a single tenure of five years, so the \"acting\" tag on the directory row is out of date and should be removed.",
+    "The announcement describes him as a professor of International Relations and Peace Building with over 33 years of teaching and research in the university system, who served as Secretary to the Government of Plateau State between 2011 and 2015. Wikipedia says he holds a first-class B.Sc. in International Studies from Ahmadu Bello University, a master's in Political Science from the University of Jos and a PhD in Peace and Conflict Studies from the University of Bradford, and that he was Director of the Centre for Conflict Resolution and Peace Studies at the University of Jos."
+   ],
+   "sources": [
+    {
+     "title": "PLASU: Easter message from the Vice-Chancellor (2 April 2026)",
+     "url": "https://plasu.edu.ng/easter-message-from-the-vice-chancellor-plateau-state-university-bokkos/"
+    },
+    {
+     "title": "allAfrica / Leadership (15 February 2026): Governor Mutfwang charges Plateau varsity graduates on good conduct",
+     "url": "https://allafrica.com/stories/202602160503.html"
+    },
+    {
+     "title": "Allschool.ng: PLASU appoints Prof. Shedrack Gaya Best as 6th Vice-Chancellor",
+     "url": "https://allschool.ng/plasu-appoints-prof-shedrack-gaya-best-as-6th-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Shedrack Best",
+     "url": "https://en.wikipedia.org/wiki/Shedrack_Best"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Bokkos, Plateau State and Jos: history of the area",
+   "paragraphs": [
+    "Plateau State University stands in Diram village in the Bokkos Local Government Area, which Wikipedia describes as a town and local government area in Plateau State. The article gives the area as 1,682 square kilometres and the population as 178,454 at the 2006 census, and says Ron languages are the indigenous languages spoken there. Bokkos has eight districts, Bokkos, Mushere, Daffo, Sha, Manguna, Richa, Toff and Kamwai, and 20 electoral wards, and its paramount ruler, the Saf Ron/Kulere, chairs the Bokkos traditional council. The Nawhai festival, with Butura dancers, is held there.",
+    "The article gives Bokkos an average annual temperature of about 25 degrees Celsius, with March the hottest month, at an average high of 89 degrees Fahrenheit, and August the coldest, with an average high of 72 degrees Fahrenheit. It also describes a hot season from late January to mid-April and a cool season from late June to early October.",
+    "Wikipedia says Plateau State is officially nicknamed \"The Home of Peace and Tourism\", though it adds that tourism is not thriving because of perennial security issues. The state takes its name from the Jos Plateau, which it describes as formed over younger granite intruding through older granite, with an altitude from about 1,200 metres to 1,829 metres in the Shere Hills near Jos, a near-temperate climate and average temperatures between 13 and 22 degrees Celsius. The plateau is the source of many rivers in northern Nigeria, including the Kaduna and Gongola, and years of tin and columbite mining have left deep gorges and lakes.",
+    "On history, the article says much of the area was part of Bauchi Province in the early twentieth century, that Plateau Province was carved out of Bauchi in 1926, that Benue and Plateau Provinces merged in May 1967 to form Benue-Plateau State, and that Plateau State was created from it in 1976 under General Yakubu Gowon. In 1996 the western half of Plateau State became Nasarawa State under Sani Abacha's military regime. Tin mining began in 1902 under the British and continues, according to the article, and the colonial borders were shaped partly to protect railway construction and the safe passage of tin to the coast.",
+    "Jos, the state capital, is described by Wikipedia as a cosmopolitan city. Its article says the area was originally inhabited by the Berom, Anaguta and Afizere (Jere) peoples, that there is no clear scholarly consensus on the origin of the name, and that the city grew rapidly after the British discovered vast tin deposits nearby, earning it the name \"Tin City\". Tin and columbite were extensively mined until the 1960s and carried by rail to Port Harcourt and Lagos. The Jos article says Jos became the capital of the new Plateau State in 1975, while the state article says the state was created in 1976, so we do not give a single year. It also credits the Nok people, skilled artisans from around the Jos area c. 1000 BC, as the earliest known settlers of what became Nigeria.",
+    "The state article lists the National Museum in Jos, founded in 1952 and known for Nok terracotta heads dating from 500 BC to 200 AD, the Museum of Traditional Nigerian Architecture, the Jos Wildlife Park, Jos Zoo, established in 1957, and Assop Falls, about 64 kilometres from Jos on the road to Abuja. It lists natural resources including tin and wolfram, columbite and tantalite, kaolin, granite, bauxite, barite, iron ore and emeralds.",
+    "Wikipedia describes recurrent violence in Plateau State in the twenty-first century, rooted in competition over land, ethnicity, religion and political power, with both Christian and Muslim communities affected. Its Bokkos article says that in December 2023 between 140 and 300 Christians were killed in a four-day period in the state, and that on Easter Monday 2024 ten people were killed in attacks on communities in the parish of Saint Thomas the Apostle. Those events are not specific to the university, and we mention them only so that prospective students can inform themselves of local conditions.",
+    "Plateau State's tertiary institutions listed by Wikipedia include the University of Jos, Plateau State University, the College of Education at Gindiri, the Federal College of Animal Health and Production Technology at Vom, the National Institute for Policy and Strategic Studies at Kuru and Plateau State Polytechnic at Barkin Ladi."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bokkos",
+     "url": "https://en.wikipedia.org/wiki/Bokkos"
+    },
+    {
+     "title": "Wikipedia: Plateau State",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State"
+    },
+    {
+     "title": "Wikipedia: Jos",
+     "url": "https://en.wikipedia.org/wiki/Jos"
+    },
+    {
+     "title": "Wikipedia: Plateau State University",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia says the campus is at Diram village on the Butura to Tarangol axis in Bokkos Local Government Area, about 70 kilometres from Jos. Its state article lists Yakubu Gowon Airport at Jos, with flights to Abuja and Lagos, and the A3 federal highway, which runs north-east from Kaduna State through Jos to Bauchi State. We could not verify the road route from Jos to Diram, the journey time or transport fares from a source we fetched, so we do not give them. The postal address Wikipedia gives is PMB 2012, Bokkos. Confirm the route and current travel conditions with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Plateau State University",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State_University"
+    },
+    {
+     "title": "Wikipedia: Plateau State",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When was Plateau State University established?",
+   "a": "In 2005, according to Wikipedia, which says the NUC recognised it on 29 April 2005 as the 66th university in Nigeria."
+  },
+  {
+   "q": "Where is Plateau State University?",
+   "a": "At Diram village in the Bokkos Local Government Area of Plateau State, about 70 kilometres from Jos, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Plateau State University?",
+   "a": "Professor Shedrack Gaya Best, whom the Governor appointed as 6th substantive Vice-Chancellor with effect from 24 July 2025 for a single five-year tenure."
+  },
+  {
+   "q": "What is the PLASU Post-UTME cut-off for 2026?",
+   "a": "The general cut-off is 160. Law, Medicine and Surgery and Nursing Science are 200, and Pharmacy and Medical Laboratory Science are 190, according to the university's admission page."
+  },
+  {
+   "q": "When does PLASU Post-UTME registration close?",
+   "a": "On Sunday 20 September 2026. It opened on Tuesday 14 July 2026, and late applications will not be accepted."
+  },
+  {
+   "q": "Where do I apply to PLASU?",
+   "a": "On the Post-UTME portal at postutme.plasu.edu.ng, according to the university's page."
+  },
+  {
+   "q": "Can I choose PLASU as a second choice?",
+   "a": "No. The page says you must have chosen Plateau State University, Bokkos as your first choice on JAMB."
+  },
+  {
+   "q": "What do Direct Entry candidates need for PLASU?",
+   "a": "A first degree, HND, ND (minimum Lower Credit), NCE (minimum Merit), or IJMB or JUPEB of at least 6 points, according to the university's page."
+  },
+  {
+   "q": "When does the 2026/2027 session start at PLASU?",
+   "a": "Online registration for fresh students begins on 24 August 2026 and lectures for fresh students commence on 14 September 2026, according to the academic calendar."
+  },
+  {
+   "q": "When is PLASU matriculation for fresh students?",
+   "a": "Friday 2 October 2026, according to the university's 2026/2027 academic calendar."
+  },
+  {
+   "q": "How many students graduated at PLASU's 8th and 9th convocation?",
+   "a": "The Vice-Chancellor said 2,485 students were graduating, 22 of them with first-class honours, according to a report published on 15 February 2026."
+  },
+  {
+   "q": "Does PLASU offer Medicine and Law?",
+   "a": "Yes. The admission page lists Medicine and Surgery and Law, each with a cut-off of 200."
+  },
+  {
+   "q": "What is the PLASU motto?",
+   "a": "\"Knowledge, Diligence and Integrity\", according to Wikipedia."
+  },
+  {
+   "q": "When was Plateau State created?",
+   "a": "Wikipedia says Plateau State was created in 1976 from Benue-Plateau State, and that Nasarawa State was carved out of it in 1996."
+  },
+  {
+   "q": "Why is Jos called Tin City?",
+   "a": "Wikipedia says the city grew rapidly after the British discovered vast tin deposits nearby, and Jos is still often called \"Tin City\"."
+  }
+ ]
+}

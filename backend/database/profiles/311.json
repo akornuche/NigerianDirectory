@@ -1,0 +1,301 @@
+{
+ "id": 311,
+ "kind": "university",
+ "name": "Osun State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Osun State University at a glance",
+   "paragraphs": [
+    "Osun State University (UNIOSUN) is a state government university established by the Osun State Government, with its main base in Osogbo, the state capital, in south-western Nigeria. Wikipedia says the National Universities Commission approved it on 21 December 2006 as the 30th state university and the 80th university in the Nigerian system, and that it operates on six campuses spread across the state's six administrative zones: Osogbo, Ikire, Okuku, Ifetedo, Ipetu Ijesha and Ejigbo. Its motto, according to Wikipedia, is \"Living Spring of Knowledge and Culture\", and its website is uniosun.edu.ng.",
+    "Wikidata records 12,475 students for 2019. The Osun State Governor said in 2026 that enrolment had grown from 14,260 in 2022 to 42,791 in 2026, so the figures differ sharply by year and source. A Tribune report from September 2026 names Professor Odunayo Clement Adebooye as Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    },
+    {
+     "title": "Wikidata: Osun State University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q7108022"
+    },
+    {
+     "title": "Tribune Online: Adeleke defends UNIOSUN VC's tenure extension",
+     "url": "https://tribuneonlineng.com/adeleke-defends-uniosun-vcs-tenure-extension/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university was set up by the Osun State Government under Governor Olagunsoye Oyinlola. The National Universities Commission approved it on 21 December 2006, which the article gives as the 30th state university and the 80th university in the country. The Osun State article adds that Oyinlola launched the groundbreaking for a university with six campuses at Osogbo, Okuku, Ikire, Ejigbo, Ifetedo and Ipetu-Ijesha, located across the state.",
+    "The first convocation ceremony was held in 2011, during the administration of Governor Rauf Aregbesola, according to Wikipedia. The article says the university avoided the nationwide strikes of the Academic Staff Union of Universities until the 2013 strike, which lasted more than five months, and that it has kept a relatively stable academic calendar. Wikipedia attributes the claim that this stability has contributed to its growth to the university itself. The university's postgraduate college describes it as one of the fast-growing universities in Nigeria.",
+    "The article lists the pioneer Vice-Chancellor as Professor Sola Akinrinade, in office 2007–2010, followed by Professor Bashiru Aremu in an acting capacity (2010–2011), and Professor Labode Popoola (2011–2016). It then lists Professor Labo Popoola for 2016–2021, which looks like a duplicate entry for the same person, so we do not repeat those dates. TheNigeriaLawyer reports that Professor Odunayo Clement Adebooye was announced as the fourth substantive Vice-Chancellor about two months after his predecessor, Professor Labode Popoola, completed his tenure on 4 November 2021.",
+    "In 2026, the Osun State Governor, speaking through the Deputy Governor at the university's convocation, listed 40 major building projects completed in four years, a FIFA-standard sports complex, a science laboratory complex and two lecture theatres commissioned in August, and a 250-bed Modupe and Folorunso Alakija Medical Research and Training Hospital. He said 90 pioneer MBBS students had been presented for induction by the Medical and Dental Council of Nigeria."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    },
+    {
+     "title": "Wikipedia: Osun State",
+     "url": "https://en.wikipedia.org/wiki/Osun_State"
+    },
+    {
+     "title": "Tribune Online: Adeleke defends UNIOSUN VC's tenure extension",
+     "url": "https://tribuneonlineng.com/adeleke-defends-uniosun-vcs-tenure-extension/"
+    },
+    {
+     "title": "TheNigeriaLawyer: Finally, UNIOSUN appoints VC after controversy",
+     "url": "https://thenigerialawyer.com/finally-uniosun-appoints-vc-after-controversy/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia lists the nine colleges and faculties below. The Legit.ng report on the 2026/2027 cut-off marks says the university listed 107 undergraduate programmes. Check the current list on the official website before you apply."
+   ],
+   "items": [
+    {
+     "name": "College of Agriculture",
+     "detail": "Animal Science, Agricultural Economics and Extension, Agronomy, and Fisheries and Wildlife Management."
+    },
+    {
+     "name": "College of Education",
+     "detail": "Arts and Social Science Education, and Science, Technology and Mathematics Education."
+    },
+    {
+     "name": "College of Health",
+     "detail": "Faculties of Clinical Sciences, Basic Clinical Sciences and Basic Medical Sciences, with departments such as Medicine, Surgery, Paediatrics, Nursing Science, Anatomy, Physiology and Biochemistry."
+    },
+    {
+     "name": "College of Humanities and Culture",
+     "detail": "History and International Studies, and Languages and Linguistics."
+    },
+    {
+     "name": "College of Law",
+     "detail": "Law."
+    },
+    {
+     "name": "College of Management and Social Sciences",
+     "detail": "Accounting, Banking and Finance, Business Administration, Economics, Geography, Human Resource Development, Political Science, and Sociology and Criminology."
+    },
+    {
+     "name": "College of Science, Engineering and Technology",
+     "detail": "Biological Sciences, Civil, Electrical/Electronics and Mechanical Engineering, Geological Sciences, Chemical Sciences, Information and Communication Technology, Mathematical and Physical Sciences, and Urban and Regional Planning."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    },
+    {
+     "title": "Legit.ng: UNIOSUN releases 2026/2027 cut-off marks, Nursing Science and Law top the list",
+     "url": "https://www.legit.ng/nigeria/1734922-uniosun-releases-20262027-cut-marks-nursing-science-law-top-list/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "Legit.ng reports that UNIOSUN's notice for 2026/2027 invited candidates who chose the university first in the 2026 UTME and scored at least 160 to apply for Post-UTME screening, and that candidates who had not chosen it could change their choice. The report says anyone who scored below 200 would not be considered for Law, Islamic Law, Nursing or Medicine and Surgery, and that candidates who would be under 16 on 30 September 2026 were not eligible.",
+    "The O'Level rule in the report is at least five credits in relevant subjects in no more than two sittings of the SSCE, NECO or NABTEB, except for Medicine, Nursing, Law and Islamic Law, where the five credits must come from one sitting. Direct Entry candidates, including those from the university's IJMB and JUPEB programmes, had to obtain the JAMB Direct Entry form, take the screening and send transcripts to the Registrar by 4 September 2026. Admission runs through JAMB's Central Admission Processing System, so candidates were told to upload their O'Level results there.",
+    "The screening cost ₦5,000 in total, made up of a ₦3,000 portal access fee and a ₦2,000 Post-UTME screening fee, and forms closed at noon on Thursday 17 September 2026, according to Legit.ng. A second Legit.ng report says the university then released cut-off marks for 107 programmes, expressed as scores rather than UTME marks: Nursing Science at 77.4 for general merit and 74.4 for catchment candidates, Law at 77.1 and 73, Radiography and Radiation Science at 74.5, Medical Laboratory Science at 73.8, Accounting at 69 and Computer Science at 65.6. The lowest listed were Mathematics Education at 43, Christian Religious Studies at 47.1 and Wildlife Management at 49.8. The university said reaching a cut-off does not by itself secure an offer."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: UNIOSUN releases fresh update on 2026/2027 admission exercise, announces Post-UTME requirements",
+     "url": "https://www.legit.ng/people/1715995-uniosun-releases-fresh-update-20262027-admission-exercise-post-utme-screening/"
+    },
+    {
+     "title": "Legit.ng: UNIOSUN releases 2026/2027 cut-off marks, Nursing Science and Law top the list",
+     "url": "https://www.legit.ng/nigeria/1734922-uniosun-releases-20262027-cut-marks-nursing-science-law-top-list/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule from the university or another verifiable source, so we do not quote a figure here. The only fees we could verify are the ₦3,000 portal access fee and ₦2,000 Post-UTME screening fee reported by Legit.ng. Check the Bursary or the university portal for tuition and other charges."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: UNIOSUN releases fresh update on 2026/2027 admission exercise, announces Post-UTME requirements",
+     "url": "https://www.legit.ng/people/1715995-uniosun-releases-fresh-update-20262027-admission-exercise-post-utme-screening/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Because UNIOSUN spreads across six campuses, student life depends on which campus a programme is based at. Wikipedia's account says the campuses at Osogbo, Ikire, Okuku, Ifetedo, Ipetu Ijesha and Ejigbo serve the health sciences, humanities and culture, social science and management, law, education and agriculture. We could not confirm from a source which programme sits at which campus, so check this before you apply.",
+    "The Governor's 2026 statement cited a 250-bed medical research and training hospital, a science laboratory complex, two lecture theatres and a FIFA-standard sports complex. We could not find a sourced list of hostels, halls or clubs, so we do not name any."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    },
+    {
+     "title": "Tribune Online: Adeleke defends UNIOSUN VC's tenure extension",
+     "url": "https://tribuneonlineng.com/adeleke-defends-uniosun-vcs-tenure-extension/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "UNIOSUN held its first convocation in 2011, and we could not find a reliable published list of notable alumni, so we do not list names. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Odunayo Clement Adebooye is Vice-Chancellor. A Tribune report from September 2026 says the Governor approved a two-year extension of his tenure from 4 January 2027, following consultations and compliance with state law, and that an amendment to the Osun State University Law, 2006 passed by the State House of Assembly that month backed the decision.",
+    "TheNigeriaLawyer reported that the Governing Council announced him as the fourth substantive Vice-Chancellor, about two months after his predecessor's tenure ended on 4 November 2021. The article says he was born on 18 December 1966, is a professor of plant physiology, and had spent over two decades at UNIOSUN as a member of the Governing Council, Deputy Vice-Chancellor, Provost, Dean, Director and Head of Department. The Governing Council chairman at that time was quoted as saying the selection process was rigorous. Wikipedia calls him the Vice-Chancellor from 2021 and lists the Chancellor as Victoria Adunola Samson, who it says was appointed in 2026 after Folorunso Alakija's tenure."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: Adeleke defends UNIOSUN VC's tenure extension",
+     "url": "https://tribuneonlineng.com/adeleke-defends-uniosun-vcs-tenure-extension/"
+    },
+    {
+     "title": "TheNigeriaLawyer: Finally, UNIOSUN appoints VC after controversy",
+     "url": "https://thenigerialawyer.com/finally-uniosun-appoints-vc-after-controversy/"
+    },
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Osogbo and Osun State: history of the area",
+   "paragraphs": [
+    "Osogbo, which Wikipedia says became the capital of Osun State in 1991, is about 88 kilometres by road north-east of Ibadan, 108 kilometres south of Ilorin and 108 kilometres north-west of Akure. It also gives distances of about 48 kilometres to Ife, 32 kilometres to Ilesa, 46 kilometres to Iwo and 48 kilometres to Ikire. The city houses the headquarters of both the Osogbo and Olorunda local government areas, and its 2022 estimate for the Osogbo local government area is about 201,900 people, in an area of 126 square kilometres. Another passage says the city had about 200,000 people.",
+    "According to tradition recorded in Wikipedia's article, Osogbo grew from the settlement of Ipole Omu, where seven rulers reigned before Olarooye. During Olarooye's reign, the account says, incessant dry seasons caused heavy losses of crops, animals and people, so he sent his chief hunter Timehin and other hunters to look for better land, and they found the River Osun. The article adds that the people left the grove for a more open and central place at Ode-Osogbo, where Olarooye built his palace at the present Idi-Osun and Timehin built the Ogun shrine, now Idi-Ogun. We present this as tradition, not documented history.",
+    "Yoruba tradition, the article says, holds that many people fleeing the Fulani invasion settled in Osogbo after the fall of old Oyo, so the population grew largely through migration from other Yoruba towns. It points to a 1838 battle of Osogbo as a separate topic. Wikipedia lists the Ataoja, the traditional ruler, with Larooye Gbadewolu who died in 1760 as the first named, followed by Sogbodede, who died in 1780, Aina Serebu (1780–1810) and a series of later rulers. The title means, in the article's translation, the one who stretches out his hand and takes the fish.",
+    "Osun State itself, Wikipedia says, was created on 27 August 1991 from part of the old Oyo State. Before that, the area was split among various western Yoruba states, some town-based and others within larger empires such as the Oyo Empire. From 1877 to 1893 the western Yoruba states took part in the Kiriji War, which ended in a British-brokered stalemate, and the area was then colonised, joined the British Southern Nigeria Protectorate and was merged into British Nigeria in 1914. After independence in 1960 it belonged to the Western Region until 1967, then to the Western State. In 1976 the Western State was split and its western part became Oyo State, and fifteen years later the eastern part of Oyo State became Osun State.",
+    "The people of the state are mostly Yoruba, from the Ibolo, Ife, Igbomina, Ijesha and Oyo subgroups, says the Osun State article. Its economy is based mainly on cocoa, cassava, millet, cashew, banana, maize, potato and yam, along with services in urban areas, artisanal mining and livestock. The article cites World Bank data for 2018 putting extreme poverty at about 4 per cent in the state, against a national average of 31 per cent. Osogbo, the Wikipedia article says, is the trade centre of a farming region that grows yams, cassava, grain, tobacco and cotton, which is used to weave cloth, and it is called Ilu Aro, the home of tie and dye, because of its adire dyeing industry.",
+    "The Osun-Osogbo festival is held each August along the River Osun. The sacred grove of the river goddess is a UNESCO World Heritage Site, and Wikipedia says the Osun-Osogbo Grove was declared a World Heritage Site in 2005. Visitors, the article says, include people from Brazil, Cuba, Trinidad and Grenada, where Yoruba cultural heritage is strong. The state also hosts the Ori Oke and Egungun masquerade festival in Iragbiji, Olojo in Ife, Iwude Ijesha in Ilesa and the Agbeleku festival in Erin Oke.",
+    "The Osogbo article records that the government made the city a major industrial development centre in the 1970s, that small textile, foam and pencil firms appeared after independence, and that the city has a football stadium with a stated capacity of 10,000. It names the actor and dramatist Duro Ladipo as someone who grew up there. It also says a rainstorm on 3 August 2021 caused flooding that hit Osogbo, Erin-Osun and Ilobu hardest. The article records Osogbo's climate as tropical, with an average annual temperature of about 25.5 °C and about 1,361 millimetres of rain."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osogbo",
+     "url": "https://en.wikipedia.org/wiki/Osogbo"
+    },
+    {
+     "title": "Wikipedia: Osun State",
+     "url": "https://en.wikipedia.org/wiki/Osun_State"
+    },
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia says Osogbo lies on the Western Line of the railway that runs north from Lagos to Kano, and the Osun State article lists the A122 federal highway running east from Oyo State via Ife to Ondo State and the Iwo–Osogbo road, which runs for 46 kilometres from Iwo. Osogbo is about 88 kilometres by road from Ibadan.",
+    "The Wikipedia infobox places the main campus at about 7.76° N, 4.60° E, in Osogbo. We could not verify airport distances, a current rail timetable or transport fares, so we do not give them. Confirm routes with the university, and check which of the six campuses your programme uses."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Osogbo",
+     "url": "https://en.wikipedia.org/wiki/Osogbo"
+    },
+    {
+     "title": "Wikipedia: Osun State",
+     "url": "https://en.wikipedia.org/wiki/Osun_State"
+    },
+    {
+     "title": "Wikipedia: Osun State University",
+     "url": "https://en.wikipedia.org/wiki/Osun_State_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the UNIOSUN cut-off mark for 2026/2027?",
+   "a": "Legit.ng reports a minimum UTME score of 160 for screening, and 200 for Law, Islamic Law, Nursing and Medicine. Course cut-offs are published as scores."
+  },
+  {
+   "q": "How much is the UNIOSUN Post-UTME form?",
+   "a": "₦5,000 in total: ₦3,000 portal access fee plus a ₦2,000 screening fee, according to Legit.ng."
+  },
+  {
+   "q": "When did UNIOSUN Post-UTME close for 2026/2027?",
+   "a": "At 12 noon on Thursday 17 September 2026, according to Legit.ng's report of the notice."
+  },
+  {
+   "q": "Can I apply to UNIOSUN if it was not my first choice?",
+   "a": "Yes, if you scored at least 160 and changed your choice to UNIOSUN through JAMB, according to the notice as reported."
+  },
+  {
+   "q": "What are the UNIOSUN O'Level requirements?",
+   "a": "Five credits in relevant subjects in no more than two sittings; one sitting for Medicine, Nursing, Law and Islamic Law."
+  },
+  {
+   "q": "What is the minimum age for UNIOSUN admission?",
+   "a": "Candidates must be at least 16 by 30 September 2026, according to the notice reported by Legit.ng."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of UNIOSUN?",
+   "a": "Professor Odunayo Clement Adebooye. A September 2026 Tribune report says his tenure was extended by two years from 4 January 2027."
+  },
+  {
+   "q": "Does UNIOSUN offer Medicine and Law?",
+   "a": "Yes. Wikipedia lists a College of Law and a College of Health, and the Governor said 90 pioneer MBBS students were presented for induction in 2026."
+  },
+  {
+   "q": "When was UNIOSUN approved?",
+   "a": "The National Universities Commission approved it on 21 December 2006, according to Wikipedia."
+  },
+  {
+   "q": "How many campuses does UNIOSUN have?",
+   "a": "Six: Osogbo, Ikire, Okuku, Ifetedo, Ipetu Ijesha and Ejigbo, according to Wikipedia."
+  },
+  {
+   "q": "How many students does UNIOSUN have?",
+   "a": "Wikidata gives 12,475 for 2019; the Governor said 42,791 in 2026. Figures differ by source and year."
+  },
+  {
+   "q": "Where is UNIOSUN?",
+   "a": "Osogbo is the state capital; the university has campuses across Osun State, according to Wikipedia."
+  },
+  {
+   "q": "What is Osogbo known for?",
+   "a": "The annual Osun-Osogbo festival and its sacred grove, a UNESCO World Heritage Site, and adire dyeing, according to Wikipedia."
+  },
+  {
+   "q": "When was Osun State created?",
+   "a": "On 27 August 1991, from part of the old Oyo State, according to Wikipedia."
+  },
+  {
+   "q": "How far is Osogbo from Ibadan?",
+   "a": "About 88 kilometres by road, according to Wikipedia."
+  }
+ ]
+}

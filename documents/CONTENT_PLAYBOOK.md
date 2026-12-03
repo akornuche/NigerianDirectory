@@ -75,6 +75,14 @@ Benchmarks from the first 20 (live, 30 Nov 2026):
 | Wikipedia's "present Vice-Chancellor" was stale or wrongly spelled (ATBU dates, Babcock, COOU "acting") | Wrong head on a page | Take the head from a dated 2026 report or the university's own page, and say when the date is unverified |
 | The institution's own site failed TLS verification (ADSU) | Could not read faculties or the VC date | Do not bypass certificate checks; use COPSUN, uniRank or news pages, and mark unread points as unverified |
 | Third-party admission pages disagree on cut-offs and dates (ESUT, KASU) | Risk of quoting a wrong cut-off | Prefer the page that reproduces the university's signed notice (Registrar's name, portal URL) and say which source it is |
+| A Wikidata enrolment figure matched the wrong university (a 17,000 figure that belonged to Otuoke was attached to Federal University Birnin Kebbi) | Nearly published another university's enrolment | Open the Wikidata entity and check its label before using any figure; if no figure is dated and verified, leave enrolment out |
+| Wikipedia contradicts itself inside one article (Iwo and Kafin Hausa/Jahun statistics, OOU founding dates, Imota area 0.828 vs 502 km2, Offa population 88,975 vs 166,112, Kwara population estimates) | Risk of stating one of two figures as fact | State both with attribution, or leave the figure out |
+| Wikipedia "Chancellor" and "Vice-Chancellor" lines went stale (Bingham's Chancellor and Pro-Chancellor swapped; BIU named two different VCs in one article) | Wrong head on a page | Read the 2026 convocation or news report for the office-holders and say which source is dated |
+| An undated Tribune page announcing a new VC (Adeleke) conflicted with 2026 reports naming another | Nearly named the wrong head | An undated page is not a head source; use a dated report and describe the undated one as unresolved |
+| A news site's anniversary report showed "1 year ago" when read in December 2026 | Could not date the page | Use relative dates only to say a page is undated; do not cite them for a head |
+| `Sokoto` on Wikipedia redirects to `Sokoto State` | The city article was never fetched | Fetch `Sokoto (city)` explicitly and check the first paragraph |
+| `wiki_fetch.py --out DIR` writes to `DIR/wiki/`; passing a `wiki` folder created `wiki/wiki/` | Files not found | Pass the research directory, not its `wiki` folder |
+| A new university's Wikipedia article reads generically ("typically", "is expected to") and lists faculties that official sources do not | Risk of presenting aspirations as facts | Attribute every passage, say it reads as a general description, and flag it as unconfirmed |
 
 ---
 
@@ -133,6 +141,9 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 - `linkedin.com`: 999.
 - Node scripts (IndexNow, Google tool) fail with `ENOTFOUND` behind a proxy; run them with `NODE_USE_ENV_PROXY=1`.
 - `page_fetch.py --out DIR` writes to `DIR/pages/<key>.txt`; pass the research directory, not its `pages` folder, or the files land in `pages/pages/`.
+- `nannews.ng`: use the address without the date path (`/fg-licenses-...`); the dated address returned 404.
+- `vanguardngr.com` AMP and `?p=` addresses also return 403; use the search summary only to find another source.
+- Aggregator pages (MySchoolGist, Myschool News, Legit.ng) are acceptable for admission notices and fee reports when they reproduce a signed university notice; say which source is quoted.
 
 Add to this list whenever a site blocks you.
 

@@ -1,0 +1,324 @@
+{
+ "id": 309,
+ "kind": "university",
+ "name": "Olabisi Onabanjo University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Olabisi Onabanjo University at a glance",
+   "paragraphs": [
+    "Olabisi Onabanjo University (OOU) is a state government university in Ago-Iwoye, in the Ijebu North Local Government Area of Ogun State, south-western Nigeria. According to Wikipedia it was founded on 7 July 1982 as Ogun State University, was renamed on 29 May 2001 in honour of Olabisi Onabanjo, the civilian governor of Ogun State whose efforts helped establish it, and uses the Latin motto \"Excellentia Humana et Patriae opus\". Many students still call it OSU, after the old name. Its website is oouagoiwoye.edu.ng.",
+    "Enrolment figures differ by source and year. Wikidata records 7,454 students for 2019, while Wikipedia's article on Ago-Iwoye quotes a 2013 estimate of about 40,000 university students in a town of roughly 190,000 people. The university's 35th convocation, for the 2024/2025 session, was announced for 5,808 graduands. The Vice-Chancellor is Professor Ayodeji Johnson Agboola, who has held the post since 13 October 2022."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olabisi Onabanjo University",
+     "url": "https://en.wikipedia.org/wiki/Olabisi_Onabanjo_University"
+    },
+    {
+     "title": "Wikidata: Olabisi Onabanjo University (student count)",
+     "url": "https://www.wikidata.org/wiki/Q7082913"
+    },
+    {
+     "title": "Wikipedia: Ago-Iwoye",
+     "url": "https://en.wikipedia.org/wiki/Ago-Iwoye"
+    },
+    {
+     "title": "The Sun (15 January 2026): OOU to graduate 147 First Class students, others at 35th convocation",
+     "url": "https://thesun.ng/oou-to-graduate-147-first-class-students-others-at-35th-convocation/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia's article on the university says it was founded on 7 July 1982 as Ogun State University and renamed Olabisi Onabanjo University on 29 May 2001. Its article on Ago-Iwoye gives a different opening date, saying that the university opened in January 1983 as the state-owned Ogun State University. The two figures may refer to the founding and the start of classes, but neither article says so, so we give both.",
+    "The university has several campuses. Wikipedia says the main campus at Ago-Iwoye is popularly called the Permanent Site, and that a Mini Campus housed the Faculty of Science until it moved to the permanent site in January 2013. The Faculty of Agriculture is at Aiyetoro and the Faculty of Engineering is at Ibogun, while the College of Medicine and the faculties of Basic Medical Sciences and Pharmacy are at Shagamu. The Mini Campus now hosts the Centre for Continuous Education, which runs pre-degree studies, diploma and JUPEB programmes. Students and alumni are called \"Great OOUites\".",
+    "Wikipedia lists the university's Vice-Chancellors: Professor John Olubi Sodipo (1982 to 1990), T. O. Bamkole (1991 to 1995), O. Y. Oyeneye (1995 to 1999), Layi Ogunkoya (1999 to 2001), Afolabi Soyode (2001 to 2006), Odutola Osilesi (2006 to 2009), Sofola Olusoga (2009), Wale Olaitan (2009 to 2013), Saburi Adejimi (2013 to 2017), Ganiyu Olatunji Olatunde (2017 to 2022) and Ayodeji Johnson Olayinka Agboola from 2022.",
+    "The Sun reported on 6 October 2022 that the Governing Council ratified Agboola's appointment as the 11th Vice-Chancellor at its 206th Special Meeting, with effect from 13 October 2022 for five years. In January 2026 the university held its 35th convocation for the 2024/2025 session, with ceremonies from 22 to 31 January and a convocation lecture by the Minister of Communications, Innovation and Digital Economy, Dr Bosun Tijani. The Sun says an honorary Doctor of Science was due to be conferred on Ayo Ojuroye, founder of Optimus Bank."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olabisi Onabanjo University",
+     "url": "https://en.wikipedia.org/wiki/Olabisi_Onabanjo_University"
+    },
+    {
+     "title": "Wikipedia: Ago-Iwoye",
+     "url": "https://en.wikipedia.org/wiki/Ago-Iwoye"
+    },
+    {
+     "title": "The Sun (6 October 2022): OOU Ago Iwoye names Prof Agboola new VC",
+     "url": "https://thesun.ng/oou-ago-iwoye-names-prof-agboola-new-vc/"
+    },
+    {
+     "title": "The Sun (15 January 2026): OOU to graduate 147 First Class students, others at 35th convocation",
+     "url": "https://thesun.ng/oou-to-graduate-147-first-class-students-others-at-35th-convocation/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia says the university has ten faculties with 53 departments. The Registrar's office, in its programme for the 35th convocation reported by The Sun, named more faculties than that, so Wikipedia's count may be out of date. The faculties named for the January 2026 degree ceremonies were Arts, Basic Medical Sciences, Education, Law, Pharmacy and Social Sciences (Thursday 29 January) and Administration and Management Sciences, Agricultural Management and Rural Development, Agricultural Production and Renewable Resources, Clinical Sciences, Engineering, Environmental Studies and Science (Friday 30 January). Wikipedia lists the departments below for some of them. Confirm the current list on the university's website."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Science",
+     "detail": "Chemical Sciences, Mathematical Sciences, Microbiology, Plant Science and Applied Zoology, Physics and Earth Sciences."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Educational Foundations and Counselling, Educational Management and Business Studies, Human Kinetics and Health Education, Science and Technology Education, and Arts and Social Sciences Education."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Commercial Law, International Jurisprudence, Private Law and Public Law."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "English and Performing Arts, Religious Studies, History and Diplomatic Studies, Nigerian and Foreign Languages, and Philosophy."
+    },
+    {
+     "name": "Faculty of Administration and Management Sciences",
+     "detail": "Accounting, Business Administration, Transport Management, Banking and Finance, Taxation and Public Administration."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Sociology, Economics, Geography, Political Science, Psychology, Library and Information Science and Mass Communication."
+    },
+    {
+     "name": "Faculty of Basic Medical Sciences and Faculty of Clinical Sciences",
+     "detail": "Anatomy, Physiology, Chemical Pathology and Medical Microbiology, and clinical departments including Medicine, Surgery, Paediatrics, Radiology and Obstetrics and Gynaecology."
+    },
+    {
+     "name": "Faculty of Pharmacy",
+     "detail": "Pharmacy/Biopharmacy, Pharmacology, Pharmaceutics, Pharmaceutical Medicinal Chemistry and Pharmaceutical Microbiology."
+    },
+    {
+     "name": "Faculty of Engineering and Environmental Sciences",
+     "detail": "Computer, Mechanical, Electrical/Electronics and Civil Engineering, Fine and Applied Arts, Urban and Regional Planning and Architecture."
+    },
+    {
+     "name": "Faculty of Agricultural Sciences",
+     "detail": "Crop Production, Animal Production, and Home and Hotel Management."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olabisi Onabanjo University",
+     "url": "https://en.wikipedia.org/wiki/Olabisi_Onabanjo_University"
+    },
+    {
+     "title": "The Sun (15 January 2026): OOU to graduate 147 First Class students, others at 35th convocation",
+     "url": "https://thesun.ng/oou-to-graduate-147-first-class-students-others-at-35th-convocation/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and Post-UTME",
+   "paragraphs": [
+    "According to the Registrar's notice for 2026/2027, as reproduced by Myschool News, UTME candidates were eligible for Post-UTME screening if they chose OOU and scored at least 160 in the 2026/2027 UTME. Candidates who had not chosen OOU but scored 160 or above could change their first choice to OOU before registering. All candidates had to have uploaded their WASSCE or NECO results to the JAMB CAPS portal and printed their 2026 UTME result slip. The notice says foreign candidates and candidates with disabilities were exempted from the screening, and that candidates who would not be at least 16 years old by 30 September 2026 need not apply.",
+    "Direct Entry candidates were those who applied through JAMB with an A-Level, university diploma, ND, HND, NCE, JUPEB or first degree, or with an OOU diploma, and had uploaded their credentials on NIPEDS and their O'Level results on CAPS. Holders of diplomas from other approved institutions needed at least an Upper Credit.",
+    "The screening was scheduled for Monday 3 August to Friday 7 August 2026 at the Main Campus, Ago-Iwoye, by computer-based test, with programmes and times shown on each candidate's Screening Pass. The fee was ₦2,000 for screening and administrative charges, paid online after registering at putme.oouagoiwoye.edu.ng with a JAMB registration number. Candidates were told to print the Screening Pass a week before the test and to bring it and the UTME result slip. Problems could be e-mailed to oouputme@oouagoiwoye.edu.ng. The notice, signed by the Registrar, Dr Bayo Orukotan, adds that the university has no agent. The screening window has ended, and the notice does not give programme cut-off marks, so we quote none beyond the 160 minimum."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: OOU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/oou-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published 2026/2027 fee schedule for OOU from the university or another verifiable source, so we do not quote a figure. The only fee we could verify is the ₦2,000 screening fee in the 2026 notice. Vice-Chancellor Agboola told a pre-convocation briefing in January 2026, according to Myschoolnews, that NELFUND had paid for 5,000 OOU students for the 2025/2026 session, with nearly 1,300 more applications awaiting processing. Check the Bursary or the student portal for the current charges."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: OOU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/oou-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    },
+    {
+     "title": "Myschoolnews (24 January 2026): OOU VC hails NELFUND as university graduates record 147 first-class students",
+     "url": "https://myschoolnews.ng/oou-vc-hails-nelfund-as-university-graduates-record-147-first-class-students"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's convocation programme, as reported by The Sun, mentions a Cultural Day and a convocation play, an Agriculture and Engineering Show, a novelty match, a health walk and a musical concert at the OGD Hall, and religious services at the As-Sujood Mosque and the Chapel of Abundant Life on the main campus. These show some of the places and events on campus but are not a list of student clubs or hostels, which we could not find from a source we fetched, so we name none.",
+    "Wikipedia's article on Ago-Iwoye says the university is the backbone of the town's commerce and that, at times, there have been more OOU students than locals in Ago-Iwoye. It also says university students there have a reputation as keen protestors and that the town's king formed a committee with the university to improve relations. Wikipedia reports that the university shut down during a 2014 protest over increased fees. We have not checked these accounts against another source."
+   ],
+   "sources": [
+    {
+     "title": "The Sun (15 January 2026): OOU to graduate 147 First Class students, others at 35th convocation",
+     "url": "https://thesun.ng/oou-to-graduate-147-first-class-students-others-at-35th-convocation/"
+    },
+    {
+     "title": "Wikipedia: Ago-Iwoye",
+     "url": "https://en.wikipedia.org/wiki/Ago-Iwoye"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia's article on the university lists these people as alumni: Lateef Adedimeji (actor and filmmaker), Taiwo Babatunde Alli (entrepreneur), Liz Anjorin (actress and business owner), Jide Awobona (actor and filmmaker), Emamode Edosio (filmmaker and director), Sola Kosoko (actress), Adedoyin Oseni (gospel saxophonist), Oluwatobi Oyero (bassist), Spinall (DJ and record producer), X-Dynasty (online streamer and YouTuber) and Sunkanmi Omobolanle (actor and director). We have not verified each entry independently. The Vice-Chancellor himself, according to the university's website, earned his medical degree at the institution in 2001."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olabisi Onabanjo University",
+     "url": "https://en.wikipedia.org/wiki/Olabisi_Onabanjo_University"
+    },
+    {
+     "title": "Olabisi Onabanjo University: Vice-Chancellor",
+     "url": "https://main.oouagoiwoye.edu.ng/?p=3622"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Ayodeji Johnson Olayinka Agboola is the Vice-Chancellor. The university's website says he has served since October 2022. The Sun reported in October 2022 that he would assume duty on 13 October 2022 for five years, which would run to about October 2027. In January 2026 The Sun named him as chairing the 35th convocation, and a Tribune Online report on a retiring professor's valedictory lecture, which carries no date on the page we read, names him as Vice-Chancellor and says he paid tribute through the Deputy Vice-Chancellor (Administration), Professor Dipo Olubumehin, to a retiring professor. The directory row carries the same name.",
+    "According to The Sun and the university's website, Agboola was born on 4 July 1970, earned his MB ChB at OOU in 2001, joined the university as Lecturer II in May 2002, took his master's and doctorate at the University of Nottingham in 2007 and 2012, and became a Professor of Cancer Pathology in 2016. He was Deputy Vice-Chancellor (Academic) before his appointment."
+   ],
+   "sources": [
+    {
+     "title": "Olabisi Onabanjo University: Vice-Chancellor",
+     "url": "https://main.oouagoiwoye.edu.ng/?p=3622"
+    },
+    {
+     "title": "The Sun (6 October 2022): OOU Ago Iwoye names Prof Agboola new VC",
+     "url": "https://thesun.ng/oou-ago-iwoye-names-prof-agboola-new-vc/"
+    },
+    {
+     "title": "The Sun (15 January 2026): OOU to graduate 147 First Class students, others at 35th convocation",
+     "url": "https://thesun.ng/oou-to-graduate-147-first-class-students-others-at-35th-convocation/"
+    },
+    {
+     "title": "Tribune Online: OOU celebrates retired Professor Ogunsanwo's enduring legacy",
+     "url": "https://tribuneonlineng.com/oou-celebrates-retired-professor-ogunsanwos-enduring-legacy/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ago-Iwoye and Ogun State: history of the town and state",
+   "paragraphs": [
+    "Ago-Iwoye is a town of the Ijebu Kingdom in the Ijebu North Local Government Area of Ogun State. Wikipedia says the main town comprises seven contiguous districts: Ibipe, which it calls the leading settlement, Isamuro, Idode, Odosinusi, Igan, Imosu and Imere. The university's main campus is about 7 kilometres west of the city, according to the article. The town sits at an elevation of about 65 metres. The article says the town had 14,718 people in 1963 and was estimated at about 190,000 in 2013, with about 40,000 of them university students.",
+    "According to Wikipedia, Iwoye was a settlement established in 1425 with 73 Imososi families and is considered one of the ancient towns of Yorubaland. It lived at peace with its neighbours for several centuries until the 1800s brought about 70 years of wars, in which the Egba sought to expand towards Abeokuta. The brutal Gbedeke War of 1831 drove the people of Iwoye to move south-east to find a new war camp (\"ago\"). The new settlement was called Ago Meleki, after Meleki, who led the retreat, and the Ago Iwoye Progressives Union is said to have inspired the merger of Ago and Iwoye in the name, which was officially changed in 1946.",
+    "The article describes how Islam reached the town through soldiers, settlers, traders and others, and how the town's Osugbo leaders and traditionalists were at first hostile. It says a scholar, Alfa 'Uthman Akeugberu, was nearly sacrificed after praying in front of a non-Muslim friend, that Muslims left for nearby villages and returned by the 1890s, and that he eventually founded the town's first Arabic and Qur'anic school. Christian missionaries first tried to introduce Western education in 1892 and returned that year after the Magbo War, also called the British-Ijebu War. The Church Mission Society and the Wesleyan Methodist Church were the largest presence, and the Wesley School was the first Christian institution in the town.",
+    "British colonisation began in the mid-nineteenth century and became official in 1914, when Ijebu-Igbo, Imusin and Ago-Iwoye were made political units, each under a baale. Wikipedia lists the community groups formed in the early twentieth century, including the Ago Progressive Union of 1926. By the end of the 1920s locals were discussing reviving the hereditary title of Ebumawe, which was restored in 1931 when Oba Akadi Alonge Adenugba was crowned. The current Ebumawe, Oba Abdul Rasaq Adesina Adunugbe, the grandson of Akadi Alonge, took the throne on 8 May 2004 and was named a first-class Oba by the Ogun State Government, according to the article.",
+    "Ago-Iwoye's economy is primarily agricultural. Wikipedia says that in 1963, twenty years before the university was established, 80 to 90 per cent of the population were estimated to work on farms, and it lists yams, cassava, cocoyams, maize, melons, egusi, kolanuts, cocoa, palm oil, garri, bananas and rice among the goods produced. It reports the town as growing and urbanising and says an article from 2013 found no traffic plans, with pedestrian facilities \"virtually absent\". It also notes that the Ikenne-Ilishan-Ago-Iwoye road was among those the state government promised in 2022 to prioritise.",
+    "Ogun State was created on 3 February 1976, according to Wikipedia, with its capital at Abeokuta. It has 20 local government areas and borders the Republic of Benin to the west, Oyo and Osun states to the north, Ondo State to the east and Lagos State to the south, with about 31.6 kilometres of coastline on the Bight of Benin. The Ogun, Yewa and Osun rivers are its main rivers. Wikipedia says the western part, inhabited by the Egba and Yewa, belonged to the kingdom of Oyo before the mid-nineteenth century civil war, and that the area became part of the Protectorate of Lagos in 1893, the Protectorate of Southern Nigeria in 1906 and the whole of Nigeria in 1914.",
+    "The article describes the state as an industrial hub, the second most industrialised after Lagos, with companies listed including the Dangote Cement factory at Ibese, Nestle, the Lafarge cement factory at Ewekoro and Procter and Gamble at Agbara. Limestone, chalk, phosphate and gravel are mined, and the state is described as the largest producer of kolanut in Nigeria. Wikipedia counts nine registered universities in the state, the highest of any state, and describes Babcock University at Ilishan-Remo as the first private university in the country. It lists Olabisi Onabanjo University as the one state government university, the Federal University of Agriculture, Abeokuta and Tai Solarin University of Education as federal ones, and the Olabisi Onabanjo University Teaching Hospital at Sagamu among the two major government hospitals."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ago-Iwoye",
+     "url": "https://en.wikipedia.org/wiki/Ago-Iwoye"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    },
+    {
+     "title": "Wikipedia: Olabisi Onabanjo University",
+     "url": "https://en.wikipedia.org/wiki/Olabisi_Onabanjo_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia says the main campus is about 7 kilometres west of Ago-Iwoye, and the Ogun State article lists the Lagos to Ibadan standard-gauge rail link, the Gateway International Airport at Ilishan-Remo, whose first commercial flight was on 7 October 2025, and the Lagos-Epe planned airport near the state border among the state's transport links. It does not say how to reach Ago-Iwoye itself. We could not verify the campus street address, bus routes or fares from a source we fetched, so we do not give them. The university's PUTME e-mail is oouputme@oouagoiwoye.edu.ng; confirm the route with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ago-Iwoye",
+     "url": "https://en.wikipedia.org/wiki/Ago-Iwoye"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    },
+    {
+     "title": "Myschool News: OOU Post-UTME/DE 2026, cut-off mark, eligibility and registration details",
+     "url": "https://myschool.ng/index.php/news/oou-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "When was Olabisi Onabanjo University founded?",
+   "a": "Wikipedia says 7 July 1982, as Ogun State University; its article on Ago-Iwoye says the university opened in January 1983."
+  },
+  {
+   "q": "When was the university renamed after Olabisi Onabanjo?",
+   "a": "On 29 May 2001, in honour of the civilian governor of Ogun State whose efforts helped establish it, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of OOU?",
+   "a": "Professor Ayodeji Johnson Agboola, who took office on 13 October 2022 for a five-year term, according to The Sun and the university's website."
+  },
+  {
+   "q": "What is the OOU Post-UTME cut-off for 2026?",
+   "a": "The 2026/2027 notice requires a minimum UTME score of 160 for screening. It does not give programme cut-off marks."
+  },
+  {
+   "q": "When was the 2026 OOU Post-UTME screening?",
+   "a": "Scheduled for 3 to 7 August 2026 at the Main Campus, Ago-Iwoye, by computer-based test, according to the notice. It has ended."
+  },
+  {
+   "q": "How much is the OOU Post-UTME fee?",
+   "a": "₦2,000 for screening and administrative charges, paid online through the university's PUTME portal, according to the notice."
+  },
+  {
+   "q": "Who is exempt from OOU Post-UTME?",
+   "a": "Foreign candidates and candidates with disabilities, according to the 2026 notice."
+  },
+  {
+   "q": "What is the minimum age for OOU admission in 2026?",
+   "a": "Candidates had to be at least 16 years old by 30 September 2026, according to the notice."
+  },
+  {
+   "q": "How many students graduated at OOU's 35th convocation?",
+   "a": "5,808 graduands were announced for the 2024/2025 session, including 147 with First Class degrees, according to The Sun and Myschoolnews."
+  },
+  {
+   "q": "Where is OOU located?",
+   "a": "The main campus is at Ago-Iwoye, Ijebu North Local Government Area, Ogun State, about 7 kilometres west of the town, according to Wikipedia."
+  },
+  {
+   "q": "Where are OOU's medical and engineering faculties?",
+   "a": "According to Wikipedia, the College of Medicine and the faculties of Basic Medical Sciences and Pharmacy are at Shagamu, and the Faculty of Engineering is at Ibogun."
+  },
+  {
+   "q": "Who are some OOU alumni?",
+   "a": "Wikipedia lists people including the actors Lateef Adedimeji and Sola Kosoko and the DJ Spinall."
+  },
+  {
+   "q": "When was Ogun State created?",
+   "a": "On 3 February 1976, with Abeokuta as its capital, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Ebumawe of Ago-Iwoye?",
+   "a": "Oba Abdul Rasaq Adesina Adunugbe, who Wikipedia says took the throne on 8 May 2004."
+  },
+  {
+   "q": "What is the OOU motto?",
+   "a": "\"Excellentia Humana et Patriae opus\", according to Wikipedia."
+  }
+ ]
+}
