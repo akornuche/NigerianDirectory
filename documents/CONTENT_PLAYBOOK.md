@@ -83,6 +83,12 @@ Benchmarks from the first 20 (live, 30 Nov 2026):
 | `Sokoto` on Wikipedia redirects to `Sokoto State` | The city article was never fetched | Fetch `Sokoto (city)` explicitly and check the first paragraph |
 | `wiki_fetch.py --out DIR` writes to `DIR/wiki/`; passing a `wiki` folder created `wiki/wiki/` | Files not found | Pass the research directory, not its `wiki` folder |
 | A new university's Wikipedia article reads generically ("typically", "is expected to") and lists faculties that official sources do not | Risk of presenting aspirations as facts | Attribute every passage, say it reads as a general description, and flag it as unconfirmed |
+| Wikipedia's `University of Africa` redirects to Africa University (Zimbabwe); `Ave Maria University` is the Florida university | Nearly cited another country's institution | Check the `SOURCE:` URL and first paragraph; use the exact Wikipedia title (for example `University of Africa, Toru-Orua`) or a Nigerian source, and say in the profile when a name is easily confused |
+| Two MySchoolGist "Post-UTME form" URLs (University of Mkar, University of Africa Toru-Orua) returned the FUSTECH Epe article under a different slug | Nearly used another university's admission details | Open the fetched file's `TITLE:` line; if it names another institution, discard the page and find a Mkar- or UAT-specific source |
+| The official website of a new private university was a template page or a JavaScript-rendered shell (Ave Maria About page; Baze and Oduduwa returned no text) | No readable facts | Do not use template or placeholder text; fall back to dated news and the NUC, and mark unread points as unverified |
+| An undated NASU/union page named a Vice-Chancellor but referred to an event in September 2025 | Head could not be confirmed as current | Say the name was reported in a stated period and recommend checking the university's website; do not call the person current |
+| A university's leadership was in the news (Tansian: expired tenure, an acting VC who died hours after being sworn in, a disputed registrar and chancellor) | Risk of taking sides or naming a head that no longer exists | State only dated facts, attribute university notices, give both versions of disputed titles, name no head and do not speculate on causes |
+| Wikipedia's Vice-Chancellor table for Gregory University listed 2023-present, contradicted by 2024 and 2026 reports | Wrong head | Use the dated news reports and call the Wikipedia list stale |
 
 ---
 
@@ -138,12 +144,24 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 - Guardian (NG) URLs with non-ASCII characters: `page_fetch.py` fails; find another source.
 - `myschoolnews.ng` was intermittent: it failed in one batch and worked in the next, so retry once before giving up.
 - `adsu.edu.ng`: certificate host-name mismatch (and connection resets earlier). Do not disable verification.
+- `acu.edu.ng` and `vanguardngr.com`: 403. `uat.edu.ng` and `umm.edu.ng` (sometimes): 500/502 on first try, retry once. `en.wikipedia.org` returns 429 for some titles with commas; try the `wikiwand.com` copy or search results.
 - `linkedin.com`: 999.
 - Node scripts (IndexNow, Google tool) fail with `ENOTFOUND` behind a proxy; run them with `NODE_USE_ENV_PROXY=1`.
 - `page_fetch.py --out DIR` writes to `DIR/pages/<key>.txt`; pass the research directory, not its `pages` folder, or the files land in `pages/pages/`.
 - `nannews.ng`: use the address without the date path (`/fg-licenses-...`); the dated address returned 404.
 - `vanguardngr.com` AMP and `?p=` addresses also return 403; use the search summary only to find another source.
 - Aggregator pages (MySchoolGist, Myschool News, Legit.ng) are acceptable for admission notices and fee reports when they reproduce a signed university notice; say which source is quoted.
+
+- **Batch 5 traps (templated and blocked university sites):**
+  - Next.js or JavaScript shell sites return near-zero words (Ritman). Some are an unfinished template: the NDU homepage still shows placeholder text such as "University of Excellence" and a `mailto:undefined` link. Treat template text as no source; use the dated news and publication pages instead.
+  - `wesleyuni.edu.ng` returned 502 and `summituniversity.edu.ng` returned 403 through the proxy. Do not bypass; write "the university's site could not be read" and use Wikipedia and dated news.
+  - `dui.edu.ng` returns 406 to plain `curl` and works with the browser-style user agent in `page_fetch.py`. Use `page_fetch.py` for it. Its home page lists the other pages' addresses in `href` attributes, which is the quickest way to find the fees, requirements and officers pages.
+  - A `www` host can serve only the home page (Clifford): use the bare host. Official admin pages can sit on a subdomain (Evangel `official.`).
+  - The Wikipedia article title can differ from the institution name (Evangel University, Okpoto). Search before concluding that the article is missing.
+  - Infobox heads on Wikipedia are often stale (Obong, Ritman, Dominican "senior personnel"). Never use them for a current head. Use a university page dated within 12 months.
+  - Heads can be disputed: Summit's extension notice and its vacancy advertisement disagree. Give both and say which is dated later.
+  - Fee tables: parse them with a colspan-aware script and add the line items up. Dominican's "LS" Philosophy table prints a subtotal that exceeds its itemised lines by one fee; report the printed figure and flag the mismatch. Never copy bank account numbers.
+  - `load_profiles.mjs` loads in one transaction. A single name mismatch (the message reads `id N is "<database name>", not "<file name>"`) rolls back all 20 profiles, so check the tail of the output for "profiles loaded" and then count loaded rows in the database.
 
 Add to this list whenever a site blocks you.
 

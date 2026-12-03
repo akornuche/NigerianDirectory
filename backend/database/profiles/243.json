@@ -1,0 +1,301 @@
+{
+ "id": 243,
+ "kind": "university",
+ "name": "Crescent University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Crescent University at a glance",
+   "paragraphs": [
+    "Crescent University, Abeokuta, also written CUAB, is a private university in Abeokuta, the capital of Ogun State, south-western Nigeria. Wikipedia says it was established by the Nigerian judge Bola Ajibola under the banner of the Islamic Mission for Africa, gives its motto as \"Citadel of Academic and Moral Excellence\", and lists 2005 as its year of establishment. The university's own homepage describes it as the brainchild of Prince Bola Ajibola (SAN, CFR), a former judge of the International Court of Justice, and says all its courses are fully accredited by the National Universities Commission.",
+    "A January 2026 report on the 21st matriculation ceremony says 567 full-time students were matriculated across six colleges, together with 270 part-time students. The university's website is crescent-university.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    },
+    {
+     "title": "Crescent University website (homepage, read December 2026)",
+     "url": "https://www.crescent-university.edu.ng/"
+    },
+    {
+     "title": "Myschoolnews (21 January 2026): We now run Cyber Security, Engineering, says Crescent Varsity VC at Matriculation",
+     "url": "https://myschoolnews.ng/we-now-run-cyber-security-engineering-says-crescent-varsity-vc-at-matriculation"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, the Educational Board of the Islamic Mission for Africa recommended the establishment of Crescent University in 2002, the National Universities Commission approved it in 2005, and the university began its academic programme in December 2005. The university's homepage says it was licensed and established in 2005 after approval by the Federal Government through the Commission, and lists two aims of its founder: to produce global citizens, and to nurture girl-child education, since, it says, females, especially Muslims, were at a disadvantage. It says hundreds of graduates have benefited from scholarships from the proprietor and other philanthropists.",
+    "The homepage says that three colleges were created when the university began in 2005, including the College of Natural and Applied Sciences, which started with two departments, Biological Sciences and Chemical Sciences, and that the College of Information and Communication Technology was established at inception. The College of Environmental Sciences was established in January 2011. According to Wikipedia, the university's library is named the Alhaja Seliat Adebutu Library after the mother of the philanthropist Chief Kesington Adebutu, who built and donated it.",
+    "In November 2025 the National Universities Commission approved three new full-time programmes at the main campus from the 2025/2026 session: LLM Law, B.Sc. Cyber Security and B.Sc. Software Engineering, according to MySchoolGist, which cites a letter of 13 November 2025 handed to the Vice-Chancellor. At the 21st matriculation ceremony in January 2026 the Vice-Chancellor said the university had started the Software Engineering and Cybersecurity programmes."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    },
+    {
+     "title": "Crescent University website (homepage, read December 2026)",
+     "url": "https://www.crescent-university.edu.ng/"
+    },
+    {
+     "title": "MySchoolGist: Crescent University Gets Approval for Law & Computing Courses",
+     "url": "https://myschoolgist.com/news/crescent-university-nuc-approved-courses-2025-2026/"
+    },
+    {
+     "title": "Myschoolnews (21 January 2026): We now run Cyber Security, Engineering, says Crescent Varsity VC at Matriculation",
+     "url": "https://myschoolnews.ng/we-now-run-cyber-security-engineering-says-crescent-varsity-vc-at-matriculation"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia and the university's homepage both name six colleges. The programme lists below come from MySchoolGist's guide for 2023/2024, which is older than the 2025/2026 approvals above, so it does not show the newest programmes. Confirm the current course list on the university's portal."
+   ],
+   "items": [
+    {
+     "name": "Bola Ajibola College of Law (BACOLAW)",
+     "detail": "LL.B. Law, with departments of Commercial and Property Law and of Jurisprudence and International Law, approved by the NUC and the Council of Legal Education according to the guide."
+    },
+    {
+     "name": "College of Information and Communication Technology (CICOT)",
+     "detail": "Computer Science and Information Technology, and, from 2025/2026, Cyber Security and Software Engineering."
+    },
+    {
+     "name": "College of Arts, Social and Management Sciences (CASMAS)",
+     "detail": "Accounting, Business Administration, Economics with Operations Research, Political Science and International Studies, Mass Communication and Islamic Studies."
+    },
+    {
+     "name": "College of Natural and Applied Sciences (CONAS)",
+     "detail": "Microbiology and Biochemistry."
+    },
+    {
+     "name": "College of Environmental Sciences (COES)",
+     "detail": "Architecture."
+    },
+    {
+     "name": "College of Health Sciences (COHES)",
+     "detail": "Nursing, Physiology and Anatomy."
+    }
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Crescent University Post UTME / DE Screening Form 2023/2024",
+     "url": "https://myschoolgist.com/news/crescent-university-post-utme-form/"
+    },
+    {
+     "title": "MySchoolGist: Crescent University Gets Approval for Law & Computing Courses",
+     "url": "https://myschoolgist.com/news/crescent-university-nuc-approved-courses-2025-2026/"
+    },
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    },
+    {
+     "title": "Crescent University website (homepage, read December 2026)",
+     "url": "https://www.crescent-university.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The most detailed requirements we found are in MySchoolGist's guide for the 2023/2024 session, so treat them as indicative. It says UTME candidates needed a minimum of 180 marks, had to choose the university as first choice and sit its screening exercise, and needed credits in at least five subjects, including English Language and Mathematics, in not more than two sittings and obtained within the last five years. It says candidates awaiting results may apply, and that a candidate who wants to change institution must apply for a change through JAMB.",
+    "For Direct Entry it lists NCE, OND (at least upper credit) or approved equivalents, A-Level passes or acceptable IJMB grades, plus the O'Level requirements, with interviews; in exceptional cases, OND or HND holders with lower credit may be admitted to 200 level. Transfer candidates need a CGPA of at least 1.5 and must send transcripts no later than two months before the intended session. The guide says forms are bought and completed on the university's online portal. A JAMB representative at the January 2026 matriculation praised the university for strict compliance with approved admission procedures, according to Myschoolnews. We did not find a 2026/2027 cut-off on a university page, so we state none."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Crescent University Post UTME / DE Screening Form 2023/2024",
+     "url": "https://myschoolgist.com/news/crescent-university-post-utme-form/"
+    },
+    {
+     "title": "Myschoolnews (21 January 2026): We now run Cyber Security, Engineering, says Crescent Varsity VC at Matriculation",
+     "url": "https://myschoolnews.ng/we-now-run-cyber-security-engineering-says-crescent-varsity-vc-at-matriculation"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule for Crescent University on a page we could read, so we state no tuition figure. Confirm tuition, accommodation and other charges with the bursary before paying, and pay only through the university's official portal."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Crescent University Post UTME / DE Screening Form 2023/2024",
+     "url": "https://myschoolgist.com/news/crescent-university-post-utme-form/"
+    },
+    {
+     "title": "Crescent University website (homepage, read December 2026)",
+     "url": "https://www.crescent-university.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's homepage lists experienced lecturers, programmes, accommodation and facilities as selling points, without detail, and Wikipedia describes the library, whose sections include technical services, readers' services, serials, reference and an e-library. At the January 2026 matriculation the Vice-Chancellor told new students to shun cultism, drug abuse, violence and examination malpractice, warning that these could lead to expulsion, and the Proprietor, Prince Adesegun Ajibola, thanked parents for confidence in the university's vision of academic and moral excellence, according to Myschoolnews. The report adds that the Alumni Association donated ₦5 million and pledged support for an ongoing building project. We found no sourced detail on hostels, sports or student clubs."
+   ],
+   "sources": [
+    {
+     "title": "Crescent University website (homepage, read December 2026)",
+     "url": "https://www.crescent-university.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    },
+    {
+     "title": "Myschoolnews (21 January 2026): We now run Cyber Security, Engineering, says Crescent Varsity VC at Matriculation",
+     "url": "https://myschoolnews.ng/we-now-run-cyber-security-engineering-says-crescent-varsity-vc-at-matriculation"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The university's homepage says alumni who made first class as undergraduates have repeated the feat in universities in Europe and America and at the Nigerian Law School, but it names none in the part we read. We found no reliable published list of notable alumni, so we name nobody."
+   ],
+   "sources": [
+    {
+     "title": "Crescent University website (homepage, read December 2026)",
+     "url": "https://www.crescent-university.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Ibraheem Gbajabiamila. Myschoolnews reported on 21 January 2026 that he addressed the 21st matriculation ceremony, and a MySchoolGist notice for the 18th convocation, held on 16 and 17 October 2026, lists him as host and Vice-Chancellor. Wikipedia spells his first name Ibrahim in its infobox. The same notice names Professor Ibrahim A. Gambari as Chancellor, Alhaji Rafu Adisa Ebiti as Pro-Chancellor and Prince Muhammed Ma'ruf Adesegun Ajibola as Proprietor and Chairman of the Board of Trustees, and gives the National Universities Commission's Executive Secretary, Professor Abdullahi Yusuf Ribadu, as guest of honour."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews (21 January 2026): We now run Cyber Security, Engineering, says Crescent Varsity VC at Matriculation",
+     "url": "https://myschoolnews.ng/we-now-run-cyber-security-engineering-says-crescent-varsity-vc-at-matriculation"
+    },
+    {
+     "title": "MySchoolGist: Crescent University convocation, 16-17 October 2026",
+     "url": "https://myschoolgist.com/news/crescent-university-convocation-ceremony-dates-192283/"
+    },
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Abeokuta and Ogun State: history of the area",
+   "paragraphs": [
+    "Crescent University is in Abeokuta, and Wikipedia gives its coordinates as about 7.16° N, 3.32° E. The Abeokuta article describes the city as the capital of Ogun State, on both banks of the Ogun River near a group of rocky outcrops in wooded savanna, 77 kilometres north of Lagos by railway. It says Abeokuta, counting Abeokuta North and South, had 449,088 people in 2006 and an estimated 735,000 in 2022, with the city's limits spreading into Odeda. The article says the city lies below Olumo Rock, home to several caves and shrines, and was once surrounded by mud walls 29 km in extent, and that its chief articles of trade include palm oil, lumber, natural rubber, yams, rice, cassava, maize, cotton, fruits and shea butter, with rice and cotton introduced by missionaries in the 1850s.",
+    "According to the article, the Egba founded Abeokuta around 1830 as a replacement for Orile Egba, after the Oyo empire collapsed in civil war, on a hilly site at Olumo Rock under the leader Sodeke, because of its strong defensive position against slave raiders from Dahomey. It says Olumo Rock became a place of refuge for displaced Yoruba people in the nineteenth-century wars, and that Abeokuta functioned more as a federation of communities within a town wall than as a single community. The Egba defeated King Gezo of Dahomey in the 1851 Battle of Abeokuta and again repelled Dahomey in 1864. In 1893 the king, or Alake, of the Egba signed an alliance with the British governor, formalising the Egba United Government, and in 1914 the Egba lands were incorporated into the colony of Nigeria with Abeokuta as provincial capital.",
+    "The article also records the Adubi War of 1918, an uprising related to taxation and indirect rule that it calls the only internal threat to British control of Nigeria during the First World War, and the Abeokuta Women's Revolt of the 1940s, a resistance movement against unfair taxation. It says Abeokuta became capital of the new Ogun State in 1976, is connected to Lagos by a railway completed in 1899, and has been served since 2021 by the standard-gauge Lagos-Ibadan line. It names the Oyan River Dam as the city's water source, and local industries including fruit canning, plastics, breweries, sawmills and an aluminium products factory, with the Aro granite quarries to the south. Among its notable places, the article lists the Alake's residence at Ake, Centenary Hall (1930), remnants of the old city wall, the Olusegun Obasanjo Presidential Library, the Federal University of Agriculture, Abeokuta, and the Federal College of Education, Osiele. Its list of notable people from the city includes Wole Soyinka, Funmilayo Ransome-Kuti, Fela Kuti, Olusegun Obasanjo, M. K. O. Abiola, Ernest Shonekan and Prince Bola Ajibola, who it describes as a former World Court judge.",
+    "Wikipedia's Ogun State article says the state, created in 1976 from the old Western State, has 20 local government areas, an estimated population of about 6.4 million in 2020, and a border with the Republic of Benin to the west. It says Abeokuta became a major centre of missionary activity and education in the late nineteenth century, that Ogun is a major industrial hub especially along the Lagos-Ibadan Expressway corridor, and that cassava, cocoa, maize and the indigenous Ofada rice are among its crops. It names the Yoruba subgroups Awori, Egba, Ijebu and Yewa as the largest ethnic groups, notes a Christian majority with a significant Muslim minority, and says the Egun people live along the border with Benin. The Abeokuta article adds that the Olumo Rock is spiritually significant and that visitors are urged to behave respectfully there, and that the city is the headquarters of the Ogun-Oshun River Basin Development Authority, responsible for land and water resources in Lagos, Ogun and Oyo states."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abeokuta",
+     "url": "https://en.wikipedia.org/wiki/Abeokuta"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    },
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places the campus in Abeokuta, and the Abeokuta article says the city is connected to Lagos by a railway and roads that also link it to Ibadan, Ilaro, Sagamu, Iseyin, Sango Ota and Ketou, with a standard-gauge Lagos-Ibadan rail stop in the city since 2021. The convocation notice says ceremonies are held at the Bola Ajibola Auditorium on the university campus. We could not find a sourced street address, fares, travel times or university transport, so we give none. Confirm directions with the university before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Crescent University",
+     "url": "https://en.wikipedia.org/wiki/Crescent_University"
+    },
+    {
+     "title": "Wikipedia: Abeokuta",
+     "url": "https://en.wikipedia.org/wiki/Abeokuta"
+    },
+    {
+     "title": "MySchoolGist: Crescent University convocation, 16-17 October 2026",
+     "url": "https://myschoolgist.com/news/crescent-university-convocation-ceremony-dates-192283/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Crescent University?",
+   "a": "In Abeokuta, the capital of Ogun State, according to Wikipedia."
+  },
+  {
+   "q": "Who owns Crescent University?",
+   "a": "Wikipedia says it was established by Bola Ajibola under the banner of the Islamic Mission for Africa. The Proprietor named in 2026 reports is Prince Adesegun Ajibola."
+  },
+  {
+   "q": "Is Crescent University an Islamic university?",
+   "a": "It was established under the Islamic Mission for Africa, according to Wikipedia, and its homepage stresses moral education."
+  },
+  {
+   "q": "When was Crescent University established?",
+   "a": "In 2005, when the National Universities Commission approved it; it began academic work in December 2005, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Crescent University?",
+   "a": "Professor Ibraheem Gbajabiamila, named in a January 2026 Myschoolnews report and in the October 2026 convocation notice."
+  },
+  {
+   "q": "Who is the Chancellor of Crescent University?",
+   "a": "The October 2026 convocation notice names Professor Ibrahim A. Gambari."
+  },
+  {
+   "q": "How many colleges does Crescent University have?",
+   "a": "Six: Law, Information and Communication Technology, Arts Social and Management Sciences, Natural and Applied Sciences, Environmental Sciences and Health Sciences."
+  },
+  {
+   "q": "What new programmes did the NUC approve for Crescent University?",
+   "a": "LLM Law, B.Sc. Cyber Security and B.Sc. Software Engineering from 2025/2026, according to MySchoolGist."
+  },
+  {
+   "q": "Does Crescent University offer Law?",
+   "a": "Yes. The Bola Ajibola College of Law offers the LL.B."
+  },
+  {
+   "q": "Does Crescent University offer Nursing?",
+   "a": "A 2023/2024 guide lists Nursing under the College of Health Sciences."
+  },
+  {
+   "q": "What is the Crescent University JAMB cut-off mark?",
+   "a": "A 2023/2024 guide gave a minimum of 180 marks. Confirm the current figure with the university."
+  },
+  {
+   "q": "Does Crescent University accept transfer students?",
+   "a": "Yes, the same guide says transfer candidates need a CGPA of at least 1.5 and must send transcripts two months before the session."
+  },
+  {
+   "q": "When was Crescent University's 18th convocation?",
+   "a": "16 and 17 October 2026 at the Bola Ajibola Auditorium, according to MySchoolGist."
+  },
+  {
+   "q": "Why was Abeokuta founded?",
+   "a": "Wikipedia says the Egba founded it around 1830 on a hilly site at Olumo Rock because of its defensive position, after the collapse of the Oyo empire."
+  }
+ ]
+}

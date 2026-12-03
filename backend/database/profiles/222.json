@@ -1,0 +1,283 @@
+{
+ "id": 222,
+ "kind": "university",
+ "name": "American University of Nigeria",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "American University of Nigeria at a glance",
+   "paragraphs": [
+    "The American University of Nigeria, known as AUN, is a private university in Yola, the capital of Adamawa State in north-eastern Nigeria. Wikipedia describes it as offering American-style liberal arts education at undergraduate, graduate and professional levels, and as the first American-style university in sub-Saharan Africa. The university describes itself as a development university, and its President called it the first and only development-focused university in Africa in an August 2026 address, which is the university's own claim.",
+    "AUN's website lists schools of Arts and Sciences, Business and Entrepreneurship, Information Technology and Computing, Engineering, Law, Basic Medical and Allied Health Sciences, and Graduate Studies, and announces Fall 2026 and Spring 2027 admissions. Unlike most Nigerian universities, it calls its head the President rather than the Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: American University of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/American_University_of_Nigeria"
+    },
+    {
+     "title": "American University of Nigeria website (homepage, read December 2026)",
+     "url": "https://aun.edu.ng"
+    },
+    {
+     "title": "AUN news (August 2026): AUN Welcomes Fall 2026 Students",
+     "url": "https://aun.edu.ng/index.php/news-events/news/aun-welcomes-fall-2026-students-challenges-them-to-lead-serve-and-shape-their-future"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says AUN was founded in 2003 by Atiku Abubakar, a former Vice-President of Nigeria, and enrolled its first students in 2005, while its infobox gives 2004 as the year of establishment, so the sources differ by a year on the founding date. It says the university was first called the ABTI American University of Nigeria and was renamed in 2007, that it was originally made up of three schools (Arts and Sciences, Business and Entrepreneurship, and IT and Computing), and that its pioneer class of 92 students graduated in 2009. The article says the National Universities Commission accredited its programmes in 2008 and re-accredited them in 2013, that a graduate programme began in 2012, and that its Robert A. Pastor Library and e-Learning Center opened in 2014.",
+    "The university's own news in November 2025 reports its 17th Founder's Day on 22 November 2025, in the Aliyu Musdafa Commencement Hall, and quotes the President listing record enrolment, a new Jaiz Bank Entrepreneurship Hub with a soccer field, new tennis courts and an alumni park. The report credits the founder, Atiku Abubakar, and recalls the late Robert Pastor, after whom the library is named. Wikipedia lists past presidents including David Huwiler, Michael Smith, Margee Ensign and Dawn Dekle."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: American University of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/American_University_of_Nigeria"
+    },
+    {
+     "title": "AUN news (November 2025): AUN Celebrates 17th Founder's Day",
+     "url": "https://aun.edu.ng/index.php/news-events/news/aun-celebrates-17th-founders-day-showcases-record-growth-and-expanding-innovations"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Schools and programmes",
+   "paragraphs": [
+    "AUN's website lists seven academic units. Programme lists below come from Wikipedia's article and the university's homepage; confirm the current list and accreditation status with the admissions office."
+   ],
+   "items": [
+    {
+     "name": "School of Arts and Sciences",
+     "detail": "Wikipedia lists Communications and Multimedia Design, Natural and Environmental Sciences, Petroleum Chemistry, Economics, Politics and International Studies, and English Language and Literature."
+    },
+    {
+     "name": "School of Business and Entrepreneurship",
+     "detail": "Business Administration, Accounting, Finance, Marketing and Entrepreneurship Management, according to Wikipedia; the homepage also advertises a B.Sc. in Entrepreneurship and Management."
+    },
+    {
+     "name": "School of Information Technology and Computing",
+     "detail": "Listed on the homepage; Wikipedia says it was one of the three original schools."
+    },
+    {
+     "name": "School of Engineering",
+     "detail": "Wikipedia lists chemical and computer engineering among its programmes, and the homepage advertises postgraduate Telecommunications Engineering (PGD, M.Eng., M.Phil. and Ph.D.)."
+    },
+    {
+     "name": "School of Law",
+     "detail": "LL.B. (Bachelor of Laws); the homepage also advertises PGD, LL.M. and Ph.D. programmes in Law. Wikipedia says a new law building with a 100-seat auditorium opened in 2022."
+    },
+    {
+     "name": "School of Basic Medical and Allied Health Sciences",
+     "detail": "Listed on the homepage, which advertises Nursing and Public Health."
+    },
+    {
+     "name": "School of Graduate Studies",
+     "detail": "The homepage advertises programmes including an M.Sc. and Ph.D. in Economics and a UNICEF-AUN M.Sc. in Communication for Social and Behaviour Change."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: American University of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/American_University_of_Nigeria"
+    },
+    {
+     "title": "American University of Nigeria website (homepage, read December 2026)",
+     "url": "https://aun.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's undergraduate requirements page says Nigerian applicants need a JAMB score of at least 160, or JAMB's official cut-off for the year, together with five credits including English Language and Mathematics. Engineering and technology applicants need credits in Mathematics, English Language, Physics and Chemistry and an acceptable UTME pass, and applicants for the LL.B. need a credit in Literature-in-English. The page stresses that meeting these criteria only qualifies an applicant for consideration, and that admissions counsellors review the whole application.",
+    "For O'Level applicants the page lists an application form, SSCE results, high-school transcripts, a JAMB result with a minimum score of 160, a letter of recommendation from the school principal, an identity document and a personal essay. Direct Entry and transfer applicants submit a diploma (NCE, OND or HND) or A-Level results, transcripts, a minimum score of 160 on the Direct Entry JAMB or IJMB results, a recommendation from a dean or university administrator, an identity document and an essay. International students submit external examination results, three years of transcripts, a recommendation, evidence of English proficiency (TOEFL or IELTS where available), a passport and visa, and four photographs. Applications can be made online or by post to the Admissions and Financial Aid office at Lamido Zubairu Way, Yola."
+   ],
+   "sources": [
+    {
+     "title": "AUN: Undergraduate Admissions Requirements",
+     "url": "https://aun.edu.ng/index.php/admissions/undergraduate-requirements"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "AUN publishes an undergraduate fee structure for 2026/2027, payable per semester, on its website. Standard undergraduate tuition is a flat rate of ₦1,269,840 per semester for 15 to 18 credits, charged at ₦84,656 per credit hour, or ₦2,539,680 for the academic year, with an extra ₦84,656 per credit above 18. Engineering, Nursing and Law students pay ₦1,656,000 per semester for 18 to 25 credits at ₦92,000 per credit, or ₦3,312,000 for the year.",
+    "Housing is chosen separately and priced per semester, from ₦270,000 for a triple room without facilities to ₦560,625 for the premium girls' dormitory. Meal plans range from ₦307,913 per semester for seven meals a week to ₦763,089 for 21 meals a week. Other fees listed per semester include sport (₦41,250), student activity (₦49,500), health insurance (₦39,700) and technology (₦57,750), plus optional e-books (₦200,000), a lab fee of ₦66,000 for Engineering, Nursing and Public Health students, and a one-off ₦10,000 identity card for new students. The page states that the figures for the Spring 2027 semester are what the table shows and tells students to add their chosen housing and meal options. We do not reproduce bank account details: pay only to accounts confirmed on the university's website or by the Bursar. The university's President said in August 2026 that more than one-fifth of students receive scholarship support."
+   ],
+   "sources": [
+    {
+     "title": "AUN: Undergraduate Fees (2026/27)",
+     "url": "https://aun.edu.ng/index.php/admissions/fees-undergraduate"
+    },
+    {
+     "title": "AUN news (August 2026): AUN Welcomes Fall 2026 Students",
+     "url": "https://aun.edu.ng/index.php/news-events/news/aun-welcomes-fall-2026-students-challenges-them-to-lead-serve-and-shape-their-future"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the main campus has 17 buildings, including nine residence halls, a cafeteria, a 3,500-capacity commencement hall that doubles as an indoor basketball and volleyball court, a students' hub, and the Peter Okocha building housing the School of Law. It says the Robert A. Pastor Library and e-Learning Center won the American Library Association's 2013 Presidential Citation for Innovative International Library Projects and holds over 250,000 digital items, and that the North Campus, the former temporary site, lies across the street. It also says freshmen begin community service in their first semester.",
+    "The university's Fall 2026 report describes a Pledge Ceremony on Monday 31 August 2026, where new students from the classes of 2028 to 2031 took an integrity pledge, with remarks from the interim provost, the vice president for administration, the dean of students and student leaders."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: American University of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/American_University_of_Nigeria"
+    },
+    {
+     "title": "AUN news (August 2026): AUN Welcomes Fall 2026 Students",
+     "url": "https://aun.edu.ng/index.php/news-events/news/aun-welcomes-fall-2026-students-challenges-them-to-lead-serve-and-shape-their-future"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. The university's homepage links to a headline reading 'FG Hails 12 Chibok Girls Graduating From American University Nigeria'; we did not read the article and name none of the graduates."
+   ],
+   "sources": [
+    {
+     "title": "American University of Nigeria website (homepage, read December 2026)",
+     "url": "https://aun.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The President",
+   "paragraphs": [
+    "The head of AUN is its President, Professor DeWayne Frazier. The university's news of August 2026 reports that its Governing Council renewed his appointment for another five-year term, and that the founder, Atiku Abubakar, congratulated him on 12 August 2026; the Board and Council chairman is named as Senator Ben Obi. The Fall 2026 report and the November 2025 Founder's Day report both quote him as President. Wikipedia names the same person. The renewal report quotes him saying the university had achieved many milestones 'in just three years'."
+   ],
+   "sources": [
+    {
+     "title": "AUN news (August 2026): AUN Founder Congratulates President Frazier on Renewal of Appointment",
+     "url": "https://www.aun.edu.ng/index.php/news-events/news/aun-founder-congratulates-president-frazier-on-renewal-of-appointment"
+    },
+    {
+     "title": "AUN news (August 2026): AUN Welcomes Fall 2026 Students",
+     "url": "https://aun.edu.ng/index.php/news-events/news/aun-welcomes-fall-2026-students-challenges-them-to-lead-serve-and-shape-their-future"
+    },
+    {
+     "title": "AUN news (November 2025): AUN Celebrates 17th Founder's Day",
+     "url": "https://aun.edu.ng/index.php/news-events/news/aun-celebrates-17th-founders-day-showcases-record-growth-and-expanding-innovations"
+    },
+    {
+     "title": "Wikipedia: American University of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/American_University_of_Nigeria"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Yola and Adamawa State: history of the area",
+   "paragraphs": [
+    "AUN is in Yola, which Wikipedia describes as the capital of Adamawa State, established in 1841 and founded by Modibbo Adama, a Fulani chief. It gives the city's population as 392,854 at the 2006 census over 118 square kilometres at an elevation of 599 metres, and says it spans the Yola North and Yola South local government areas. The article places the Mandara Mountains to the north and the Shebshi Mountains and Mount Dimlang to the south, and calls Yola an access point to the Gashaka Gumti National Park, the Ngel Nyaki montane forest reserve, the Mambilla Plateau, the Sukur UNESCO World Heritage Site, the Yadin Waterfalls and the Kiri Dam on the Gongola River, and across the border to the Waza National Park and the Cameroonian town of Garoua.",
+    "On history, the article says Yola was the capital of the Adamawa Emirate until the British took it over in 1901, and that Modibbo Adama was recognised as a Muslim scholar who could lead the people of the Upper Benue area during the early nineteenth-century movement led by Shehu Usman Dan Fodio. It says the first European to visit was Heinrich Barth in 1851, and quotes the German explorer Herr von Uechtritz, who in 1893 described a town of twelve to fifteen thousand people built on a sandstone ridge. It adds that Modibbo Adama moved out of Gurin in 1831 and that Yola was finally established in 1841. The article also says Yola International Airport is among the first airports built in Nigeria and records a suicide bombing on 17 November 2015 that killed over 30 people.",
+    "The climate, according to the article, is tropical savanna bordering on hot semi-arid, with a wet season from May to October and a dry season for the rest of the year, average annual rainfall of 872 millimetres and August the wettest month. It says March has the highest average high, 42.8 degrees Celsius, and that the River Gongola has flooded some households and farmlands in Yola.",
+    "Adamawa State, Wikipedia says, is in the North-East of Nigeria, bordered by Borno to the north-west, Gombe to the west and Taraba to the south-west, with its eastern border forming part of the national border with Cameroon. It takes its name from the historic emirate of Adamawa, whose old capital Yola is the state capital, and was formed in 1991 when Gongola State was split into Adamawa and Taraba. The article calls it one of the most heterogeneous states, with over 100 indigenous ethnic groups, and gives a population of about 4.25 million as of 2016. It describes mainly highlands and mountains, the Atlantika, Mandara and Shebshi ranges and the Adamawa Plateau, crossed by the Benue and Gongola rivers, with part of the Gashaka Gumti National Park in the extreme south.",
+    "The article says the area was inhabited by many groups including the Verre, Bwatiye (Bachama), Bali, Mumuye and Kilba, with Fulani throughout the state, and that about 50 per cent of the population is Sunni Muslim, 40 per cent Christian and the remaining 10 per cent follow traditional religions. It says the emirate's founder Modibo Adama, a regional leader of the Fulani jihad organised by Usman dan Fodio of Sokoto in 1804, received a green flag in 1806, moved his capital to Ribadu in 1838 and Joboliwo in 1839, and founded Yola in 1841, where he died in 1848. About ninety years after the jihad, it says, German and British forces defeated the emirate in the Adamawa Wars and split the area, with the British-controlled western part incorporated into the Northern Nigeria Protectorate and the German-controlled part becoming part of German Kamerun. The rulers bear the title of emir, called lamido in Fulfulde, a line that the article says continues to the present day. It describes an economy based on livestock and crops such as cotton, groundnuts, millet, cassava, guinea corn and yams, and says the Boko Haram insurgency held back development, which it says has been renewed as the insurgency abated since 2016."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yola",
+     "url": "https://en.wikipedia.org/wiki/Yola,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Adamawa State",
+     "url": "https://en.wikipedia.org/wiki/Adamawa_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "AUN's website gives its address as 98 Lamido Zubairu Way, Yola Township bypass, PMB 2250, Yola, Adamawa State, and lists liaison offices in Abuja, Lagos, Kaduna, Enugu and Port Harcourt for admissions enquiries, with a separate number for international students. Wikipedia's article on Yola says the state is served by Yola International Airport. We could not find a sourced road route, fares or university transport, so we give none. Confirm travel arrangements and current security guidance with the university."
+   ],
+   "sources": [
+    {
+     "title": "American University of Nigeria website (homepage, read December 2026)",
+     "url": "https://aun.edu.ng"
+    },
+    {
+     "title": "AUN: Undergraduate Admissions Requirements",
+     "url": "https://aun.edu.ng/index.php/admissions/undergraduate-requirements"
+    },
+    {
+     "title": "Wikipedia: Yola",
+     "url": "https://en.wikipedia.org/wiki/Yola,_Nigeria"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is the American University of Nigeria?",
+   "a": "In Yola, the capital of Adamawa State, at 98 Lamido Zubairu Way, according to the university's website."
+  },
+  {
+   "q": "Who founded AUN?",
+   "a": "Atiku Abubakar, a former Vice-President of Nigeria, according to Wikipedia and the university's own news."
+  },
+  {
+   "q": "Who is the head of AUN?",
+   "a": "Professor DeWayne Frazier, the President; the university reported in August 2026 that his appointment was renewed for another five-year term."
+  },
+  {
+   "q": "Is AUN a private university?",
+   "a": "Yes. Wikipedia describes it as a private university offering an American-style liberal arts education."
+  },
+  {
+   "q": "How much are AUN school fees for 2026/2027?",
+   "a": "Standard undergraduate tuition is ₦1,269,840 per semester (₦2,539,680 a year); Engineering, Nursing and Law are ₦1,656,000 per semester, plus housing, meals and other fees, according to the university's fee page."
+  },
+  {
+   "q": "What is the AUN JAMB cut-off?",
+   "a": "The university says Nigerian applicants need a JAMB score of at least 160 or JAMB's yearly official cut-off."
+  },
+  {
+   "q": "Does AUN accept Direct Entry candidates?",
+   "a": "Yes. The requirements page lists Direct Entry and transfer applicants, who need a diploma or A-Level results and a minimum score of 160 on the Direct Entry JAMB or IJMB results."
+  },
+  {
+   "q": "Does AUN accept international students?",
+   "a": "Yes, with external exam results, transcripts, English proficiency evidence, a passport and a student visa, according to the university's requirements page."
+  },
+  {
+   "q": "What schools does AUN have?",
+   "a": "Arts and Sciences, Business and Entrepreneurship, Information Technology and Computing, Engineering, Law, Basic Medical and Allied Health Sciences, and Graduate Studies, according to its website."
+  },
+  {
+   "q": "Does AUN offer Law?",
+   "a": "Yes. It has a School of Law offering an LL.B., and the homepage advertises PGD, LL.M. and Ph.D. programmes in Law."
+  },
+  {
+   "q": "Does AUN offer scholarships?",
+   "a": "The President said in August 2026 that more than one-fifth of students receive scholarship support."
+  },
+  {
+   "q": "What does AUN mean by a development university?",
+   "a": "The university describes itself as Africa's first development university; Wikipedia repeats the description."
+  },
+  {
+   "q": "When was Adamawa State created?",
+   "a": "In 1991, when Gongola State was split into Adamawa and Taraba, according to Wikipedia."
+  },
+  {
+   "q": "Who founded Yola?",
+   "a": "Modibbo Adama, a Fulani chief, in 1841, according to Wikipedia."
+  }
+ ]
+}

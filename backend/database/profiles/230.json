@@ -1,0 +1,323 @@
+{
+ "id": 230,
+ "kind": "university",
+ "name": "Bells University of Technology",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Bells University of Technology at a glance",
+   "paragraphs": [
+    "Bells University of Technology, known as BellsTech, is a private university at Ota, in Ogun State. Wikipedia describes it as the first private university of technology established in Nigeria, with the motto \"Only the best is good for Bells\", and says it was set up by the Bells Educational Foundation, which already ran nursery, primary and secondary schools and which the article says is owned by former President Olusegun Obasanjo. The university's website carries the same motto and lists Chief Kolawole Jamodu as President and Chairman of the Board of Trustees, former Gombe State governor Dr. Ibrahim Dankwambo as Chancellor, and Professor Bart Nnaji as Pro-Chancellor and Chairman of Council.",
+    "The university's own pages list six colleges: Natural and Applied Sciences, Management Sciences, Environmental Sciences, Engineering, Food, Agricultural Science and Technology, and Computing. The 21st matriculation report of January 2026 refers to students from five colleges, and Wikipedia's article describes earlier structures with seven, then three colleges, so the college count has changed over time and we give the structure from the 2026 admission page. All of its programmes are described on its website as accredited by the National Universities Commission. The university's website is bellsuniversity.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bells University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Bells_University_of_Technology"
+    },
+    {
+     "title": "Bells University of Technology: home page",
+     "url": "https://www.bellsuniversity.edu.ng/"
+    },
+    {
+     "title": "Bells University of Technology: Administration page",
+     "url": "https://www.bellsuniversity.edu.ng/about-bells-university/administration/"
+    },
+    {
+     "title": "Bells University of Technology: 21st Matriculation Ceremony, 17 January 2026",
+     "url": "https://www.bellsuniversity.edu.ng/bellstech-holds-21stmatriculation/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia gives two founding years in the same article: it says the university was established in 2004 by the Bells Educational Foundation and began admitting students from the 2005/2006 session, and in a later section says it was established in 2005, with a National Universities Commission licence received on 9 June 2005 and academic activities starting on 1 July 2005. The 2026 pages on the university's own site and the Wikipedia convocation section describe 2025 as the twentieth anniversary, which is consistent with a 2005 start. We therefore treat 2005 as the year it opened to students and note that Wikipedia also gives 2004.",
+    "Wikipedia says that before the university the foundation already had nursery, primary and secondary schools, and that after the Federal Government approved private universities it applied for and received its licence. It says the core idea was a technology-driven institution that would combine theory with practical innovation. According to the article, the 17th convocation was held in late October and early November 2025 as part of the twentieth anniversary celebrations, with a pre-convocation lecture on 31 October 2025 by Professor Tunji Olaopa of the Federal Civil Service Commission and the main ceremony on 1 November 2025 at the BUPF International Conference Centre. The university's home page also carries an item on its twentieth anniversary and reports that the university featured in the 2026 Times Higher Education Sustainability Impact Rankings for the first time, which we quote from its own announcement.",
+    "Wikipedia reports several partnerships: membership of the Education Collaborative consortium, a five-year memorandum with the DePECOS Institutions and Development Research Centre signed in May 2025, a June 2025 agreement with the Academy of Innovative Research, Science and Technological Development, collaboration with the International Institute of Tropical Agriculture through the Centre for Agricultural Technology and Entrepreneurial Studies, and a weather station set up with the Nigerian Meteorological Agency. The university's home page also mentions a six-month training agreement signed on 27 June 2025 with WorQulture-Jobberman. In 2026 the university hosted the Nigerian Private Universities Games Association championships, according to Wikipedia."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bells University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Bells_University_of_Technology"
+    },
+    {
+     "title": "Bells University of Technology: home page",
+     "url": "https://www.bellsuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The programmes below are taken from the university's 2026/2027 admission requirements page. It lists undergraduate programmes under six colleges, with O'Level and Direct Entry requirements for each. We name programmes as the page does and do not claim the list is complete, because the page groups some programmes in a single row. Wikipedia's older article lists further departments such as Computer Science, Information Technology and Banking and Finance, so check the current offering on the admissions pages before choosing a course.",
+    "The School Fees page says tuition has been waived for a group of programmes: Agricultural and Bio-Resources Engineering, Applied Mathematics, Industrial Chemistry, Physics with Electronics, Statistics, Agriculture and Agricultural Technology, Biotechnology, Building Technology, Quantity Surveying and Urban and Regional Planning. That is the university's own notice, and the fee schedule shows tuition as free for these columns."
+   ],
+   "items": [
+    {
+     "name": "College of Natural and Applied Sciences",
+     "detail": "Physics with Electronics, Applied Mathematics, Statistics, Applied Geophysics, Medical Physics, Industrial Chemistry, Biochemistry, Microbiology and Biotechnology."
+    },
+    {
+     "name": "College of Management Sciences",
+     "detail": "Economics, Accounting and Finance, Library and Information Science, Business Administration and Marketing, Human Resource Management, Project Management and Transport Management."
+    },
+    {
+     "name": "College of Environmental Sciences",
+     "detail": "Architecture, Surveying and Geoinformatics, Building Technology, Quantity Surveying, Urban and Regional Planning, Environmental Management and Estate Management."
+    },
+    {
+     "name": "College of Engineering",
+     "detail": "Biomedical Engineering, Mechanical Engineering, Mechatronics Engineering, Computer Engineering, Civil Engineering, Electrical and Electronics Engineering, Telecommunications Engineering and Agricultural and Bio-Systems Engineering."
+    },
+    {
+     "name": "College of Food, Agricultural Science and Technology",
+     "detail": "Food Science and Technology, and Nutrition and Dietetics are named on the admission page, and the fees page names Agriculture and Agricultural Technology."
+    },
+    {
+     "name": "College of Computing",
+     "detail": "The college is listed on the admission page and the website menu; its programme table did not come through in the text we read, so we name no courses."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bells University of Technology: Admission requirements for undergraduate programmes",
+     "url": "https://www.bellsuniversity.edu.ng/admission-requirements-for-undergraduate-programmes/"
+    },
+    {
+     "title": "Bells University of Technology: School Fees page",
+     "url": "https://www.bellsuniversity.edu.ng/?p=1118"
+    },
+    {
+     "title": "Wikipedia: Bells University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Bells_University_of_Technology"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's home page announces that the 2026/2027 undergraduate and postgraduate application forms are open, with separate links for undergraduate, JUPEB (foundation), part-time and postgraduate applications. It says applicants create an account, make payment and complete the application online, and that candidates offered admission on JAMB CAPS must accept the offer, check their email for the university's notification, pay the acceptance fee and complete clearance. It also carries a disclaimer that a message circulating as an official Post-UTME registration confirmation is fake and that nobody should pay money or share personal details on the basis of such messages.",
+    "The undergraduate requirements page says candidates need five O'Level credits at one or two sittings, including English Language and Mathematics, and the other subjects depend on the programme. For example, Physics with Electronics asks for Physics and two further relevant subjects, Biochemistry asks for English, Mathematics, Chemistry, Physics and Biology, and Economics asks for Economics and two other social-science subjects. Direct Entry requirements are given per programme and generally ask for A'Level passes in the relevant subjects, or a National Diploma or HND at a stated credit level in a related course. The page also lists the UTME subject combination for each programme.",
+    "MySchoolGist, describing the 2026/2027 notice, says UTME and Direct Entry candidates must provide five O'Level credits, that JUPEB and UTME applicants may apply with awaiting results, and that the notice does not state a UTME cut-off mark or a closing date. Another aggregator we saw quoted a cut-off of 180, but we could not find that figure on the university's own pages, so we do not state one. The university's notice also says no person or agency is authorised to conduct admission on its behalf and that all payments go through the university portal. The bursary lines listed on the fees page are +234 818 207 1340 and +234 803 526 3299 for payment enquiries."
+   ],
+   "sources": [
+    {
+     "title": "Bells University of Technology: home page",
+     "url": "https://www.bellsuniversity.edu.ng/"
+    },
+    {
+     "title": "Bells University of Technology: Admission requirements for undergraduate programmes",
+     "url": "https://www.bellsuniversity.edu.ng/admission-requirements-for-undergraduate-programmes/"
+    },
+    {
+     "title": "MySchoolGist: Bells University Post UTME / Direct Entry Form 2026/2027",
+     "url": "https://www.myschoolgist.com/ng/bells-university-post-utme-form/"
+    },
+    {
+     "title": "Bells University of Technology: School Fees page",
+     "url": "https://www.bellsuniversity.edu.ng/?p=1118"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The university published a fee schedule for the 2026/2027 session for 100 to 500 level, a PDF linked from its School Fees page and uploaded in September 2026. The schedule gives tuition of ₦453,750 for most programmes, shown as free for the programmes whose tuition has been waived, together with library development (₦30,000), examination (₦50,000), ICT (₦10,000 or ₦30,000), infrastructural development (₦50,000), laboratory, studio and workshop fees (₦50,000 to ₦150,000), accommodation (₦180,000), E-Library and Kortext (₦103,000), a ₦70,000 New Horizon charge, ₦50,000 for maintenance and smaller sport, BUPF and HMO charges.",
+    "According to the schedule, total fees for 200 to 500 level run from ₦778,000 to ₦1,251,750 depending on the college and programme, and totals for 100 level, which add a tablet (₦100,000) and medical screening (₦85,500), run from ₦963,500 to ₦1,437,250. The acceptance fee for 100 level is ₦100,000. The columns in the PDF depend on the programme, and the text extracted from the PDF does not let us match every column to a named programme, so we give the range instead of a figure per course. Confirm your programme's figure on the university's portal or with the bursary before paying, and pay only through the portal. For comparison, the university's 2025/2026 schedule listed the same ₦453,750 tuition and ₦180,000 accommodation."
+   ],
+   "sources": [
+    {
+     "title": "Bells University of Technology: Schedule of fees for the 2026/2027 session, 100-500 level (PDF)",
+     "url": "https://www.bellsuniversity.edu.ng/wp-content/uploads/2026/09/DOC-20260907-WA0004-Sheet1.pdf"
+    },
+    {
+     "title": "Bells University of Technology: School Fees page",
+     "url": "https://www.bellsuniversity.edu.ng/?p=1118"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The fee schedule includes accommodation charges of ₦180,000, which indicates that the university provides on-campus accommodation, and the 21st matriculation report mentions members of the Bells University Parents Forum among those present. We could not find a sourced list of hostels, student clubs or facilities beyond that, so we name none. The matriculation report says 1,900 students took the oath at the ceremony on 17 January 2026, administered by the Registrar, Mr. Lamidi Tafa, and that the Vice-Chancellor warned them against drug abuse, cyberbullying and physical assault, saying the university had zero tolerance for such vices.",
+    "Wikipedia says sport is part of student life, with football, basketball, volleyball, table tennis, lawn tennis, badminton, athletics, chess and scrabble named, and says the university hosted the 2026 championships of the Nigerian Private Universities Games Association. The university's website lists centres including an Artificial Intelligence Unit, the Centre for Climate Change and the Centre for Agricultural Technology and Entrepreneurial Studies. We have not inspected the campus and give these as the university's and Wikipedia's descriptions."
+   ],
+   "sources": [
+    {
+     "title": "Bells University of Technology: Schedule of fees for the 2026/2027 session, 100-500 level (PDF)",
+     "url": "https://www.bellsuniversity.edu.ng/wp-content/uploads/2026/09/DOC-20260907-WA0004-Sheet1.pdf"
+    },
+    {
+     "title": "Bells University of Technology: 21st Matriculation Ceremony, 17 January 2026",
+     "url": "https://www.bellsuniversity.edu.ng/bellstech-holds-21stmatriculation/"
+    },
+    {
+     "title": "Wikipedia: Bells University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Bells_University_of_Technology"
+    },
+    {
+     "title": "Bells University of Technology: home page",
+     "url": "https://www.bellsuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name only one case that the university itself reports. Bells University congratulated its alumnus Professor Ojo Sunday Fayomi on his selection as the pioneer Vice-Chancellor of Greenland University, Jalingo, in Taraba State, effective 1 August 2026. The university says he holds a Bachelor of Engineering in Mechanical Engineering from Bells, and Master's and doctoral degrees in Metallurgical Engineering from Tshwane University of Technology in South Africa. This is the university's own congratulatory notice, and we have not checked the appointment independently. This section will be extended when a sourced alumni list is available."
+   ],
+   "sources": [
+    {
+     "title": "Bells University of Technology: congratulates Professor Ojo Sunday Fayomi on his appointment as Vice-Chancellor of Greenland University, Jalingo",
+     "url": "https://www.bellsuniversity.edu.ng/?p=10727"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Abel Olajide Olorunnisola is named as Vice-Chancellor on the university's Administration page, which lists him first among the principal officers, followed by Professor Ngozi U. Arisa as Deputy Vice-Chancellor, Mr. Lamidi Sunmonu Tafa as Registrar, Mr. Adebisi Adeyanju as Bursar and Dr. Felicia Yusuf as University Librarian. The university's announcement, uploaded to its site in July 2026, says the Board of Trustees approved his appointment at its meeting of Wednesday, 20 May 2026, with effect from 1 August 2026. It says he is 57, holds a B.Eng. in Agricultural Engineering from the Federal University of Technology, Akure, and an M.Sc. and PhD in Wood Products Engineering from the University of Ibadan, and that he had been Vice-Chancellor of Dominion University, Ibadan, since November 2021.",
+    "He succeeds Professor Jeremiah Oludele Ojediran, who is named as Vice-Chancellor in the university's January 2026 matriculation report and in other 2026 items on its site, including one congratulating Professor Fayomi. Wikipedia's infobox still lists Professor Ojediran. We found no independent news report of the handover, so the evidence for the change is the university's own announcement and its Administration page. This directory's record had been showing Professor Ojediran and has been flagged for update."
+   ],
+   "sources": [
+    {
+     "title": "Bells University of Technology: Administration page",
+     "url": "https://www.bellsuniversity.edu.ng/about-bells-university/administration/"
+    },
+    {
+     "title": "Bells University of Technology: announcement appointing Professor Abel Olorunnisola as Vice-Chancellor (PDF, uploaded July 2026)",
+     "url": "https://www.bellsuniversity.edu.ng/wp-content/uploads/2026/07/new-vc.pdf"
+    },
+    {
+     "title": "Bells University of Technology: 21st Matriculation Ceremony, 17 January 2026",
+     "url": "https://www.bellsuniversity.edu.ng/bellstech-holds-21stmatriculation/"
+    },
+    {
+     "title": "Bells University of Technology: congratulates Professor Ojo Sunday Fayomi on his appointment as Vice-Chancellor of Greenland University, Jalingo",
+     "url": "https://www.bellsuniversity.edu.ng/?p=10727"
+    },
+    {
+     "title": "Wikipedia: Bells University of Technology",
+     "url": "https://en.wikipedia.org/wiki/Bells_University_of_Technology"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ota, Ado-Odo/Ota and Ogun State: history of the area",
+   "paragraphs": [
+    "Bells University of Technology is at Ota, a city in Ogun State. Wikipedia gives its population as an estimated 163,783 and describes it as the capital of the Ado-Odo/Ota Local Government Area and part of Metropolitan Lagos. The article names the traditional ruler as the Olota of Ota, Oba Adeyemi AbdulKabir Obalanlege, and says Ota, also spelled Otta or Sango-Ota, was historically the capital of the Awori branch of the Yoruba. It says that in 1999 Sango-Ota had the third largest concentration of industries in Nigeria, with a large market and a road junction just north of the tollgate on the Lagos–Abeokuta Expressway, and that the town is well known as the home of Obasanjo Farms Nigeria Limited.",
+    "The history in the article is largely drawn from oral tradition and the account varies. It says the Awori were the first settlers of Ota, that in Awori and other Yoruba traditions the kingdom is several thousand years old and the oldest in Awori land, and that some traditions rank it behind only Ile-Ife. It also cites Ifa corpus accounts of Orunmila visiting the town, and says that scholar John Thabiti Willis in 2018 pointed to oral traditions describing a founding by the Eleye or Iyami Osoronga, sometimes called the Terrestrial mothers. These are traditions and we attribute them to the article rather than treating them as settled history. The article says Ota grew into an industrial town through planning and lobbying by the Manufacturers Association of Nigeria and Chief Bisi Onabanjo, a former governor of Ogun State, which led to Ota being designated an industrial town.",
+    "Wikipedia lists the town's early links with Christian missions: the St James Cathedral, first established in 1842, a second-storey building said to date from 1842, and St James Primary School, which it says was established in 1843 as one of the first schools in Nigeria. It also says Bishop Samuel Ajayi Crowther translated the Bible from English into Yoruba at Ota. The Muslim community set up a school run by the Ansar-Ud-Deen Society, the oldest secondary school named is Iganmode Grammar School founded in 1960, and the article says there are two universities in Sango-Ota, Covenant University and Bells University of Technology, with a private polytechnic, Allover Central Polytechnic. The Nigerian Navy's School of Music is also in Sango-Ota.",
+    "On culture, the article calls Ota the home of the Egungun festival, with more than 178 family masquerades said to take part, and also names the Iganmode Cultural Festival and the Gelede festival. Trading and farming are the main occupations. Two large markets, Kayero Market at Sango and the Oba T.T. Dada Market on Idiroko Road, blend together and are referred to as the Sango-Ota Market. The article says businesses began building factories in Ota from the early 1970s, partly because it was less congested than the industrial estates in Lagos, and names Nigerian Breweries, Intercontinental Distillers and Honda Manufacturing (Nigeria) among them.",
+    "The Ado-Odo/Ota article gives the local government's headquarters as Ota, its area as 878 square kilometres and its 2006 census population as 896,700. The Ogun State article says the state was created on 3 February 1976 from the old Western State, has Abeokuta as its capital and 20 local government areas, and is nicknamed the Gateway State. It borders Lagos State and the Bight of Benin to the south, Ondo to the east, Oyo and Osun to the north and the Republic of Benin to the west. It gives the 2006 census population as 3,751,140 and an estimate of about 6.4 million for 2020, and says the state is a major industrial hub along the Lagos–Ibadan corridor, with the Ogun and Yewa rivers as its main waterways. Historically, the article says parts of the area belonged to the Oyo, Ijebu and Benin states before British expeditions took control in the late nineteenth century and the area became part of the Protectorate of Lagos in 1893."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ota, Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ota,_Ogun_State"
+    },
+    {
+     "title": "Wikipedia: Ado-Odo/Ota",
+     "url": "https://en.wikipedia.org/wiki/Ado-Odo/Ota"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places Ota just north of the tollgate on the Lagos–Abeokuta Expressway, and the Ado-Odo/Ota article places the local government at about 6.63° N, 3.10° E. The Ota article describes it as part of Metropolitan Lagos and as an important road junction, and it mentions the Idiroko Road and the border town of Idiroko. We could not find a sourced campus street address, fares, travel times or a university shuttle, so we give none. Bells' website lists the main enquiry line as +234 813 932 7665. Confirm the campus location and visiting arrangements with the admissions office before travelling, especially for screening or clearance."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ota, Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ota,_Ogun_State"
+    },
+    {
+     "title": "Wikipedia: Ado-Odo/Ota",
+     "url": "https://en.wikipedia.org/wiki/Ado-Odo/Ota"
+    },
+    {
+     "title": "Bells University of Technology: home page",
+     "url": "https://www.bellsuniversity.edu.ng/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Bells University of Technology?",
+   "a": "At Ota, in the Ado-Odo/Ota Local Government Area of Ogun State, according to Wikipedia."
+  },
+  {
+   "q": "Is Bells University of Technology a private university?",
+   "a": "Yes. Wikipedia describes it as a private university set up by the Bells Educational Foundation, and calls it the first private university of technology in Nigeria."
+  },
+  {
+   "q": "When was Bells University of Technology established?",
+   "a": "Wikipedia gives 2004 in one place and 2005 in another. The NUC licence it cites is dated 9 June 2005, and academic activities began on 1 July 2005."
+  },
+  {
+   "q": "Who owns Bells University of Technology?",
+   "a": "Wikipedia says the university was established by the Bells Educational Foundation, which it says is owned by former President Olusegun Obasanjo."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Bells University?",
+   "a": "The university's Administration page names Professor Abel Olajide Olorunnisola. Its announcement says his appointment took effect on 1 August 2026, succeeding Professor Jeremiah Ojediran."
+  },
+  {
+   "q": "What colleges does Bells University have?",
+   "a": "Six, according to its 2026/2027 admission page: Natural and Applied Sciences, Management Sciences, Environmental Sciences, Engineering, Food, Agricultural Science and Technology, and Computing."
+  },
+  {
+   "q": "Does Bells University offer Medicine?",
+   "a": "We found no Medicine programme on the university's 2026/2027 admission requirements page, which lists science, engineering, management, environmental and food programmes."
+  },
+  {
+   "q": "How much is the school fee at Bells University?",
+   "a": "The 2026/2027 schedule gives totals of ₦778,000 to ₦1,251,750 for 200 to 500 level and ₦963,500 to ₦1,437,250 for 100 level, depending on programme. Tuition is waived for some programmes."
+  },
+  {
+   "q": "Which Bells University programmes have tuition waived?",
+   "a": "The School Fees page lists Agricultural and Bio-Resources Engineering, Applied Mathematics, Industrial Chemistry, Physics with Electronics, Statistics, Agriculture and Agricultural Technology, Biotechnology, Building Technology, Quantity Surveying and Urban and Regional Planning."
+  },
+  {
+   "q": "How many O'Level credits does Bells University require?",
+   "a": "Five credits at one or two sittings, including English Language and Mathematics. The other subjects depend on the programme."
+  },
+  {
+   "q": "What is the Bells University UTME cut-off mark?",
+   "a": "MySchoolGist says the 2026/2027 notice does not state a cut-off. Another site quoted 180, but we could not confirm it on the university's own pages."
+  },
+  {
+   "q": "Does Bells University accept Direct Entry candidates?",
+   "a": "Yes. The requirements page gives Direct Entry conditions for each programme, usually A'Level passes or a National Diploma or HND at a stated credit level in a related course."
+  },
+  {
+   "q": "Is there a Bells University fake Post-UTME message?",
+   "a": "The university's home page warns that a message circulating as an official Post-UTME registration confirmation is fake and says nobody should pay or share personal details because of it."
+  },
+  {
+   "q": "How many students were matriculated at Bells in January 2026?",
+   "a": "The university's report says 1,900 students took the matriculation oath on 17 January 2026."
+  },
+  {
+   "q": "Is Ota in Lagos?",
+   "a": "No. Ota is in Ogun State, but Wikipedia describes it as part of Metropolitan Lagos."
+  }
+ ]
+}

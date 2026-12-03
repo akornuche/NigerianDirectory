@@ -1,0 +1,310 @@
+{
+ "id": 224,
+ "kind": "university",
+ "name": "Arthur Jarvis University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Arthur Jarvis University at a glance",
+   "paragraphs": [
+    "Arthur Jarvis University, usually abbreviated AJU, is a private university in Cross River State in south-eastern Nigeria. Wikipedia describes it as founded in 2016 and as the first private university in Cross River State, and its own site says it was established in 2016 and named after Sir Arthur Jarvis, KSM. The university's site gives its address as Akpabuyo, Cross River State, while its news pages place the main campus in Calabar, the state capital, so the campus sits in the Calabar area.",
+    "The university's six faculties, as listed on its homepage, are Basic Medical Sciences, Humanities and Social Sciences, Law, Natural and Applied Sciences, Administration and Management, and Pharmacy. It publishes a fee schedule and an academic calendar for the 2026/2027 session, which are summarised below. Its homepage also carries a warning against fake admission desks."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Arthur Jarvis University",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Jarvis_University"
+    },
+    {
+     "title": "Arthur Jarvis University website (homepage, read December 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng"
+    },
+    {
+     "title": "Arthur Jarvis University (15 April 2025): NUC approval for new academic programmes",
+     "url": "https://arthurjarvisuniversity.edu.ng/new-courses-alert-arthur-jarvis-university-receives-nuc-approval-for-new-academic-programs/"
+    },
+    {
+     "title": "Arthur Jarvis University (11 February 2026): Meet the woman who's transformed eye care across Africa, now new Deputy Vice Chancellor",
+     "url": "https://arthurjarvisuniversity.edu.ng/meet-the-woman-whos-transformed-eye-care-across-africa-now-set-to-transform-arthur-jarvis-university-as-new-deputy-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university was founded in 2016 and matriculated 120 students in its first year after establishment, but we did not find a dated report of that matriculation to confirm it. Its About page says it was named after Sir Arthur Jarvis KSM and was founded on principles of quality education, innovation and values beyond the classroom, but it gives no founding detail beyond the year 2016.",
+    "The university's news pages record several milestones, all as the university's own reports. It held its maiden convocation on 8 April 2023, and held nursing induction and oath-taking ceremonies in 2023, with the homepage listing a fourth Nursing Induction for 29 September 2026. On 22 January 2025 its Optometry students were inducted into the Optometrists and Dispensing Opticians Registration Board of Nigeria and the Nigerian Optometric Association, and the university reported a 100 per cent pass rate in the board's professional examination. On 27 March 2025 it held its maiden induction for Medical Laboratory Science graduates. In April 2025 the university announced that the National Universities Commission (NUC) had approved new programmes from the 2025/2026 session, including B.Sc. Data Science, Software Engineering and Cyber Security, and postgraduate programmes in Computer Science, Accounting, Nursing Science, Law and Criminology and Security Studies.",
+    "In February 2025 representatives of Arthur Jarvis, Amadeus, Chrisland and Topfaith universities attended a workshop in Uyo organised by the University of Bradford in the United Kingdom to explore partnerships. An Optometry Education Project, a partnership between Optometry Giving Sight, Charis Vision and Health Mission and the university, was scheduled to run from 1 October 2025 to 30 September 2026 to equip an optometry clinic and strengthen training."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Arthur Jarvis University",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Jarvis_University"
+    },
+    {
+     "title": "Arthur Jarvis University website (homepage, read December 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng"
+    },
+    {
+     "title": "Arthur Jarvis University (15 April 2025): NUC approval for new academic programmes",
+     "url": "https://arthurjarvisuniversity.edu.ng/new-courses-alert-arthur-jarvis-university-receives-nuc-approval-for-new-academic-programs/"
+    },
+    {
+     "title": "Arthur Jarvis University (3 February 2025): first set of optometrists inducted",
+     "url": "https://arthurjarvisuniversity.edu.ng/arthur-jarvis-university-produces-first-set-of-optometrists/"
+    },
+    {
+     "title": "Arthur Jarvis University (26 March 2025): maiden Medical Laboratory Science induction",
+     "url": "https://arthurjarvisuniversity.edu.ng/breaking-arthur-jarvis-university-joins-the-league-of-medical-laboratory-scientsts-producing-tertiary-institutions-in-nigeria/"
+    },
+    {
+     "title": "Arthur Jarvis University (10 October 2025): The Optometry Education Project",
+     "url": "https://arthurjarvisuniversity.edu.ng/transforming-sight-the-optometry-education-project-at-arthur-jarvis-university/"
+    },
+    {
+     "title": "Arthur Jarvis University (26 February 2025): Bradford University, UK to partner with Arthur Jarvis University and three others",
+     "url": "https://arthurjarvisuniversity.edu.ng/bradford-university-uk-to-partner-with-arthur-jarvis-university-and-three-others/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The 2026/2027 fee schedule groups programmes by faculty, and Wikipedia lists departments under faculties as well. The two sources do not match exactly, so we follow the fee schedule, which is the later and official document, and note where Wikipedia adds detail. A programme's presence on the fee schedule shows the university lists it for 2026/2027, not that it has NUC accreditation; check accreditation status with the NUC and the university."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Natural and Applied Sciences",
+     "detail": "Biochemistry, Biotechnology, Biological Sciences, Chemistry, Earth Sciences, Physics, Computer Science, Cyber Security, Data Science, Software Engineering, Telecommunication Science and Artificial Intelligence."
+    },
+    {
+     "name": "Faculty of Humanities and Social Sciences",
+     "detail": "Economics, Languages, Peace and Conflict studies, Political Science, Sociology, Criminology and Security Studies, Mass Communication, and Intelligence and Security Studies."
+    },
+    {
+     "name": "Faculty of Basic Medical Sciences",
+     "detail": "Public Health, Community Health, Nursing Science, Optometry, Medical Laboratory Science and Radiography."
+    },
+    {
+     "name": "Faculty of Pharmacy",
+     "detail": "Pharmacy, the highest-priced programme on the schedule."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Law, with postgraduate Law programmes (PGD, LL.M. and Ph.D.) announced as approved by the NUC from 2025/2026."
+    },
+    {
+     "name": "Faculty of Administration and Management",
+     "detail": "Accounting, Business Administration, Entrepreneurship, Public Administration and Tourism."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Arthur Jarvis University: 2026/2027 Session Schedule of School Fees and Charges (PDF dated September 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng/wp-content/uploads/2026/11/FEE-SCHEDULE-2027.-3_033504.pdf"
+    },
+    {
+     "title": "Arthur Jarvis University website (homepage, read December 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Arthur Jarvis University",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Jarvis_University"
+    },
+    {
+     "title": "Arthur Jarvis University (15 April 2025): NUC approval for new academic programmes",
+     "url": "https://arthurjarvisuniversity.edu.ng/new-courses-alert-arthur-jarvis-university-receives-nuc-approval-for-new-academic-programs/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "Wikipedia says applicants need at least five credits in SSCE, GCE, NECO or an accredited equivalent, including English Language, Mathematics and three other subjects stipulated for each programme, obtained in not more than two sittings, and must sit JAMB UTME and meet the minimum score. The university's own admission page, however, reads like a generic template, mentioning A-Levels, GPA, spring and fall intakes and statements of purpose, which do not match a Nigerian UTME process, so we do not use it as a source for requirements.",
+    "The homepage carries a notice, shown as an image, warning against a 'fake admission desk'. Pay only through the accounts the university lists on its own fee schedule and confirm admission status with the university. We found no published cut-off marks."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Arthur Jarvis University",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Jarvis_University"
+    },
+    {
+     "title": "Arthur Jarvis University website (homepage, read December 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The university publishes a 2026/2027 schedule of school fees and charges for new and returning students, split between non-indigenes and indigenes. The later of the two schedules we read (a PDF dated September 2026) lists, for non-indigenes, total tuition of ₦600,000 for Biochemistry, Biotechnology, Biological Sciences, Chemistry, Earth Sciences and Physics, and for Economics, Languages, Peace and Conflict, Political Science and Sociology, and for Accounting, Business Administration, Entrepreneurship, Public Administration and Tourism. Computer Science, Cyber Security, Data Science, Criminology and Security Studies and Mass Communication are ₦700,000, Software Engineering and Telecommunication Science ₦800,000, Artificial Intelligence ₦1,200,000, Public Health and Community Health ₦800,000, Radiography ₦1,000,000, Nursing Science, Optometry, Medical Laboratory Science and Law ₦1,300,000, and Pharmacy ₦1,500,000.",
+    "For indigenes, the schedule lists ₦450,000 instead of ₦600,000 for the three lowest-priced groups of programmes, and the same totals as non-indigenes for every other programme. Tuition is payable in two instalments of 60 per cent for the first semester and 40 per cent for the second, although a note says that after a recent revision the lump sum is to be paid into the designated account as a single payment. An earlier schedule dated July 2026 lists the same tuition figures for the programmes it covers and omits Artificial Intelligence, Telecommunication Science and Community Health.",
+    "A separate sundry fees schedule lists, per semester, library ₦10,000, GSS ₦10,000, SRC ₦5,000, EDC ₦10,000, laboratory or studio ₦30,000 for some faculties, technology ₦30,000, facility maintenance ₦100,000, utilities ₦30,000, sports ₦10,000, faculty ₦10,000 and departmental ₦10,000, and one-off charges including acceptance ₦50,000, matriculation ₦20,000, ID card ₦10,000, medical ₦40,000, accreditation ₦30,000, project defence ₦30,000 and convocation ₦60,000. The schedule warns against paying through USSD codes or POS, says payments into the wrong account will not be honoured or refunded, and tells payers to narrate each payment with the student's name. We do not reproduce account numbers; take them only from the university's own documents, and confirm them by phone with the university first. We found no hostel fee on the schedule."
+   ],
+   "sources": [
+    {
+     "title": "Arthur Jarvis University: 2026/2027 Session Schedule of School Fees and Charges (PDF dated September 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng/wp-content/uploads/2026/11/FEE-SCHEDULE-2027.-3_033504.pdf"
+    },
+    {
+     "title": "Arthur Jarvis University: earlier 2026/2027 fee schedule (PDF dated July 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng/wp-content/uploads/2026/11/FEE-SCHEDULE-2027-.1_110138.pdf"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's proposed 2026/2027 first-semester calendar gives dates that show how the term runs: students return to campus on 16 October 2026, a solemn assembly and fresher orientation start on 19 October, lectures commence on 23 October, and the calendar says students with less than 100 per cent attendance will not write the end-of-semester examinations. Late course registration from 26 October attracts a ₦50,000 fee, lectures pause for Christmas break on 11 December 2026 with students vacating campus on 12 December, online lectures resume on 11 January 2027, students return on 12 February, and first-semester examinations run from 22 February to 5 March 2027. The calendar is marked as proposed, and the second-semester resumption date as to be confirmed.",
+    "The homepage lists events such as a free medical outreach on 24 and 25 June 2026 and mentions a library, a medical centre and a postgraduate hall. We found no independent account of hostels, clubs or student life, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Arthur Jarvis University: Proposed Academic Calendar, 2026/2027 first semester (PDF)",
+     "url": "https://arthurjarvisuniversity.edu.ng/wp-content/uploads/2026/11/2026-2027-First-Semester-Academic-Calandar.pdf"
+    },
+    {
+     "title": "Arthur Jarvis University website (homepage, read December 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. The homepage carries unnamed testimonials from alumni of the Applied Geophysics, Computer Science and Geology departments, which we do not reproduce because they carry no names or dates."
+   ],
+   "sources": [
+    {
+     "title": "Arthur Jarvis University website (homepage, read December 2026)",
+     "url": "https://arthurjarvisuniversity.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "We could not confirm the current Vice-Chancellor, because the sources conflict. The university's Vice-Chancellor page, read in December 2026 and undated, carries a 'Message from Vice Chancellor' under the name Professor Anne Ebri Ekong, a public health specialist and optometrist who the page says joined the university in 2025, with a vice-chancellor email address on the page. On 11 February 2026 the university's own news page announced the appointment of Dr Anne Effiom Ebri Ekong as Deputy Vice Chancellor, which suggests a later change that we could not date. Wikipedia names Joseph Ekpe Edet as Vice-Chancellor, and a search of the university's site returned an older page naming Dr Joseph Ekpe Edet as Acting Vice-Chancellor.",
+    "Because the evidence is undated and conflicting, we state no head with confidence. Confirm the current Vice-Chancellor directly with the university's registry before citing the name."
+   ],
+   "sources": [
+    {
+     "title": "Arthur Jarvis University: Vice-Chancellor page (read December 2026, undated)",
+     "url": "https://arthurjarvisuniversity.edu.ng/vice-chancellor"
+    },
+    {
+     "title": "Arthur Jarvis University (11 February 2026): Meet the woman who's transformed eye care across Africa, now new Deputy Vice Chancellor",
+     "url": "https://arthurjarvisuniversity.edu.ng/meet-the-woman-whos-transformed-eye-care-across-africa-now-set-to-transform-arthur-jarvis-university-as-new-deputy-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Arthur Jarvis University",
+     "url": "https://en.wikipedia.org/wiki/Arthur_Jarvis_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Akpabuyo, Calabar and Cross River State: history of the area",
+   "paragraphs": [
+    "Arthur Jarvis University gives its address as Akpabuyo, Cross River State, and describes its main campus as being in Calabar. Wikipedia describes Akpabuyo as a Local Government Area of Cross River State with its headquarters in the town of Ikot Nakanda. The article says the area covers 1,241 square kilometres, has an average temperature of 26 degrees Celsius and large forest reserves, and that fishing is a major economic activity alongside farming of cassava, cocoyam, coconut, pineapple, kolanut and oil palm. It lists gold, limestone and crude oil among its minerals and names the Akpabuyo main market and the Ikang market.",
+    "Calabar, the state capital, is described by Wikipedia as an old seaport. When Portuguese explorers reached this part of the coast in the fifteenth century, it says, they called the peoples of the area Calabar, and the Efik migrated from the Niger River area after a civil war. Since the sixteenth century it has been an international port exporting goods such as palm oil, and during the Atlantic slave trade a major port for shipping enslaved Africans. On 10 September 1884 Queen Victoria signed a treaty of protection with the king and chiefs of Akwa Akpa, known to Europeans as Old Calabar, and Calabar was the headquarters of European administration in the Niger Delta until 1906, when the seat of government moved to Lagos.",
+    "The article lists a series of Calabar firsts claimed for the city, including the first Nigerian city with a secondary school, the Hope Waddell Training Institution, with a hospital, St Margaret's, and with a post office, and the first Nigerian female politician, Margaret Ekpo. In the civil war the article says Calabar was part of the Republic of Biafra, and that Nigerian naval and army forces took it in October 1967 after fighting on its beaches. Its economy today is dominated, according to the article, by the state administration, a naval base, the harbour, the airport and a free trade zone, and Governor Donald Duke began the Calabar Carnival in 2004 to promote tourism.",
+    "The Cross River State article says the state was created on 27 May 1967 from the former Eastern Region and renamed Cross River State in 1976, and that Akwa Ibom State was excised from it in September 1987. It covers 20,156 square kilometres, has 18 local government areas and is bordered by Benue, Ebonyi, Abia and Akwa Ibom states and by Cameroon. Its tourist attractions include the Ikom Monoliths, Mary Slessor's tomb, the Calabar Drill Monkey Sanctuary, Cross River National Park, Kwa Falls and Agbokim waterfalls, and the Calabar Carnival, which takes place in the Christmas period. Tertiary institutions the article lists in the state include the University of Calabar, the University of Cross River State and the College of Health Technology, Calabar.",
+    "The Cross River State article describes a tropical climate with temperatures between 15 and 30 degrees Celsius, cooler on the high plateau of Obudu, and lists ethnic groups including the Efik, Ejagham, Yakurr, Bahumono, Bette, Yala, Igede, Ukelle and Bekwarra. English is the common language, with Efik, Bekwarra and Ejagham widely spoken, and Efik is spoken especially in the Calabar municipality, Calabar South and Akpabuyo. For Calabar's transport links, Wikipedia says Margaret Ekpo International Airport was inaugurated in 1983 and that the Calabar Port Complex consists of an Old Port, a New Port and a dockyard, with terminals run by private operators under concession. It says Calabar sees itself as the tourism capital of Nigeria, and that its slave history museum takes the Esuk Mba slave market in Akpabuyo as one of its five main themes, where the article says prisoners of war were collected and sold to slave traders."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Akpabuyo",
+     "url": "https://en.wikipedia.org/wiki/Akpabuyo"
+    },
+    {
+     "title": "Wikipedia: Calabar",
+     "url": "https://en.wikipedia.org/wiki/Calabar"
+    },
+    {
+     "title": "Wikipedia: Cross River State",
+     "url": "https://en.wikipedia.org/wiki/Cross_River_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to Arthur Jarvis University",
+   "paragraphs": [
+    "We could not find a sourced street address or route description for the campus beyond Akpabuyo and Calabar, so we give none. Wikipedia says Cross River State can be reached by air through Margaret Ekpo International Airport at Calabar, with daily flights from Lagos and Abuja on airlines such as Air Peace, Ibom Air and Cally Air. Confirm the campus location, and the date to arrive, with the university, since its calendar says late arrivals attract fines."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Cross River State",
+     "url": "https://en.wikipedia.org/wiki/Cross_River_State"
+    },
+    {
+     "title": "Arthur Jarvis University: Proposed Academic Calendar, 2026/2027 first semester (PDF)",
+     "url": "https://arthurjarvisuniversity.edu.ng/wp-content/uploads/2026/11/2026-2027-First-Semester-Academic-Calandar.pdf"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Arthur Jarvis University?",
+   "a": "In Akpabuyo, Cross River State, with its main campus described in the Calabar area, according to the university's pages."
+  },
+  {
+   "q": "Is Arthur Jarvis University private?",
+   "a": "Yes. Wikipedia describes it as a private university founded in 2016, the first private university in Cross River State."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Arthur Jarvis University?",
+   "a": "We could not confirm. The university's Vice-Chancellor page names Professor Anne Ebri Ekong, but a February 2026 news item announced her as Deputy Vice-Chancellor, and Wikipedia names Joseph Ekpe Edet."
+  },
+  {
+   "q": "What faculties does Arthur Jarvis University have?",
+   "a": "Basic Medical Sciences, Humanities and Social Sciences, Law, Natural and Applied Sciences, Administration and Management, and Pharmacy."
+  },
+  {
+   "q": "Does Arthur Jarvis University offer Law?",
+   "a": "Yes. It has a Faculty of Law, and Law is listed at ₦1,300,000 on the 2026/2027 fee schedule."
+  },
+  {
+   "q": "Does Arthur Jarvis University offer Nursing?",
+   "a": "Yes. Nursing Science is listed on the fee schedule, and the university reports nursing induction ceremonies."
+  },
+  {
+   "q": "Does Arthur Jarvis University offer Pharmacy?",
+   "a": "Yes. It has a Faculty of Pharmacy, with Pharmacy listed at ₦1,500,000 on the 2026/2027 schedule."
+  },
+  {
+   "q": "How much are Arthur Jarvis University fees for 2026/2027?",
+   "a": "From ₦450,000 for indigenes of some programmes to ₦1,500,000 for Pharmacy, plus sundry fees, according to the university's published schedule."
+  },
+  {
+   "q": "What is the difference between indigene and non-indigene fees?",
+   "a": "The schedule lists lower tuition for indigenes in some programmes, such as ₦450,000 against ₦600,000 for sciences, humanities and management."
+  },
+  {
+   "q": "Can fees be paid in instalments at Arthur Jarvis University?",
+   "a": "The schedule says tuition is payable in 60 per cent and 40 per cent instalments, but notes that after a revision the lump sum should be paid as a single payment."
+  },
+  {
+   "q": "When does lecture start for 2026/2027 at Arthur Jarvis University?",
+   "a": "Lectures were scheduled to commence on 23 October 2026, according to the university's proposed calendar."
+  },
+  {
+   "q": "When were Arthur Jarvis University's first optometrists inducted?",
+   "a": "On 22 January 2025, according to the university's news page."
+  },
+  {
+   "q": "Is Calabar the capital of Cross River State?",
+   "a": "Yes. Wikipedia describes Calabar as the capital and an old seaport."
+  }
+ ]
+}
