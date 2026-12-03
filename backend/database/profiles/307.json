@@ -1,0 +1,278 @@
+{
+ "id": 307,
+ "kind": "university",
+ "name": "Novena University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Novena University at a glance",
+   "paragraphs": [
+    "Novena University, Ogume, is a private university in Delta State, south-south Nigeria. Wikipedia describes it as the first private university in Delta State, located at Ogume, gives its motto as \"Knowledge through diligence\" and its year of founding as 2005, and names Alfred Papapereye Diete-Spiff as Chancellor in its infobox. The university's own website calls it Nigeria's first private university in Delta State, says it is fully accredited by the National Universities Commission across six colleges and 30-plus programmes, and says it has two campuses.",
+    "The campuses named in our sources are Ogume and Amai. Wikipedia says its 5th convocation took place at the Amai campus in Ukwuani Local Government Area, and a MySchoolGist guide lists the Registrar's Office at a campus it spells \"Amal\", which may be the same place. We found no source that describes the two sites in detail, so we do not say which colleges are on which campus. The university's homepage statistics also report 21-plus years of operation, which is consistent with a 2005 founding date."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    },
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    },
+    {
+     "title": "MySchoolGist: Novena University Post UTME Form 2021/2022",
+     "url": "https://myschoolgist.com/news/novena-university-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says Novena University was founded in 2005 to meet the needs of Nigerian students not accepted by existing tertiary institutions, which cannot take a good share of those seeking admission each year. According to the article, the National Universities Commission approved programmes in Medicine, Dentistry and Pharmacy in 2021, together with other health sciences programmes including Nursing, Doctor of Optometry, Medical Laboratory Science, Anatomy, Physiology, Pharmacology and Public and Community Health, the last offered up to Ph.D. level. The article adds that the university began its LL.B. programme in 2022 and that the Commission gave full accreditation to its Nursing degree in a letter dated 6 June 2024.",
+    "The article reports a project of 100 million euros from a German development bank to build a 240-bed teaching hospital for the university, and the university's own website says a 100 million euro teaching hospital is under development. We could not find a report that confirms construction progress, so we do not describe the hospital as built. The homepage says the NUC granted full accreditation to all programmes in April 2025, which it describes as the university's 20th-anniversary gift, and that its College of Medical and Health Sciences is accredited by the Medical and Dental Council of Nigeria; we have not checked either claim against the regulators' own pages.",
+    "Wikipedia says the 16th matriculation ceremony, for the 2020/2021 session, admitted 952 students, and that the university held a combined 5th convocation for the 2018/2019 and 2023/2024 sessions at Amai. At that event the Delta State Governor, Sheriff Oborevwori, received an honorary Doctor of Science in Public Policy and Strategy and donated a 200-capacity hall, and the Deputy Governor, Monday Onyeme, graduated with an M.Sc. in Accounting, according to the article. On 29 June 2026 the university's website reported that 84 Medical Laboratory Scientists, called the Vanguard Set, including a first-class graduate, were inducted at its second oath-taking ceremony."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    },
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The university's homepage lists five colleges and a postgraduate school, with the programmes below. The older MySchoolGist guide for 2021/2022 shows a differently organised list, including Intelligence and Security Studies, International Relations and Strategic Studies, Telecommunications Technology and Marketing. Wikipedia's undated course list also names Energy and Petroleum Studies, Environmental Management Technology and Public and Community Health. Confirm the current course list on the admissions portal."
+   ],
+   "items": [
+    {
+     "name": "College of Natural and Applied Sciences",
+     "detail": "Biochemistry, Chemistry, Physics, Microbiology, Energy Studies and Environmental Management, according to the homepage."
+    },
+    {
+     "name": "College of Management and Social Sciences",
+     "detail": "Accounting, Business Administration, Economics, Finance, Mass Communication and Sociology."
+    },
+    {
+     "name": "College of Medical and Health Sciences",
+     "detail": "Medicine (MBBS), Dentistry, Pharmacy, Nursing, Medical Laboratory Science and Optometry."
+    },
+    {
+     "name": "College of Law",
+     "detail": "LL.B. Law, with named areas including Environmental Law, Oil and Gas Law, Cyber Security Law and International Trade."
+    },
+    {
+     "name": "College of Computing and Information Technology",
+     "detail": "Computer Science, Software Engineering, Cyber Security, Information Systems and Information Technology."
+    },
+    {
+     "name": "Postgraduate School",
+     "detail": "PGD, M.Sc., MBA and Ph.D. programmes, according to the homepage; Wikipedia says the NUC has approved these."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    },
+    {
+     "title": "MySchoolGist: Novena University Post UTME Form 2021/2022",
+     "url": "https://myschoolgist.com/news/novena-university-post-utme-form/"
+    },
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The most detailed requirements we found are in MySchoolGist's guide for the 2021/2022 session, which is several years old, so treat them as indicative. It says UTME candidates need five credit passes in WAEC, NECO, GCE, NABTEB or equivalent, including English Language, Mathematics and three subjects relevant to the course, at one or two sittings. For Direct Entry, it says candidates need GCE A-Level, IJMB, OND, NCE, JUPEB or RN/RM credit passes or equivalent.",
+    "That guide says forms could be obtained online or for ₦7,500 at the Registrar's Office at the campus it spells \"Amal\", at an office in Lagos and at a bank outlet in Abuja. These details are from 2021, so we do not state a current price or cut-off. The university's homepage says applications are open for undergraduate and postgraduate programmes and links to an admission page, but the text we read gave no figures. Apply only through the portal on the university's own website."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Novena University Post UTME Form 2021/2022",
+     "url": "https://myschoolgist.com/news/novena-university-post-utme-form/"
+    },
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published school fee schedule for Novena University on its own pages or on a source we could read line by line, so we state no figure. Confirm tuition, accommodation and other charges with the bursary before paying, and pay only through the university's official channels."
+   ],
+   "sources": [
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the university has a library and administrative services, without further detail. At the 16th matriculation ceremony the Vice-Chancellor told students that cultism, examination malpractice, alcoholism, indecent dressing, stealing and fighting were not allowed and that the university advocated community policing so that everyone helps keep the campus safe. The university's homepage lists events, including professional inductions and accreditation news, but we found no source on hostels, sports or student clubs, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    },
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. Wikipedia mentions that the Delta State Deputy Governor, Monday Onyeme, graduated from the university with an M.Sc. in Accounting, but the article presents this as a graduate of a convocation, not as a profile of an alumnus, so we note it only as reported. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Nduka. The university's homepage, in a news item dated 29 June 2026, says the induction of 84 Medical Laboratory Scientists was led by VC Prof. Nduka, and Wikipedia's infobox names him as Nduka, Godwin Chukwuenweniwe. We use the homepage as the dated source. Wikipedia names Alfred Papapereye Diete-Spiff as Chancellor, without a date, so confirm it before relying on it."
+   ],
+   "sources": [
+    {
+     "title": "Novena University website (homepage, read December 2026)",
+     "url": "https://novenauniversity.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ogume, Ukwuani and Delta State: history of the area",
+   "paragraphs": [
+    "Novena University is at Ogume, in Delta State. Wikipedia has no separate article on Ogume that we could read, and its Delta State article lists the university as Novena University, Ogume-Amai. Our sources place the Amai campus in the Ukwuani Local Government Area, which the Delta State article lists among the 25 local government areas, with its headquarters at Obiaruku. The same article says the Ukwuani are among the Igbo-speaking people of Delta State, together with the Ika, Aniocha and Oshimili, who are sometimes called the Anioma people and number about 1.8 million across nine local government areas. A MySchoolGist guide also refers to the university as being at Kwale, which the Delta State article lists as the headquarters of Ndokwa West. Because sources name different localities, confirm the exact address with the university.",
+    "Delta State was formed on 27 August 1991 from the former Bendel State, according to Wikipedia. The article says the state followed agitations by the peoples of the old Delta Province, that another proposal was for an Anioma State made up of the Asaba and Agbor Divisions, and that President Ibrahim Babangida recognised Delta State and chose Asaba as the capital. It was part of the Mid-Western Region from 1963 to 1976 and of Bendel State from 1976 to 1991, and the name Bendel was coined from the old Benin and Delta provinces.",
+    "The article describes the state as in the south-south geopolitical zone, named after the Niger Delta, with a coastline of about 160 kilometres on the Bight of Benin, bordered by Edo, Anambra, Rivers and Bayelsa states. It has 25 local government areas, a capital at Asaba on the River Niger and an economic centre at Warri. The estimated population was over 7.8 million in 2024. Before colonial rule, the area was divided among monarchies including the Kingdom of Warri, Aboh and the Agbon Kingdom, and it became part of the British Oil Rivers Protectorate in 1884. The article says colonial forces did not gain permanent control until the 1910s because of the uprisings of the Ekumeku Movement.",
+    "The article's table of local government areas shows the Ukwuani language area spread over more than one council: Ndokwa West, with its headquarters at Kwale, Ndokwa East, with its headquarters at Aboh, and Ukwuani itself, with its headquarters at Obiaruku. This is one reason sources can place a university in this part of Delta State under different local names. The article also covers the civil war period: it says that in 1967 Biafran forces invaded the Mid-Western Region, were halted and pushed back, and briefly declared the captured territory, including the area that is now Delta State, the Republic of Benin, and that Nigerian forces later committed the Asaba massacre against ethnic Igbos in Asaba. The Mid-West was then reformed until 1976, when it was renamed Bendel State, and in 1991 the north became Edo State and the south Delta State.",
+    "On people and economy, the article says Delta State is predominantly inhabited by the Urhobo, Anioma, Isoko, Uvwie, Okpe, Ijaw, Itsekiri and Olukumi, with Urhobo and Isoko the most numerous at about 2.3 million. It describes crude oil and natural gas as the main industries, with oil palm, yam, cassava, fishing and heliciculture, and says disputes between oil companies and local communities have contributed to hostilities. Among the landmarks it names the River Ethiope, described as the deepest inland waterway in Africa at 176 km, with its source at the foot of a silk-cotton tree at Umuaja in Ukwuani Local Government Area, and the Araya Bible Site, where a Bible is believed to have descended around August 1914. It lists Novena University, Ogume-Amai, among the state's universities, alongside Western Delta University at Oghara and National Open University study centres."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    },
+    {
+     "title": "MySchoolGist: Novena University Post UTME Form 2021/2022",
+     "url": "https://myschoolgist.com/news/novena-university-post-utme-form/"
+    },
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Our sources give the locality as Ogume and Amai in Ukwuani Local Government Area, and one older guide as Kwale, so the address is not consistent across sources. We could not find a sourced street address, fares, travel times or university transport, so we give none. Contact the university through the details on its website to confirm which campus applicants should visit and how to reach it."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Novena University",
+     "url": "https://en.wikipedia.org/wiki/Novena_University"
+    },
+    {
+     "title": "MySchoolGist: Novena University Post UTME Form 2021/2022",
+     "url": "https://myschoolgist.com/news/novena-university-post-utme-form/"
+    },
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Novena University?",
+   "a": "At Ogume in Delta State, with a campus at Amai in Ukwuani Local Government Area, according to Wikipedia."
+  },
+  {
+   "q": "Is Novena University private or public?",
+   "a": "It is a private university, and Wikipedia calls it the first private university in Delta State."
+  },
+  {
+   "q": "When was Novena University founded?",
+   "a": "In 2005, according to Wikipedia and the university's website."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Novena University?",
+   "a": "Professor Nduka, named as VC in a news item on the university's website dated 29 June 2026."
+  },
+  {
+   "q": "Does Novena University offer Medicine?",
+   "a": "The university's website lists Medicine (MBBS) in its College of Medical and Health Sciences, and Wikipedia says the NUC approved Medicine, Dentistry and Pharmacy in 2021."
+  },
+  {
+   "q": "Is Novena University accredited?",
+   "a": "Its website says the NUC granted full accreditation to all programmes in April 2025. Wikipedia reports full accreditation of Nursing on 6 June 2024."
+  },
+  {
+   "q": "How many colleges does Novena University have?",
+   "a": "The website lists five colleges and a postgraduate school, and describes six colleges in total."
+  },
+  {
+   "q": "Does Novena University offer Law?",
+   "a": "Yes. Wikipedia says the LL.B. programme started in 2022."
+  },
+  {
+   "q": "What are the entry requirements for Novena University?",
+   "a": "A 2021/2022 guide says five credit passes including English Language, Mathematics and three relevant subjects at one or two sittings."
+  },
+  {
+   "q": "How much was the Novena University form?",
+   "a": "A 2021/2022 guide gave ₦7,500 for the post-UTME form. The current price may differ, so confirm on the university's portal."
+  },
+  {
+   "q": "What is the Novena University teaching hospital?",
+   "a": "A project of 100 million euros, from a German development bank according to Wikipedia, to build a 240-bed teaching hospital. We could not confirm its completion."
+  },
+  {
+   "q": "Who is the Chancellor of Novena University?",
+   "a": "Wikipedia names Alfred Papapereye Diete-Spiff, without a date."
+  },
+  {
+   "q": "When did Delta State come into being?",
+   "a": "On 27 August 1991, when it was formed from the former Bendel State, according to Wikipedia."
+  },
+  {
+   "q": "Where is the Amai campus of Novena University?",
+   "a": "In Ukwuani Local Government Area of Delta State, where the 5th convocation was held, according to Wikipedia."
+  }
+ ]
+}

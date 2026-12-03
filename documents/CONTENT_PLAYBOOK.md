@@ -83,6 +83,12 @@ Benchmarks from the first 20 (live, 30 Nov 2026):
 | `Sokoto` on Wikipedia redirects to `Sokoto State` | The city article was never fetched | Fetch `Sokoto (city)` explicitly and check the first paragraph |
 | `wiki_fetch.py --out DIR` writes to `DIR/wiki/`; passing a `wiki` folder created `wiki/wiki/` | Files not found | Pass the research directory, not its `wiki` folder |
 | A new university's Wikipedia article reads generically ("typically", "is expected to") and lists faculties that official sources do not | Risk of presenting aspirations as facts | Attribute every passage, say it reads as a general description, and flag it as unconfirmed |
+| Wikipedia's `University of Africa` redirects to Africa University (Zimbabwe); `Ave Maria University` is the Florida university | Nearly cited another country's institution | Check the `SOURCE:` URL and first paragraph; use the exact Wikipedia title (for example `University of Africa, Toru-Orua`) or a Nigerian source, and say in the profile when a name is easily confused |
+| Two MySchoolGist "Post-UTME form" URLs (University of Mkar, University of Africa Toru-Orua) returned the FUSTECH Epe article under a different slug | Nearly used another university's admission details | Open the fetched file's `TITLE:` line; if it names another institution, discard the page and find a Mkar- or UAT-specific source |
+| The official website of a new private university was a template page or a JavaScript-rendered shell (Ave Maria About page; Baze and Oduduwa returned no text) | No readable facts | Do not use template or placeholder text; fall back to dated news and the NUC, and mark unread points as unverified |
+| An undated NASU/union page named a Vice-Chancellor but referred to an event in September 2025 | Head could not be confirmed as current | Say the name was reported in a stated period and recommend checking the university's website; do not call the person current |
+| A university's leadership was in the news (Tansian: expired tenure, an acting VC who died hours after being sworn in, a disputed registrar and chancellor) | Risk of taking sides or naming a head that no longer exists | State only dated facts, attribute university notices, give both versions of disputed titles, name no head and do not speculate on causes |
+| Wikipedia's Vice-Chancellor table for Gregory University listed 2023-present, contradicted by 2024 and 2026 reports | Wrong head | Use the dated news reports and call the Wikipedia list stale |
 
 ---
 
@@ -138,6 +144,7 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 - Guardian (NG) URLs with non-ASCII characters: `page_fetch.py` fails; find another source.
 - `myschoolnews.ng` was intermittent: it failed in one batch and worked in the next, so retry once before giving up.
 - `adsu.edu.ng`: certificate host-name mismatch (and connection resets earlier). Do not disable verification.
+- `acu.edu.ng` and `vanguardngr.com`: 403. `uat.edu.ng` and `umm.edu.ng` (sometimes): 500/502 on first try, retry once. `en.wikipedia.org` returns 429 for some titles with commas; try the `wikiwand.com` copy or search results.
 - `linkedin.com`: 999.
 - Node scripts (IndexNow, Google tool) fail with `ENOTFOUND` behind a proxy; run them with `NODE_USE_ENV_PROXY=1`.
 - `page_fetch.py --out DIR` writes to `DIR/pages/<key>.txt`; pass the research directory, not its `pages` folder, or the files land in `pages/pages/`.

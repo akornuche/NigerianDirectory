@@ -1,0 +1,297 @@
+{
+ "id": 345,
+ "kind": "university",
+ "name": "Veritas University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Veritas University at a glance",
+   "paragraphs": [
+    "Veritas University, Abuja, also called the Catholic University of Nigeria, is a private Catholic university in the Bwari Area Council of the Federal Capital Territory. Wikipedia says it was founded by the Catholic Church in Nigeria, gives its motto as \"Seeking the Truth\", describes its campus as rural and covering 49 acres, and gives its colours as green, white and blue. Its website is veritas.edu.ng.",
+    "A News Agency of Nigeria report of 2 December 2026 says the National Universities Commission approved five new programmes, bringing the university to 43 departments across 12 faculties and a College of Medicine, according to its Head of Corporate Affairs and Communications. The report says the university offers programmes in Law, Medicine and Surgery, Software Engineering, Nursing, Pharmacy, Computer Engineering, Computer Science and Electrical and Electronics Engineering, among others."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    },
+    {
+     "title": "News Agency of Nigeria (2 December 2026): NUC approves 5 new programmes for Veritas University",
+     "url": "https://nannews.ng/nuc-approves-5-new-programmes-for-veritas-university/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, Veritas University was founded through a resolution of the Catholic Bishops' Conference of Nigeria at its March 2002 meeting in Abuja, on the bishops' wish for a university that would provide tertiary education in the tradition of the Catholic Church. It received a provisional licence from the National Universities Commission in May 2007 and began admitting students in October 2008 at a take-off campus at Obehie, in Abia State. In 2014 it moved to its permanent site in the Bwari Area Council of the FCT. The article says it emphasises moral values, self-reliance and entrepreneurship. In March 2019 it awarded certificates to 141 graduating students at its seventh convocation, according to the article.",
+    "The 2 December 2026 News Agency of Nigeria report says the five newly approved programmes are B.Sc. Artificial Intelligence, B.Sc. Cyber Security, B.Sc. Information Systems, B.Sc. Data Science and B.A. Theatre Arts. Other reports from the same agency, whose pages carry no publication date that we could read, describe a three-day staff retreat on strategies for transforming the university through technology, collaboration and staff development, a ₦1.3 billion Skills and Innovation Hub whose groundbreaking was performed by Cardinal John Onaiyekan and which is expected to be completed by the end of January 2027, and plans to host the 2026 Pan-African Universities Debate Championship at the Bwari campus from 12 to 20 December. Leadership reported, again without a date we could read, that the university became the first in Africa to sign the Humanitas Artificial Intelligence Compact."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    },
+    {
+     "title": "News Agency of Nigeria (2 December 2026): NUC approves 5 new programmes for Veritas University",
+     "url": "https://nannews.ng/nuc-approves-5-new-programmes-for-veritas-university/"
+    },
+    {
+     "title": "News Agency of Nigeria: Veritas varsity targets world-class status, embraces AI (undated page)",
+     "url": "https://nannews.ng/veritas-varsity-targets-world-class-status-embraces-ai/"
+    },
+    {
+     "title": "News Agency of Nigeria: Veritas University targets innovation, graduates employability with N1.3bn skills centre (undated page)",
+     "url": "https://nannews.ng/veritas-university-targets-innovation-graduates-employability-with-n1-3bn-skills-centre/"
+    },
+    {
+     "title": "News Agency of Nigeria: Veritas varsity to host 2026 Pan-African Debate Championship (undated page)",
+     "url": "https://nannews.ng/veritas-varsity-to-host-2026-pan-african-debate-championship/"
+    },
+    {
+     "title": "Leadership: Veritas becomes Africa's first varsity to sign Humanitas AI Compact (undated page)",
+     "url": "https://leadership.ng/veritas-becomes-africas-first-varsity-to-sign-humanitas-ai-compact/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists five faculties and their programmes, although the News Agency of Nigeria says the university now has 12 faculties and a College of Medicine, so the Wikipedia list is out of date. As of 2019, the article says, over 30 undergraduate and 15 postgraduate programmes had passed NUC accreditation and resource verification. The five programmes approved in 2026 are listed in the History section. Check the admission portal at admission.veritas.edu.ng for the current catalogue."
+   ],
+   "items": [
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Applied Chemistry, Physics with Electronics, Biochemistry, Microbiology, Computer Science and Software Engineering, according to Wikipedia; the 2026 approvals add Artificial Intelligence, Cyber Security, Information Systems and Data Science."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Accounting, Banking and Finance, Business Administration, Entrepreneurship, Public Administration and Marketing."
+    },
+    {
+     "name": "Humanities",
+     "detail": "English and Literary Studies, History and International Relations, Philosophy, Religion and Intercultural Studies, and Theology; the 2026 approvals add Theatre Arts."
+    },
+    {
+     "name": "Social Sciences",
+     "detail": "Economics, Mass Communication, Political Science and Diplomacy, and Peace and Conflict Studies."
+    },
+    {
+     "name": "Education",
+     "detail": "Science Education, Educational Management, Arts and Social Science Education, Guidance and Counselling, English Education, and Economics, Physics and Chemistry Education."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Computer Engineering and Electronic Engineering, according to Wikipedia."
+    },
+    {
+     "name": "Law, Medicine and Health",
+     "detail": "LL.B. Law is listed by Wikipedia, and the News Agency of Nigeria names Medicine and Surgery, Nursing and Pharmacy among the university's programmes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    },
+    {
+     "title": "News Agency of Nigeria (2 December 2026): NUC approves 5 new programmes for Veritas University",
+     "url": "https://nannews.ng/nuc-approves-5-new-programmes-for-veritas-university/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university directs applicants to its admissions portal, which the Vice-Chancellor named in December 2026 as admission.veritas.edu.ng. The most detailed requirements we found are in MySchoolGist's guide for the 2024/2025 session, which is older than the current cycle, so treat them as indicative. It says UTME candidates must have chosen Veritas as first or second choice and scored at least 200 for Nursing and Pharmacy, 220 for Law and 170 for other programmes, and it gives an application fee of ₦4,500, review by a Central Admissions Committee and an interview, online or in person. It also says transfer candidates pay a non-refundable ₦200,000 transfer fee and need a CGPA of at least 1.5 for most courses and 3.5 for health sciences.",
+    "Other websites we saw quote different cut-offs and form prices for 2026/2027, and none of them is the university's own page, so we state no current cut-off. Direct Entry candidates should apply through the same portal. Confirm the current rules and the fee for the form with the admissions office, and pay only through the portal."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Veritas University Post-UTME & Direct Entry Form 2024/2025",
+     "url": "https://myschoolgist.com/ng/veritas-university-post-utme-form"
+    },
+    {
+     "title": "News Agency of Nigeria (2 December 2026): NUC approves 5 new programmes for Veritas University",
+     "url": "https://nannews.ng/nuc-approves-5-new-programmes-for-veritas-university/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published tuition schedule for the 2026/2027 session on the university's own pages, so we state no tuition figure. The only amounts we can source are from the 2024/2025 MySchoolGist guide: an application fee of ₦4,500 and, for transfer candidates, a non-refundable ₦200,000 transfer fee. Other websites list tuition and accommodation figures that differ from one another and carry no date that we could confirm. Ask the Bursary for the schedule for your programme and level."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Veritas University Post-UTME & Direct Entry Form 2024/2025",
+     "url": "https://myschoolgist.com/ng/veritas-university-post-utme-form"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia's gallery shows an administrative block, a chapel, classroom blocks, a canteen, a biology laboratory, a science laboratory, a basketball court and a water-processing facility on the campus. The News Agency of Nigeria reports that additional hostel facilities were provided for the 2026 debate championship, and that the university won the Pan-African Universities Debate Championship in 2022, which the Chair of its Senate committee describes as a first and only win for a Nigerian university, and the Commonwealth Universities Debating Championship in Rwanda in 2024. These claims are from the university's own representatives. Wikipedia also reports that the Software Engineering Lab's initiative won the third African Telecommunication Union Africa Innovation Challenge, with a $20,000 prize. We could not find a sourced list of hostels or clubs by name, so we name none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    },
+    {
+     "title": "News Agency of Nigeria: Veritas varsity to host 2026 Pan-African Debate Championship (undated page)",
+     "url": "https://nannews.ng/veritas-varsity-to-host-2026-pan-african-debate-championship/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name nobody. The sources we read gave graduate numbers for early convocations, such as 141 graduates in March 2019, but no named alumni. This section will be updated when a sourced list is available."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Rev. Fr. Prof. Hyacinth Ichoku. A News Agency of Nigeria report dated 2 December 2026 quotes him as Vice-Chancellor on the five new programmes, and Leadership calls him Rev Fr Professor Hyacinth Ichoku in its report on the Humanitas AI Compact, which he signed for the university. Wikipedia's infobox lists him as Prof. Ichoku Hyacinth. This directory's record spelled the first name Yacinth, which does not match these sources, and has been flagged for correction. We could not read a reliable date for the other reports naming him, and the dated one is enough to confirm him in office."
+   ],
+   "sources": [
+    {
+     "title": "News Agency of Nigeria (2 December 2026): NUC approves 5 new programmes for Veritas University",
+     "url": "https://nannews.ng/nuc-approves-5-new-programmes-for-veritas-university/"
+    },
+    {
+     "title": "Leadership: Veritas becomes Africa's first varsity to sign Humanitas AI Compact (undated page)",
+     "url": "https://leadership.ng/veritas-becomes-africas-first-varsity-to-sign-humanitas-ai-compact/"
+    },
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Bwari and the Federal Capital Territory: history of the area",
+   "paragraphs": [
+    "Veritas University is in the Bwari Area Council, in the north of the Federal Capital Territory, and Wikipedia gives its coordinates as about 9.29° N, 7.42° E. The Bwari article describes Bwari as a city and local government area in the FCT whose original inhabitants are the Gbagyi-speaking people and whose paramount ruler is the Esu, also known as the Sa-bwaya. It places the town's history in the seventeenth century, when, according to legend, a hunter from Zaria came to hunt in the area. The legend explains the name through a place called Bwayape, or Bwari Hill, which it says means \"pound here\", after the hunter told his wife where to pound millet.",
+    "The article says that when the FCT was created, the traditional politics of Bwari changed. Musa Ijakoro, of the Koro minority, was installed as district head in 1976 and raised to Sarki of Bwari at second-class status in 1997 by the FCT ministry under General Jeremiah Useni. The Gbagyi objected, and the FCT administration raised the Esu's stool to third class, which did not settle the matter. Wikipedia reports that on Christmas Day 2017 a communal clash over the chieftaincy dispute between the Hausa and Gbagyi communities left two people dead and the Bwari main market burned. That is a recorded conflict, and we state it only as Wikipedia reports it.",
+    "The article lists institutions in Bwari, including the Bwari Area Council Secretariat, Bwari General Hospital, the Nigerian Law School, the headquarters of the Joint Admissions and Matriculation Board, the JAMB computer-based testing centre at Kogo, Federal Government Girls College Bwari and Veritas University. It says the area council has an elected chairman and ten councillors representing ten wards, and lists towns and villages in the council area including Kubwa, Ushafa, Kogo, Kuduru and Dutse Alhaji, with the postcode 901101. Its photographs include the Tasha Bwari hills and the Usman Dam. Climate notes in the article give temperatures from 59 to 93 degrees Fahrenheit and describe two hot, humid seasons alternating with hot, partly overcast ones.",
+    "Two items in the Bwari article help place the university in context. It lists the Nigerian Law School and the headquarters of JAMB in Bwari, so the area hosts national education bodies as well as the university. It also says Dorben Polytechnic, Abuja, which it lists among the area's institutions, now operates from a permanent site at Garam in Niger State. The Abuja article adds that Abuja replaced Lagos as the capital on 12 December 1991, and that Zuma Rock, a 725-metre monolith, lies just north of the city on the expressway to Kaduna. Together these give a sense of a campus in the semi-rural northern part of the territory, though we have not measured the distance from the city centre and cannot give a travel time.",
+    "The FCT article says the territory was created by Decree No. 6 of 1976 to replace congested Lagos as the capital, on land that was principally Gwari country with about 120,000 people in 840 villages, many of whom were resettled in towns such as Suleja and New Karshi. It covers about 7,315 square kilometres just north of the confluence of the Niger and Benue rivers, in the savannah region, and borders Niger, Kaduna, Nasarawa and Kogi states. The article names marble, tin, clay, mica and tantalite among its minerals. It says the territory is made up of six local government areas, Abaji, Abuja Municipal, Bwari, Gwagwalada, Kuje and Kwali, with the Gwandara, Bassa, Ashe and Gbagyi listed as the peoples of Bwari, and that it is administered by a minister appointed by the President, and describes a hot period between January and April, a rainy season from July to October and a cooler December during the harmattan."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Bwari",
+     "url": "https://en.wikipedia.org/wiki/Bwari"
+    },
+    {
+     "title": "Wikipedia: Federal Capital Territory (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/Federal_Capital_Territory_(Nigeria)"
+    },
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    },
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places the campus in the Bwari Area Council with coordinates of about 9.29° N, 7.42° E, and the debate-championship report calls it the Bwari campus. The Bwari article lists Kubwa and the JAMB headquarters among nearby places in the area council, though we have not confirmed distances. We could not find a sourced street address, fares, travel times or university transport, so we give none. Check directions with the admissions office before travelling for an interview or registration."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Veritas University",
+     "url": "https://en.wikipedia.org/wiki/Veritas_University"
+    },
+    {
+     "title": "Wikipedia: Bwari",
+     "url": "https://en.wikipedia.org/wiki/Bwari"
+    },
+    {
+     "title": "News Agency of Nigeria: Veritas varsity to host 2026 Pan-African Debate Championship (undated page)",
+     "url": "https://nannews.ng/veritas-varsity-to-host-2026-pan-african-debate-championship/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Veritas University?",
+   "a": "In the Bwari Area Council of the Federal Capital Territory, Abuja, according to Wikipedia."
+  },
+  {
+   "q": "Who owns Veritas University?",
+   "a": "Wikipedia says it was founded by the Catholic Church in Nigeria, through a resolution of the Catholic Bishops' Conference of Nigeria in March 2002."
+  },
+  {
+   "q": "Is Veritas University a Catholic university?",
+   "a": "Yes. It is a private Catholic university, also known as the Catholic University of Nigeria, according to Wikipedia."
+  },
+  {
+   "q": "When was Veritas University established?",
+   "a": "It was founded in March 2002, received a provisional licence in May 2007 and began admitting students in October 2008, according to Wikipedia."
+  },
+  {
+   "q": "Where was the first Veritas University campus?",
+   "a": "At Obehie in Abia State. Wikipedia says the university moved to its permanent Bwari site in 2014."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Veritas University?",
+   "a": "Rev. Fr. Prof. Hyacinth Ichoku, named in a News Agency of Nigeria report of 2 December 2026."
+  },
+  {
+   "q": "How many faculties does Veritas University have?",
+   "a": "The News Agency of Nigeria says 12 faculties and a College of Medicine, with 43 departments, after the 2026 approvals."
+  },
+  {
+   "q": "Does Veritas University offer Medicine?",
+   "a": "Yes. The News Agency of Nigeria lists Medicine and Surgery among its programmes and mentions a College of Medicine."
+  },
+  {
+   "q": "What new programmes did the NUC approve for Veritas University?",
+   "a": "B.Sc. Artificial Intelligence, Cyber Security, Information Systems and Data Science, and B.A. Theatre Arts, according to the News Agency of Nigeria."
+  },
+  {
+   "q": "What is the Veritas University JAMB cut-off mark?",
+   "a": "A 2024/2025 guide on MySchoolGist gave 200 for Nursing and Pharmacy, 220 for Law and 170 for others. Other sites quote different figures, so confirm with the university."
+  },
+  {
+   "q": "How much is the Veritas University application form?",
+   "a": "The 2024/2025 guide on MySchoolGist gave ₦4,500. Other websites quote other prices, so confirm on the admissions portal."
+  },
+  {
+   "q": "Does Veritas University accept transfer students?",
+   "a": "Yes. The 2024/2025 guide says a non-refundable ₦200,000 transfer fee applies and that most courses need a CGPA of at least 1.5, with 3.5 for health sciences."
+  },
+  {
+   "q": "Is Veritas University hosting a national debate event?",
+   "a": "The News Agency of Nigeria reported plans to host the 2026 Pan-African Universities Debate Championship at the Bwari campus from 12 to 20 December."
+  },
+  {
+   "q": "What is the Veritas Skills and Innovation Hub?",
+   "a": "A ₦1.3 billion facility whose groundbreaking was reported by the News Agency of Nigeria, expected to be completed by the end of January 2027 and to train students in 11 skill areas."
+  }
+ ]
+}

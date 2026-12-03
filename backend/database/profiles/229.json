@@ -1,0 +1,279 @@
+{
+ "id": 229,
+ "kind": "university",
+ "name": "Baze University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Baze University at a glance",
+   "paragraphs": [
+    "Baze University is a private university in Abuja, in the Federal Capital Territory. Wikipedia says it was established in 2011, lists its founder and Chancellor as Senator Yusuf Datti Baba-Ahmed, gives its motto as \"Learn to live\", and places it on an urban campus of about 50,000 square metres. Its website is bazeuniversity.edu.ng. The Leadership newspaper, reporting a Board of Trustees meeting, calls Senator Baba-Ahmed the Chancellor and founder, and the 2026 Premium Times report names him as Chairman of the Board of Trustees and Founder.",
+    "Wikipedia says the university runs 43 undergraduate degree programmes under six faculties: Management and Social Sciences, Law, Computing and Applied Sciences, Engineering, Environmental Sciences, and Medical and Health Sciences. It also runs a postgraduate school. Wikipedia's infobox still names Professor Kathleen Okafor as Vice-Chancellor, which is out of date, as the Vice-Chancellor section below explains."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    },
+    {
+     "title": "Leadership: Baze Varsity appoints Jamila Shu'ara as first female Vice Chancellor",
+     "url": "https://leadership.ng/baze-varsity-appoints-jamila-shuara-as-first-female-vice-chancellor/"
+    },
+    {
+     "title": "Premium Times (6 May 2026): Baze University appoints media scholar Abiodun Adeniyi as vice chancellor",
+     "url": "https://www.premiumtimesng.com/news/top-news/877417-baze-university-appoints-media-scholar-abiodun-adeniyi-as-vice-chancellor.html"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, Baze University was established in 2011 and received its provisional licence from the National Universities Commission on 7 March that year. Academic activities began with staff and 17 students in one building on the 50,000 square metre campus. Buildings followed for the administration, the Faculty of Law, the Faculty of Computing and Applied Sciences, the Faculty of Engineering, the Faculty of Environmental Sciences and the Faculty of Medical and Health Sciences. The article says construction of a University Teaching Hospital began in 2021, and that the university had held six consecutive convocation ceremonies, with its fourth in 2017 attended by former President Goodluck Jonathan.",
+    "Other items in the article are a 2017 collaboration with the Association of Chartered Certified Accountants to embed its curriculum in the university's courses, and a 2016 decision by the Sokoto State government to move 39 of its sponsored students from universities in the United Arab Emirates to Baze University, to reduce the cost of sponsorship during the recession. An earlier Leadership report on appointments also names a Baze University Hospital whose Chief Medical Director, Dr. Dogo Mohammed Waziri, was reappointed, so the hospital is operating."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    },
+    {
+     "title": "Leadership: Baze Varsity appoints Jamila Shu'ara as first female Vice Chancellor",
+     "url": "https://leadership.ng/baze-varsity-appoints-jamila-shuara-as-first-female-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists the university's six faculties and says it offers 43 undergraduate programmes, without naming them all. The postgraduate programmes it names include M.Sc. degrees in Animal and Environmental Science, Chemistry, Computer Science, Economics, International Relations and Diplomacy, Management, Mass Communication, Parasitology, Public Administration, Sociology, Intelligence and Global Security, and Security, Leadership and Society, together with an MBA and an LL.M. in Law. The 2026/2027 admission guide on MySchoolGist says the same general process applies across departments and faculties, and mentions JUPEB and IJMB routes into 200 level. The Legit.ng fees guide, which is undated, lists fee categories for Medicine and Surgery, Nursing Science, Engineering, Law, Environmental Sciences, Management and Social Sciences, Computer Science and Information Technology, and Psychology, which indicates programmes in those areas."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Management and Social Sciences",
+     "detail": "Housed in Block A, according to Wikipedia's photographs. Fee tables on Legit.ng group Management, Social Sciences and Psychology programmes."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "LL.B. Law, and an LL.M. at postgraduate level, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Computing and Applied Sciences",
+     "detail": "Housed in Block B per Wikipedia; Legit.ng lists Computer Science and Information Technology fees."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Housed in Block D, named for Rose Okwechime, according to Wikipedia; Legit.ng names Civil, Mechanical, Computer and Electrical Engineering."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Housed in Block F, named for Aliyu Modibbo, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Medical and Health Sciences",
+     "detail": "Wikipedia names the faculty and a university teaching hospital; Legit.ng lists Medicine and Surgery (MBBS) and Nursing Science fees."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    },
+    {
+     "title": "MySchoolGist: Baze University Post-UTME/Direct Entry Form for 2026/2027 Admission",
+     "url": "https://myschoolgist.com/news/baze-university-post-utme-form/"
+    },
+    {
+     "title": "Legit.ng: Baze University school fees for all courses and how to pay (undated)",
+     "url": "https://www.legit.ng/education/1677530-baze-university-school-fees-courses-how-pay"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "MySchoolGist reports that Baze University invited applications for its undergraduate degree programmes for the 2026/2027 session, through an online form on the university's admission portal. Candidates must meet the JAMB requirements, satisfy the O'Level conditions and complete the university's Post-UTME screening exercise, and the guide says admission depends on meeting the screening conditions. A UTME applicant must have taken the 2026 UTME, must have a UTME subject combination that suits the chosen programme, and must have Baze University recorded as first choice.",
+    "O'Level credits must be in five subjects from SSCE, GCE O'Level, NECO, NABTEB or an equivalent examination, obtained in no more than two sittings and including English Language and Mathematics, with the other subjects relevant to the course. A candidate who did not choose Baze in JAMB may change the first choice at a JAMB office or accredited cyber cafe before completing the form. The guide says the notice does not set an application deadline, does not list separate Direct Entry qualifications, and does not require supporting documents at the application stage, though they are needed at registration. We could not find a stated UTME cut-off mark on the pages we read."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Baze University Post-UTME/Direct Entry Form for 2026/2027 Admission",
+     "url": "https://myschoolgist.com/news/baze-university-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a current fee schedule on the university's own pages, because its website did not return readable text for us, so we state no official figure. An undated Legit.ng guide reports sessional fees of ₦2,043,916.88 for Management and Social Sciences and for Computer Science and Information Technology, ₦2,271,018.75 for Engineering, ₦2,886,528.13 for Nursing Science, and, for Medicine and Surgery, a range from ₦2,271,018.75 at 100 level to ₦9,065,306.25 at 400 level. It also reports hostel charges of ₦715,412.50 for a private room and ₦357,706.25 for a shared room per semester. Other websites we searched gave different figures for the same programmes, and we cannot tell which session these refer to.",
+    "Treat all of these as unverified. Ask the Bursary for the current schedule for your programme and level, and pay only through the channel the university states in your admission letter."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: Baze University school fees for all courses and how to pay (undated)",
+     "url": "https://www.legit.ng/education/1677530-baze-university-school-fees-courses-how-pay"
+    },
+    {
+     "title": "MySchoolGist: Baze University Post-UTME/Direct Entry Form for 2026/2027 Admission",
+     "url": "https://myschoolgist.com/news/baze-university-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the campus has a library, a staff housing complex and a students' hostel in two blocks, one for males and one for females, each with a capacity of 500 students. Its photographs name Blocks A to F as faculty buildings, including Block D, named for Rose Okwechime, for Engineering, and Block F, named for Aliyu Modibbo, for Environmental Sciences. The university also has a hospital, the Baze University Hospital, whose Chief Medical Director is named in the Leadership report. We could not find a sourced list of clubs, sports facilities or a student handbook, so we name none, and we have not inspected the campus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    },
+    {
+     "title": "Leadership: Baze Varsity appoints Jamila Shu'ara as first female Vice Chancellor",
+     "url": "https://leadership.ng/baze-varsity-appoints-jamila-shuara-as-first-female-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia's alumni section names three well-known politicians. We could not confirm from the university's pages or from news reports that these people studied at Baze, so we do not repeat the names here. We could not find a reliable published list of alumni, and this section will be updated when we have one that is sourced."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Abiodun Adeniyi is the Vice-Chancellor. Premium Times reported on 6 May 2026 that the Chairman of the Board of Trustees and Founder, Datti Baba-Ahmed, approved the appointment of a new Vice-Chancellor and Registrar after a competitive selection process, with Professor Adeniyi appointed Vice-Chancellor with effect from 6 May 2026. The report describes him as a scholar of Communication and Media Epistemology who had been the Registrar, and says Ahmad Mahmoud Lawi, previously Director of Human Resources, succeeded him as Registrar from the same date.",
+    "Leadership reported earlier, from a Board of Trustees meeting, that the university had appointed Professor Jamila Shu'ara, until then the Registrar, as Vice-Chancellor for a five-year tenure and Professor Adeniyi as Registrar, calling her the first female Vice-Chancellor. We could not find a report explaining why the post changed hands in 2026, so we state only what the two reports say. Wikipedia's infobox names Professor Kathleen Okafor, which is not consistent with either report. This directory's record gives the first name as Biodun; the university's own announcement uses Abiodun."
+   ],
+   "sources": [
+    {
+     "title": "Premium Times (6 May 2026): Baze University appoints media scholar Abiodun Adeniyi as vice chancellor",
+     "url": "https://www.premiumtimesng.com/news/top-news/877417-baze-university-appoints-media-scholar-abiodun-adeniyi-as-vice-chancellor.html"
+    },
+    {
+     "title": "Leadership: Baze Varsity appoints Jamila Shu'ara as first female Vice Chancellor",
+     "url": "https://leadership.ng/baze-varsity-appoints-jamila-shuara-as-first-female-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Abuja and the Federal Capital Territory: history of the area",
+   "paragraphs": [
+    "Baze University is in Abuja, the capital city of Nigeria, within the Federal Capital Territory (FCT). Wikipedia places the campus at about 9.007° N, 7.406° E. The Abuja article says the city replaced Lagos as the capital on 12 December 1991, sits at the geographic midpoint of the country, and hosts the federal government, the National Assembly and the Supreme Court. It describes Aso Rock, a 400-metre monolith, as defining the city's geography, with the Presidential Complex, the National Assembly and much of the city to its south, and Zuma Rock, 725 metres high, just north of the city on the expressway to Kaduna. Major religious sites it names are the Nigerian National Mosque and the National Christian Centre, and the city is served by the Nnamdi Azikiwe International Airport.",
+    "The article says that in the early twentieth century the name Abuja referred to the nearby town now called Suleja. The indigenous peoples named are the Abawa (Ganagana), Basa, Gwandara and Gbagyi (Gwari), with the Gbagyi forming the majority, along with Egburra, Nupe and Koro. The FCT article says the area chosen for the capital was principally Gwari land with a mix of Muslims and Christians and a high degree of neutrality from the dominant ethnic groups, with a population of about 120,000 in 840 villages before the takeover, and says inhabitants were relocated to nearby towns such as Suleja and New Karshi.",
+    "Wikipedia says the Federal Military Government issued Decree No. 6 on 4 February 1976 to begin moving the capital from Lagos, in response partly to Lagos's overcrowding and the wish for a capital deemed neutral and central. The Murtala Mohammed and Olusegun Obasanjo governments did the initial planning, and construction began in 1979 under President Shehu Shagari, with the first stages completed in the late 1980s. The article says the move was controversial, with Obafemi Awolowo the leading opponent. It describes Abuja as a planned city built mainly in the 1980s on a master plan by International Planning Associates, commissioned in June 1977 and submitted on 15 February 1979 to Alhaji Abubakar Koko, the first Executive Secretary of the Federal Capital Development Authority, with the central areas designed by the Japanese architect Kenzo Tange and his team.",
+    "At the 2006 census the article gives Abuja's population as 776,298 and says the United Nations reported growth of 139.7 per cent between 2000 and 2010, which it describes as the fastest in the world. Satellite settlements it names include Lugbe, Chika, Kuchigworo and Pyakassa along the Airport Road, now the Umaru Musa Yar'Adua Express Way. Abuja is the headquarters of the Economic Community of West African States and the regional headquarters of OPEC, according to the article. For local government, the Abuja Municipal Area Council administers the city under the Federal Capital Territory Administration, headed by a minister appointed by the President.",
+    "The FCT article says the territory was formed in 1976 from parts of the old Kaduna, Kwara, Niger and Plateau states, with most of the land taken from Niger State, and covers about 7,315 square kilometres in the savannah region, just north of the confluence of the Niger and Benue rivers. It borders Niger to the west and north, Kaduna to the northeast, Nasarawa to the east and south and Kogi to the southwest. Minerals found in the FCT include marble, tin, clay, mica and tantalite. On climate, the article says the FCT is very hot between January and April, with March the hottest month and daily maxima above 30 degrees Celsius, a rainy season from July to October, and a cooler December during the harmattan. The Abuja article describes a tropical wet and dry climate with a brief harmattan interlude of dust haze between the rains and the dry season."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    },
+    {
+     "title": "Wikipedia: Federal Capital Territory (Nigeria)",
+     "url": "https://en.wikipedia.org/wiki/Federal_Capital_Territory_(Nigeria)"
+    },
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting to the campus",
+   "paragraphs": [
+    "Wikipedia places the campus in Abuja at about 9.007° N, 7.406° E and describes it as urban. The Abuja article says the Nnamdi Azikiwe International Airport serves the city, and that settlements such as Lugbe, Chika, Kuchigworo and Pyakassa lie along the Airport Road, now the Umaru Musa Yar'Adua Express Way, though we have not confirmed which of these is closest to the campus. We could not find a sourced street address, fares, travel times or university transport, so we give none. Check the address on the university's admission portal before travelling for screening or registration."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Baze University",
+     "url": "https://en.wikipedia.org/wiki/Baze_University"
+    },
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Baze University?",
+   "a": "In Abuja, Nigeria's capital, within the Federal Capital Territory, according to Wikipedia."
+  },
+  {
+   "q": "When was Baze University established?",
+   "a": "In 2011. Wikipedia says it received its provisional NUC licence on 7 March 2011."
+  },
+  {
+   "q": "Who owns Baze University?",
+   "a": "Wikipedia names Senator Yusuf Datti Baba-Ahmed as founder and Chancellor, and Premium Times calls him Chairman of the Board of Trustees and Founder."
+  },
+  {
+   "q": "Is Baze University a private university?",
+   "a": "Yes. Wikipedia describes it as a private tertiary institution."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Baze University?",
+   "a": "Professor Abiodun Adeniyi, appointed with effect from 6 May 2026, according to Premium Times."
+  },
+  {
+   "q": "What faculties does Baze University have?",
+   "a": "Management and Social Sciences, Law, Computing and Applied Sciences, Engineering, Environmental Sciences, and Medical and Health Sciences, according to Wikipedia."
+  },
+  {
+   "q": "How many programmes does Baze University offer?",
+   "a": "Wikipedia says 43 undergraduate degree programmes, plus postgraduate programmes."
+  },
+  {
+   "q": "Does Baze University offer Medicine?",
+   "a": "It has a Faculty of Medical and Health Sciences, and Wikipedia says construction of a university teaching hospital began in 2021, and a Legit.ng fees guide lists Medicine and Surgery."
+  },
+  {
+   "q": "How many O'Level credits does Baze University require?",
+   "a": "Five credits in no more than two sittings, including English Language and Mathematics, according to the 2026/2027 notice reported by MySchoolGist."
+  },
+  {
+   "q": "Does Baze University conduct Post-UTME screening?",
+   "a": "Yes. MySchoolGist reports that applicants must complete the university's Post-UTME screening exercise and that admission may not be given without meeting its conditions."
+  },
+  {
+   "q": "Is there a Baze University application deadline?",
+   "a": "MySchoolGist says the notice states no deadline and that applications may be submitted at any time."
+  },
+  {
+   "q": "How much is Baze University school fees?",
+   "a": "We could not verify an official schedule. An undated Legit.ng guide gives figures from about ₦2.04 million to over ₦9 million per session depending on programme, so confirm with the Bursary."
+  },
+  {
+   "q": "Does Baze University have hostels?",
+   "a": "Wikipedia says the campus has a students' hostel with two blocks, one for males and one for females, each with a capacity of 500."
+  },
+  {
+   "q": "Is Baze University in the FCT or in a state?",
+   "a": "It is in the Federal Capital Territory, which Wikipedia says was formed in 1976 and is administered by a minister appointed by the President, not an elected governor."
+  }
+ ]
+}
