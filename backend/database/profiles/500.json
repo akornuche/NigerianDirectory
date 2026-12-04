@@ -1,0 +1,296 @@
+{
+ "id": 500,
+ "kind": "university",
+ "name": "Aliko Dangote University of Science and Technology",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Aliko Dangote University of Science and Technology at a glance",
+   "paragraphs": [
+    "The Aliko Dangote University of Science and Technology, Wudil, often shortened to ADUSTECH, is a state-owned university in Wudil, Kano State, in northern Nigeria. Wikipedia says it was formerly the Kano University of Science and Technology, Wudil (KUST Wudil), that it started academic activities in 2001 and that it was renamed in 2022 by Governor Abdullahi Umar Ganduje. It is owned by the Kano State government and is a member of the Association of Commonwealth Universities, according to Wikipedia. Our database lists 2000 as the establishment year, while Wikipedia and the university's own matriculation statement point to 2001 as the year it opened, so we use 2001 for the start of teaching.",
+    "A statement by the university quoted in Daily Trust, from the 2025/2026 matriculation, says the university began with two faculties and 85 students and now has six faculties, 45 undergraduate programmes and 28,607 students, as well as postgraduate studies. That figure is the university's own and is undated beyond the 2025/2026 session. We could not read the official website, which returned a server error each time we tried, so this page relies on Wikipedia and dated news reports and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aliko Dangote University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Kano_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Daily Trust: Dangote varsity VC urges students to shun social vices (2025/2026 matriculation)",
+     "url": "https://dailytrust.com/dangote-varsity-vc-urges-students-to-shun-social-vices/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the then governor of Kano State, Engr. Rabiu Musa Kwankwaso, proposed the university during his first term in office, and that it began with two faculties, Agriculture and Agriculture Technology and Science. The library was established in 2001 to support teaching, learning and research. The Vice-Chancellor said at the 2025/2026 matriculation, as Daily Trust reported, that the university started in 2001 with two faculties and 85 students.",
+    "Wikipedia gives the university's renaming as 2022, under Governor Ganduje. A report on Allschool.ng records that the then incoming Vice-Chancellor, Professor Musa Tukur Yakasai, an agricultural economist, received his appointment letter at the 61st Governing Council meeting on Thursday 29 December 2022, that he thanked the university's Chancellor, Alhaji Dr Aliko Dangote, for having the university renamed after him, and that he thanked his predecessor, Professor Shehu Alhaji Musa, for what the report calls nine years over two terms.",
+    "More recent developments are documented in dated reports. On 24 April 2026 the Vice-Chancellor led the commissioning of a 2-megawatt solar mini-grid and 200 solar-powered streetlights at the university, with the Minister of Innovation, Science and Technology and the Director-General of the Energy Commission of Nigeria among the guests, according to Myschoolnews. In an undated report, the Peoples Gazette said Governor Abba Yusuf approved 100 additional hectares of land for the campus on the Gaya road and a payment of 61 million naira in compensation to residents of neighbouring villages affected by expansion projects."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aliko Dangote University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Kano_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Daily Trust: Dangote varsity VC urges students to shun social vices (2025/2026 matriculation)",
+     "url": "https://dailytrust.com/dangote-varsity-vc-urges-students-to-shun-social-vices/"
+    },
+    {
+     "title": "Allschool.ng: KUST Wudil gets new Vice-Chancellor, Prof. Musa Tukur Yakasai (appointment letter, 29 December 2022)",
+     "url": "https://allschool.ng/kust-wudil-gets-new-vice-chancellor-prof-musa-tukur-yakasai/"
+    },
+    {
+     "title": "Myschoolnews: ADUSTECH VC hosts commissioning of 2MW solar mini-grid and 200 solar streetlights (24 April 2026)",
+     "url": "https://myschoolnews.ng/adustech-vc-prof-musa-tukur-yakasai-hosts-commissioning-of-2mw-solar-mini-grid-and-200-solar-streetlights-in-wudil"
+    },
+    {
+     "title": "Peoples Gazette: Kano approves N61 million compensation for residents affected by Dangote varsity expansion",
+     "url": "https://gazettengr.com/kano-approves-n61-million-compensation-for-residents-affected-by-dangote-varsity-expansion-project/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia says the university now has six faculties, and the Vice-Chancellor's statement at the 2025/2026 matriculation gave six faculties and 45 undergraduate programmes. We could not read the official course list, so we give faculty names only and list no departments. Check the university and the National Universities Commission for current programmes and accreditation."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture and Agriculture Technology",
+     "detail": "One of the two original faculties, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "The other original faculty."
+    },
+    {
+     "name": "Faculty of Computing and Mathematical Sciences",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "Faculty of Earth and Environmental Sciences",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "Faculty of Science and Technical Education",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "Part-time programmes",
+     "detail": "The Peoples Gazette reported that the Vice-Chancellor approved 200 free forms for the Wudil local government council for residents to enrol in part-time programmes. The report is undated."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aliko Dangote University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Kano_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Daily Trust: Dangote varsity VC urges students to shun social vices (2025/2026 matriculation)",
+     "url": "https://dailytrust.com/dangote-varsity-vc-urges-students-to-shun-social-vices/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read an admission page, because the university's website did not respond, so we give no cut-off marks or subject requirements. Daily Trust reported that 2,502 students were admitted into undergraduate programmes for 2025/2026 and matriculated at the Convocation Arena. Check the university's official notices and the JAMB portal for the current session."
+   ],
+   "sources": [
+    {
+     "title": "Daily Trust: Dangote varsity VC urges students to shun social vices (2025/2026 matriculation)",
+     "url": "https://dailytrust.com/dangote-varsity-vc-urges-students-to-shun-social-vices/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published, dated fee schedule for the university, so we give no figure. The Peoples Gazette report says the Wudil local government chairman pledged to settle outstanding registration fees for part-time students sponsored by his council, which shows that registration fees exist for those programmes, but the report does not give an amount. Ask the Bursary for the current charges in writing, and pay only through channels named on the official site."
+   ],
+   "sources": [
+    {
+     "title": "Peoples Gazette: Kano approves N61 million compensation for residents affected by Dangote varsity expansion",
+     "url": "https://gazettengr.com/kano-approves-n61-million-compensation-for-residents-affected-by-dangote-varsity-expansion-project/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "At the 2025/2026 matriculation, the Vice-Chancellor urged students to maintain discipline, obey university rules and avoid drug abuse, examination malpractice and other misconduct, as Daily Trust reported. A Myschoolnews report of 8 January 2026 says the Vice-Chancellor inspected an expansion of the University Clinic that will add maternity and paediatric units and a surgical theatre, with separate male and female wards, and that the maternity unit will be an independent wing. It says the building work is supported by Justice Adeniyi Raji, SAN.",
+    "The solar mini-grid and 200 streetlights commissioned in April 2026 are on the campus in Wudil. The library, established in 2001, supports teaching and research, according to Wikipedia. The Vice-Chancellor's message, as Daily Trust quotes it, described matriculation as formal admission and also acceptance of the institution's values, ethics and code of conduct, and told students to be good ambassadors of their parents and guardians. We did not read pages on hostels, sports or clubs, so we say nothing about them."
+   ],
+   "sources": [
+    {
+     "title": "Daily Trust: Dangote varsity VC urges students to shun social vices (2025/2026 matriculation)",
+     "url": "https://dailytrust.com/dangote-varsity-vc-urges-students-to-shun-social-vices/"
+    },
+    {
+     "title": "Myschoolnews: ADUSTECH Wudil VC inspects expansion of university clinic (8 January 2026)",
+     "url": "https://myschoolnews.ng/adustech-wudil-vice-chancellor-inspects-expansion-of-university-clinic-to-enhance-healthcare-services"
+    },
+    {
+     "title": "Myschoolnews: ADUSTECH VC hosts commissioning of 2MW solar mini-grid and 200 solar streetlights (24 April 2026)",
+     "url": "https://myschoolnews.ng/adustech-vc-prof-musa-tukur-yakasai-hosts-commissioning-of-2mw-solar-mini-grid-and-200-solar-streetlights-in-wudil"
+    },
+    {
+     "title": "Wikipedia: Aliko Dangote University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Kano_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Aliko Dangote University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Kano_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Musa Tukur Yakasai, who also holds the title Sarkin Kudun Gaya, according to Myschoolnews. Dated reports show him in the post: on Thursday 8 January 2026 he inspected the clinic expansion, on Tuesday 21 April 2026 he led the council and management on a courtesy visit to the Emir of Kano, Muhammadu Sanusi II, and on Friday 24 April 2026 he led the solar mini-grid commissioning. The report of his appointment letter, received on 29 December 2022, describes him as an agricultural economist.",
+    "The April 2026 reports name Professor Ado Mukhtar Bichi as Deputy Vice-Chancellor (Academic), Professor Nouraddeen Umar Bashir as Deputy Vice-Chancellor (Administration), Dr Naheed Ibrahim as Registrar and Justice Abdu Aboki (Rtd.) as Chairman of the Governing Council and Pro-Chancellor. One report describes the Vice-Chancellor as both Pro-Chancellor and Vice-Chancellor, which is inconsistent with the other April report, so we give the second. The university's Chancellor is Alhaji Dr Aliko Dangote, according to the appointment-letter report."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: ADUSTECH VC hosts commissioning of 2MW solar mini-grid and 200 solar streetlights (24 April 2026)",
+     "url": "https://myschoolnews.ng/adustech-vc-prof-musa-tukur-yakasai-hosts-commissioning-of-2mw-solar-mini-grid-and-200-solar-streetlights-in-wudil"
+    },
+    {
+     "title": "Myschoolnews: ADUSTECH Vice Chancellor leads delegation on courtesy visit to Emir Sanusi II (21 April 2026)",
+     "url": "https://myschoolnews.ng/adustech-vice-chancellor-leads-high-level-delegation-on-courtesy-visit-to-emir-sanusi-ii-in-kano"
+    },
+    {
+     "title": "Myschoolnews: ADUSTECH Wudil VC inspects expansion of university clinic (8 January 2026)",
+     "url": "https://myschoolnews.ng/adustech-wudil-vice-chancellor-inspects-expansion-of-university-clinic-to-enhance-healthcare-services"
+    },
+    {
+     "title": "Allschool.ng: KUST Wudil gets new Vice-Chancellor, Prof. Musa Tukur Yakasai (appointment letter, 29 December 2022)",
+     "url": "https://allschool.ng/kust-wudil-gets-new-vice-chancellor-prof-musa-tukur-yakasai/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Wudil and Kano State",
+   "paragraphs": [
+    "The university is in Wudil, which Wikipedia describes as a city and Local Government Area in Kano State, on the A237 highway near the Hadejia River. The article gives Wudil an area of 362 square kilometres and a population of 185,189 at the 2006 census. It says Islam and Christianity are the main religions, and that the Local Government Area has an average temperature of about 34 degrees Celsius with distinct rainy and dry seasons. The Wikipedia article on Kano State describes the A237 as the road that continues the Dakar-Ndjamena Trans-Sahelian Highway east from the A2 in Kano for 110 kilometres across the Hadejia River at Wudil, through Takai and Kachako to Jigawa State.",
+    "The Wudil article records that the hot season there runs from about 16 March to 23 May, with May the hottest month at an average high of about 38 degrees Celsius, and that the cool season runs from about 3 December to 28 January. It says the temperature seldom falls below 9 degrees or rises above 42 degrees. The Peoples Gazette report says the Vice-Chancellor called for collaboration with the council to develop the Wudil Livestock Market and to start a river festival, which suggests the market and river are local landmarks, though the report gives no further detail.",
+    "Kano State, says Wikipedia, was created on 27 May 1967 from the former Northern Region and part of it became Jigawa State in 1991. It borders Katsina State on the north-west, Jigawa on the north-east, Bauchi on the south-east and Kaduna on the south-west, and its capital, Kano, is Nigeria's largest city after Lagos. The 2006 census counted 9,401,288 people, which made it the most populous state. The Hausa and Fulani make up most of the population, Hausa is the dominant language, and the state observes Sharia law within the framework of the constitution.",
+    "The state article traces the history to the Kingdom of Kano, centred on Dala Hill from about 1000 to 1349, and the Sultanate of Kano, established in 1349 when Yaji I converted to Islam. It says Kurmi Market, opened in 1463, helped make Kano a commercial centre, which is behind the state nickname 'Centre of Commerce', that the Kano Emirate replaced the sultanate after the Fulani jihad of 1804 to 1808, and that the British conquered the emirate in 1903. Kano State is Nigeria's second-largest industrial centre after Lagos and the largest in the north, with textiles, tanning, footwear, plastics and food among its industries, and the article says farmers produce millet, sorghum, maize and rice for local use, and groundnuts and cotton for export.",
+    "The article says rainfall averages 897.7 millimetres, that the state's annual diurnal temperature is between 26 and 30 degrees Celsius, and that 25 local government districts experienced flooding in 2022 according to the Kano State Emergency Management Agency. It adds that Kano has a railway on the Lagos-Kaduna western line, rehabilitated in 2013, and that a double-track standard-gauge line was proposed in 2025.",
+    "Commerce is central to the state. The Wikipedia article lists Kurmi, Kantin Kwari, Sabon Gari, Dawanau, Kofar Wanbai, Galadima, Yankura and Bata among its large markets, says many specialise in goods such as textiles or grain, and says the dye industry has contributed to the economy since the 19th century. It adds that Kano is the centre of a growing Islamic banking industry in Nigeria, that the state is a major producer of hides and skins, sesame, soybeans, cotton, garlic, gum arabic and chilli peppers, and that groundnuts from the state were once one of the country's main sources of revenue. The article also records that the state has faced attacks by Boko Haram, inter-religious violence and extreme poverty, so confirm current travel conditions before you go."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wudil",
+     "url": "https://en.wikipedia.org/wiki/Wudil"
+    },
+    {
+     "title": "Wikipedia: Kano State",
+     "url": "https://en.wikipedia.org/wiki/Kano_State"
+    },
+    {
+     "title": "Peoples Gazette: Kano approves N61 million compensation for residents affected by Dangote varsity expansion",
+     "url": "https://gazettengr.com/kano-approves-n61-million-compensation-for-residents-affected-by-dangote-varsity-expansion-project/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, so we give no distance or fare. Wikipedia says Wudil is on the A237 highway, which runs 110 kilometres east from the A2 in Kano across the Hadejia River at Wudil, and the Peoples Gazette report mentions a campus extension along the Gaya road. Confirm the route and current travel arrangements with the university or a local driver before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wudil",
+     "url": "https://en.wikipedia.org/wiki/Wudil"
+    },
+    {
+     "title": "Wikipedia: Kano State",
+     "url": "https://en.wikipedia.org/wiki/Kano_State"
+    },
+    {
+     "title": "Peoples Gazette: Kano approves N61 million compensation for residents affected by Dangote varsity expansion",
+     "url": "https://gazettengr.com/kano-approves-n61-million-compensation-for-residents-affected-by-dangote-varsity-expansion-project/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Aliko Dangote University of Science and Technology?",
+   "a": "It is in Wudil, Kano State, on the A237 highway near the Hadejia River, according to Wikipedia."
+  },
+  {
+   "q": "What was the university called before?",
+   "a": "The Kano University of Science and Technology, Wudil (KUST Wudil). Wikipedia says it was renamed in 2022."
+  },
+  {
+   "q": "When did the university start?",
+   "a": "Wikipedia says it commenced academic activities in 2001. The Vice-Chancellor said it began in 2001 with two faculties and 85 students."
+  },
+  {
+   "q": "Who owns the university?",
+   "a": "The Kano State government, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Musa Tukur Yakasai. He is named in dated reports from 8 January, 21 April and 24 April 2026."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "Six, according to Wikipedia and the Vice-Chancellor's statement at the 2025/2026 matriculation."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The university's own statement at the 2025/2026 matriculation gave 28,607 students, plus postgraduates."
+  },
+  {
+   "q": "How many students were admitted for 2025/2026?",
+   "a": "Daily Trust reported that 2,502 students were admitted into undergraduate programmes."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "We could not read an admission page because the university's website did not respond. Check the official notices and the JAMB portal."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published fee schedule, so we give no figure. Ask the Bursary."
+  },
+  {
+   "q": "What facilities has it commissioned recently?",
+   "a": "A 2-megawatt solar mini-grid and 200 solar streetlights, commissioned on 24 April 2026, and an expanded University Clinic under way as of January 2026."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "Alhaji Dr Aliko Dangote, after whom the university was renamed, according to the appointment-letter report."
+  },
+  {
+   "q": "Is Wudil near Kano city?",
+   "a": "Wikipedia says Wudil is on the A237 highway, which runs 110 kilometres from Kano across the Hadejia River at Wudil, but we found no distance for Wudil itself."
+  }
+ ]
+}

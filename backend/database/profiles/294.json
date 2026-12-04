@@ -1,0 +1,357 @@
+{
+ "id": 294,
+ "kind": "university",
+ "name": "Lead City University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Lead City University at a glance",
+   "paragraphs": [
+    "Lead City University, usually shortened to LCU, is a private university in Ibadan, the capital of Oyo State in south-western Nigeria. Wikipedia gives its motto as 'Knowledge for Self-reliance', the same words the university's official site uses, and lists blue, pink and white as its colours. The site describes a private university approved by the Federal Government of Nigeria and accredited by the National Universities Commission, offering full-time and part-time study to school leavers and working adults.",
+    "The official history says the proprietor is Eduserve Consult, a company the page credits with work in education in Ibadan at tertiary and non-tertiary levels. The university's vision statement describes an urban-based university specialising in social sciences, law, arts, applied sciences and information and communication technology, and its homepage says it has more than 80 undergraduate and postgraduate programmes. At the December 2025 convocation the Vice-Chancellor told the audience, as The Guardian reported, that 82 of its programmes held full accreditation.",
+    "The site says every undergraduate must register with and pass the examinations of at least one recognised professional or vocational trade body during their studies, and it names examples such as ATS, ACII, ICAN, NIPR and NIMN, plus Microsoft certification. Wikipedia describes the same practice as a second certificate for professional skills, with examples such as tailoring or photography. The official homepage carries a claim to be ranked among the top 20 universities in Nigeria without naming the ranking, so we do not repeat it as fact."
+   ],
+   "sources": [
+    {
+     "title": "Lead City University: About (official site)",
+     "url": "https://lcu.edu.ng/about"
+    },
+    {
+     "title": "Lead City University: History (official site)",
+     "url": "https://lcu.edu.ng/history"
+    },
+    {
+     "title": "Lead City University: homepage (official site)",
+     "url": "https://lcu.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    },
+    {
+     "title": "The Guardian (Nigeria): Oba Ladoja, Sunmonu, others receive honorary doctorates as Lead City graduates 3,379 (December 2025)",
+     "url": "https://guardian.ng/education/oba-ladoja-sunmonu-others-receive-honorary-doctorates-as-lead-city-graduates-3379/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's own history page says it began with an application to the National Universities Commission in 2002. The Standing Committee on Private Universities carried out verification and final assessment visits in August and September 2003, and the commission's Board approved the university for immediate take-off in December 2003. Wikipedia says the Federal Executive Council ratified it on 16 February 2005 and that it started life as City University, Ibadan.",
+    "The page says the charter used the name City University, Ibadan, but because of several cases of mistaken identity the Board of Trustees and Council held an extraordinary meeting on 7 March 2005 and resolved to change the name to Lead City University, Ibadan. The change was then communicated to the Federal Ministry of Education, the National Universities Commission, the Joint Admissions and Matriculation Board and other stakeholders. The history page says academic programmes took off from the Jericho campus within Ibadan.",
+    "The Faculty of Arts and Education page says that faculty was verified and approved by the National Universities Commission in November 2013 with fifteen programmes. The Faculty of Engineering page says it admitted its first students in the 2019/2020 session after a resource inspection and approval by the commission. Wikipedia adds that in 2018 the Vice-Chancellor announced accreditation of extra postgraduate courses and PhD programmes in accounting, economics, public administration and business administration, and that a PhD in computer science was approved in January 2020.",
+    "Wikipedia records the university's convocation statistics for the 15th convocation in 2022, giving 1,306 undergraduates and 534 postgraduates, 156 first-class graduates and 73 PhD students. The Guardian's December 2025 report on the 18th convocation, which also marked the university's 20th anniversary, said 3,379 students graduated in 2025: 2,162 undergraduates and 1,219 postgraduates, with 290 first-class degrees. Other outlets reported 2,162 as the total, so counts of graduates differ between reports."
+   ],
+   "sources": [
+    {
+     "title": "Lead City University: History (official site)",
+     "url": "https://lcu.edu.ng/history"
+    },
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    },
+    {
+     "title": "Lead City University: Faculty of Arts and Education (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-arts-education"
+    },
+    {
+     "title": "Lead City University: Faculty of Engineering and Technology (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-enginnering-and-technology"
+    },
+    {
+     "title": "The Guardian (Nigeria): Oba Ladoja, Sunmonu, others receive honorary doctorates as Lead City graduates 3,379 (December 2025)",
+     "url": "https://guardian.ng/education/oba-ladoja-sunmonu-others-receive-honorary-doctorates-as-lead-city-graduates-3379/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official faculties page lists nine faculties and colleges: Engineering and Technology, Natural and Applied Sciences, the College of Medicine and Health Sciences, Pharmacy, Communication and Information Science, Management and Social Sciences, Law, Arts and Education, and Environmental Design and Management. We summarise what each official page says below. Programme lists on the site were partly empty when we read it, so for a full list of courses use the admissions portal and check each against the university's current accredited list.",
+    "Wikipedia's list of courses includes accounting, architecture, banking and finance, biochemistry, business administration, criminology and security studies, cyber security, economics, forensic science, geology, law, mass communication, mechanical engineering, medicine and surgery, nursing science, pharmacy, physiotherapy, psychology, radiography, software engineering and wood product engineering, among others. We list these as Wikipedia's description, not as a current accredited list.",
+    "Wikipedia also says the university is accredited by the Council of Legal Education and can send students to the Nigerian Law School. It describes MoUs signed during the 12th convocation in 2019 with the Nigerian Institute of Medical Research and the American International School of Medicine in Guyana, and a collaboration with the Indian government on scholarships for Indian students in engineering."
+   ],
+   "items": [
+    {
+     "name": "Engineering and Technology",
+     "detail": "Founding departments are Electrical and Electronic Engineering, Civil Engineering, Mechanical Engineering and Wood Products Engineering. The page names Professor Kolawole Ogedengbe, a professor of irrigation, drainage and environmental engineering, as Dean."
+    },
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Departments include Biochemistry, Biology, Chemistry, Computer science, Environmental Management, Microbiology and Toxicology, and Physics."
+    },
+    {
+     "name": "College of Medicine and Health Sciences",
+     "detail": "Undergraduate and professional programmes in health disciplines. Applicants need five credits including English Language, Mathematics, Biology, Chemistry and Physics in not more than two sittings, plus UTME and screening."
+    },
+    {
+     "name": "Pharmacy",
+     "detail": "A pharmacy programme combining academic study with laboratory and clinical experience, with the same five-credit requirement including Biology, Chemistry and Physics."
+    },
+    {
+     "name": "Communication and Information Science",
+     "detail": "Three departments: Mass Communication and Media Technology, Library and Information Science, and Information Management. The page names Professor Lambert A. Ihebuzor as pioneer Dean."
+    },
+    {
+     "name": "Management and Social Sciences",
+     "detail": "The official page names Professor Omolara Campbell, a professor of economics, as Dean."
+    },
+    {
+     "name": "Arts and Education",
+     "detail": "Approved in November 2013 with fifteen programmes; it runs sandwich programmes for education degrees with eight weeks of intensive lectures between July and early September."
+    },
+    {
+     "name": "Environmental Design and Management",
+     "detail": "An interdisciplinary faculty covering planning, construction and environmental management; the page names Professor Grace Oloukoi as holder of the pioneer chair in Urban Planning and Environmental Management."
+    },
+    {
+     "name": "Law",
+     "detail": "Wikipedia says the university is accredited by the Council of Legal Education; the Faculty of Law page on the official site had no readable detail when we fetched it."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lead City University: Faculties (official site)",
+     "url": "https://lcu.edu.ng/faculties"
+    },
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "Wikipedia says prospective students must choose the university as their first choice in the JAMB UTME and hold credit passes in five subjects, including mathematics and English, in WASSCE, NECO, NABTEB or equivalent examinations. The faculty pages repeat the five-credit rule with subject requirements that vary by faculty: engineering asks for English Language, Mathematics, Physics and Chemistry, and medicine and pharmacy ask for English, Mathematics, Biology, Chemistry and Physics.",
+    "The Faculty of Engineering page also says OND and HND holders with suitable qualifications can enter through Direct Entry and conversion programmes, and the Pharmacy page says qualified Direct Entry candidates may be considered. Applications are made on the university's admissions portal, which the official site links from its homepage. The Faculty of Arts and Education page describes sandwich education programmes for working students. Cut-off scores, dates and screening arrangements change each session, so read the current notice on the portal before applying."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    },
+    {
+     "title": "Lead City University: Faculty of Engineering and Technology (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-enginnering-and-technology"
+    },
+    {
+     "title": "Lead City University: College of Medicine and Health Sciences (official site)",
+     "url": "https://lcu.edu.ng/faculties/college-of-medicine-health-sciences"
+    },
+    {
+     "title": "Lead City University: Faculty of Pharmacy (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-pharmacy"
+    },
+    {
+     "title": "Lead City University: Faculty of Arts and Education (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-arts-education"
+    },
+    {
+     "title": "Lead City University: homepage (official site)",
+     "url": "https://lcu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The official site has a Programmes and Fees page that says it gives a detailed breakdown of tuition for all degree programmes for the current academic session, with a note that charges may be reviewed. The amounts did not appear as readable text when we fetched the page, so we give no figure and we do not estimate one. The same page points to hostel and feeding fees, which are paid through the student portal before a space is booked.",
+    "Pay only through the channels named on the university's official portals, never to an individual's account, and keep the receipt. If you need the fee for a specific course, ask the Bursar's office in writing and keep the reply."
+   ],
+   "sources": [
+    {
+     "title": "Lead City University: Programmes and fees (official site)",
+     "url": "https://lcu.edu.ng/programme-fees"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official campus pages describe Adeline Hall as one of the university's signature venues, used for convocations, lectures, cultural nights and other institutional events; the December 2025 convocation's final session took place there. Other campus pages are titled Chapel of Peace, Mosque, Trade Fair, Art and Culture, Entrepreneurship, SDGs and International Conference, and the homepage lists a sports complex, cultural events, and more than 50 student-led clubs and organisations.",
+    "The entrepreneurship page ties student enterprise to the motto 'Knowledge for Self-reliance', saying students gain exposure to business thinking and practical skills through workshops and showcases. The history page says the university uses its own V-SAT and local area network, and the About page mentions computer facilities, internet access and an electronic library. Wikipedia's gallery shows a law lecture theatre, a gymnasium, a university hospital and a Senate building. The official site links separate hostel and feeding portals; we did not read the hostel rules or capacities."
+   ],
+   "sources": [
+    {
+     "title": "Lead City University: Adeline Hall (official site)",
+     "url": "https://lcu.edu.ng/campus/adeline-hall"
+    },
+    {
+     "title": "Lead City University: Entrepreneurship (official site)",
+     "url": "https://lcu.edu.ng/campus/entrepreneurship"
+    },
+    {
+     "title": "Lead City University: homepage (official site)",
+     "url": "https://lcu.edu.ng/"
+    },
+    {
+     "title": "Lead City University: History (official site)",
+     "url": "https://lcu.edu.ng/history"
+    },
+    {
+     "title": "Lead City University: About (official site)",
+     "url": "https://lcu.edu.ng/about"
+    },
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published list of notable alumni on the official site or on Wikipedia, so we name none. Wikipedia and the university's pages do name people who hold honorary degrees or academic posts, but those are not alumni, and we do not guess at the careers of graduates. A reader who is a graduate can send a correction with a source we can check through the Contact page of this directory."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Kabiru Aderemi Adeyemo is named as Vice-Chancellor in The Guardian's report on the December 2025 18th convocation, which describes him addressing the graduating students at Adeline Hall, and Wikipedia's infobox gives the same name. A second Guardian report, on the Toyin Falola at 73 conference, says he received the Thabo Mbeki Award for Excellence in Leadership from the University of Texas at Austin; the page text carries no date, so we cite it only for the post he held. We found no report of a successor.",
+    "The most recent dated source we read is the December 2025 report, about twelve months before this page was written, and we found no 2026-dated statement from the university itself, so treat the name as the latest we could confirm and check the university's website for any change. The Guardian reported that he said the university invested over 200 million naira in staff training in the last academic year, with 120 academic staff and 23 administrative staff attending national and international conferences. Wikipedia lists Professor Gabriel Ogunmola as Chancellor and Professor Jide Owoeye as Pro-Chancellor and Chairman of Council."
+   ],
+   "sources": [
+    {
+     "title": "The Guardian (Nigeria): Oba Ladoja, Sunmonu, others receive honorary doctorates as Lead City graduates 3,379 (December 2025)",
+     "url": "https://guardian.ng/education/oba-ladoja-sunmonu-others-receive-honorary-doctorates-as-lead-city-graduates-3379/"
+    },
+    {
+     "title": "The Guardian (Nigeria): Lead City VC Adeyemo bags Thabo Mbeki Leadership Award",
+     "url": "https://guardian.ng/education/lead-city-vc-adeyemo-bags-thabo-mbeki-leadership-award/"
+    },
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ibadan and Oyo State",
+   "paragraphs": [
+    "Lead City University is in Ibadan, which Wikipedia calls the capital and most populous city of Oyo State, with about 4.3 million people in its metropolitan area. At 3,080 square kilometres it is the country's largest city by land area. The article says Ibadan was the largest and most populous city in Nigeria at independence in 1960, joined the UNESCO Global Network of Learning Cities in 2016, and was in the nineteenth century the capital of the Ibadan Republic, one of the most powerful states of Yorubaland. Wikipedia gives the university's coordinates as about 7.33 degrees north and 3.88 degrees east and describes the campus as urban. A faculty biography on the official site places the university at Toll Gate, Ibadan, and the history page says teaching began on the Jericho campus.",
+    "Ibadan is in south-western Nigeria, about 120 kilometres inland to the north-east of Lagos and 440 kilometres south-west of Abuja, according to the Wikipedia article. It calls the city a transit point between the coastal region and the interior and one of Nigeria's most important commercial and research centres. It says Ibadan was the administrative centre of the old Western Region from the early days of British colonial rule, and that parts of the city's ancient protective walls still stand. The principal inhabitants are the Yoruba, with communities from other parts of Nigeria including Igbo, Hausa, Edo, Ebira and Igala.",
+    "On the city's origins, Wikipedia says the name comes from the phrase Eba-Odan, meaning 'by the edge of the meadow', and that Ibadan came into existence in 1829, during a period of turmoil in Yorubaland when old cities such as Old Oyo, Ijaye and Owu disappeared and new ones including Abeokuta and New Oyo sprang up. According to local historians, Lagelu founded the city, initially as a war camp for warriors from Oyo, Ife and Ijebu. The forest site had several ranges of hills between 160 and 275 metres high, which offered defensive advantages, and its position at the forest edge made it a trading centre for goods from both forest and grassland.",
+    "Wikipedia says Ibadan began as a military state and kept that character until the last decade of the nineteenth century, and that between the 1860s and 1890s it became the centre of an empire over much of northern and eastern Yorubaland. It says historians describe it as a military republic run by four chiefs, and that Ibadan's armies defeated an attempt by the Sokoto Caliphate to expand south in 1840. In 1852 the Church Missionary Society sent David and Anna Hinderer, who built a mission and church in Ibadan when they arrived in 1853.",
+    "The article says the colonial period reinforced Ibadan's place in the Yoruba urban network: after a small rubber boom between 1901 and 1913, cocoa became the main produce and drew European and Levantine firms and traders from Lagos, Ijebu-Ode and Kano. The Ibadan area became a British protectorate in 1893 under a treaty signed by Fijabi, the Baale of Ibadan, on 15 August. In 1939 Ibadan became headquarters of the Western Provinces because of its central location and its accessibility from Lagos.",
+    "On the ground, Wikipedia places Ibadan in the south-eastern part of Oyo State, about 119 kilometres north-east of Lagos and 120 kilometres east of the border with the Republic of Benin, in the tropical forest zone close to the boundary with derived savanna. Elevation ranges from 150 metres in the valleys to 275 metres on the main north-south ridge. It says the city is drained by five rivers, including the Ona, Ogbere, Ogunpa and Kudeti, that Lake Eleyele lies in the north-west and that the Osun River and Asejire Lake bound the city on the east.",
+    "On climate, the article gives a tropical wet and dry climate with a long wet season from March to October, interrupted by a lull in August, and a dry season from November to February with the usual West African harmattan. It gives mean total rainfall of about 1,230 millimetres over roughly 123 days, with rainfall peaks in June and September, and a mean daily temperature of 26.46 degrees Celsius.",
+    "Oyo State, says Wikipedia, was formed in 1976 from Western State and covers about 28,454 square kilometres. It is bordered by Kwara State to the north for 337 kilometres, Osun State to the south-east for 187 kilometres, Ogun State to the south, and the Republic of Benin to the west for 98 kilometres. The article gives a projected 2022 population of 7,976,100, the sixth largest in Nigeria, says the vast majority of residents are Yoruba, and says the state sits on land once ruled by the Oyo Empire, which it dates from about 1300 to 1896. It adds that the economy is largely agrarian, with cassava, cocoa and tobacco among the main crops.",
+    "The Oyo State article also notes that the University of Ibadan, founded in 1948 as a college of the University of London and made autonomous in 1962, was the first degree-awarding institution in Nigeria. It names Lead City University, Ajayi Crowther University, Dominican University, Ibadan and Ladoke Akintola University of Technology among the other universities in the state."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Wikipedia: Oyo State",
+     "url": "https://en.wikipedia.org/wiki/Oyo_State"
+    },
+    {
+     "title": "Wikipedia: Lead City University",
+     "url": "https://en.wikipedia.org/wiki/Lead_City_University"
+    },
+    {
+     "title": "Lead City University: History (official site)",
+     "url": "https://lcu.edu.ng/history"
+    },
+    {
+     "title": "Lead City University: Faculty of Engineering and Technology (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-enginnering-and-technology"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. From Wikipedia we can say that Ibadan is about 120 kilometres north-east of Lagos and 440 kilometres south-west of Abuja, and that it is a major transit point between the coast and the interior. The university's own materials place the campus at Toll Gate, Ibadan. Confirm the exact route, and the arrival and registration arrangements, with the admissions office before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Lead City University: Faculty of Engineering and Technology (official site)",
+     "url": "https://lcu.edu.ng/faculties/faculty-of-enginnering-and-technology"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Lead City University?",
+   "a": "It is in Ibadan, the capital of Oyo State in south-western Nigeria, according to Wikipedia. A faculty biography on the university's site places it at Toll Gate, Ibadan."
+  },
+  {
+   "q": "Is Lead City University private or public?",
+   "a": "It is a private university. Its official site says it is approved by the Federal Government of Nigeria and its proprietor is Eduserve Consult."
+  },
+  {
+   "q": "When was Lead City University founded?",
+   "a": "The National Universities Commission approved it in December 2003 and the Federal Executive Council ratified it on 16 February 2005, according to its history page and Wikipedia. The name changed from City University, Ibadan on 7 March 2005."
+  },
+  {
+   "q": "What was Lead City University first called?",
+   "a": "City University, Ibadan. The Board of Trustees and Council resolved on 7 March 2005 to change the name to avoid mistaken identity, according to the university's history page."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Kabiru Aderemi Adeyemo, named in The Guardian's December 2025 report on the 18th convocation. We found no 2026-dated confirmation from the university, so check its site."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "'Knowledge for Self-reliance', according to Wikipedia and the university's official site."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "The official faculties page lists nine faculties and colleges, from Engineering and Technology to Environmental Design and Management and a College of Medicine and Health Sciences."
+  },
+  {
+   "q": "Does Lead City University offer law?",
+   "a": "Wikipedia says the university is accredited by the Council of Legal Education and can send students to the Nigerian Law School. Check the current accreditation list with the university."
+  },
+  {
+   "q": "What do I need to enter?",
+   "a": "At least five credit passes including English and mathematics in WASSCE, NECO, NABTEB or equivalent, with the university as your first UTME choice, according to Wikipedia. Faculties add subject requirements, for example Physics and Chemistry for engineering."
+  },
+  {
+   "q": "What is the professional certificate requirement?",
+   "a": "The official site says every undergraduate must register with and pass the examinations of at least one recognised professional or vocational trade body during their studies."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "The official site has a Programmes and Fees page, but the amounts were not readable as text when we fetched it, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "How many students graduated in 2025?",
+   "a": "The Guardian reported 3,379 graduates, with 290 first-class degrees, at the 18th convocation in December 2025. Another report gave 2,162 as the total, so figures differ between outlets."
+  },
+  {
+   "q": "Who were the honorary degree recipients in 2025?",
+   "a": "The Guardian named the Olubadan of Ibadanland, Oba Rashidi Ladoja, and Hassan Sunmonu, with Olalekan Bello and Olakunle Williams."
+  },
+  {
+   "q": "How far is Ibadan from Lagos and Abuja?",
+   "a": "About 120 kilometres north-east of Lagos and 440 kilometres south-west of Abuja, according to Wikipedia."
+  }
+ ]
+}

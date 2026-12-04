@@ -1,0 +1,307 @@
+{
+ "id": 208,
+ "kind": "university",
+ "name": "Abia State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Abia State University at a glance",
+   "paragraphs": [
+    "Abia State University, usually called ABSU, is a public university owned by the Abia State government, with its main campus at Uturu in Isuikwuato Local Government Area, in the south-east of Nigeria. Wikipedia gives its motto as 'Excellence and Service', its year of establishment as 1981 and its student figure as 21,000, with 18,951 undergraduates and 1,139 postgraduates. That figure is undated, so treat it as an indication. Wikipedia also says the university has two campuses: the main campus at Uturu, and a campus at Umuahia, the state capital, that houses the College of Law and the College of Agriculture and Veterinary Medicine.",
+    "The university's own website is a script-driven page that shows no text without a browser, so this page relies on Wikipedia and on dated news reports. In March 2026 the then Vice-Chancellor told a press briefing that student intake had risen from 4,756 in the 2023/2024 session to 7,509 in the 2025/2026 session. On 31 October 2026 the Pro-Chancellor announced that Professor Amadike Ugbogu would become the ninth substantive Vice-Chancellor from 1 November 2026. This page is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    },
+    {
+     "title": "City Times Online: Abia State University highlights research gains ahead of triple convocation (24 March 2026)",
+     "url": "https://citytimesonline.com/?p=8674"
+    },
+    {
+     "title": "Sahara Reporters: Abia Governor Otti appoints Professor Ugbogu as 9th ABSU Vice-Chancellor (31 October 2026)",
+     "url": "https://saharareporters.com/2026/10/31/abia-governor-otti-appoints-professor-ugbogu-9th-absu-vice-chancellor"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university began in 1981 as Imo State University, Etiti, in the former Imo State, set up under Governor Sam Mbakwe, with its main campus at Etiti and its law department on a separate campus at Aba. It says the university moved to its permanent site at Uturu, near Okigwe, between 1984 and 1985 under the military governor General Ike Nwachukwu. When Abia State was created in 1991, the Uturu campus passed to Abia State and became Abia State University, Uturu.",
+    "The article describes the university as organised in colleges and schools, on a collegiate system similar to that of the University of Nebraska system. Its library, according to Wikipedia, was established on 8 February 1981 alongside the university and began operating on 1 October 1981, and its electronic library was launched by the National Universities Commission on 3 July 2007. It also records that the university ranked 37th among state public universities in Nigeria on 29 February 2024, without naming the ranking body.",
+    "Recent leadership has changed quickly. Legit.ng reported in October 2024 that Governor Alex Otti's government removed Vice-Chancellor Onyemachi Ogbulu and appointed Professor Ndukwe Okeudo, and MySchoolGist says Okeudo assumed office on 1 November 2024. In March 2026 the university prepared a combined 30th, 31st and 32nd convocation, described as clearing a backlog, to run from 25 to 27 March 2026 and to graduate 10,255 students across the three cycles. In July 2026 ThisDay reported that the Governing Council had inaugurated a six-man search team for a ninth substantive Vice-Chancellor, and the appointment of Professor Ugbogu followed."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    },
+    {
+     "title": "Legit.ng: Why Governor Otti sacked ABSU VC and other principal officers (October 2024)",
+     "url": "https://www.legit.ng/education/1622289-why-governor-otti-sacked-absu-vc-principal-officers-commissioner-explains"
+    },
+    {
+     "title": "MySchoolGist: ABSU appoints Prof Amadike Ugbogu as Vice-Chancellor (effective 1 November 2026)",
+     "url": "https://myschoolgist.com/news/absu-amadike-ugbogu-appointment-194727/"
+    },
+    {
+     "title": "City Times Online: Abia State University highlights research gains ahead of triple convocation (24 March 2026)",
+     "url": "https://citytimesonline.com/?p=8674"
+    },
+    {
+     "title": "ThisDay: ABSU inaugurates search team for substantive Vice-Chancellor (July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/11/absu-inaugurates-search-team-for-substantive-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia says the university offers more than 90 undergraduate and graduate programmes across ten colleges. We could not read the university's own site, so we cannot list individual programmes or confirm their accreditation status; confirm both with the university and the National Universities Commission before applying. At the March 2026 press briefing the then Vice-Chancellor said the university had secured full accreditation for key programmes in 2024, with further professional accreditations in engineering and other fields completed in 2025."
+   ],
+   "items": [
+    {
+     "name": "College of Humanities and Social Sciences",
+     "detail": "Listed by Wikipedia as one of the ten colleges."
+    },
+    {
+     "name": "College of Agriculture and Veterinary Medicine",
+     "detail": "Listed by Wikipedia, housed on the Umuahia campus according to the article."
+    },
+    {
+     "name": "College of Biological and Physical Sciences",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "College of Business Administration",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "College of Education",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "College of Engineering and Environmental Studies",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "College of Law",
+     "detail": "Listed by Wikipedia, housed on the Umuahia campus according to the article."
+    },
+    {
+     "name": "College of Medicine and Health Sciences",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "College of Optometry",
+     "detail": "Listed by Wikipedia."
+    },
+    {
+     "name": "College of Postgraduate Studies",
+     "detail": "Listed by Wikipedia."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    },
+    {
+     "title": "City Times Online: Abia State University highlights research gains ahead of triple convocation (24 March 2026)",
+     "url": "https://citytimesonline.com/?p=8674"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read an admission page from the university, because its website does not display text without scripts, so we give no cut-off marks, subject combinations or deadlines. The only dated figures we found concern intake: the then Vice-Chancellor said in March 2026 that admissions had risen from 4,756 in 2023/2024 to 7,509 in 2025/2026, a rise he linked to expanded infrastructure and renewed public confidence. Wikipedia says the university also runs a sandwich programme, an institute for distance education and a centre for remedial studies. Check the official site and the JAMB portal for the current session's notice, and apply only through official channels."
+   ],
+   "sources": [
+    {
+     "title": "City Times Online: Abia State University highlights research gains ahead of triple convocation (24 March 2026)",
+     "url": "https://citytimesonline.com/?p=8674"
+    },
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published, dated fee schedule for Abia State University, so we give no figure. Fees at a state university can differ between indigenes and non-indigenes of the state and between colleges, so a number quoted by a third party for an earlier session could mislead you. Ask the university's bursary or your college for the current schedule in writing."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The March 2026 press briefing gives a picture of recent developments, as reported by City Times Online. The then Vice-Chancellor said the Abia State Government had funded large-scale hostel renovations, was building new student accommodation, had improved roads and campus security, and planned a 10-megawatt solar power project. He also said the university had reactivated its alumni network, with a reunion in December 2025, and that more than 200 academic staff were engaged in research in health sciences, renewable energy, agriculture and social development. Those are the university's claims as reported, and we have not seen the completed works.",
+    "Wikipedia lists the university's centres, directorates and institutes, which include a Centre for Igbo Studies, a Centre for Entrepreneurial Education, a counselling centre, a SIWES unit, a Business Resource Centre, an Institute for Computer Studies and a Centre for Quality Assurance. It names branch libraries at the Uturu main campus, the Uturu law library, and the Umuahia agricultural, electronic and medical libraries. The convocation programme in March 2026 included an exhibition, a novelty football match and a pre-convocation lecture by Professor Barth Nnaji, a former Minister of Power. We could not read a page on hostels, clubs or sports facilities."
+   ],
+   "sources": [
+    {
+     "title": "City Times Online: Abia State University highlights research gains ahead of triple convocation (24 March 2026)",
+     "url": "https://citytimesonline.com/?p=8674"
+    },
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia lists the following as alumni, and we repeat the list with that attribution without checking each name against a second source: Ezinne Akudo, a beauty queen and former Miss Nigeria; Kevin Ibeh, Pro Vice-Chancellor at Birkbeck, University of London; Allison Madueke, a former military governor and former Chief of Naval Staff; Kelechi Onuzuruike, a politician; Kenneth Ozoemena, a physical chemist; and Elena Seifert, a Kazakh-Russian poet, translator and journalist."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Amadike Ugbogu, a Professor of Biochemistry. Sahara Reporters, in a report dated 31 October 2026, says Governor Alex Otti approved the appointment of Ugbogu as the ninth substantive Vice-Chancellor after the Governing Council recommended it at its 161st regular meeting on 29 October 2026, and that it takes effect on 1 November 2026. MySchoolGist reports the same appointment, and Wikipedia's infobox now lists the same name.",
+    "MySchoolGist says Ugbogu succeeds Professor Ndukwe James Okeudo, who took office on 1 November 2024. Our database row still names Professor Onyemachi Ogbulu, who Legit.ng reported was removed in October 2024, so the row is out of date. The Pro-Chancellor and chairman of the Governing Council is named in the October 2026 statement as Rt. Hon. Agwu U. Agwu, and Wikipedia lists the Tor Tiv, James Ayatse, as Chancellor in an undated infobox."
+   ],
+   "sources": [
+    {
+     "title": "Sahara Reporters: Abia Governor Otti appoints Professor Ugbogu as 9th ABSU Vice-Chancellor (31 October 2026)",
+     "url": "https://saharareporters.com/2026/10/31/abia-governor-otti-appoints-professor-ugbogu-9th-absu-vice-chancellor"
+    },
+    {
+     "title": "MySchoolGist: ABSU appoints Prof Amadike Ugbogu as Vice-Chancellor (effective 1 November 2026)",
+     "url": "https://myschoolgist.com/news/absu-amadike-ugbogu-appointment-194727/"
+    },
+    {
+     "title": "Legit.ng: Why Governor Otti sacked ABSU VC and other principal officers (October 2024)",
+     "url": "https://www.legit.ng/education/1622289-why-governor-otti-sacked-absu-vc-principal-officers-commissioner-explains"
+    },
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Uturu and Abia State",
+   "paragraphs": [
+    "Abia State University's main campus is at Uturu, which Wikipedia places in the northern part of Abia State, between latitudes 5.33 and 6.03 degrees north. The article describes Uturu as a town moving from rural to urban status, known as a location for several educational institutions and for a Marist Brothers community. It lists Abia State University, the Marist Brothers' Juniorate and Gregory University among the schools there, and says the population is over 40,000. Uturu is divided into two regions, Ihite and Ikeagha, and the article records that in 1977 archaeologists found signs of early habitation, including stone-age tools at the Ngodo site, which they suggest was a major tool-making centre.",
+    "Abia State is in the south-east of Nigeria, with Umuahia as its capital and Aba as its most populous city and commercial centre. Wikipedia says it was created on 27 August 1991 out of Imo State by General Ibrahim Babangida, that it has seventeen local government areas and covers about 4,902 square kilometres, and that it is one of the smallest states in the country. Its name is an abbreviation of four densely populated regions, Aba, Bende, Isuikwuato and Arochukwu, and its slogan is 'God's own state'. Imo State lies to the west, Cross River to the east, Rivers to the south, Anambra to the north-west and Enugu and Ebonyi to the north and north-east.",
+    "The state's history, as Wikipedia tells it, begins with the Aro Confederacy, which the British defeated in the Anglo-Aro War in the early 1900s, after which the area joined the Southern Nigeria Protectorate. After independence in 1960 it was part of the Eastern Region until 1967, then of the East Central State, and it formed part of the secessionist state of Biafra during the civil war. The state is divided between the Niger Delta swamp forests in the south and the Cross-Niger transition forests, and the Imo and Aba rivers run along its western and southern borders. It is known for crude oil and natural gas, and the article says it ranked eighth by Human Development Index since 2019.",
+    "The second campus is in Umuahia, the state capital. Wikipedia says Umuahia lies on the railway between Port Harcourt to the south and Enugu to the north, and had 359,230 people in the 2006 census. It describes the city as a railway and agricultural market centre where traders and farmers sell yams, cassava, maize, taro, citrus, palm oil and palm kernels, with a brewery and a palm-oil plant among its industries, and says the National Root Crops Research Institute and the Michael Okpara University of Agriculture, both at Umudike, are adjacent. By tradition the name comes from the Igbo words for a market place, and the article records that Umuahia was the second and longest-serving capital of the short-lived Republic of Biafra from 28 September 1967, after Enugu fell, until its capture on 24 December 1969. The city comprises two local government areas, Umuahia North and Umuahia South, made up of clans such as Ibeku, Ohuhu, Ubakala, Olokoro and Umuopara, according to the same article.",
+    "The article says the state's population is entirely Igbo, with Igbo as the official language and more than three million Christians. It names two Catholic dioceses, Umuahia, set up in 1958, and Aba, set up in 1990, both suffragans of the Archdiocese of Owerri, and an Anglican province headed from Aba. For climate, Wikipedia says that Aba has a warm and gloomy wet season and a scorching dry season, with temperatures rarely below 16 degrees Celsius or above 33 degrees Celsius. The article also notes that Aba and Umuahia generate up to 270 truckloads of domestic and commercial waste daily, according to a statement by Governor Otti at his inauguration."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Uturu",
+     "url": "https://en.wikipedia.org/wiki/Uturu"
+    },
+    {
+     "title": "Wikipedia: Abia State",
+     "url": "https://en.wikipedia.org/wiki/Abia_State"
+    },
+    {
+     "title": "Wikipedia: Umuahia",
+     "url": "https://en.wikipedia.org/wiki/Umuahia"
+    },
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia says the university's permanent site is at Uturu, near Okigwe, in Isuikwuato Local Government Area, and that a second campus, housing the College of Law and the College of Agriculture and Veterinary Medicine, is at Umuahia. We could not read a page giving directions, a distance from Umuahia, Aba, Enugu or an airport, or a fare, so we give none. Confirm the route with the university or a local driver, and check which campus your college uses before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abia State University",
+     "url": "https://en.wikipedia.org/wiki/Abia_State_University"
+    },
+    {
+     "title": "Wikipedia: Uturu",
+     "url": "https://en.wikipedia.org/wiki/Uturu"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Abia State University?",
+   "a": "The main campus is at Uturu, in Isuikwuato Local Government Area of Abia State, south-east Nigeria, according to Wikipedia. A second campus at Umuahia houses the College of Law and the College of Agriculture and Veterinary Medicine."
+  },
+  {
+   "q": "When was Abia State University established?",
+   "a": "Wikipedia gives 1981, when it began as Imo State University, Etiti, in the former Imo State. It became Abia State University after Abia State was created in 1991."
+  },
+  {
+   "q": "Is Abia State University owned by the state or the federal government?",
+   "a": "It is owned by the Abia State government, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor of Abia State University?",
+   "a": "Professor Amadike Ugbogu, a Professor of Biochemistry, appointed the ninth substantive Vice-Chancellor with effect from 1 November 2026, according to Sahara Reporters (31 October 2026) and MySchoolGist."
+  },
+  {
+   "q": "Who was the Vice-Chancellor before Professor Ugbogu?",
+   "a": "Professor Ndukwe James Okeudo, who took office on 1 November 2024, according to MySchoolGist."
+  },
+  {
+   "q": "How many colleges does the university have?",
+   "a": "Wikipedia lists ten, including Humanities and Social Sciences, Agriculture and Veterinary Medicine, Law, Medicine and Health Sciences, Engineering and Environmental Studies and Optometry, and says the university offers more than 90 programmes."
+  },
+  {
+   "q": "How many students did ABSU admit recently?",
+   "a": "At a March 2026 press briefing the then Vice-Chancellor said intake rose from 4,756 in the 2023/2024 session to 7,509 in 2025/2026."
+  },
+  {
+   "q": "What was the triple convocation in 2026?",
+   "a": "The university held combined 30th, 31st and 32nd convocation ceremonies from 25 to 27 March 2026, which it said would graduate 10,255 students and clear a backlog."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published fee schedule, so we give no figure. Ask the bursary or your college for the current schedule in writing."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "We could not read an admission page, because the university's website displays no text without scripts. Check the official site and the JAMB portal for the current session."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "Wikipedia gives 'Excellence and Service'."
+  },
+  {
+   "q": "Who are some alumni of ABSU?",
+   "a": "Wikipedia lists Ezinne Akudo, Kevin Ibeh, Allison Madueke, Kelechi Onuzuruike, Kenneth Ozoemena and Elena Seifert. We did not check each against a second source."
+  },
+  {
+   "q": "Where is Uturu?",
+   "a": "Uturu is a town in the northern part of Abia State, which Wikipedia says is moving from rural to urban status, with a population of over 40,000."
+  }
+ ]
+}

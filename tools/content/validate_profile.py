@@ -36,7 +36,7 @@ PUFFERY = re.compile(
     r"\b(world[- ]class|renowned|prestigious|top[- ]notch|state[- ]of[- ]the[- ]art|one of the best(?![-\w])|"
     r"highly reputable|conducive (learning )?environment|citadel of learning|second to none|unparalleled|"
     r"ivory tower)\b", re.I)
-PLACEHOLDER = re.compile(r"TODO|TBD|XXX|lorem ipsum|\[citation|\?\?|<insert|\{\{", re.I)
+PLACEHOLDER = re.compile(r"\bTODO\b|\bTBD\b|\bXXX\b|lorem ipsum|\[citation|\?\?|<insert|\{\{", re.I)
 SLUG = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 
 
