@@ -1,0 +1,376 @@
+{
+ "id": 499,
+ "kind": "university",
+ "name": "Abiola Ajimobi Technical University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Abiola Ajimobi Technical University at a glance",
+   "paragraphs": [
+    "Abiola Ajimobi Technical University, usually called Tech-U, is a state-owned technical university in Ibadan, the capital of Oyo State in south-western Nigeria. Its official site says the Oyo State Government established it to close the gap between what university graduates can do and what industry needs, through a mix of theory, practical work and hands-on experience. The same page calls it Nigeria's premier technical university, which is the university's own description and not an independent ranking. The page gives the address as Kilometre 11 on the Lagos-Ibadan Expressway.",
+    "Wikipedia says the university was formerly known as the First Technical University, Ibadan, and was renamed in honour of Abiola Ajimobi, the former Governor of Oyo State, by the present Governor, Seyi Makinde. The Governor, Engr Oluwaseyi Makinde, is the Visitor, according to the official Visitor page. The Chancellor is Chief Tunde Afolabi, who is named as Chancellor in the university's notice of 8 August 2026 and described on the official Chancellor page as the Chairman and Chief Executive of Amni International Petroleum Development Company.",
+    "The official page says the university has 15 academic programmes approved by the National Universities Commission, and lists examples such as Mechatronics Engineering, Biomedical Engineering, Food Science and Technology, Cyber Security, Computer Science, Software Engineering, Physics with Electronics, Petroleum Engineering, Industrial Chemistry and Statistics. The fee schedule for 2025/2026, which we read in full, lists 29 programmes across three faculties. We cannot say why the two figures differ: the About page is undated, so it may be older than the fee schedule. We report both and give no count of our own.",
+    "The About page says the university has air-conditioned classrooms, a 500-seat e-library, laboratories and a hostel it describes as secure and student-friendly. Those are the university's own descriptions, and we have not visited. We also cannot give a student enrolment figure, because we found no dated official or independent number. Wikipedia lists the academic staff as 1,000 or more, but the entry has no source for the figure, so we do not rely on it."
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: About us (official site, undated)",
+     "url": "https://tech-u.edu.ng/about-us/"
+    },
+    {
+     "title": "Wikipedia: Abiola Ajimobi Technical University",
+     "url": "https://en.wikipedia.org/wiki/Abiola_Ajimobi_Technical_University"
+    },
+    {
+     "title": "Tech-U: The Visitor (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-visitor/"
+    },
+    {
+     "title": "Tech-U: The Chancellor (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-chancellor/"
+    },
+    {
+     "title": "Tech-U: Application for Josephus Foundation Scholarship, 2026/2027 (official site, 8 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/08/application-for-josephus-foundation-scholarship-2026-2027-academic-session/"
+    },
+    {
+     "title": "Tech-U: Fees payable for the 2025/2026 session (official PDF, published December 2025)",
+     "url": "https://tech-u.edu.ng/newwebsite/wp-content/uploads/2025/12/New-Tech-U-Fees-and-Charges-Freshers-and-returning-Students.pdf"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The sources give different years for the start. Wikipedia's article says the National Universities Commission approved the university in 2012 and that new students were admitted in September 2013, while its summary box gives 2017 as the year of establishment and lists the first Vice-Chancellor's term as starting in 2017. Our own database gives 2012. We cannot reconcile these from the pages we read, so we give the 2012 approval and the September 2013 first admission as Wikipedia's account and note that the Vice-Chancellor's term and the establishment year appear as 2017 in the same article.",
+    "Wikipedia says the first campus put in place by the Ajimobi administration was on the Ibadan Expressway, and that on 10 February 2021 the National Universities Commission approved 13 courses at what was then the First Technical University. The article adds that the university was the first accredited for Forensic Science, other than the Nigerian Defence Academy. It names the other approved courses as environmental and engineering courses, without listing them.",
+    "The official Vice-Chancellor page says that Professor Adesola Ajayi served at First Technical University, Ibadan as pioneer Deputy Vice-Chancellor and Pioneer Director of Academic Planning and Partnerships in 2017 and 2018. That fits the article's 2017 date for the first Vice-Chancellor's term. The new name comes from a 2024 law: the university's notice of 1 August 2026 refers to the Abiola Ajimobi Technical University Law, 2024, as the statute under which the Governing Council acted. We did not read the law itself, and we found no source giving the date of the renaming beyond that reference.",
+    "The same notice says the new Deputy Vice-Chancellor, Professor Caleb Ayoade Aborisade, is the third person to hold that office since the university was established. The official Librarian page says the Librarian joined in 2018 as Deputy University Librarian, and the Registrar page says the Registrar served under two Vice-Chancellors. Both statements agree that the university has had at least two Vice-Chancellors since opening."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abiola Ajimobi Technical University",
+     "url": "https://en.wikipedia.org/wiki/Abiola_Ajimobi_Technical_University"
+    },
+    {
+     "title": "Tech-U: The Vice-Chancellor (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-vice-chancellor/"
+    },
+    {
+     "title": "Tech-U: Professor Caleb Ayoade Aborisade appointed Deputy Vice-Chancellor (official site, 1 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/01/abiola-ajimobi-technical-university-appoints-professor-caleb-ayoade-aborisade-as-deputy-vice-chancellor/"
+    },
+    {
+     "title": "Tech-U: The Librarian (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-librarian/"
+    },
+    {
+     "title": "Tech-U: The Registrar (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-registrar/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official fee schedule for 2025/2026 groups the programmes under three faculties: Natural and Applied Sciences, Engineering and Technology, and Environmental Science and Management. This is the only faculty-to-programme mapping we use, and it comes straight from that document. The Deputy Vice-Chancellor notice also names the Faculty of Natural and Applied Sciences and a Department of Physics and Science Laboratory Technology inside it, and the hackathon item places Computer Science, with its Software Engineering programme, in the same faculty.",
+    "The schedule lists twelve programmes in Natural and Applied Sciences: Biochemistry, Industrial Chemistry, Mathematics, Microbiology, Physics with Electronics, Statistics, Biotechnology, Computer Science, Forensic Science, Science Laboratory Technology, Cyber Security and Software Engineering. It lists eleven in Engineering and Technology: Agricultural Engineering, Food Science and Technology, Chemical Engineering, Civil Engineering, Computer Engineering, Electrical and Electronic Engineering, Industrial and Production Engineering, Mechanical Engineering, Biomedical Engineering, Mechatronics Engineering and Petroleum Engineering. It lists six in Environmental Science and Management: Building Technology, Estate Management, Quantity Surveying, Urban and Regional Planning, Surveying and Geoinformatics and Architecture.",
+    "Whether each of these programmes has full NUC accreditation or only an approval to start is not stated in the schedule, and we did not find a dated accreditation list, so we make no claim on that. Check the National Universities Commission's list of accredited programmes before you apply for a course, because accreditation status can change from year to year.",
+    "Wikipedia reports that the university was the first, other than the Nigerian Defence Academy, to be accredited for Forensic Science in February 2021. The university's own fee schedule still lists Forensic Science, so the course is on offer."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Natural and Applied Sciences",
+     "detail": "Biochemistry, Industrial Chemistry, Mathematics, Microbiology, Physics with Electronics, Statistics, Biotechnology, Computer Science, Forensic Science, Science Laboratory Technology, Cyber Security, Software Engineering (fee schedule, 2025/2026)."
+    },
+    {
+     "name": "Faculty of Engineering and Technology",
+     "detail": "Agricultural, Food Science and Technology, Chemical, Civil, Computer, Electrical and Electronic, Industrial and Production, Mechanical, Biomedical, Mechatronics and Petroleum Engineering (fee schedule, 2025/2026)."
+    },
+    {
+     "name": "Faculty of Environmental Science and Management",
+     "detail": "Building Technology, Estate Management, Quantity Surveying, Urban and Regional Planning, Surveying and Geoinformatics, Architecture (fee schedule, 2025/2026)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: Fees payable for the 2025/2026 session (official PDF, published December 2025)",
+     "url": "https://tech-u.edu.ng/newwebsite/wp-content/uploads/2025/12/New-Tech-U-Fees-and-Charges-Freshers-and-returning-Students.pdf"
+    },
+    {
+     "title": "Tech-U: Professor Caleb Ayoade Aborisade appointed Deputy Vice-Chancellor (official site, 1 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/01/abiola-ajimobi-technical-university-appoints-professor-caleb-ayoade-aborisade-as-deputy-vice-chancellor/"
+    },
+    {
+     "title": "Tech-U: Daniella Kolade wins hackathon in the UK (official site, 18 September 2025)",
+     "url": "https://tech-u.edu.ng/2025/09/18/from-ibadan-to-cambridge-tech-us-daniella-kolade-wins-global-hackathon-competition-in-the-uk/"
+    },
+    {
+     "title": "Wikipedia: Abiola Ajimobi Technical University",
+     "url": "https://en.wikipedia.org/wiki/Abiola_Ajimobi_Technical_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read a dated admission brochure or a list of cut-off marks, so we give no UTME score or subject combination for any programme. The university's reply to a reader on 23 February 2026 says that a NABTEB National Technical Certificate also qualifies a candidate for select programmes, that an O'Level certificate is mandatory, and that the JAMB requirements are as set by JAMB. The reply says the application opens after the UTME results are released and JAMB sets the cut-off marks, normally for the next session.",
+    "The Josephus Foundation scholarship notice of 8 August 2026 gives the clearest picture of the entry standard for science programmes. It asks for credit passes at one sitting in English Language, Mathematics, Chemistry, Physics and one of Biology, Agricultural Science, Geography or Economics, and it says Direct Entry applicants need at least credit passes at Advanced Level in three relevant science subjects. That list applies to the scholarship, not to admission in general, so use it only as a guide and confirm programme requirements with the Admissions Office and in the JAMB brochure.",
+    "The same notice says the scholarship is endowed through the Chancellor and awarded each year to newly admitted UTME, JUPEB and Direct Entry students who are brilliant but who might not otherwise afford university education. It is a partial award that supplements tuition and accommodation fees only, and holders still pay the municipal and service charges. It requires a screening examination and a CGPA of at least 3.50 for renewal. The application closed at 11:59 p.m. on Friday 21 August 2026, and the computer-based screening was scheduled for Wednesday 26 August 2026. These dates have passed, and we did not find the 2027/2028 notice."
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: Examination begins (official site, 23 February 2026, with a reply to a reader's question)",
+     "url": "https://tech-u.edu.ng/2026/02/23/examination-begins/"
+    },
+    {
+     "title": "Tech-U: Application for Josephus Foundation Scholarship, 2026/2027 (official site, 8 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/08/application-for-josephus-foundation-scholarship-2026-2027-academic-session/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The official schedule for the 2025/2026 session is a PDF dated December 2025 on the university's own site. It has four components: an admission charge of 220,000 naira that freshers alone pay; a tuition or academic charge that depends on the programme; hostel accommodation at 350,000 naira; and municipal services at 127,000 naira. Tuition falls into three bands: 822,000, 972,500 and 1,172,500 naira.",
+    "The printed totals for freshmen are 1,519,500, 1,670,500 and 1,870,000 naira for the three bands, and the totals for returning students are 1,299,500, 1,450,000 and 1,650,000 naira. The components do not add up exactly to these totals: our addition comes to 500 naira less in most columns, and 1,000 naira less in the middle band for freshmen. We state the totals as printed and recommend confirming the exact amount with the Bursary before you pay.",
+    "The 822,000 band covers Biochemistry, Industrial Chemistry, Mathematics, Microbiology, Physics with Electronics, Statistics, Agricultural Engineering, Food Science and Technology, Building Technology, Estate Management, Quantity Surveying and Urban and Regional Planning. The 972,500 band covers Biotechnology, Computer Science, Forensic Science, Science Laboratory Technology, Chemical, Civil, Computer, Electrical and Electronic, Industrial and Production and Mechanical Engineering, and Surveying and Geoinformatics. The 1,172,500 band covers Cyber Security, Software Engineering, Biomedical, Mechatronics and Petroleum Engineering and Architecture.",
+    "This schedule is for 2025/2026, and we did not find the 2026/2027 schedule, so treat the figures as the last published ones and not as current prices. We give no bank details, and you should only pay through the channels the university publishes on its official site or portal."
+   ],
+   "items": [
+    {
+     "name": "Tuition band 1",
+     "detail": "822,000 naira; freshmen total 1,519,500 and returning students 1,299,500 (2025/2026, as printed)."
+    },
+    {
+     "name": "Tuition band 2",
+     "detail": "972,500 naira; freshmen total 1,670,500 and returning students 1,450,000 (2025/2026, as printed)."
+    },
+    {
+     "name": "Tuition band 3",
+     "detail": "1,172,500 naira; freshmen total 1,870,000 and returning students 1,650,000 (2025/2026, as printed)."
+    },
+    {
+     "name": "Other components",
+     "detail": "Admission charge 220,000 (freshers only), hostel 350,000, municipal services 127,000 naira."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: Fees payable for the 2025/2026 session (official PDF, published December 2025)",
+     "url": "https://tech-u.edu.ng/newwebsite/wp-content/uploads/2025/12/New-Tech-U-Fees-and-Charges-Freshers-and-returning-Students.pdf"
+    },
+    {
+     "title": "Tech-U: Application for Josephus Foundation Scholarship, 2026/2027 (official site, 8 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/08/application-for-josephus-foundation-scholarship-2026-2027-academic-session/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official About page describes air-conditioned classrooms, a 500-seat e-library, furnished laboratories and a hostel that it calls well secured and student-friendly. Our fee schedule lists a hostel charge of 350,000 naira a session. It does not say how many students the hostel holds or whether it is compulsory, and we could not find a dated source that does. The page titled University Life on the official site contains only placeholder text from a web template, so we did not use it.",
+    "The Librarian page says the current Librarian, Dr Akinbode, joined in 2018 as Deputy University Librarian and became Acting University Librarian in 2023. The page says he led digital-transformation projects in the library and the university's resource-verification exercises for accreditation. We found no source dated in 2026 for the Librarian's status, so we do not state that he still holds the post.",
+    "The university's own news item of 18 September 2025 says that the university is one of thirty-one African institutional partners in the Afya Moja biomedical engineering research grant that the European Commission awarded in December 2024, principally to Università Campus Bio-Medico di Roma and shared among 32 partners. It names two Biomedical Engineering staff members as the university's representatives. It also says that Daniella Kolade, a 400-level Software Engineering student, was one of three Nigerians among thirty-six participants at an IoT and AI bootcamp held at Jesus College, Cambridge, from 25 August to 12 September 2025, and that her team won.",
+    "We found no dated source on clubs, sports facilities or student unions. If these matter to you, ask the Student Affairs office. The Deputy Vice-Chancellor notice says Professor Aborisade formerly served as Acting Dean of Student Affairs and as Chairman of the Sports Council, which suggests those offices exist, but the notice does not describe them."
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: About us (official site, undated)",
+     "url": "https://tech-u.edu.ng/about-us/"
+    },
+    {
+     "title": "Tech-U: Fees payable for the 2025/2026 session (official PDF, published December 2025)",
+     "url": "https://tech-u.edu.ng/newwebsite/wp-content/uploads/2025/12/New-Tech-U-Fees-and-Charges-Freshers-and-returning-Students.pdf"
+    },
+    {
+     "title": "Tech-U: The Librarian (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-librarian/"
+    },
+    {
+     "title": "Tech-U: Daniella Kolade wins hackathon in the UK (official site, 18 September 2025)",
+     "url": "https://tech-u.edu.ng/2025/09/18/from-ibadan-to-cambridge-tech-us-daniella-kolade-wins-global-hackathon-competition-in-the-uk/"
+    },
+    {
+     "title": "Tech-U: Professor Caleb Ayoade Aborisade appointed Deputy Vice-Chancellor (official site, 1 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/01/abiola-ajimobi-technical-university-appoints-professor-caleb-ayoade-aborisade-as-deputy-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "We found no list of notable alumni, so we name none. The nearest sourced example is a current student: the university's 18 September 2025 news item says Daniella Abimbola Kolade, a 400-level Software Engineering student, was on the winning team of an international bootcamp competition in Cambridge, United Kingdom. A student is not an alumnus, so she is not listed as one.",
+    "Among the people named on the official pages, Chief Tunde Afolabi is the Chancellor and an oil and gas geologist who holds honorary doctorates from Ladoke Akintola University of Technology, Ogbomoso (2009) and Ajayi Crowther University, Oyo (2017), according to the Chancellor page. The Governor of Oyo State, Engr Oluwaseyi Makinde, is the Visitor. The first Vice-Chancellor, Ayobami Salami, is listed by Wikipedia as an environmental consultant who served from 2017 to 2022. These are office-holders, not graduates."
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: Daniella Kolade wins hackathon in the UK (official site, 18 September 2025)",
+     "url": "https://tech-u.edu.ng/2025/09/18/from-ibadan-to-cambridge-tech-us-daniella-kolade-wins-global-hackathon-competition-in-the-uk/"
+    },
+    {
+     "title": "Tech-U: The Chancellor (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-chancellor/"
+    },
+    {
+     "title": "Tech-U: The Visitor (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-visitor/"
+    },
+    {
+     "title": "Wikipedia: Abiola Ajimobi Technical University",
+     "url": "https://en.wikipedia.org/wiki/Abiola_Ajimobi_Technical_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The official Vice-Chancellor page names Professor Adesola Sunday Ajayi, a Professor of Crop Science. It says he took his first degree in Plant Science with first-class honours at Obafemi Awolowo University, Ile-Ife in 1991, an M.Phil. there in 1997 and a doctorate in Seed Biology from Christian Albrecht University, Kiel, Germany in 2003, and that he became a full Professor in 2010. It also says he chairs the Governing Council of The Oke-Ogun Polytechnic, Saki. The page carries no date.",
+    "BusinessDay, which Wikipedia cites with the date 9 March 2022, reports that his appointment as Vice-Chancellor takes effect on 9 May 2022 for a single five-year term, succeeding the pioneer Vice-Chancellor, Ayobami Salami. Wikipedia's list agrees, giving Salami 2017 to 2022 and Ajayi 2022 to 2027, and notes that the term is non-renewable. If the term runs as reported, it ends in May 2027.",
+    "We could not find any source dated within the last twelve months that names him in office. The university's notice of 1 August 2026 about the new Deputy Vice-Chancellor does not mention the Vice-Chancellor by name, and the other 2026 items we read do not either. We therefore list him as the Vice-Chancellor according to the official page and the 2022 report, and we do not confirm that he is currently in post. Check the official site before you rely on the title.",
+    "The new Deputy Vice-Chancellor, Professor Caleb Ayoade Aborisade, took office on 1 August 2026 for two years, after the Governing Council approved the appointment on 30 July 2026 at its 24th meeting. He is a Professor of Engineering Physics, Medical and Health Physics in the Faculty of Natural and Applied Sciences. The official Registrar page names Mrs Olanrewaju Victoria Omolola, who it says served as Acting Registrar. We cannot say from that page whether she is now substantive Registrar."
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: The Vice-Chancellor (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-vice-chancellor/"
+    },
+    {
+     "title": "BusinessDay: Adesola Ajayi appointed VC for First Technical University (cited in Wikipedia as 9 March 2022)",
+     "url": "https://businessday.ng/news/article/adesola-ajayi-appointed-vc-for-first-technical-university/"
+    },
+    {
+     "title": "Wikipedia: Abiola Ajimobi Technical University",
+     "url": "https://en.wikipedia.org/wiki/Abiola_Ajimobi_Technical_University"
+    },
+    {
+     "title": "Tech-U: Professor Caleb Ayoade Aborisade appointed Deputy Vice-Chancellor (official site, 1 August 2026)",
+     "url": "https://tech-u.edu.ng/2026/08/01/abiola-ajimobi-technical-university-appoints-professor-caleb-ayoade-aborisade-as-deputy-vice-chancellor/"
+    },
+    {
+     "title": "Tech-U: The Registrar (official site, undated)",
+     "url": "https://tech-u.edu.ng/the-registrar/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ibadan and Oyo State",
+   "paragraphs": [
+    "The university's official address is Kilometre 11 on the Lagos-Ibadan Expressway, in Ibadan, the capital of Oyo State. We do not use the coordinates in Wikipedia's article for the university, which place it far north of Ibadan and look wrong. Wikipedia's Ibadan article places the city at about 7 degrees 23 minutes north and 3 degrees 55 minutes east.",
+    "According to Wikipedia, Ibadan is the capital and most populous city of Oyo State. It has a population of 4.3 million in its metropolitan area and covers 3,080 square kilometres, which makes it the country's largest city by land area. It says Ibadan was the largest and most populous city in Nigeria at independence in 1960 and the second most populous in Africa behind Cairo. It lies about 120 kilometres inland, northeast of Lagos, and about 440 kilometres southwest of Abuja, and it is a prominent transit point between the coast and the hinterland.",
+    "The article says the name comes from Eba-Odan, meaning by the edge of the meadow, and that the city came into existence in 1829 during a period of turmoil in Yorubaland, when Old Oyo, Ijaye and Owu declined and Abeokuta, New Oyo and Ibadan rose. Local historians credit Lagelu with founding it, and it began as a war camp for warriors from Oyo, Ife and Ijebu. The article describes the city as a military state that kept its martial character until the last decade of the nineteenth century, and says that between the 1860s and 1890s it became the centre of an empire over much of northern and eastern Yorubaland. It adds that the city was nicknamed idi-Ibon, or gun base.",
+    "In the colonial period, the article says, a small rubber boom from 1901 to 1913 gave way to cocoa as the main produce, drawing European and Levantine firms and traders from Lagos, Ijebu-Ode and Kano. The area became a British protectorate in 1893 after a treaty signed on 15 August by Fijabi, the Baale of Ibadan, with the acting Governor of Lagos Colony. The article says Ibadan was chosen as headquarters of the Western Provinces in 1939 because of its central location and its access from Lagos, and that it was the administrative centre of the old Western Region.",
+    "Wikipedia says the city lies in the tropical forest zone, close to the boundary with the derived savanna, with elevations from 150 metres in the valleys to 275 metres on the main north-south ridge. It lists five rivers, including the Ona, Ogbere, Ogunpa and Kudeti, and names Eleyele Lake in the north-west and Asejire Lake to the east. The climate is tropical wet and dry, with a wet season from March to October, a short lull in August and a dry season from November to February that brings the harmattan. The article gives the mean rainfall as about 1,230 millimetres. It says the metropolitan area has eleven local governments, five urban and six semi-urban.",
+    "The Ibadan article describes Dugbe as the commercial centre and says the Cocoa House there is the headquarters of the Oodua Investment Company. It names the Obafemi Awolowo Stadium, the Lekan Salami Stadium, Mapo Hall, the Agodi Gardens and the University of Ibadan zoo among its landmarks. It says Ibadan hosted the first television station in Africa, Western Nigeria Television, in 1959, and that the Ibadan Tribune is the oldest surviving Nigerian newspaper. It notes the University of Ibadan, which it says started in 1948 as a college of the University of London and became autonomous in 1962, and lists The Polytechnic, Ibadan, Lead City University, Kola Daisi University and others among the city's higher institutions.",
+    "Oyo State, according to its Wikipedia article, lies in the south-west, bordered by Kwara in the north, Osun to the south-east, Ogun to the south and the Republic of Benin to the west. It was formed in 1976 from the Western State, and the article gives a projected 2022 population of 7,976,100 and an area of 28,454 square kilometres. The article says the state's economy is largely agrarian, with cassava, cocoa and tobacco among the important crops, that the state is nicknamed the Pace Setter State, and that the equatorial climate has a dry season from November to March and a wet season from April to October."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Wikipedia: Oyo State",
+     "url": "https://en.wikipedia.org/wiki/Oyo_State"
+    },
+    {
+     "title": "Tech-U: About us (official site, undated)",
+     "url": "https://tech-u.edu.ng/about-us/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The official address is Kilometre 11 on the Lagos-Ibadan Expressway. The Ibadan article describes the city as a major transport hub with highways to Lagos in the south-west, to Ijebu-Ode and Sagamu in the south, to Abeokuta in the west and to Oyo, Ogbomoso and Ilorin in the north. It says Ibadan Airport has had flights to Abuja, Lagos, Kano and Ilorin, and that a standard-gauge railway to Lagos opened in 2021 with a journey of under three hours, with its departures at 8:00 and 16:00 each day. Those timings come from the article, are undated beyond 2021 and may have changed, so check them with the railway operator.",
+    "We could not read a page from the university that gives directions, shuttle times or fares from the expressway, and we have not verified which buses or taxis stop near Kilometre 11. Ask the university and a local transport operator before you travel, and confirm any railway or flight schedule on the operator's own site."
+   ],
+   "sources": [
+    {
+     "title": "Tech-U: About us (official site, undated)",
+     "url": "https://tech-u.edu.ng/about-us/"
+    },
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Wikipedia: Oyo State",
+     "url": "https://en.wikipedia.org/wiki/Oyo_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Abiola Ajimobi Technical University?",
+   "a": "In Ibadan, Oyo State, at Kilometre 11 on the Lagos-Ibadan Expressway, according to its official site."
+  },
+  {
+   "q": "What was it called before?",
+   "a": "First Technical University, Ibadan, according to Wikipedia. It was renamed in honour of Abiola Ajimobi, a former Governor of Oyo State."
+  },
+  {
+   "q": "Who owns it?",
+   "a": "The Oyo State Government, which the official site says established it. The Governor is the Visitor."
+  },
+  {
+   "q": "When was it established?",
+   "a": "Wikipedia says it was approved by the National Universities Commission in 2012 and admitted students in September 2013, while its summary box gives 2017. We cannot reconcile the years."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "Chief Tunde Afolabi, named as Chancellor in the university's notice of 8 August 2026."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The official page names Professor Adesola Sunday Ajayi, and a 2022 report says his single five-year term began on 9 May 2022. We found no 2026 source naming him, so confirm the current holder with the university."
+  },
+  {
+   "q": "Who is the Deputy Vice-Chancellor?",
+   "a": "Professor Caleb Ayoade Aborisade, from 1 August 2026 for two years, according to the university's notice of that date."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "Natural and Applied Sciences, Engineering and Technology, and Environmental Science and Management, according to the 2025/2026 fee schedule."
+  },
+  {
+   "q": "How many programmes does it offer?",
+   "a": "The About page says 15 NUC-approved programmes, and the 2025/2026 fee schedule lists 29. We cannot reconcile the figures."
+  },
+  {
+   "q": "How much are the fees?",
+   "a": "For 2025/2026 the printed totals were 1,519,500, 1,670,500 or 1,870,000 naira for freshmen and 1,299,500, 1,450,000 or 1,650,000 naira for returning students, depending on the programme. Confirm current figures with the Bursary."
+  },
+  {
+   "q": "Is hostel accommodation included in the fees?",
+   "a": "The schedule lists a hostel charge of 350,000 naira inside the printed totals. It does not say whether the hostel is compulsory."
+  },
+  {
+   "q": "Does it offer a scholarship?",
+   "a": "Yes, the Josephus Foundation scholarship, a partial award for tuition and accommodation for new students. The 2026/2027 application closed on 21 August 2026."
+  },
+  {
+   "q": "Is a NABTEB certificate accepted?",
+   "a": "The university replied on 23 February 2026 that NABTEB also qualifies a candidate for select programmes, but that O'Level results and the JAMB requirements still apply."
+  },
+  {
+   "q": "Who are its notable alumni?",
+   "a": "We found no sourced list of alumni and name none."
+  },
+  {
+   "q": "How do I get there from Lagos or Ibadan?",
+   "a": "The university is on the Lagos-Ibadan Expressway at Kilometre 11. We could not verify bus, taxi or shuttle options, so ask the university before you travel."
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "id": 506,
+ "kind": "university",
+ "name": "Olusegun Agagu University of Science and Technology",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Olusegun Agagu University of Science and Technology at a glance",
+   "paragraphs": [
+    "Olusegun Agagu University of Science and Technology, known as OAUSTECH, is a state university at Okitipupa in the south of Ondo State, in south-western Nigeria. The Ondo State Government set it up as the Ondo State University of Science and Technology, abbreviated OSUSTECH, and the official site says it is a technology-based institution that aims to provide the manpower training needed for industrial and technological development of the state and the country. Wikipedia says it was renamed in 2020 after the late former Governor of Ondo State, Dr Olusegun Agagu, in recognition of his role in establishing it.",
+    "The official site lists schools of Agriculture, Food and Natural Resources; Earth Sciences; Engineering and Engineering Technology; Management Sciences; Sciences; Computing; and Basic Medical and Allied Health Sciences, with a School of Postgraduate Studies on its own site and a Centre for Entrepreneurship and Leadership Training and a Centre for Data Science and Certification Courses. Wikipedia describes an older structure of three faculties, Science, Agriculture and Agricultural Technology, and Engineering and Engineering Technology, so the school list on the official site is the better guide.",
+    "The official history says the university was established by the Ondo State Government in 2008, and Wikipedia agrees. Our database also holds 2008. The same history shows the enabling law was assented to on 27 April 2007 and teaching began in 2011, so the 'founding year' depends on whether you count the law, the first Governing Council, or the first matriculation."
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: Our history (official site)",
+     "url": "https://oaustech.edu.ng/index.php/about-us/our-history.html"
+    },
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    },
+    {
+     "title": "OAUSTECH: university news list (official site, 2026 items)",
+     "url": "https://oaustech.edu.ng/index.php/news/university-news.html"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The official history gives a detailed sequence. The Ondo State Government set up a nine-man committee headed by Professor A. A. Ilemobade on 20 February 2007 to advise on a university in the Southern Senatorial District, and the committee, reporting on 22 May 2007, recommended Okitipupa to speed industrial and technological development. A bill establishing the Ondo State University of Science and Technology, Okitipupa, was passed and assented to by Governor Olusegun Agagu on 27 April 2007, according to the same account, and the governor approved the establishment in May 2007.",
+    "The first Governing Council was inaugurated on 6 March 2008 with Professor Akinbo Adesomoju as Pro-Chancellor, and he was soon appointed pioneer Vice-Chancellor. The foundation was laid on Friday 7 October 2008 by Governor Agagu. The history then records an election petition and a court judgement that changed the governor to Dr Olusegun Mimiko, which it says brought an abrupt end to that early work. In February 2009, it says, Governor Mimiko set up a committee under Professor Israel O. Oladapo to review higher education in the state, and a second Governing Council was inaugurated on 27 September 2010 with Professor Funso Akere as Pro-Chancellor and Professor Tolu Odugbemi as Vice-Chancellor.",
+    "The history says the university's licence had been withdrawn and that the Vice-Chancellor and Council worked to retrieve it from the National Universities Commission. A four-man commission team assessed readiness between 8 and 10 November 2010, and academic activities formally began with the matriculation of the first set of students on Thursday 3 March 2011. Wikipedia says the university commenced academic activities in January 2011, and that its library opened at the mini-campus on 1 March 2011, relocated in 2017 to Igbokoda Road and received 40,000 volumes from Books2Africa in 2020.",
+    "Later leadership changes are also in the official account. The second Council had its valedictory meeting on 27 February 2014; the last year of Professor Odugbemi's tenure, it says, was turbulent, marked by student unrest and staff agitation. Professor Adegoke Adegbite became Acting Vice-Chancellor on 28 September 2015, and Professor Sunday Roberts Ogunduyile, a professor of industrial design from the Federal University of Technology, Akure, was named the third substantive Vice-Chancellor on 22 February 2017. The fourth Governing Council was inaugurated on 5 March 2018, with Professor Adesomoju returning as Pro-Chancellor.",
+    "On Friday 17 December 2021, according to the official history, the Governor and Visitor, Arakunrin Oluwarotimi Odunayo Akeredolu, SAN, appointed Professor Temi Emmanuel Ologunorisa as the fourth substantive Vice-Chancellor. Wikipedia gives a different chain of dates, saying the appointment was approved in December 2020 and took effect on 23 February 2022 in one place and in February 2022 after a 1 December 2021 appointment in another. We use the official account, and note that the Wikipedia dates disagree among themselves."
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: Our history (official site)",
+     "url": "https://oaustech.edu.ng/index.php/about-us/our-history.html"
+    },
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Schools and programmes",
+   "paragraphs": [
+    "The official site lists these schools and units. We could not read a single complete programme catalogue, so we do not list individual degrees beyond what the pages named. The 2026 admission notice names Nursing Science, Medical Laboratory Science and Public Health Science as programmes in the School of Health and Allied Sciences, with published cut-off marks in a table we could not read as text.",
+    "The Centre for Entrepreneurship and Leadership Training and the Centre for Data Science and Certification Courses are listed under Academics. The site's Linkages and Internationalization office and a Visiting Scholar Program page are listed under the Vice-Chancellor's office and Academics respectively, but we did not read them."
+   ],
+   "items": [
+    {
+     "name": "School of Agriculture, Food and Natural Resources",
+     "detail": "Agriculture-related programmes."
+    },
+    {
+     "name": "School of Earth Sciences",
+     "detail": "Earth science programmes."
+    },
+    {
+     "name": "School of Engineering and Engineering Technology",
+     "detail": "Engineering programmes."
+    },
+    {
+     "name": "School of Management Sciences",
+     "detail": "Management programmes."
+    },
+    {
+     "name": "School of Sciences and School of Computing",
+     "detail": "Science and computing programmes."
+    },
+    {
+     "name": "School of Basic Medical and Allied Health Sciences",
+     "detail": "Nursing Science, Medical Laboratory Science and Public Health Science are named in the 2026 admission notice."
+    }
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: university news list (official site, 2026 items)",
+     "url": "https://oaustech.edu.ng/index.php/news/university-news.html"
+    },
+    {
+     "title": "OAUSTECH: 2026/2027 admissions, post-UTME results for Basic Health and Allied Sciences (official site)",
+     "url": "https://oaustech.edu.ng/index.php/item/546-2026-2027-admissions-release-of-oaustech-post-utme-results-for-basic-health-and-allied-sciences.html"
+    },
+    {
+     "title": "OAUSTECH: Our history (official site)",
+     "url": "https://oaustech.edu.ng/index.php/about-us/our-history.html"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official 2026/2027 notice for Nursing Science, Medical Laboratory Science and Public Health Science says the post-UTME results had been released, that candidates should check their scores on the website and their application portal, and that those who met the cut-off had been granted provisional admission. It says they should pay the acceptance fee and medical fee, after which the account is activated for tuition payment, with all payments made in full on or before 16 October 2026 or the provisional admission is revoked. It adds that the notice concerns the School of Health and Allied Sciences only.",
+    "The official site also lists an undergraduate admissions portal, a 2024/2025 screening advert for UTME and Direct Entry candidates, and a postgraduate admission notice for 2026/2027. The circular on resumption says all students, freshers and returning, were to resume for the 2026/2027 session on Monday 16 November 2026. We did not read the full requirements for the other schools, so ask the admissions office for the current subject combinations and cut-off marks."
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: 2026/2027 admissions, post-UTME results for Basic Health and Allied Sciences (official site)",
+     "url": "https://oaustech.edu.ng/index.php/item/546-2026-2027-admissions-release-of-oaustech-post-utme-results-for-basic-health-and-allied-sciences.html"
+    },
+    {
+     "title": "OAUSTECH: Resumption for the 2026/2027 academic session (official circular)",
+     "url": "https://oaustech.edu.ng/index.php/item/550-resumption-dates-for-the-2026-2027-academic-session.html"
+    },
+    {
+     "title": "OAUSTECH: university news list (official site, 2026 items)",
+     "url": "https://oaustech.edu.ng/index.php/news/university-news.html"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not read a fee schedule as text. The health sciences notice tells admitted candidates to pay an acceptance fee, a medical fee and the complete tuition fee by 16 October 2026, but the amounts were not in text we could read, so we give no figure. Ask the Bursar's office in writing for the current schedule for your programme and pay only through the official portal or accounts the university confirms."
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: 2026/2027 admissions, post-UTME results for Basic Health and Allied Sciences (official site)",
+     "url": "https://oaustech.edu.ng/index.php/item/546-2026-2027-admissions-release-of-oaustech-post-utme-results-for-basic-health-and-allied-sciences.html"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official site lists a Sports Unit, a Student Affairs Unit and a Physical Planning and Maintenance office under the Vice-Chancellor's office, and its health sciences notice mentions housing 'for a comfortable and secure living environment' in a list we could not read in full. Wikipedia describes a library on Igbokoda Road with 47,965 volumes of books, which it says is open to students and staff and to the wider community and nearby institutions, and says library users must register.",
+    "The university's news lists a maiden Research and Innovation Fair, ORAIF-2026, planned for 1 December 2026, which the organising chairman, Professor Kehinde Soetan, described as part of the Vice-Chancellor's strategic vision for research capacity and visibility, with a mock exhibition planned for the first week of November. Other 2026 items include a message from the Vice-Chancellor on Mawlid and a headline saying the Vice-Chancellor commended Governor Aiyedatiwa for a 60 per cent subvention increase; we read only the headline of the second. We found no verified information on hostel capacity or fees, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    },
+    {
+     "title": "OAUSTECH: OAUSTECH holds Research and Innovation Fair (official site, ORAIF-2026 on 1 December 2026)",
+     "url": "https://oaustech.edu.ng/index.php/item/543-oaustech-holds-research-innovation-fair.html"
+    },
+    {
+     "title": "OAUSTECH: university news list (official site, 2026 items)",
+     "url": "https://oaustech.edu.ng/index.php/news/university-news.html"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published alumni list on Wikipedia or on a page we could read, so we name none. The university's first matriculation was on 3 March 2011, according to its history, so its graduates are recent. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: Our history (official site)",
+     "url": "https://oaustech.edu.ng/index.php/about-us/our-history.html"
+    },
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Temi Emmanuel Ologunorisa, the fourth substantive Vice-Chancellor. The official news report on the Research and Innovation Fair, planned for 1 December 2026, names him as Vice-Chancellor and describes the fair as part of his strategic vision. The official page for the Vice-Chancellor describes him as a professor of meteorology and climate science at the Federal University of Technology, Akure since 2016, with a first degree in geography from the University of Ibadan in 1988, a master's from the University of Jos in 1991 and a PhD in climatology from the University of Port Harcourt in 2002. It gives his vision as 'Harnessing Blue Economy for Academic Excellence'.",
+    "The same page says he was awarded the 'Scholar of Extraordinary Ability' recognition by the United States Government in 2018; we repeat it as the university's own claim. The page does not give the date, and the official news items we read are not individually dated, so while the 1 December 2026 event places him in office this year, we could not confirm the exact date of the report. Our database also lists him as head."
+   ],
+   "sources": [
+    {
+     "title": "OAUSTECH: The Vice-Chancellor (official site)",
+     "url": "https://oaustech.edu.ng/index.php/management/the-vice-chancellor.html"
+    },
+    {
+     "title": "OAUSTECH: OAUSTECH holds Research and Innovation Fair (official site, ORAIF-2026 on 1 December 2026)",
+     "url": "https://oaustech.edu.ng/index.php/item/543-oaustech-holds-research-innovation-fair.html"
+    },
+    {
+     "title": "OAUSTECH: Our history (official site)",
+     "url": "https://oaustech.edu.ng/index.php/about-us/our-history.html"
+    },
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Okitipupa and Ondo State",
+   "paragraphs": [
+    "OAUSTECH is at Okitipupa, which Wikipedia describes as a town in Ondo State and the headquarters of the Okitipupa Local Government Area, part of the Ikale-speaking nation. The university's coordinates in Wikipedia are about 6.45 degrees north and 4.77 degrees east. Wikipedia says Okitipupa has always been the central town for the Ondo South senatorial district, which includes Okitipupa, Irele, Ilaje, Ese Odo, Odigbo and Ile-Oluji/Okeigbo local governments, because of its amenities.",
+    "On the name, the article says the town was historically called Ode-Idepe, and that Okitipupa comes from the Ikale and Yoruba words Okiti, meaning hilly, and Pupa, meaning red, referring to the relative elevation of the town and the red soil. It says Okitipupa was a district in colonial times before independence in 1960 and that it now has a university, a specialist hospital, several private hospitals, a Magistrate court, a High Court, a Police area command, an army barracks and commercial banks.",
+    "The article says the people of Okitipupa work predominantly in agriculture, with oil palm, rubber and cassava as the main cash crops, and yams, beans, okra, pepper and melon also grown. It says the central market has been a major shopping centre for traders from all of Yorubaland since pre-colonial times, that a modern market was built in 1979 and rebuilt in 2009, and that major industries include the Okitipupa Oil Palm Plc and the now defunct Oluwa Glass factory.",
+    "On the wider Ikale area, Wikipedia says Ikaleland was originally the combination of the present Okitipupa, Irele and Odigbo local governments and part of Ogun Waterside, before the area was split, and that the paramount ruler is the Oba of Abodi of Ikaleland. It lists neighbouring communities of the Okitipupa local government, among them Ode-Erinje, Ikoya, Ode-Aye, Ayila, Igbotako, Ilutitun and Igbodigo. It also says that a large share of the roads in the town were built under the administration of Governor Olusegun Agagu. Separately, Wikipedia says the university was renamed after Governor Agagu in 2020, and that the town is also home to the Okitipupa Local Government headquarters, so a visitor will find the courts, police command and banks in the same town.",
+    "Wikipedia's account of the Ikale origin story links the area to the Benin Kingdom in about 1502, when Oba Esigie, worried about the lack of a male heir, took many wives. It says one of his wives conceived and went into hiding, and the story goes on to explain the founding of the Ikale line. We treat it as a tradition recorded by Wikipedia, not as verified history.",
+    "Ondo State, the article says, was created on 3 February 1976 from the former Western State, is nicknamed the Sunshine State, and is the 18th most populated state and 25th largest by area. It borders Ekiti to the north, Kogi to the north-east, Edo to the east, Delta to the south-east and Ogun to the south-west, with Osun to the north-west, and has an extensive coastline. It has eighteen local government areas, the major ones including Akoko, Akure, Okitipupa, Ondo, Ilaje, Idanre and Owo, and its capital is Akure. The majority of its people are Yoruba, with Ijaw subgroups in the south-eastern swamps close to the Edo state border, and the vast majority are Christian.",
+    "Cocoa production, farming, asphalt mining and coastal activities are part of the state's economy, according to Wikipedia. Lucky Aiyedatiwa was sworn in as Governor on 27 December 2023 after the death of Governor Akeredolu that day. Wikipedia describes the climate as tropical wet and dry, with a yearly temperature of 28.42 degrees Celsius and about 1,711 millimetres of precipitation on about 266 rainy days a year. The state's prominent government universities include the Federal University of Technology Akure, the University of Medical Sciences, Ondo and OAUSTECH."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Okitipupa",
+     "url": "https://en.wikipedia.org/wiki/Okitipupa"
+    },
+    {
+     "title": "Wikipedia: Ondo State",
+     "url": "https://en.wikipedia.org/wiki/Ondo_State"
+    },
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. Wikipedia places the library on Igbokoda Road, and describes Okitipupa as the central town of the Ondo South senatorial district. We have not verified bus or air services to Okitipupa, so ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Olusegun Agagu University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Olusegun_Agagu_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Wikipedia: Okitipupa",
+     "url": "https://en.wikipedia.org/wiki/Okitipupa"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is OAUSTECH?",
+   "a": "In Okitipupa, in the south of Ondo State, south-western Nigeria."
+  },
+  {
+   "q": "Is it a state university?",
+   "a": "Yes. The official history says the Ondo State Government established it, and Wikipedia calls it state-owned."
+  },
+  {
+   "q": "What was it called before?",
+   "a": "Ondo State University of Science and Technology, abbreviated OSUSTECH. Wikipedia says it was renamed after Dr Olusegun Agagu in 2020."
+  },
+  {
+   "q": "When was it established?",
+   "a": "The official site and Wikipedia say 2008. The enabling law was assented to on 27 April 2007, and the first students matriculated on 3 March 2011."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Temi Emmanuel Ologunorisa, the fourth substantive Vice-Chancellor, named in an official report on the 1 December 2026 Research and Innovation Fair."
+  },
+  {
+   "q": "When was he appointed?",
+   "a": "The official history says 17 December 2021. Wikipedia gives other dates, so we use the official account."
+  },
+  {
+   "q": "What schools does it have?",
+   "a": "Agriculture, Food and Natural Resources; Earth Sciences; Engineering and Engineering Technology; Management Sciences; Sciences; Computing; and Basic Medical and Allied Health Sciences."
+  },
+  {
+   "q": "When did classes start?",
+   "a": "The first set of students matriculated on 3 March 2011, according to the official history."
+  },
+  {
+   "q": "When does the 2026/2027 session resume?",
+   "a": "An official circular says all students were to resume on Monday 16 November 2026."
+  },
+  {
+   "q": "What is the payment deadline for admitted health sciences candidates?",
+   "a": "16 October 2026 for acceptance, medical and complete tuition fees, according to the official notice."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not read the amounts, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "Does it have a library?",
+   "a": "Wikipedia says the library is on Igbokoda Road and holds 47,965 volumes."
+  },
+  {
+   "q": "What is Okitipupa known for?",
+   "a": "Wikipedia names oil palm and rubber as major crops, a long-established central market and the Ikale people."
+  },
+  {
+   "q": "What is the weather like?",
+   "a": "Wikipedia describes a tropical wet and dry climate for Ondo State, with about 1,711 millimetres of rain a year."
+  }
+ ]
+}

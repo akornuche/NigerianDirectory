@@ -1,0 +1,294 @@
+{
+ "id": 322,
+ "kind": "university",
+ "name": "Salem University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Salem University, Lokoja at a glance",
+   "paragraphs": [
+    "Salem University, Lokoja, is a private Christian university in Lokoja, the capital of Kogi State in north-central Nigeria. Wikipedia says it was founded by Archbishop Sam Amaga, president of the Salem International Christian Centre, and that the National Universities Commission approved it in 2007. Its official About page gives the founding year as 2009 and says the name comes from the Hebrew word for peace. We therefore have two years for the start, 2007 for approval and 2009 on the university's own page, and our database holds 2007.",
+    "The official address is KM 16 Lokoja-Ajaokuta Road, PMB 1060, Lokoja. Wikipedia says the university is on its only campus, at Jimgbe in Lokoja, where all academic activity takes place and all undergraduates reside. The university's own site states a Christian ethos and says every student is expected to show 'Jesus-centered' conduct, so applicants should read its conduct expectations before applying.",
+    "The About page says the university has five distinct faculties or colleges plus a Centre for Continuing Education and Entrepreneurial Studies, while the site's menu lists seven colleges: Law, Education, Humanities, Basic Medical and Allied Sciences, Information and Communication Technology, Management and Social Sciences, and Natural and Applied Sciences. We treat the menu as the more recent structure. The Wikipedia article called 'Salem University' is about a different, American institution in West Virginia, so we use only the Lokoja article."
+   ],
+   "sources": [
+    {
+     "title": "Salem University: About the university (official site)",
+     "url": "https://salemuniversity.edu.ng/about-salem/"
+    },
+    {
+     "title": "Wikipedia: Salem University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Salem_University,_Lokoja"
+    },
+    {
+     "title": "Salem University: undergraduate course list (official site)",
+     "url": "https://salemuniversity.edu.ng/course/?e-filter-16b6a5c-level=undergraduate"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The official history says Archbishop Sam Amaga received what it calls a mandate in 1988 to raise a generation strong in faith and wisdom. It says the vision first took the form of schools in Port Harcourt: Faith Education Center, a nursery and primary school, and Faith International College, a secondary school, operating since 12 January 1990 under the proprietorship of Salem International Christian Center. The university was then set up by the same proprietor to graduate students of integrity and character.",
+    "Wikipedia says the university was founded by Archbishop Amaga in 2007, received approval from the National Universities Commission in 2007 as part of the expansion of private university education, and is on its only campus at Jimgbe, Lokoja. The About page gives 2009 for the founding. We did not find a page explaining the difference, which may be the gap between the licence and the start of teaching, but we do not assert that.",
+    "The history page records an early professional milestone: the Accounting Department received accreditation from the Institute of Chartered Accountants of Nigeria, with the certificate presented in Lagos on 9 April 2013 by the then ICAN President, Mr Adedoyin Idowu Owolabi.",
+    "The leadership page records that Professor Alewo Johnson Akubo was appointed the fourth Vice-Chancellor by the Governing Council on Saturday 16 January 2021, at its 17th meeting in Abuja, after the tenure of the third Vice-Chancellor, Professor Dorcas Oluwade, and took over on Monday 18 January 2021. In November 2026 the university announced its 8th Convocation Ceremony and a second inaugural lecture, which tells us the convocation series has continued to the present."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Salem University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Salem_University,_Lokoja"
+    },
+    {
+     "title": "Salem University: About the university (official site)",
+     "url": "https://salemuniversity.edu.ng/about-salem/"
+    },
+    {
+     "title": "Salem University: Our history (official site)",
+     "url": "https://salemuniversity.edu.ng/our-history/"
+    },
+    {
+     "title": "Salem University: The Vice-Chancellor, Prof. Alewo Johnson Akubo (official staff page)",
+     "url": "https://salemuniversity.edu.ng/staff/prof-alewo-johnson-akubo/"
+    },
+    {
+     "title": "Salem University: announces 8th Convocation Ceremony (official site, 13 November 2026)",
+     "url": "https://salemuniversity.edu.ng/salem-university-announces-8th-convocation-ceremony/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The site menu lists seven colleges. The undergraduate course list we could read shows twenty programmes, which may be the first page of a longer list, so we give it as the programmes we saw and not as the full catalogue. It includes professional programmes such as Law and Accounting, which the history page says carries ICAN accreditation, and newer fields such as Cybersecurity, Data Science and Information Technology.",
+    "The site also lists postgraduate taught and research programmes. We found no published accreditation table, so confirm the National Universities Commission status of any programme you plan to study before applying."
+   ],
+   "items": [
+    {
+     "name": "Colleges on the site menu",
+     "detail": "Law; Education; Humanities; Basic Medical and Allied Sciences; Information and Communication Technology; Management and Social Sciences; Natural and Applied Sciences."
+    },
+    {
+     "name": "Programmes seen in the undergraduate list (first twenty)",
+     "detail": "Accounting, Biochemistry, Business Administration, Business Education, Computer Science, Computer Science Education, Criminology and Security Studies, Cybersecurity, Data Science, Economics, Educational Management, English and Literary Studies, English Language Education, Entrepreneurship, Geology, Human Anatomy, Human Physiology, Information Technology, International Relations and Diplomacy, and Law (LL.B.)."
+    },
+    {
+     "name": "Other levels",
+     "detail": "Postgraduate taught and postgraduate research programmes are listed on the site; we did not read their names."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Salem University: undergraduate course list (official site)",
+     "url": "https://salemuniversity.edu.ng/course/?e-filter-16b6a5c-level=undergraduate"
+    },
+    {
+     "title": "Salem University: About the university (official site)",
+     "url": "https://salemuniversity.edu.ng/about-salem/"
+    },
+    {
+     "title": "Salem University: Our history (official site)",
+     "url": "https://salemuniversity.edu.ng/our-history/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official how-to-apply page says candidates browse the course catalogue, fill in an admission interest form, pay a non-refundable application processing fee, receive the full admission form by email, and return it with the required documents. It names two undergraduate routes. For 100 Level, an applicant needs at least five O'Level credits in not more than two sittings in WASC, GCE, NECO or equivalent, and awaiting results are accepted. For Direct Entry into 200 Level, the page lists A Level, IJMB, OND or NCE in the relevant course.",
+    "Both undergraduate routes also ask for a letter of sponsorship stating commitment to pay the prescribed fees and a reference letter from a spiritual mentor vouching for the applicant's character. Postgraduate applicants meet the general requirements and supply two reference letters from academics. The page does not mention a JAMB score, so ask the admissions office whether UTME registration is required for your programme. Use the admission portal named on the official site and pay only to accounts the university confirms."
+   ],
+   "sources": [
+    {
+     "title": "Salem University: How to apply (official site)",
+     "url": "https://salemuniversity.edu.ng/how-to-apply/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The official fees page is headed 'Detailed breakdown of fee payments for the 2026/2027 academic session for both new applicants and returning students', but the amounts did not load as readable text for our tools, so we give no tuition figure. It does state policies: fees are non-refundable, an overpayment is credited to the student's account and reconciled at graduation, students must complete course registration within the first three weeks of resumption and registration depends on full payment, and a late registration fee of 5 per cent applies after the three weeks.",
+    "Ask the Bursar's office in writing for the current schedule for your programme and pay only into an account confirmed on the official site."
+   ],
+   "sources": [
+    {
+     "title": "Salem University: Fees and funding, 2026/2027 session (official site)",
+     "url": "https://salemuniversity.edu.ng/fees-funding/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the Jimgbe campus is the university's only campus and that all undergraduates live there, so there is no commuting option for undergraduates as described. The official About page lists values it expects of students, among them godliness, self-worth, accountability, diligence, integrity and synergy, and describes a Christian ethos guiding every aspect of operations. The site also offers student pages for a portal and an admissions portal, which we did not enter.",
+    "Recent events listed on the official site include the 8th Convocation Ceremony on Thursday 26, Friday 27 and Sunday 29 November 2026, with the convocation lecture and certificates at the Salem University Auditorium and a thanksgiving service at the Chapel of Peace, and a Second Inaugural Lecture on Thursday 3 December 2026 by Professor Igonoh Joshua A. of the College of Law. We found no verified information on hostel capacity or accommodation fees, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Salem University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Salem_University,_Lokoja"
+    },
+    {
+     "title": "Salem University: About the university (official site)",
+     "url": "https://salemuniversity.edu.ng/about-salem/"
+    },
+    {
+     "title": "Salem University: announces 8th Convocation Ceremony (official site, 13 November 2026)",
+     "url": "https://salemuniversity.edu.ng/salem-university-announces-8th-convocation-ceremony/"
+    },
+    {
+     "title": "Salem University: to hold second inaugural lecture (official site, 8 November 2026)",
+     "url": "https://salemuniversity.edu.ng/salem-university-to-hold-second-inaugural-lecture/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published alumni list on Wikipedia or on a page we could read, so we name none. The official event notices invite alumni to convocation but do not name any. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Salem University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Salem_University,_Lokoja"
+    },
+    {
+     "title": "Salem University: announces 8th Convocation Ceremony (official site, 13 November 2026)",
+     "url": "https://salemuniversity.edu.ng/salem-university-announces-8th-convocation-ceremony/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor named on the university's site is Professor Alewo Johnson Akubo, a professor of Development Sociology who the staff page says took over on Monday 18 January 2021. It records that he had been Deputy Vice-Chancellor, Dean of the College of Management and Social Sciences and a member of the Governing Council before his appointment. The site's current navigation still labels his page 'The Vice Chancellor', but the page itself is a 2021 biography and carries no 2026 date.",
+    "We did not find a page dated within the last twelve months that names the Vice-Chancellor. The November 2026 convocation notice names the Chancellor, Dr Sam Amaga, on behalf of the Board of Trustees, Council, Management, Senate, faculty, staff and students, but does not name a Vice-Chancellor. Confirm the current officeholder with the university before citing him."
+   ],
+   "sources": [
+    {
+     "title": "Salem University: The Vice-Chancellor, Prof. Alewo Johnson Akubo (official staff page)",
+     "url": "https://salemuniversity.edu.ng/staff/prof-alewo-johnson-akubo/"
+    },
+    {
+     "title": "Salem University: announces 8th Convocation Ceremony (official site, 13 November 2026)",
+     "url": "https://salemuniversity.edu.ng/salem-university-announces-8th-convocation-ceremony/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Lokoja and Kogi State",
+   "paragraphs": [
+    "Salem University is in Lokoja, the capital of Kogi State. Wikipedia says the city lies at the confluence of the Niger and Benue rivers, about 7.8 degrees north of the equator, roughly 165 kilometres south-west of Abuja and 390 kilometres north-east of Lagos as the crow flies. Its suburbs include Felele, Adankolo, Otokiti and Ganaja, and it has three major markets: New Market, Old Market and Kpata Market. The article puts the city's population at an estimated 90,000 in 2007 and says it is a trade centre for agricultural products because of its river position and its closeness to Abuja.",
+    "Of Lokoja's origins, Wikipedia says the name is explained in two ways: in Oworo Yoruba, Ilu Oke Oja, meaning the market settlement on the hill, and among the Hausa, Loko Ja, 'a red corner', said to have been named by the Emir of Zazzau. The area was inhabited for hundreds of years before Europeans came, with Nupe groups from Gbara near Bida believed to be among the earliest settlers, at Mount Patti. The Bassa Nge, the Oworo Yoruba and the Nupe are indigenous to the area, and Hausa, Ebira, Igala, Igbo, Edo and Tiv settlers are more recent.",
+    "The modern settlement was established in 1857 by the British explorer William Balfour Baikie on the site of an earlier model farm from the failed Niger expedition of 1841. Lokoja was listed as a second-class township by the 1917 township ordinance, served as capital of the British Northern Nigeria Protectorate, and remained a convenient administrative town after the amalgamation of 1914, when Sir Frederick Lugard governed from it. Landmarks listed in the article include the Bishop Crowther LGEA Primary School, regarded as the first primary school in Northern Nigeria, Lord Lugard's rest room on Mount Patti and the spot where the Royal Niger Company flag was lowered in 1900.",
+    "Today the city is home to Kogi State Polytechnic and Federal University Lokoja, besides Salem. Present-day Lokoja is ruled by the Maigari of Lokoja and 12 Hakimi, each group with its own sphere of control, according to Wikipedia.",
+    "Kogi State is in the North Central region. Wikipedia says it borders Ekiti and Kwara to the west, the Federal Capital Territory to the north, Nasarawa to the north-east, Niger to the north-west, Edo and Ondo to the south-west, Anambra and Enugu to the south-east, and Benue to the east. It is the thirteenth largest state by area and twentieth most populous, with an estimated 4.5 million people in 2016, and lies in the tropical Guinean forest-savanna mosaic. The Ebira, Gbagyi, Nupe and Oko live in the centre, the Igala and Bassa in the east and the Yoruba subgroups in the west. About 45 per cent of the population is Muslim, 40 per cent Christian and 15 per cent traditional religion followers.",
+    "The state has annual rainfall of 1,100 to 1,300 millimetres. The rainy season runs from April to October and the dry season from November to March, and the dry season is dusty and cold because the north-easterly winds bring harmattan. In October 2022 the state suffered one of its worst floods, which, the governor said, hit nine local government areas bordering the Niger and Benue rivers, including Lokoja. Mineral resources include coal, limestone, iron, petroleum and tin, and the state is home to the Ajaokuta Steel Company and the Obajana Cement Factory. Wikipedia lists tourist attractions such as Mount Patti, the confluence of the Niger and Benue, Lugard House and the World War Cenotaph.",
+    "For travel, Wikipedia notes that the proximity of the federal capital means Abuja International Airport serves as the air gateway to the state, and that the Ajaokuta-Itobe Bridge, 2,890 metres long, was built across the Niger in 1985."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Lokoja"
+    },
+    {
+     "title": "Wikipedia: Kogi State",
+     "url": "https://en.wikipedia.org/wiki/Kogi_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. The address is KM 16 Lokoja-Ajaokuta Road, Lokoja, and Wikipedia places the campus at Jimgbe. Wikipedia says Abuja International Airport is the gateway for air travel to Kogi State and that Lokoja is about 165 kilometres from Abuja in a straight line. We have not verified road, bus or shuttle options, so ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "Salem University: About the university (official site)",
+     "url": "https://salemuniversity.edu.ng/about-salem/"
+    },
+    {
+     "title": "Wikipedia: Salem University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Salem_University,_Lokoja"
+    },
+    {
+     "title": "Wikipedia: Kogi State",
+     "url": "https://en.wikipedia.org/wiki/Kogi_State"
+    },
+    {
+     "title": "Wikipedia: Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Lokoja"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Salem University?",
+   "a": "In Lokoja, Kogi State, at KM 16 Lokoja-Ajaokuta Road. Wikipedia places its only campus at Jimgbe."
+  },
+  {
+   "q": "Is it a private university?",
+   "a": "Yes. Wikipedia describes it as a private Christian university founded by Archbishop Sam Amaga."
+  },
+  {
+   "q": "When was it founded?",
+   "a": "Wikipedia says approval in 2007; the official About page says founded in 2009."
+  },
+  {
+   "q": "Is this the same as Salem University in West Virginia?",
+   "a": "No. Wikipedia's 'Salem University' article is about a different institution in the United States."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The site names Professor Alewo Johnson Akubo, appointed in January 2021. We found no 2026 dated page confirming him."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "Dr Sam Amaga, named in the November 2026 convocation notice."
+  },
+  {
+   "q": "What colleges does it have?",
+   "a": "The site menu lists Law, Education, Humanities, Basic Medical and Allied Sciences, Information and Communication Technology, Management and Social Sciences, and Natural and Applied Sciences."
+  },
+  {
+   "q": "What are the entry requirements?",
+   "a": "At least five O'Level credits in not more than two sittings for 100 Level, a sponsorship letter and a reference letter from a spiritual mentor, according to the how-to-apply page."
+  },
+  {
+   "q": "Does it admit Direct Entry candidates?",
+   "a": "Yes, to 200 Level with A Level, IJMB, OND or NCE in the relevant course."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not read the amounts, so we give no figure. The fees page says fees are non-refundable and a 5 per cent late registration fee applies after three weeks."
+  },
+  {
+   "q": "When is the 8th convocation?",
+   "a": "The notice dated 13 November 2026 gives 26, 27 and 29 November 2026."
+  },
+  {
+   "q": "Do undergraduates live on campus?",
+   "a": "Wikipedia says all undergraduate students reside on the campus."
+  },
+  {
+   "q": "Is Accounting accredited by ICAN?",
+   "a": "The history page says the Accounting Department received ICAN accreditation, with a certificate presented on 9 April 2013."
+  },
+  {
+   "q": "What is Lokoja known for?",
+   "a": "Wikipedia notes it lies at the confluence of the Niger and Benue rivers and was a capital of the British Northern Nigeria Protectorate."
+  }
+ ]
+}

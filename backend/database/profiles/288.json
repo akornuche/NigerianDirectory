@@ -1,0 +1,290 @@
+{
+ "id": 288,
+ "kind": "university",
+ "name": "Kwara State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Kwara State University at a glance",
+   "paragraphs": [
+    "Kwara State University, known as KWASU, is a public state university at Malete in Kwara State, north-central Nigeria. Its official history says it is owned by the Kwara State Government and its tagline, on the official admission pages, is 'the Green University for Community Development and Entrepreneurship'. Wikipedia says it was designed as more than a typical university, with a Director for Community Development who mobilises the host community and assesses its needs, and describes it as a research university.",
+    "The structure has changed fast. The official history says the university currently has one College of Health Sciences, one School of Postgraduate Studies and 13 faculties, and that it has graduated thirteen sets of first-degree students and ten sets of postgraduate students. Wikipedia's older text says about 60 departments across 11 faculties and calls it the 77th university accredited by the National Universities Commission, while the official history calls it the 34th state-owned and 95th university licensed to operate in Nigeria. We use the official figures and treat the Wikipedia counts as out of date.",
+    "The official About page says the campus is home to over 30,000 students, and the Admissions Office says the university now admits over 10,548 students a year, up from an initial quota of 500. Both figures are the university's own and undated, so treat them as indicative."
+   ],
+   "sources": [
+    {
+     "title": "KWASU: History (official site)",
+     "url": "https://kwasu.edu.ng/history/"
+    },
+    {
+     "title": "Wikipedia: Kwara State University",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State_University"
+    },
+    {
+     "title": "KWASU: Admissions Office (official site)",
+     "url": "https://kwasu.edu.ng/admissions-office/"
+    },
+    {
+     "title": "KWASU: About KWASU (official site, undated)",
+     "url": "https://kwasu.edu.ng/about-kwasu/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the journey began on 11 July 2007, when Governor Bukola Saraki inaugurated a planning committee under a former governor of Kwara State, Alhaji Mohammed Shaaba Lafiagi. The official history says the bill establishing the university was signed into law on 24 December 2008, and that the certificate and instrument to operate were obtained from the National Universities Commission on 9 February 2009. It says academic operations began in October 2009, with lectures starting in December 2009.",
+    "Wikipedia says the pioneer Vice-Chancellor, Professor Abdul Rasheed Na'Allah, who had chaired the African American Studies Department at Western Illinois University, assumed office on 28 July 2009. It says the first convocation was held on 1 June 2013, when the KWASU Alumni Association was inaugurated with Oyinloye Damilare Peter as pioneer President. The official history adds that the Faculty of Engineering and Technology was created in 2010 as the sixth faculty and that postgraduate programmes began in the 2014/2015 session with the establishment of the School of Postgraduate Studies.",
+    "In 2019, according to the official history, the university moved from a collegiate system to faculties, and in 2020 the Faculty of Law, the seventh faculty, was accredited by the National Universities Commission and the Council for Legal Education. In July 2019, Wikipedia says, the university honoured its outgoing Vice-Chancellor by commissioning a library named for former President Muhammadu Buhari, which it describes as judged the best library in West Africa at that time; we repeat this as Wikipedia's claim.",
+    "The health sciences expansion is recent. The official history says the Faculty of Basic Medical Sciences began operations in 2022 after the National Universities Commission approved a Medicine and Surgery programme, the Faculty of Allied Health Sciences was carved out in 2024, and on 30 May 2024 Governor AbdulRahman AbdulRazaq signed the Kwara State University Teaching Hospital Law, converting the Ilorin General Hospital into a teaching hospital. It records that the Medical and Dental Council of Nigeria allowed the MBBS programme to start clinical training on 17 March 2026.",
+    "Other changes the history lists are the splitting of the Faculty of Humanities, Management and Social Sciences into a Faculty of Arts and a Faculty of Management and Social Sciences in March 2023, the founding of the Faculty of Environmental Sciences at the Osi campus in 2024/2025, and the move of the Faculty of Agriculture and Veterinary Sciences to the Ilesha-Baruba campus in 2025, which it says completed the three-campus vision."
+   ],
+   "sources": [
+    {
+     "title": "KWASU: History (official site)",
+     "url": "https://kwasu.edu.ng/history/"
+    },
+    {
+     "title": "Wikipedia: Kwara State University",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State_University"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official site links a College of Health Sciences, whose faculties include Basic Medical Sciences and Allied Health Sciences, and faculties of Agriculture, Arts, Education, Engineering and Technology, Environmental Sciences, Information and Communication Technology, Law, Management and Social Sciences, and Pure and Applied Sciences. It also lists a Business School, a Centre for Basic and Advanced Studies, a top-up degree or HND conversion programme and an ecological research centre.",
+    "In 2026 Tribune reported that the National Universities Commission approved the full-time take-off of 24 new programmes, 14 undergraduate and 10 postgraduate, from the 2026/2027 session, in a letter to the Vice-Chancellor signed by the Director of Academic Planning, Abubakar Girei. The undergraduate programmes it named include Architecture, Quantity Surveying, Surveying and Geoinformatics, Nursing Science, several Education degrees, Insurance and Risk Management, Community Health Science and Computer, Industrial and Production, and Biomedical Engineering. Postgraduate approvals include Fine and Applied Arts, Performing Arts, Linguistics and PhDs in Food Science and Technology, Hospitality and Tourism Management, Public Administration and Mass Communication."
+   ],
+   "items": [
+    {
+     "name": "College of Health Sciences",
+     "detail": "Faculties of Basic Medical Sciences, Allied Health Sciences and, according to the official history, Basic Clinical Sciences and Clinical Sciences."
+    },
+    {
+     "name": "Engineering, ICT and sciences",
+     "detail": "Faculties of Engineering and Technology, Information and Communication Technology, and Pure and Applied Sciences."
+    },
+    {
+     "name": "Arts, education, law and management",
+     "detail": "Faculties of Arts, Education, Law, and Management and Social Sciences."
+    },
+    {
+     "name": "Agriculture and environment",
+     "detail": "Faculty of Agriculture and Veterinary Sciences at Ilesha-Baruba and Faculty of Environmental Sciences at Osi."
+    },
+    {
+     "name": "Other units",
+     "detail": "School of Postgraduate Studies, Business School and the top-up degree or HND conversion programme."
+    }
+   ],
+   "sources": [
+    {
+     "title": "KWASU: Undergraduate studies, 2026/2027 pre-admission registration and screening (official site)",
+     "url": "https://kwasu.edu.ng/undergraduates-studies/"
+    },
+    {
+     "title": "KWASU: History (official site)",
+     "url": "https://kwasu.edu.ng/history/"
+    },
+    {
+     "title": "Tribune Online: NUC approves 24 new programmes for KWASU (2026/2027 session)",
+     "url": "https://tribuneonlineng.com/nuc-approves-24-new-programmes-for-kwasu/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Admissions Office page says admission follows the UTME conducted by JAMB, that the university sets an institutional cut-off mark and tells JAMB, and that programme cut-off marks are approved by the Admissions Committee and the Senate. A post-UTME screening advertisement is made, admission recommendations begin once registration closes, and successful candidates pay acceptance fees and are updated on JAMB CAPS so they can accept the admission and print their letters. The office is at the Engineering Block, beside the security post, and the site lists a registrar's email address.",
+    "The undergraduate studies page carries a 2026/2027 Undergraduate Pre-Admission Registration and Screening Exercise notice, which says candidates must pay a non-refundable screening fee. The amount did not load in the text we retrieved, so we do not give it. We did not read the cut-off marks or subject combinations, so check the current notice on the official site."
+   ],
+   "sources": [
+    {
+     "title": "KWASU: Admissions Office (official site)",
+     "url": "https://kwasu.edu.ng/admissions-office/"
+    },
+    {
+     "title": "KWASU: Undergraduate studies, 2026/2027 pre-admission registration and screening (official site)",
+     "url": "https://kwasu.edu.ng/undergraduates-studies/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a readable fee schedule, so we give no tuition figure. The only fee we know exists is the non-refundable screening fee in the 2026/2027 notice, whose amount we could not read, and an acceptance fee that the Admissions Office says successful candidates pay. As a state university it may charge indigenes and non-indigenes differently, but we found no statement of a rule, so we do not claim one. Ask the Bursar's office in writing and pay only through the official portal."
+   ],
+   "sources": [
+    {
+     "title": "KWASU: Admissions Office (official site)",
+     "url": "https://kwasu.edu.ng/admissions-office/"
+    },
+    {
+     "title": "KWASU: Undergraduate studies, 2026/2027 pre-admission registration and screening (official site)",
+     "url": "https://kwasu.edu.ng/undergraduates-studies/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the university was designed as a multi-campus institution with three campuses: the main campus at Malete, which houses the Senate Building, the main library and the faculties of Pure and Applied Sciences, Information and Communication Technology, Education, Basic Medical Sciences, Engineering and Technology, Management and Social Sciences, Law and Arts; the Osi campus in Ekiti Local Government Area, intended for the Faculty of Environmental Sciences; and the Ilesha Baruba campus in Baruten Local Government Area for the Faculty of Agriculture. The official history says the Faculty of Environmental Sciences opened at Osi in 2024/2025 and Agriculture moved to Ilesha-Baruba in 2025.",
+    "Wikipedia records that the Senate building was named for the late Vice-Chancellor Professor Muhammed Mustapha Akanbi, SAN, on 6 August 2024. The official site lists a Career Services unit, a University Health Services unit and an ecological research centre. We found no verified information on hostels or their cost, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwara State University",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State_University"
+    },
+    {
+     "title": "KWASU: History (official site)",
+     "url": "https://kwasu.edu.ng/history/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia says the KWASU Alumni Association was inaugurated at the first convocation on 1 June 2013, with Oyinloye Damilare Peter as pioneer President. We found no published list of notable graduates, so we name none. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwara State University",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Shaykh-Luqman Alade Jimoh. The official site says Governor AbdulRahman AbdulRazaq named him substantive Vice-Chancellor on Tuesday 11 June 2024, after a screening by the Governing Council in which he came first, and that he became the third substantive Vice-Chancellor. Until then he had been Acting Vice-Chancellor, and before that Deputy Vice-Chancellor from 2020 to 2022. Within the last twelve months, the official site reports him presenting the 2025 Best Researcher and Best Staff awards at the 66th regular Senate meeting on Wednesday 22 April 2026, and Tribune's 2026 report on the NUC's new programme approval names him as the recipient of the letter.",
+    "Our database lists him as 'Ag.', for acting. The official appointment of 11 June 2024 makes that out of date, so we propose changing the record. The official profile also describes him as an international scholar of Islamic studies and a former best graduating student of the Department of Religions at the University of Ilorin in 1988."
+   ],
+   "sources": [
+    {
+     "title": "KWASU: Kwara Governor appoints Prof. Jimoh as KWASU VC (official site, 11 June 2024)",
+     "url": "https://kwasu.edu.ng/kwara-governor-appoints-prof-jimoh-as-kwasu-vc/"
+    },
+    {
+     "title": "KWASU: V.C. Shaykh-Luqman Jimoh presented the awards of Best Researcher and Best Staff (official site, 22 April 2026 Senate meeting)",
+     "url": "https://kwasu.edu.ng/v-c-shaykh-luqman-jimoh-presented-the-awards-of-best-researcher-and-best-staff/"
+    },
+    {
+     "title": "Tribune Online: NUC approves 24 new programmes for KWASU (2026/2027 session)",
+     "url": "https://tribuneonlineng.com/nuc-approves-24-new-programmes-for-kwasu/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Malete and Kwara State",
+   "paragraphs": [
+    "KWASU is at Malete in Kwara State. We found no Wikipedia article on Malete, so we do not give its population or local government; Wikipedia places the university's main campus there and gives coordinates of about 8.72 degrees north and 4.48 degrees east. The official page describes Malete as a vibrant city in western Nigeria, though the state is north-central by the usual classification.",
+    "Kwara State, says Wikipedia, is in north-central Nigeria. It borders Kogi to the east for 188 kilometres, Niger to the north for 400 kilometres, mostly across the Niger River and Lake Jebba, and Ekiti, Osun and Oyo to the south, with its western border forming part of the international border with Benin for 277 kilometres. The capital is Ilorin. It is the ninth largest state by area but the sixth least populous, with an estimated 3.2 million people in 2016, and an estimate of 3,390,330 as of July 2024. It is split between the West Sudanian savanna in the east and the Guinean forest-savanna mosaic in the rest.",
+    "On history, Wikipedia says most of the area was part of the Oyo Empire, with parts of the west in the Borgu kingdoms of the Bariba, Boko and Bissa and the Nupe Kingdom from 1531 to 1835, and that in the mid-1800s the Fulani jihad annexed parts of it and placed it under the Gwandu sphere of the Sokoto Caliphate. Kwara State was created on 27 May 1967, when General Yakubu Gowon's government split the four regions into 12 states, as the former Ilorin and Kabba provinces. It was first named West Central State, then Kwara, a Hausa local name for the River Niger. The state has since shrunk: on 13 February 1976 the Idah and Dekina area was merged into Benue State, and on 27 August 1991 five local governments went to the new Kogi State and Borgu to Niger State.",
+    "The Kwara State Government names the Yoruba, Nupe, Bariba and Fulani as principal groups, according to Wikipedia, which also cites Britannica describing most inhabitants as chiefly Yoruba, Nupe, Busa and Baatonun. The article says Christianity, Islam and traditional religions coexist, and that Britannica reports most inhabitants are Muslim. The state economy is based on agriculture, mainly coffee, cotton, groundnut, cocoa, oil palm and kola nut, with services concentrated in Ilorin and livestock herding. Minerals include tourmaline and tantalite.",
+    "For climate the article gives a tropical wet and dry or savanna climate at an elevation of about 287 metres, with a yearly average temperature of 29.54 degrees Celsius. Tourist attractions it lists include the Esie Museum, the Owu waterfalls, the Imoleboja Rock Shelter and Sobi Hill, the largest landform in Ilorin.",
+    "On government, Wikipedia says the first Governor of Kwara State was David Bamigboye and that Governor AbdulRahman AbdulRazaq was sworn in on 29 May 2019 as the fourth democratic governor. It names Ilorin and Offa as the major populated local governments, and says the state has promoted technology through the Ilorin Innovation Hub, which hosted its first Demo Day in 2026 to showcase startups from its incubation and acceleration programmes, an event the article links to the hub's first anniversary. The state has five approved polytechnics, according to the same article.",
+    "Besides KWASU, the state has the federal University of Ilorin and seven private universities, among them Al-Hikmah, Landmark, Summit, Offa Crown Hill and the University of Offa. Ilorin Airport is described as a hub for domestic and international flights and cargo, and the A1 highway runs north from Ibadan via Ilorin and Bode Sadu to cross the Niger at Jebba by a four-lane bridge, while the A7 runs north-west from Ilorin towards Benin. The article also records a boat accident on 12 June 2023 on the Niger near Pategi in which at least 108 people died, which is a reminder to check transport safety on rivers."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwara State",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State"
+    },
+    {
+     "title": "Wikipedia: Kwara State University",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State_University"
+    },
+    {
+     "title": "KWASU: About KWASU (official site, undated)",
+     "url": "https://kwasu.edu.ng/about-kwasu/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. Wikipedia places the main campus at Malete and describes Ilorin Airport and the A1 highway through Ilorin as the main air and road links in the state. We have not verified buses or taxis from Ilorin to Malete, so ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwara State University",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State_University"
+    },
+    {
+     "title": "Wikipedia: Kwara State",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is KWASU?",
+   "a": "At Malete in Kwara State, north-central Nigeria, according to Wikipedia."
+  },
+  {
+   "q": "Is it a state university?",
+   "a": "Yes. The official history says it is owned by the Kwara State Government."
+  },
+  {
+   "q": "When was it established?",
+   "a": "The enabling law was signed on 24 December 2008 and the NUC certificate dated 9 February 2009, according to the official history. Academic operations began in October 2009."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "The official history says one College of Health Sciences, one School of Postgraduate Studies and 13 faculties."
+  },
+  {
+   "q": "How many campuses does it have?",
+   "a": "Three: Malete, Osi and Ilesha-Baruba, according to Wikipedia and the official history."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Shaykh-Luqman Alade Jimoh, appointed substantive Vice-Chancellor on 11 June 2024 and shown presenting awards on 22 April 2026."
+  },
+  {
+   "q": "Does KWASU offer medicine?",
+   "a": "The official history says the MBBS programme began in 2022 and that the Medical and Dental Council of Nigeria allowed it to start clinical training on 17 March 2026."
+  },
+  {
+   "q": "Are there new programmes?",
+   "a": "Tribune reported that the NUC approved 24 new programmes, 14 undergraduate and 10 postgraduate, from the 2026/2027 session."
+  },
+  {
+   "q": "How are students admitted?",
+   "a": "Through JAMB UTME, then post-UTME screening, according to the Admissions Office page."
+  },
+  {
+   "q": "How many students are admitted each year?",
+   "a": "The Admissions Office says over 10,548, up from an initial quota of 500. The figure is undated."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a readable schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "When was the first convocation?",
+   "a": "1 June 2013, according to Wikipedia."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Professor Abdul Rasheed Na'Allah, who assumed office on 28 July 2009, according to Wikipedia."
+  },
+  {
+   "q": "What is the climate in Kwara State?",
+   "a": "Wikipedia describes a tropical wet and dry climate with a yearly average temperature of about 29.5 degrees Celsius."
+  }
+ ]
+}

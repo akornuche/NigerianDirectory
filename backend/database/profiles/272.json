@@ -1,0 +1,291 @@
+{
+ "id": 272,
+ "kind": "university",
+ "name": "Federal University, Wukari",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University Wukari at a glance",
+   "paragraphs": [
+    "Federal University Wukari, known as FUW, is a federal university in Wukari, Taraba State, in north-eastern Nigeria. Its official page gives the address as PMB 1020, Katsina-Ala Road, Wukari. Wikipedia says it was established in 2011 by the Federal Government under President Goodluck Jonathan as one of nine universities set up at the time.",
+    "The official site menu lists faculties and colleges including Management Science, Allied Health Sciences, Basic Medical Sciences, Basic Clinical Sciences and Clinical Sciences, along with a remedial programme and undergraduate and postgraduate admission pages. Wikipedia's older text says the university has six faculties comprising 25 departments. We found no current official count of students, so we give none.",
+    "Do not confuse it with Kwararafa University, also in Wukari, which is a separate institution with its own page on this site."
+   ],
+   "sources": [
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    },
+    {
+     "title": "FUW: Home page and menu (official site, retrieved December 2026)",
+     "url": "https://fuwukari.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University, Wukari",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Wukari"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The official About page says the Federal Ministry of Education proposed federal tertiary institutions in states that lacked them, and that on 10 November 2010 the Federal Executive Council approved twelve new universities on grounds of equity and access, with nine to start in the first phase. A committee led by Professor Julius Okojie planned the take-off, sites were identified with state government support, and the Council approved 1.5 billion naira per university from the Education Trust Fund. FUW was among the nine. On 7 February 2011 President Jonathan appointed Vice-Chancellors and Registrars, who were inducted on 9 February 2011.",
+    "Wikipedia names the pioneer Vice-Chancellor as Professor Geoffery Okogba, who served from 2012 to 2016, followed by Professor Abubakar Kundiri, appointed in March 2016, under whom the article says most courses became accredited. It says Professor Jude Rabo, a veterinary professor, was announced the winner of a selection process in January 2021 to succeed Professor Abubakar Musa Kundiri. It also says Webometrics ranked the university 87th in Nigeria as of January 2020, a figure we repeat only as the article's own.",
+    "The most recent milestone on the official site is the combined 8th and 9th convocation, scheduled for Saturday 29 November 2025 at the HRH Alhaji Dr Adamu Baba Yunusa Convocation Square, with a press briefing the day before at the University Senate Chamber, followed by a convocation lecture and the commissioning of strategic projects."
+   ],
+   "sources": [
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Federal University, Wukari",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Wukari"
+    },
+    {
+     "title": "FUW: 8th and 9th combined convocation ceremony (official site, for 29 November 2025)",
+     "url": "https://fuwukari.edu.ng/convocation-2025-news"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official menu names the Faculties of Allied Health Sciences, Basic Medical Sciences, Basic Clinical Sciences and Clinical Sciences, a Management Science faculty and a College. Wikipedia lists a Faculty of Agriculture and Life Sciences and a Faculty of Humanities, Management and Social Sciences among six faculties with 25 departments. The two lists differ, so we do not map departments to faculties and we do not list courses.",
+    "The Taraba State article lists higher institutions in the state, among them the Federal Polytechnic at Bali, Federal University Wukari, Kwararafa University at Wukari, Taraba State University, the College of Education at Zing, the Taraba State College of Health Technology at Takum and Taraba State Polytechnic at Suntai.",
+    "The official site also links a remedial programme and a postgraduate page, and the university runs separate undergraduate and postgraduate portals. For the programmes currently open to applicants, check the official admission and academics pages."
+   ],
+   "items": [
+    {
+     "name": "Health and medical faculties",
+     "detail": "Allied Health Sciences, Basic Medical Sciences, Basic Clinical Sciences and Clinical Sciences, as named on the official menu."
+    },
+    {
+     "name": "Management Science",
+     "detail": "Listed on the official menu."
+    },
+    {
+     "name": "Remedial programme",
+     "detail": "Listed on the official menu."
+    },
+    {
+     "name": "Wikipedia's older list",
+     "detail": "Six faculties with 25 departments, including Agriculture and Life Sciences, and Humanities, Management and Social Sciences."
+    }
+   ],
+   "sources": [
+    {
+     "title": "FUW: Home page and menu (official site, retrieved December 2026)",
+     "url": "https://fuwukari.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University, Wukari",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Wukari"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official admission page tells applicants to fill out the online application form, upload the required documents, and wait for confirmation by email or text message. The About page's FAQ says each department has its own entry requirements, that the cut-off mark depends on the course, and that applicants should consult JAMB for details. It also says admitted students qualify for the student loan and that the university has several hostels, which is the university's own statement.",
+    "A Registrar's memo dated Monday 12 January 2026 told all newly admitted students for the 2025/2026 session that registration was open, after the early completion of admission processes. We did not find a readable notice for the 2026/2027 session, and we give no cut-off mark."
+   ],
+   "sources": [
+    {
+     "title": "FUW: Home page and menu (official site, retrieved December 2026)",
+     "url": "https://fuwukari.edu.ng/"
+    },
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    },
+    {
+     "title": "FUW: Registrar's memo to newly admitted students, 12 January 2026 (official site, PDF)",
+     "url": "https://fuwukari.edu.ng/wp-content/uploads/2026/01/MEMO-TO-ALL-NEWLY-ADMITTED-STUDENTS.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a readable fee schedule, so we give no tuition figure. The official About page's FAQ says admitted students qualify for the student loan. Ask the Bursar's office in writing and keep the receipt."
+   ],
+   "sources": [
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official site lists University Health Services and Counselling and Psychological Services pages, and a campus jobs page. The convocation notice names a Convocation Square named for HRH Alhaji Dr Adamu Baba Yunusa and a University Senate Chamber. The About FAQ says the university has a number of hostels for students. We found no verified information on how many beds they hold or what they cost, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "FUW: Home page and menu (official site, retrieved December 2026)",
+     "url": "https://fuwukari.edu.ng/"
+    },
+    {
+     "title": "FUW: 8th and 9th combined convocation ceremony (official site, for 29 November 2025)",
+     "url": "https://fuwukari.edu.ng/convocation-2025-news"
+    },
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. Wikipedia names none either. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University, Wukari",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Wukari"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Benjamin Kefas, whom the official site calls Professor Benjamin Kefas Aten. The official page says the Governing Council approved his appointment as the fourth substantive Vice-Chancellor, and describes him as a scholar in pharmacology and molecular medicine with experience at Ahmadu Bello University, Vrije Universiteit Brussel and the National Institutes of Health. The page carries no date in our copy.",
+    "Myschoolnews reports that the Pro-Chancellor and Chairman of the Governing Council, Professor Lysa Ade Bello, announced the appointment on Monday 9 February 2026, after an emergency meeting at the secretariat of the Committee of Vice-Chancellors of Nigerian Universities in Abuja, and that he will serve a single, non-renewable five-year term. The official convocation notice for November 2025 still names Professor Jude Sammani Rabo as Vice-Chancellor, so the change came after that date. That matches our database, which lists Professor Benjamin Kefas. We found no official page recording the handover day, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "FUW: Governing Council approves appointment of Professor Benjamin Kefas Aten as new Vice-Chancellor (official site, undated)",
+     "url": "https://fuwukari.edu.ng/vc-appointment"
+    },
+    {
+     "title": "Myschoolnews: Prof. Benjamin Kefas appointed substantive Vice-Chancellor of Federal University Wukari (news site, announced 9 February 2026)",
+     "url": "https://myschoolnews.ng/prof-benjamin-kefas-appointed-substantive-vice-chancellor-of-federal-university-wukari"
+    },
+    {
+     "title": "FUW: 8th and 9th combined convocation ceremony (official site, for 29 November 2025)",
+     "url": "https://fuwukari.edu.ng/convocation-2025-news"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Wukari and Taraba State",
+   "paragraphs": [
+    "FUW is in Wukari, which Wikipedia calls a city and local government area in Taraba State. The article says the Donga River flows through the area, that the Benue River forms a boundary with Nasarawa State to the north-west, and that the area covers 4,308 square kilometres with 241,546 people at the 2006 census. It lists ten wards: Akwana, Avyi, Bantaje, Chonku, Hospital, Jibu, Kente, Puje, Rafin Kada and Tsokundi. It says the city is the base of the Wukari Federation and the home of the Jukun people, and names Jukun dialects, Ichen, Tiv and Hausa among languages spoken.",
+    "The Wukari Federation article says the federation is a traditional state, successor to the Jukun state of Kwararafa, whose ruler takes the title Aku Uka, and that the town sits near the confluence of the Donga and Benue rivers. It says Wukari was one of the southern centres on a trade route linking Bauchi to Katsina, Kano and Bornu, where caravans exchanged goods from north of the Sahara for slaves, salt and ivory. It says historians debate whether the Jukun ever led the wider Kwararafa state or held a mainly symbolic or ritual role, but that the Aku Uka clearly had considerable influence: in 1780, it says, the leader of Bornu migrants asked the Aku Uka to recognise his rule over Lafia and received the title Sarkin Lafia Bare-Bari.",
+    "According to the same article, the Aku Uka became the regional power in the 1840s after the Kwararafa state was destroyed in the Fulani jihad of 1804 to 1810 and its aftermath, with Chamba pressure from the east possibly helping consolidate Wukari. When the British absorbed the state around 1900 it was multi-ethnic, including Tiv and Muslim Hausa-Fulani people as well as Jukun. In 1958, the article says, the Aku Uka was one of four traditional rulers who served as a minister without portfolio in the Northern Region's Executive Council, alongside the Sultan of Sokoto and the Emirs of Katsina and Kano.",
+    "On climate, the Wukari article describes a humid, partly cloudy dry season and an oppressive, overcast rainy season, with a hot season from 5 February to 14 April, March the hottest month, and a chilly season from 24 June to 16 October. December is the clearest month and May the cloudiest, and day length stays within 34 minutes of twelve hours all year.",
+    "The Taraba article describes how people are spread across the state: the north is mostly Fulani, Mumuye and Sho, the south mainly Jukun, Wurkum, Tiv, Chamba, Kuteb and Ichen, and the centre Fulani, Mambilla, Ndola, Tigon, Jibu, Wurbo and Daka. It says the major occupation is agriculture, with coffee, tea, groundnuts and cotton as cash crops, and maize, rice, sorghum, millet, cassava and yam grown in commercial quantity, and with cattle, sheep and goats reared on the Mambilla Plateau and along the Benue and Taraba valleys. It names the Mambilla Tourist Center and the Gumpti Park and game reserve at Gashaka, and the Nwunyu fishing festival at Ibi in April, with canoe racing and cultural dances.",
+    "Taraba State, says its article, is in north-eastern Nigeria, named after the Taraba River, nicknamed 'Nature's Gift to the Nation' and with Jalingo as its capital. It was created from the former Gongola State on 27 August 1991 and combines three former divisions, Wukari, Mambilla and Muri. It has about 80 distinct ethnic groups and sixteen local government areas, including Wukari. It borders Nasarawa and Benue to the west, Plateau, Bauchi, Gombe and Adamawa, and Cameroon to the south. The Benue, Donga and Taraba are its main rivers. The article gives a yearly average temperature of 33 degrees Celsius, with March and April the hottest months, and records recurring floods, including damage in Jalingo in April 2026."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wukari",
+     "url": "https://en.wikipedia.org/wiki/Wukari"
+    },
+    {
+     "title": "Wikipedia: Wukari Federation",
+     "url": "https://en.wikipedia.org/wiki/Wukari_Federation"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    },
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The official address is PMB 1020, Katsina-Ala Road, Wukari, Taraba State. Wikipedia's Taraba article lists the A4 road running north from Benue State near Kado as the Wukari-Murtum Biyu road across the Taraba River to Jalingo. We could not read a page from the university giving directions, shuttle times or fares, so we give none, and we have not verified buses or taxis to the campus. Ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "FUW: About (official site, undated)",
+     "url": "https://fuwukari.edu.ng/about/"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Federal University Wukari?",
+   "a": "On Katsina-Ala Road in Wukari, Taraba State, north-eastern Nigeria, according to the official site."
+  },
+  {
+   "q": "Is it a federal university?",
+   "a": "Yes. Wikipedia says the Federal Government established it in 2011 as one of nine universities set up at the time."
+  },
+  {
+   "q": "When were its first Vice-Chancellor and Registrar appointed?",
+   "a": "On 7 February 2011 and inducted on 9 February 2011, according to the official About page."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Benjamin Kefas, whom the official site calls Professor Benjamin Kefas Aten, appointed as fourth substantive Vice-Chancellor; Myschoolnews reports the announcement on 9 February 2026."
+  },
+  {
+   "q": "Who was the previous Vice-Chancellor?",
+   "a": "Professor Jude Sammani Rabo, who appears on the official convocation notice of November 2025."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Professor Geoffery Okogba, who served from 2012 to 2016, according to Wikipedia."
+  },
+  {
+   "q": "When was the latest convocation?",
+   "a": "The 8th and 9th combined convocation was scheduled for Saturday 29 November 2025, according to the official site."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "Wikipedia's older text says six, with 25 departments. The official menu lists several faculties and a college."
+  },
+  {
+   "q": "Does it have hostels?",
+   "a": "The university says it has a number of hostels. We found no capacity or cost, so ask the university."
+  },
+  {
+   "q": "Can admitted students get the student loan?",
+   "a": "The official About page says admitted students are qualified for the student loan."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a readable schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "What is Wukari known for?",
+   "a": "Wikipedia describes it as the base of the Wukari Federation, a Jukun traditional state led by the Aku Uka."
+  },
+  {
+   "q": "When was Taraba State created?",
+   "a": "27 August 1991, from the former Gongola State, according to Wikipedia."
+  },
+  {
+   "q": "What is the climate in Wukari?",
+   "a": "A hot season from 5 February to 14 April, with March the hottest month, and a chilly season from 24 June to 16 October, according to Wikipedia."
+  }
+ ]
+}

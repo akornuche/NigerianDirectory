@@ -1,0 +1,279 @@
+{
+ "id": 269,
+ "kind": "university",
+ "name": "Federal University, Lokoja",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University Lokoja at a glance",
+   "paragraphs": [
+    "Federal University Lokoja, known as FUL or FU Lokoja, is a federal university in Lokoja, the capital of Kogi State in north-central Nigeria. The official history says it was set up on 16 February 2011 along with eight other new federal universities, after a pronouncement by President Goodluck Jonathan, to speed up equitable access to higher education. Its motto is the Latin 'Sic itur ad astra', which the university translates as 'The Sky is the Limit'.",
+    "The official history says the university has two campuses: the main campus, called the Permanent Site, on the Lokoja-Okene expressway at Felele, and the College of Health Sciences at Adankolo, behind the Kogi State Specialist Hospital. It also has a Liaison Office in Katampe, Abuja. The university started in the 2012/2013 session with two faculties and eleven departments or programmes and has grown, according to the same page, to about five faculties plus colleges, institutes, schools and directorates. The home page menu, however, lists many more faculties, so we do not give a single faculty count.",
+    "Wikipedia agrees on the two campuses, at Felele and Adankolo. We found no current official count of students, so we give none, apart from the matriculation and convocation figures Wikipedia reports below."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Our history and traditions (official site, undated; names the VC who assumed office 16 February 2026)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=our-history-and-traditions"
+    },
+    {
+     "title": "FUL: Home page, faculty menu and news (official site, retrieved December 2026)",
+     "url": "https://fulokoja.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Lokoja"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to the official history, the university was established on 16 February 2011 and its pioneer Vice-Chancellor, Professor Abdulmumini Hassan Rafindadi, and Registrar, Mrs Habiba Anavoza Adeiza, were appointed soon afterwards. It started academic work in the 2012/2013 session. Wikipedia says the university library was established in the same year as the university, with Dr Adekunle Kareem Sanusi as its pioneer Librarian.",
+    "The official Ranking page records several of the university's own claims. In the 2021 Nigerian University System ranking launched by the National Universities Commission on 13 December 2021, it says FUL ranked best among the federal universities established in 2011, second best federal university in the North-Central zone and 16th of 113 universities. In July 2021, it says Webometrics placed it 35th in Nigeria and third among the 12 new federal universities. A 2023 item says it appeared in the first Times Higher Education Sub-Saharan Africa ranking, as announced at the 77th Senate meeting on 4 July 2023. These are the university's statements, and we have not checked the ranking tables.",
+    "Wikipedia says that on 16 February 2024 a solar power modular laboratory was inaugurated, that the university matriculated 4,925 students for the 2023/24 session, and that its 6th and 7th combined convocation graduated 2,511 students. The article's dates for these items are not complete, so we give them as the article's own."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Our history and traditions (official site, undated; names the VC who assumed office 16 February 2026)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=our-history-and-traditions"
+    },
+    {
+     "title": "FUL: Ranking (official site; items dated 2021 and 2023)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=ranking"
+    },
+    {
+     "title": "Wikipedia: Federal University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Lokoja"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official menu lists the faculties of Agricultural Science, Allied Health Sciences, Arts, Basic Clinical Sciences, Basic Medical Sciences, Clinical Sciences, Communication and Media Studies, Computing, Education, Engineering and Technology, Environmental Sciences, Law, Life Sciences, Management Sciences, Pharmaceutical Sciences, Physical Sciences, Science and Social Science, and a College of Health Sciences. It also links a Diploma Programme, a Special Undergraduate programme, a Staff School and a School of Postgraduate Studies.",
+    "A rankings item on the official site announced the start of engineering and nursing programmes, and the site's centres include an International Centre of Excellence in Environmental Humanities, an International Centre for Climate Change, Floods and Environmental Sustainability and a Global Institute for Infectious Disease Control. The faculty menu and the older history page do not match in count, so check each faculty page for its current programmes."
+   ],
+   "items": [
+    {
+     "name": "Health and medical",
+     "detail": "College of Health Sciences, Allied Health Sciences, Basic Clinical Sciences, Basic Medical Sciences, Clinical Sciences and Pharmaceutical Sciences."
+    },
+    {
+     "name": "Sciences, computing and engineering",
+     "detail": "Science, Physical Sciences, Life Sciences, Computing, Engineering and Technology, Agricultural Science and Environmental Sciences."
+    },
+    {
+     "name": "Arts, law, social and management",
+     "detail": "Arts, Law, Social Science, Management Sciences, Education, and Communication and Media Studies."
+    }
+   ],
+   "sources": [
+    {
+     "title": "FUL: Home page, faculty menu and news (official site, retrieved December 2026)",
+     "url": "https://fulokoja.edu.ng/"
+    },
+    {
+     "title": "FUL: Our history and traditions (official site, undated; names the VC who assumed office 16 February 2026)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=our-history-and-traditions"
+    },
+    {
+     "title": "FUL: Ranking (official site; items dated 2021 and 2023)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=ranking"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official admission requirements page says full-time undergraduate admission is through UTME and Direct Entry, conducted by JAMB, and the university's own Post-UTME screening. It says that to take part in the 2026 Post-UTME screening for the 2026/2027 cycle a candidate must have a minimum UTME score of 160 for any programme. It adds the general university requirement and the specific faculty and programme requirements.",
+    "The page lists subject requirements for each programme. For example, it asks for five credit passes at SSC level including English Language and Mathematics, with the other subjects depending on the programme, in not more than two sittings. Arts programmes ask for English Language and four other subjects from Arts, Social Sciences or Science. For Direct Entry it asks for A Level passes, an NCE or diploma, or a lower credit in a relevant programme, depending on the course, and says NCE holders are taken back to 100 Level on admission. We did not read the cut-off marks for individual programmes beyond the 160 minimum, so we give no programme cut-offs."
+   ],
+   "sources": [
+    {
+     "title": "FUL: UTME and Direct Entry admission requirements, 2026/2027 cycle (official site)",
+     "url": "https://fulokoja.edu.ng/admissions.php?i=general-admission-requirements"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a readable fee schedule, so we give no tuition figure. The official site lists a Bursary department, but we did not find a published schedule on its page. Ask the Bursar's office in writing and keep the receipt. The site also carries a fraud alert warning of fake Facebook accounts and fraudulent solicitations that use the Vice-Chancellor's name and photograph, so pay only through channels shown on the official site."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Home page, faculty menu and news (official site, retrieved December 2026)",
+     "url": "https://fulokoja.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official menu lists a Career Service Centre, a Counselling unit, an Advancement and Linkages unit and the FUL Zoo and Conservatory, known as FULZAC. We did not read those pages in detail, so we describe only that they exist. The official history gives the Permanent Site's location on the Lokoja-Okene expressway at Felele and the Adankolo campus behind the Kogi State Specialist Hospital.",
+    "Wikipedia says the Federal Teaching Hospital in Lokoja is the teaching hospital for the College of Health Sciences and that an anti-corruption unit of the ICPC operates in the university. We found no verified information on hostels or their cost, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Home page, faculty menu and news (official site, retrieved December 2026)",
+     "url": "https://fulokoja.edu.ng/"
+    },
+    {
+     "title": "FUL: Our history and traditions (official site, undated; names the VC who assumed office 16 February 2026)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=our-history-and-traditions"
+    },
+    {
+     "title": "Wikipedia: Federal University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Lokoja"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. Wikipedia names none either. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Lokoja"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Gbenga Solomon Ibileye. The official history says he is the fourth Vice-Chancellor, a Professor of Pragmatics who assumed office on 16 February 2026, and that the Registrar is Dr (Mrs) Rebecca Aimiohu Okojie. The official home page also carries several recent news items headed by his name, among them a fraud alert about fake social media accounts using his name.",
+    "Our database lists Professor Olayemi Akinwunmi, who was Vice-Chancellor before him. The official Ranking page spells that name Akinwumi and shows him announcing the 2023 ranking at the 77th Senate meeting. His term ended before 16 February 2026, so we propose to the owner that the record be changed to Professor Gbenga Solomon Ibileye. We have not changed it ourselves."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Our history and traditions (official site, undated; names the VC who assumed office 16 February 2026)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=our-history-and-traditions"
+    },
+    {
+     "title": "FUL: Home page, faculty menu and news (official site, retrieved December 2026)",
+     "url": "https://fulokoja.edu.ng/"
+    },
+    {
+     "title": "FUL: Ranking (official site; items dated 2021 and 2023)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=ranking"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Lokoja and Kogi State",
+   "paragraphs": [
+    "FUL is in Lokoja, the capital and confluence city of Kogi State, where the Niger and Benue rivers meet. A document on the official site, prepared by the university's Geography Department in February 2014, says Lokoja was carved out of the former Kwara and Benue States in 1991, lies at about latitude 7 degrees 49 minutes north and longitude 6 degrees 44 minutes east at an altitude of 45 to 125 metres on the western bank of the Niger near its confluence with the Benue, some 160 kilometres south of Abuja, and straddles the roads to at least five of the six geopolitical zones. It says the terrain has dissected undulating plains and hill masses and mesas capped with laterite or ironstone.",
+    "The same document gives annual rainfall of about 1,150 millimetres, with rains from about March, peaking from June to September, a dry season from about November and monthly temperatures near 30 degrees Celsius. It says the Niger floods at Lokoja begin in July, peak in October and end in December, and that wells and boreholes fail often because groundwater occurs in a perched form. Wikipedia's article on Kogi State says the state's rainy season runs from April to October and records severe floods in 2012 and October 2022 that affected nine local government areas along the two rivers, including Lokoja.",
+    "On history, the Geography Department document says Lokoja was the first settlement of the British in Nigeria and capital of the British Northern Protectorate, a prominent centre of the slave trade in the eighteenth and nineteenth centuries, and later a centre for freedom when Samuel Ajayi Crowther spearheaded an anti-slavery crusade and erected the Iron of Liberty where slaves were freed. It lists Lugard House, the first primary school in Northern Nigeria, the first cantonment church, the first hospital in Northern Nigeria, the Cenotaph and Mount Patti among the sights.",
+    "Wikipedia's Lokoja article says the town was founded as a modern settlement in 1857 by the British explorer William Balfour Baikie at the site of an earlier model farm from the 1841 Niger expedition, and that it was listed as a second class township under the 1917 township ordinance. It gives three accounts of the name: the Yoruba 'Ilu Oke Oja', for a market town on a hill, a Hausa 'Loko Ja', for a red corner, and the Nupe 'Patti Lukongi', for the hill of doves. It says Lokoja was projected to be the third fastest growing city on the African continent between 2020 and 2025, at 5.93 percent a year.",
+    "On people and numbers, the Geography Department document says the population was about 77,516 in 1991 and 195,261 in 2006, drawn by government jobs, retail trade, the iron ore and steel company at Ajaokuta, the cement factory at Obajana and higher institutions including this university. Wikipedia estimates the population at more than 265,000 as of 2022. It lists Bassa Nge, Oworo Yoruba and Nupe as indigenous groups, with Hausa, Ebira, Igala, Igbo and others settled more recently.",
+    "Kogi State, says its article, is in the North Central region and borders ten other states, which it says is more than any other state. It was formed on 27 August 1991, is the thirteenth largest state by area and twentieth most populous, with about 4.5 million people as of 2016, and is mostly in the Guinean forest-savanna mosaic, with the Niger and Benue meeting in its centre. Its economy rests on agriculture, with coffee, cashew, groundnut, cocoa, oil palm and yam, as well as transport services. The article adds that the name Nigeria is said to have been coined at Mount Patti in Lokoja by Flora Shaw, a claim we attribute to Wikipedia."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Lokoja at a glance (official site, prepared by the Geography Department, February 2014)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=lokoja-at-a-glance"
+    },
+    {
+     "title": "Wikipedia: Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Lokoja"
+    },
+    {
+     "title": "Wikipedia: Kogi State",
+     "url": "https://en.wikipedia.org/wiki/Kogi_State"
+    },
+    {
+     "title": "Wikipedia: Federal University, Lokoja",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Lokoja"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The official history gives the Permanent Site's location on the Lokoja-Okene expressway at Felele and the Adankolo campus behind the Kogi State Specialist Hospital. The Geography Department document places Lokoja about 160 kilometres south of Abuja on roads that lead to at least five geopolitical zones. We could not read a page from the university giving directions, shuttle times or fares, so we give none, and we have not verified buses or taxis to the campus. Ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "FUL: Our history and traditions (official site, undated; names the VC who assumed office 16 February 2026)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=our-history-and-traditions"
+    },
+    {
+     "title": "FUL: Lokoja at a glance (official site, prepared by the Geography Department, February 2014)",
+     "url": "https://fulokoja.edu.ng/about-us.php?i=lokoja-at-a-glance"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Federal University Lokoja?",
+   "a": "In Lokoja, the capital of Kogi State, with its Permanent Site at Felele on the Lokoja-Okene expressway, according to the official history."
+  },
+  {
+   "q": "Is it a federal university?",
+   "a": "Yes. The official history says it was established on 16 February 2011 with eight other new federal universities."
+  },
+  {
+   "q": "How many campuses does it have?",
+   "a": "Two: the Permanent Site at Felele and the College of Health Sciences at Adankolo, according to the official history."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Gbenga Solomon Ibileye, who assumed office on 16 February 2026 according to the official history."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Professor Abdulmumini Hassan Rafindadi, according to the official history."
+  },
+  {
+   "q": "What is the university motto?",
+   "a": "'Sic itur ad astra', which the university translates as 'The Sky is the Limit'."
+  },
+  {
+   "q": "When did teaching begin?",
+   "a": "In the 2012/2013 session, with two faculties and eleven departments or programmes, according to the official history."
+  },
+  {
+   "q": "What is the minimum UTME score to take part in screening?",
+   "a": "160 for any programme in the 2026/2027 cycle, according to the official admission requirements page."
+  },
+  {
+   "q": "Does it admit Direct Entry candidates?",
+   "a": "Yes. The official requirements page lists A Level, NCE, diploma and lower-credit routes, depending on the programme."
+  },
+  {
+   "q": "How did it rank in 2021?",
+   "a": "The university says the NUC ranking placed it 16th of 113 universities and best among federal universities established in 2011. This is the university's own claim."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a readable schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "How far is Lokoja from Abuja?",
+   "a": "About 160 kilometres south of Abuja, according to the university's Geography Department document of February 2014."
+  },
+  {
+   "q": "When was Kogi State created?",
+   "a": "27 August 1991, according to Wikipedia."
+  },
+  {
+   "q": "Why is Lokoja historically important?",
+   "a": "The university's Geography Department says it was the first British settlement in Nigeria and the capital of the Northern Protectorate."
+  }
+ ]
+}

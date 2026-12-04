@@ -1,0 +1,296 @@
+{
+ "id": 268,
+ "kind": "university",
+ "name": "Federal University, Lafia",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University of Lafia at a glance",
+   "paragraphs": [
+    "The Federal University of Lafia, known as FULAFIA or FULafia, is a federal university in Lafia, the capital of Nasarawa State in north-central Nigeria. The official history says it is owned by the Federal Government and was established on 9 February 2011 as one of nine new federal universities created to expand access to higher education. Its address is PMB 146, along the Lafia-Makurdi Road.",
+    "The official history says the university has 16 faculties, 82 undergraduate programmes and 49 postgraduate programmes, with a student population of over 20,000. The faculty menu on the home page lists more entries than that, including 19 faculties, colleges of Health Sciences, Medicine and Postgraduate Studies, and a School of Basic and Remedial Studies, so we give both counts and cannot reconcile them. All of these are the university's own, undated figures, so treat them as indicative.",
+    "Our database lists the name as 'Federal University, Lafia'. The official history says the name was corrected to 'Federal University of Lafia' in 2019, in line with the Establishment Act of 2015, and Wikipedia uses the same form. We propose to the owner that the database name be updated."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA: Our history (official site, undated)",
+     "url": "https://fulafia.edu.ng/our-history/"
+    },
+    {
+     "title": "FULAFIA: Home page and faculty menu (official site, retrieved December 2026)",
+     "url": "https://fulafia.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The official timeline gives these steps: 2011, established by the Federal Government as part of a nationwide expansion of federal universities; 2011/2012, academic activities began at a temporary take-off site on Obi Road in Lafia; 2015 to 2018, relocation to a 206-hectare permanent campus along the Lafia-Makurdi Road; and 2019, the name corrected in line with the Establishment Act of 2015.",
+    "Wikipedia adds detail. It says the university was first meant to be sited along Jos Road and to start in the facilities of the College of Agriculture in Lafia, but the temporary site was moved to Obi Road outside the city. It says the university started academic work in September 2012 with the first set of students under its first Vice-Chancellor, Professor Ekanem Ikpi Braide, and that the 206 hectares of permanent land came from the Nasarawa State Government. By 2018, Wikipedia says, the central administration and most faculties had moved to the permanent site, except two faculties.",
+    "The article also says that in 2025 the National Universities Commission approved six new full-time programmes for the 2025/2026 session: Bachelor of Laws, Doctor of Pharmacy, Bachelor of Science in Quantity Surveying, in Urban and Regional Planning and in Nutrition and Dietetics, and Doctor of Veterinary Medicine."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA: Our history (official site, undated)",
+     "url": "https://fulafia.edu.ng/our-history/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official faculty menu lists the faculties of Computing, Law, Management Science, Medical Laboratory Science, Nursing, Pharmaceutical Science, Education, Radiography and Applied Health Sciences, Physical Sciences, Basic Clinical Sciences, Basic Medical Sciences, Clinical Sciences, Engineering, Environmental Design, Arts, Agriculture, Veterinary, Social Science and Life Sciences. It also lists a College of Health Sciences, a College of Medicine, a College of Postgraduate Studies and a School of Basic and Remedial Studies. Each has its own subdomain of fulafia.edu.ng.",
+    "Wikipedia's faculty and department table shows, for example, that the Faculty of Agriculture lists Agricultural Economics and Extension, Agronomy, Animal Science, Aquaculture, Fishery and Doctor of Veterinary Medicine, and that the Faculty of Arts lists Creative and Visual Arts, English, French, History and International Studies and Theatre and Media Arts. The College of Medicine lists Anatomy, Medical Laboratory Science and Nursing Science among its programmes. The article's table may be out of date, so check the faculty pages before applying."
+   ],
+   "items": [
+    {
+     "name": "Health and medical",
+     "detail": "College of Medicine, College of Health Sciences, and faculties of Basic Medical Sciences, Basic Clinical Sciences, Clinical Sciences, Nursing, Pharmaceutical Science, Medical Laboratory Science, and Radiography and Applied Health Sciences."
+    },
+    {
+     "name": "Science, engineering and computing",
+     "detail": "Faculties of Physical Sciences, Life Sciences, Engineering, Computing and Environmental Design."
+    },
+    {
+     "name": "Arts, law, social and management",
+     "detail": "Faculties of Arts, Law, Social Science, Management Science and Education."
+    },
+    {
+     "name": "Agriculture",
+     "detail": "Faculties of Agriculture and Veterinary."
+    },
+    {
+     "name": "Other units",
+     "detail": "College of Postgraduate Studies and School of Basic and Remedial Studies."
+    }
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA: Home page and faculty menu (official site, retrieved December 2026)",
+     "url": "https://fulafia.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    },
+    {
+     "title": "FULAFIA: Our history (official site, undated)",
+     "url": "https://fulafia.edu.ng/our-history/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official post-UTME notice of 6 July 2026 says registration for the 2026/2027 screening opened on Monday 6 July 2026 and closed on Sunday 30 August 2026, for candidates who chose FULAFIA as first choice in the 2026 UTME. Candidates need at least five O Level credits, including English Language and Mathematics, in not more than two sittings. The notice sets minimum UTME scores of 170 and above for most programmes, 200 for Anatomy and Physiology, 210 for Nursing and Radiography, 220 for Medical Laboratory Science and Pharmacy and 230 for Medicine and Surgery. Direct Entry applicants need at least a Merit or Lower Credit qualification.",
+    "The notice says registration is online at the university's admission portal, with payment only through the university's MIS portal, because payment references generated elsewhere will not be recognised. It also says Remedial and JUPEB students must take part in screening. The registration window had closed by the time of writing, and the notice does not state the screening fee, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA MIS: Post-UTME screening registration for 2026/2027 admission (official site, 6 July 2026)",
+     "url": "https://dmis.fulafia.edu.ng/2026/07/06/fulafia-commences-post-utme-screening-registration-for-2026-2027-admission/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a readable fee schedule, so we give no tuition figure. The 2026/2027 screening notice does not state the screening fee either. Ask the Bursar's office in writing and keep the receipt, and pay only through the university's official portal, as its own notice advises."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA MIS: Post-UTME screening registration for 2026/2027 admission (official site, 6 July 2026)",
+     "url": "https://dmis.fulafia.edu.ng/2026/07/06/fulafia-commences-post-utme-screening-registration-for-2026-2027-admission/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official history describes the permanent site on the Lafia-Makurdi Road and the university's commitment to teaching, research and community service. An official bulletin of 29 September 2026 places a meeting with journalists at the Old Senate Chamber of the Permanent Site Campus, and a bulletin of 26 November 2026 describes the Vice-Chancellor equipping the University Career Service Centre with an official car. The Vice-Chancellor said career services help young people discover their talents, make career choices and prepare for work.",
+    "Wikipedia lists buildings such as the Multi-Disciplinary Research Laboratories Complex (Muhammadu Buhari) and a new Need Assessment Centre opposite the Faculty of Environmental Design, and says the university has its own intranet. We found no verified information on hostels or their cost, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA: Our history (official site, undated)",
+     "url": "https://fulafia.edu.ng/our-history/"
+    },
+    {
+     "title": "FULAFIA Vice Chancellor's Office: Verify before you publish, V-C Kida tells journalists (official site, 29 September 2026)",
+     "url": "https://vco.fulafia.edu.ng/2026/09/29/verify-before-you-publish-fulafia-v-c-kida-tells-journalists/"
+    },
+    {
+     "title": "FULAFIA: V-C Kida boosts Career Service Centre with official Kia Rio sedan (official site, 26 November 2026)",
+     "url": "https://fulafia.edu.ng/2026/11/26/fulafia-v-c-kida-boosts-career-service-centre-with-official-kia-rio-sedan/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. Wikipedia names none either. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Mohammed Isa Kida. Two official items name him as Vice-Chancellor: the bulletin of 29 September 2026, in which he urges journalists to verify information, especially on insecurity, banditry and kidnapping, and the bulletin of 26 November 2026 on the Career Service Centre. Wikipedia says he was appointed in October 2025 for a five-year term, succeeding Professor Shehu Abdul Rahman, with the appointment taking effect on 11 February 2026. We did not find an official appointment announcement, so we attribute the appointment date to Wikipedia.",
+    "Our database lists 'Professor Sheju Adbul Rahman', which looks like a misspelling of the previous Vice-Chancellor's name and is out of date. We propose to the owner that the record be changed to Professor Mohammed Isa Kida. We have not changed it ourselves."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA Vice Chancellor's Office: Verify before you publish, V-C Kida tells journalists (official site, 29 September 2026)",
+     "url": "https://vco.fulafia.edu.ng/2026/09/29/verify-before-you-publish-fulafia-v-c-kida-tells-journalists/"
+    },
+    {
+     "title": "FULAFIA: V-C Kida boosts Career Service Centre with official Kia Rio sedan (official site, 26 November 2026)",
+     "url": "https://fulafia.edu.ng/2026/11/26/fulafia-v-c-kida-boosts-career-service-centre-with-official-kia-rio-sedan/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Lafia and Nasarawa State",
+   "paragraphs": [
+    "The university is in Lafia, which Wikipedia calls the capital and largest city of Nasarawa State, with 509,300 inhabitants at the 2021 census according to the article, and the headquarters of the Lafia Emirate Council. The article says Lafia local government area had an estimated 330,712 people at the 2006 census. Wikipedia places the university at about 8.51 degrees north and 8.52 degrees east, on the Lafia-Makurdi Road.",
+    "On history, the Lafia article says the town was founded by Muhammadu Dunama in the late eighteenth century on a site south of Shabu village and became the capital of a prominent local chiefdom in the late nineteenth century. During the reign of Mohamman Agwai, from 1881 to 1903, its market became one of the most important in the Benue Valley and a trade route was opened to the Benue River port of Loko, about 90 kilometres to the south-west. In 1903 the British recognised Chief Musa as the first emir. The article says the town joined Benue-Plateau State in 1967 and was allocated to Plateau State in 1976, and that the longest-reigning emir, Isa Mustapha Agwai I, ruled from 1976 to 2019.",
+    "On people and economy, the article says the original inhabitants are mainly Kanuri, Fulani, Gwandara, Alago and Migili (Koro), with a large Hausa population, which has made the city 'a miniature Nigeria'. It describes modern Lafia as an administrative and educational centre and a collecting point for sesame seeds and soybeans, and a trading centre for yams, sorghum, millet and cotton. It lists the Lafia Central Mosque, built in 1971, and St Williams Cathedral on Jos Road. It says the town is on the trunk railway from Port Harcourt and on the main highway between Makurdi and Jos, and describes a hot, humid climate with temperatures mostly between 18 and 36 degrees Celsius, March the hottest month and December the coldest.",
+    "The article lists other higher institutions in Lafia: the Nasarawa State University Faculty of Agriculture Lafia campus, Isa Mustapha Agwai I Polytechnic, the School of Nursing and Midwifery, the School of Health Technology, the College of Agriculture and a study centre of the National Open University of Nigeria.",
+    "Nasarawa State, says its article, is in the North Central region, bordered by Taraba and Plateau to the east, Kaduna to the north, Benue and Kogi to the south and the Federal Capital Territory to the west. It was formed from the western part of Plateau State on 1 October 1996 under the Abacha government, has thirteen local government areas and its capital is Lafia. It is the fifteenth largest state by area and the second least populous, with 1,869,377 residents at the 2006 census and an estimate of about 2.5 million for 2016.",
+    "The state article gives border lengths of about 169 kilometres with Kaduna, 109 with Taraba, 219 with Plateau, 231 with Benue, mostly across the Benue River, 83 with Kogi across the Benue and 68 with Kogi to the west, and 156 kilometres with the Federal Capital Territory. It gives a tropical wet and dry climate with an annual average temperature of about 29.4 degrees Celsius and says the hot season runs from late January to mid-April, with March the hottest month and December the coldest.",
+    "The article describes a mostly Guinean forest-savanna mosaic with the River Benue forming much of the southern border and part of the Jos Plateau in the far north-east. It lists the Koro, Eggon, Gwandara, Alago, Tiv, Idoma and Bassa among many groups, with Hausa and Fulani throughout, and says Islam and Christianity both have large followings. Agriculture, mainly sesame, soybeans, groundnut, millet, maize and yam, is the base of the economy, with livestock herding. The article notes that the state has seen violence, notably conflict between herders and farmers over land, and that Nasarawa has the nineteenth highest Human Development Index in the country. The state's roads include the A3 from Makurdi through Lafia to Jos, and the Eastern Line railway runs from Makurdi via Lafia to Kafanchan."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lafia",
+     "url": "https://en.wikipedia.org/wiki/Lafia"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State"
+    },
+    {
+     "title": "Wikipedia: Federal University of Lafia",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Lafia"
+    },
+    {
+     "title": "FULAFIA: Our history (official site, undated)",
+     "url": "https://fulafia.edu.ng/our-history/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The official address is PMB 146, along the Lafia-Makurdi Road, Lafia. Wikipedia says Lafia lies on the Makurdi to Jos highway and on the Eastern Line railway, and the state article lists the A3 road from Makurdi through Lafia to Jos. We could not read a page from the university giving directions, shuttle times or fares, so we give none. The Vice-Chancellor's September 2026 bulletin speaks of security challenges facing the institution, including banditry and kidnapping, so check current official security advice for your route and ask the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "FULAFIA: Our history (official site, undated)",
+     "url": "https://fulafia.edu.ng/our-history/"
+    },
+    {
+     "title": "Wikipedia: Lafia",
+     "url": "https://en.wikipedia.org/wiki/Lafia"
+    },
+    {
+     "title": "Wikipedia: Nasarawa State",
+     "url": "https://en.wikipedia.org/wiki/Nasarawa_State"
+    },
+    {
+     "title": "FULAFIA Vice Chancellor's Office: Verify before you publish, V-C Kida tells journalists (official site, 29 September 2026)",
+     "url": "https://vco.fulafia.edu.ng/2026/09/29/verify-before-you-publish-fulafia-v-c-kida-tells-journalists/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is FULAFIA?",
+   "a": "In Lafia, the capital of Nasarawa State, along the Lafia-Makurdi Road, according to the official history."
+  },
+  {
+   "q": "Is it a federal university?",
+   "a": "Yes. The official history says it is a Federal Government-owned institution established on 9 February 2011."
+  },
+  {
+   "q": "When did teaching begin?",
+   "a": "In the 2011/2012 session at a temporary site on Obi Road, according to the official timeline. Wikipedia says September 2012."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Mohammed Isa Kida, named in official bulletins of 29 September and 26 November 2026."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Professor Ekanem Ikpi Braide, according to Wikipedia."
+  },
+  {
+   "q": "How large is the permanent campus?",
+   "a": "206 hectares along the Lafia-Makurdi Road, according to the official history."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The official history says over 20,000. The figure is undated."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "The official history says 16. The official menu lists 19 faculties plus colleges and a school."
+  },
+  {
+   "q": "Does FULAFIA offer medicine?",
+   "a": "Yes. The post-UTME notice lists Medicine and Surgery (MBBS) with a minimum UTME score of 230 for 2026/2027."
+  },
+  {
+   "q": "What were the minimum UTME scores for 2026/2027?",
+   "a": "170 and above for most programmes, 200 for Anatomy and Physiology, 210 for Nursing and Radiography, 220 for Medical Laboratory Science and Pharmacy and 230 for MBBS, according to the official notice."
+  },
+  {
+   "q": "When did 2026/2027 post-UTME registration close?",
+   "a": "Sunday 30 August 2026, according to the official notice."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a readable schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "When was Nasarawa State created?",
+   "a": "1 October 1996, from the western part of Plateau State, according to Wikipedia."
+  },
+  {
+   "q": "What is Lafia known for?",
+   "a": "Wikipedia describes it as an administrative and educational centre and a collecting point for sesame seeds and soybeans."
+  }
+ ]
+}
