@@ -1,0 +1,301 @@
+{
+ "id": 356,
+ "kind": "university",
+ "name": "Joseph Sarwuan Tarka University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Joseph Sarwuan Tarka University at a glance",
+   "paragraphs": [
+    "Joseph Sarwuan Tarka University, Makurdi, usually shortened to JOSTUM, is a federal university in Makurdi, the capital of Benue State in central Nigeria. It was set up as the Federal University of Agriculture, Makurdi, often abbreviated UAM, and Wikipedia says it was renamed in 2019 in honour of the politician Joseph Sarwuan Tarka after President Muhammadu Buhari approved a renaming bill on 14 July 2019. Wikipedia gives 1988 as the year of establishment, following a 1987 federal White Paper on higher education, and records the motto as 'Innovation and Service'.",
+    "Wikipedia says the university has more than 30 departments in eleven colleges and lists the Emir of Ilorin, Alhaji Ibrahim Sulu Gambari, as Chancellor and Professor Isaac Nathaniel Itodo as Vice-Chancellor. A Leadership report, which is undated in the copy we read, says the university matriculated 8,603 students, made up of 7,059 undergraduate regular students, 215 sandwich students and 1,938 postgraduate students. The university's own website did not respond when we tried to read it, so this page relies on Wikipedia and dated news reports. It is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    },
+    {
+     "title": "Leadership: JOSTUM matriculates 8,603 students (undated report, read December 2026)",
+     "url": "https://leadership.ng/jostum-matriculates-8603-students-harps-on-innovation-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university was established in 1988 following the recommendations of a 1987 Federal Government White Paper on Higher Education Curriculum and Development in Nigeria, as the Federal University of Agriculture, Makurdi. In 2019 it was renamed Joseph Sarwuan Tarka University, in honour of the late statesman Joseph Sarwuan Tarka. Leadership reported that the university's Vice-Chancellor, speaking at a matriculation ceremony, described the namesake as a leader known for selfless service, and urged new students to become 'Tarka's Giants'.",
+    "The sequence of Vice-Chancellors in recent years is documented in news reports. Leadership reported in 2023 that the Governing Council appointed Professor Isaac Nathaniel Itodo as the seventh Vice-Chancellor with effect from 17 April 2023, succeeding Professor Richard Kimbir, whose tenure ended on 19 November 2022. Professor Paul Annune had acted in the post from November 2022. The Pro-Chancellor at the time, Hon. Edith Chidimma Uwajumogwu, said Itodo was the first alumnus of the university to become Vice-Chancellor since 1988, and that he was chosen from sixteen shortlisted candidates after eighteen applications.",
+    "More recent events show the university's academic activity. Leadership reported that the Senate, at its 324th regular meeting on 16 May 2025, elected Professor Elizabeth Kembe as Deputy Vice-Chancellor (Administration) and Professor Raymond Wuana as Deputy Vice-Chancellor (Academic). In August 2026 allAfrica reported that the university marked its 100th inaugural lecture at the Aper Aku Auditorium in Makurdi, delivered by Professor Terver Sombo of the Department of Physics, and that the Vice-Chancellor said the lecture series stood at 34 when his administration began."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    },
+    {
+     "title": "Leadership: Joseph Sarwuan Tarka University appoints Itodo as new Vice-Chancellor (2023)",
+     "url": "https://leadership.ng/joseph-sarwuan-tarkaa-varsity-appoints-itodo-as-new-vc/"
+    },
+    {
+     "title": "Leadership: JOSTUM matriculates 8,603 students (undated report, read December 2026)",
+     "url": "https://leadership.ng/jostum-matriculates-8603-students-harps-on-innovation-excellence/"
+    },
+    {
+     "title": "Leadership: JOSTUM Senate elects new Deputy Vice-Chancellors and directors (16 May 2025)",
+     "url": "https://leadership.ng/jostum-senate-elects-new-deputy-vcs-directors"
+    },
+    {
+     "title": "allAfrica (Leadership): VC pledges academic excellence at Joseph Tarka 100th inaugural lecture (10 August 2026)",
+     "url": "https://allafrica.com/stories/202608100324.html"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia says the university has more than 30 departments in eleven colleges, and that it also runs a Co-operative Extension Centre and a Centre for Food and Agricultural Strategy for outreach and policy support. Its list of colleges and departments is below, as the article gives it. The article is undated and the university's own site was not readable, so confirm current departments and accreditation with the university and the National Universities Commission before applying."
+   ],
+   "items": [
+    {
+     "name": "College of Agronomy",
+     "detail": "Crop Production, Crop and Environmental Protection, Plant Breeding and Seed Science, and Soil Science."
+    },
+    {
+     "name": "College of Animal Science",
+     "detail": "Animal Production, Animal Nutrition, and Animal Breeding and Physiology."
+    },
+    {
+     "name": "College of Agricultural Economics and Extension",
+     "detail": "Agricultural Economics, and Agricultural Extension and Rural Development."
+    },
+    {
+     "name": "College of Agricultural and Science Education",
+     "detail": "Agricultural Education, Biology Education, Chemistry Education, Integrated Science Education, Physics Education and mathematics and statistics education options."
+    },
+    {
+     "name": "College of Engineering",
+     "detail": "Agricultural and Environmental Engineering, Civil Engineering, Electrical/Electronics Engineering and Mechanical Engineering."
+    },
+    {
+     "name": "College of Forestry and Fisheries",
+     "detail": "Social and Environmental Forestry, Forestry Production and Products, Wildlife and Range Management, and Fisheries and Aquaculture."
+    },
+    {
+     "name": "College of Food Technology and Human Ecology",
+     "detail": "Food Science and Technology, Home Science Management, and Nutrition and Dietetics."
+    },
+    {
+     "name": "College of Science",
+     "detail": "Botany, Microbiology, Zoology, Chemistry, Biochemistry, Physics, Mathematics, Statistics and Computer Science."
+    },
+    {
+     "name": "College of Veterinary Medicine",
+     "detail": "The Doctor of Veterinary Medicine degree, with specialties including veterinary anatomy, pathology and microbiology, public health, and surgery."
+    },
+    {
+     "name": "Management and other programmes",
+     "detail": "Wikipedia also lists agribusiness, business administration, accounting and finance, banking and finance, marketing, public administration, entrepreneurship, procurement management, library and information science, and history and archaeology among its courses."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read an admission page from the university, because its website did not respond, so we give no cut-off marks, subject combinations or deadlines. Wikipedia lists postgraduate diplomas, master's degrees, MPhil and PhD programmes in fields including crop science, soil science, agricultural education, agricultural economics, animal science, biochemistry, microbiology, chemistry, physics, engineering, veterinary medicine and management sciences, and the Leadership report on matriculation counted sandwich students as well as regular and postgraduate students. Check the university's official notices and the JAMB portal for the current session."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    },
+    {
+     "title": "Leadership: JOSTUM matriculates 8,603 students (undated report, read December 2026)",
+     "url": "https://leadership.ng/jostum-matriculates-8603-students-harps-on-innovation-excellence/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published, dated fee schedule for the university, so we give no figure. As a federal university, it is expected to charge fees that differ by programme and student category, but we did not read a schedule that says so. Ask the Bursar's office or your college for the current charges in writing, and pay only through channels named on the university's official site."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The Vice-Chancellor's matriculation address, as Leadership reported it, urged students to avoid cultism, examination malpractice and drug abuse, and said the university had zero tolerance for those behaviours. It described a mission of producing graduates who are academically sound and morally upright. The university's research activity is also documented: Wikipedia lists research and extension programmes covering root and tuber crops, cereals and legumes, forestry and horticulture, ruminants, non-ruminants, farming systems, socio-economics, rural infrastructure, agricultural mechanisation, environmental studies and food processing, and says the university worked with the International Institute of Tropical Agriculture on the socio-economics of soybean production.",
+    "In August 2026 the Vice-Chancellor said the administration had revived the university's Journal of Agriculture, Science and Technology and was providing an office building for it, expected to be finished within the month. We could not read pages on hostels, sports, clubs or health services, so we say nothing about them."
+   ],
+   "sources": [
+    {
+     "title": "Leadership: JOSTUM matriculates 8,603 students (undated report, read December 2026)",
+     "url": "https://leadership.ng/jostum-matriculates-8603-students-harps-on-innovation-excellence/"
+    },
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    },
+    {
+     "title": "allAfrica (Leadership): VC pledges academic excellence at Joseph Tarka 100th inaugural lecture (10 August 2026)",
+     "url": "https://allafrica.com/stories/202608100324.html"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name only one. Leadership reported in 2023 that Professor Isaac Nathaniel Itodo, an agricultural engineer, was the first alumnus of the university to be appointed Vice-Chancellor, and that he joined its staff in 1987 and became a professor in 2003."
+   ],
+   "sources": [
+    {
+     "title": "Leadership: Joseph Sarwuan Tarka University appoints Itodo as new Vice-Chancellor (2023)",
+     "url": "https://leadership.ng/joseph-sarwuan-tarkaa-varsity-appoints-itodo-as-new-vc/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Isaac Nathaniel Itodo. An allAfrica report of 10 August 2026, from Leadership, names Prof. Isaac Itodo as Vice-Chancellor at the 100th inaugural lecture, and a Leadership report of 16 May 2025 calls him Engr. Prof. I. N. Itodo. Wikipedia lists the same name. The 2023 appointment report says he was appointed the seventh Vice-Chancellor with effect from 17 April 2023, that he joined the university in 1987, was made professor in 2003, and has served as Head of the Department of Agricultural Engineering, Dean of the College of Engineering and Director of Linkages.",
+    "The report adds that Itodo holds two patents, is a National Productivity Award winner and a Fellow of the Academy of Engineering. The 2025 reports name Professor Elizabeth Kembe as Deputy Vice-Chancellor (Administration) and Professor Raymond Wuana as Deputy Vice-Chancellor (Academic). The Chancellor, according to Wikipedia, is the Emir of Ilorin, Alhaji Ibrahim Sulu Gambari, though that infobox is undated."
+   ],
+   "sources": [
+    {
+     "title": "allAfrica (Leadership): VC pledges academic excellence at Joseph Tarka 100th inaugural lecture (10 August 2026)",
+     "url": "https://allafrica.com/stories/202608100324.html"
+    },
+    {
+     "title": "Leadership: Joseph Sarwuan Tarka University appoints Itodo as new Vice-Chancellor (2023)",
+     "url": "https://leadership.ng/joseph-sarwuan-tarkaa-varsity-appoints-itodo-as-new-vc/"
+    },
+    {
+     "title": "Leadership: JOSTUM Senate elects new Deputy Vice-Chancellors and directors (16 May 2025)",
+     "url": "https://leadership.ng/jostum-senate-elects-new-deputy-vcs-directors"
+    },
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Makurdi and Benue State",
+   "paragraphs": [
+    "The university is in Makurdi, which Wikipedia says is the capital of Benue State, in central Nigeria's Middle Belt, on the Benue River. The city's urban population was 517,342 in 2017, and the river divides it into a north bank and a south bank, joined by a railway bridge built in 1932 and a dual-carriageway bridge commissioned in 1978. The article places the university on the north bank, together with the Nigerian Army School of Military Engineering, the headquarters of the 72 Airborne Battalion and Akawe Torkula Polytechnic. The south bank holds the Government House, the state and federal secretariats, the regional headquarters of the Central Bank of Nigeria, the Aper Aku Stadium, the Makurdi air force base, the Federal Medical Centre and the railway station.",
+    "Makurdi was founded in the early 1920s and rose to prominence in 1927, when it became the headquarters of Benue Province, according to Wikipedia. As a river port it drew trading depots from companies such as the United Africa Company and John Holt, and its commercial importance grew with the opening of the railway bridge in 1932. The article says many Tiv people moved to Makurdi in the late nineteenth and early twentieth centuries, giving it a distinct Tiv urban identity, and records that in 1914 the British appointed Audu Dan Afoda, a Nupe and Hausa-speaking Muslim who had served as an interpreter, as Sarkin Makurdi, an arrangement that reflected the colonial policy of indirect rule using Hausa.",
+    "Benue State was created in 1976 from the former Benue-Plateau State, as one of seven states created that year, and its name comes from the Benue River, which the article says was once called Ber-nor, a Tiv word meaning river or lake of hippopotamus. The territory was first known as Munshi Province until 1918. In 1991 some Igala-speaking areas of Benue, with areas of Kwara State, formed the new Kogi State. The state had 4,253,641 people at the 2006 census, which Wikipedia says made it the 9th most populous state, and the article says it is largely rural, with scattered settlements. It is nicknamed the 'Heartbeat of the Middle Belt' and the 'Entertainment Capital of the Middle Belt'.",
+    "Wikipedia's Benue State article says the state borders Nasarawa State to the north, Taraba State to the east, Kogi State to the west, Enugu State to the south-west and Ebonyi and Cross River states to the south, and shares an international border with Cameroon to the south-east. It says the state is inhabited predominantly by the Tiv, Idoma and Igede peoples, with smaller groups including the Etulo, Hausa and Jukun, and that it is a rich agricultural region, with oranges, yams and mangoes among the common crops. That setting fits the university's agricultural mission, but we did not read a source linking the two.",
+    "The Makurdi article adds that the local economy is largely driven by trade and agriculture, and that the Makurdi Modern Market is a key distribution point for regional produce. The state article names the River Benue as the dominant geographical feature in the state, and says that mechanisation and plantation agriculture are still at an early stage. We did not read a source that gives a distance from the university to the city centre, so we give none.",
+    "On climate, Wikipedia's Benue State article says the state lies in the Aw (tropical savanna) climate zone, with a wet season lasting from April to October and a dry season from November to March, and temperatures that range between 21 and 37 degrees Celsius over the year. It says the water level of the Benue River and the Katsina-Ala River falls in the dry season. The article also says that Makurdi local government area has over 380 persons per square kilometre, against a state average of 99, and that Gboko and Otukpo are the headquarters of the state's two dominant ethnic groups, the Tiv and the Idoma."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Makurdi",
+     "url": "https://en.wikipedia.org/wiki/Makurdi"
+    },
+    {
+     "title": "Wikipedia: Benue State",
+     "url": "https://en.wikipedia.org/wiki/Benue_State"
+    },
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia says Makurdi can be reached by air, rail, road and water. By road, the main northern route is Makurdi to Lafia to Jos, the southern routes are Makurdi to Otukpo to Enugu and Makurdi to Yandev to Adikpo to Calabar, traffic from the west comes through Makurdi, Naka, Adoka, Ankpa and Okene, and from the east through Makurdi, Yandev, Katsina-Ala and Wukari. The city has a railway station and an air force base.",
+    "The university is on the north bank of the river, so visitors from the south bank cross one of the two bridges. We could not read a page giving directions to the campus, a distance from the city centre or the airport, or a fare, so we give none. Confirm the route with the university or a local driver before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Makurdi",
+     "url": "https://en.wikipedia.org/wiki/Makurdi"
+    },
+    {
+     "title": "Wikipedia: Joseph Sarwuan Tarka University",
+     "url": "https://en.wikipedia.org/wiki/University_of_Agriculture,_Makurdi"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Joseph Sarwuan Tarka University?",
+   "a": "It is in Makurdi, the capital of Benue State in central Nigeria, on the north bank of the Benue River, according to Wikipedia."
+  },
+  {
+   "q": "What was Joseph Sarwuan Tarka University called before?",
+   "a": "It was the Federal University of Agriculture, Makurdi (UAM). Wikipedia says it was renamed in 2019, after President Buhari approved a bill on 14 July 2019."
+  },
+  {
+   "q": "When was the university established?",
+   "a": "Wikipedia gives 1988, following the recommendations of a 1987 federal White Paper on higher education."
+  },
+  {
+   "q": "Is it a federal or state university?",
+   "a": "It is a federal university, according to Wikipedia and Leadership."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Isaac Nathaniel Itodo. An allAfrica report of 10 August 2026 names Itodo as Vice-Chancellor, and he was appointed the seventh Vice-Chancellor from 17 April 2023."
+  },
+  {
+   "q": "Is the Vice-Chancellor an alumnus?",
+   "a": "Leadership reported in 2023 that Itodo was the first alumnus of the university to be appointed Vice-Chancellor since 1988."
+  },
+  {
+   "q": "How many colleges does the university have?",
+   "a": "Wikipedia says eleven colleges with more than 30 departments, including Agronomy, Animal Science, Engineering, Forestry and Fisheries, Veterinary Medicine and Science."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "A Leadership report, undated in the copy we read, says 8,603 students matriculated: 7,059 undergraduate regular, 215 sandwich and 1,938 postgraduate. Confirm current figures with the university."
+  },
+  {
+   "q": "What was the 100th inaugural lecture?",
+   "a": "In August 2026 allAfrica reported that the university marked its 100th inaugural lecture, delivered by Professor Terver Sombo of the Department of Physics, at the Aper Aku Auditorium."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published fee schedule, so we give no figure. Ask the Bursar's office for the current charges in writing."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "We could not read an admission page because the university's website did not respond. Check the official notices and the JAMB portal."
+  },
+  {
+   "q": "What is the motto?",
+   "a": "Wikipedia gives 'Innovation and Service'."
+  },
+  {
+   "q": "How do I get to Makurdi?",
+   "a": "Wikipedia says the city can be reached by air, rail, road and water, with road routes via Lafia and Jos in the north and Otukpo and Enugu in the south."
+  }
+ ]
+}

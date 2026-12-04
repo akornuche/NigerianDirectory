@@ -1,0 +1,330 @@
+{
+ "id": 319,
+ "kind": "university",
+ "name": "Renaissance University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Renaissance University at a glance",
+   "paragraphs": [
+    "Renaissance University, abbreviated RNU, is a private university at Ugbawka in Enugu State, in south-eastern Nigeria. Wikipedia says it was licensed by the Federal Government in 2005, and the official site says it was one of eight tertiary institutions issued a licence to operate as a private university in 2005 by the National Universities Commission. Wikipedia gives its motto as the Latin 'Ut Omnia Potestis', translated as 'You can be what you want to be', and describes the campus as rural.",
+    "The official homepage describes the university as the product of promoters who wanted a serene educational environment offering teaching, research and community service within the specified time frame. Its vision is stated as 'to be a centre of excellence for teaching, research and community service that empowers the individual to strive to the utmost development of humanity', and its mission is to produce well-trained and motivated graduates who can accelerate national development through knowledge and application of innovations in science and technology.",
+    "At the university's matriculation ceremony the Vice-Chancellor said, as Leadership reported, that it is a full-boarding institution with a feeding programme and an ecumenical system in which all Christian denominations are welcome. In a Guardian interview he described an American college system with a fully residential, community-based model, and said the university was founded in 2005 as the first private university licensed by the Federal Government east of the Niger. These are the university's own claims, reported by the press, and we have not checked them independently."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    },
+    {
+     "title": "Renaissance University: homepage (official site)",
+     "url": "https://www.rnu.edu.ng/"
+    },
+    {
+     "title": "Leadership: Renaissance Varsity VC warns against cultism, drug abuse",
+     "url": "https://leadership.ng/renaissance-varsity-vc-warns-against-cultism-drug-abuse"
+    },
+    {
+     "title": "The Guardian (Nigeria): VC lauds FG for sustaining SIWES scheme, urges payment review",
+     "url": "https://guardian.ng/education/vc-lauds-fg-for-sustaining-siwes-scheme-urges-payment-review/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university was licensed by the Federal Government of Nigeria in 2005, and the official site places it among eight institutions licensed that year. MySchoolGist, in a report dated 30 July 2024, calls it one of the first private universities approved by the National Universities Commission and the first in the South East; the Vice-Chancellor's own interview with the Guardian makes the same claim for the east of the Niger.",
+    "The Vice-Chancellor's official profile says he was appointed in 2020, after serving as a professor of law, consultant and Dean of the Faculty of Law at the university. Press headlines, including a Vanguard article from December 2020 and a Guardian feature titled 'Council of Legal Education accredits Renaissance University's law faculty', report accreditation of the law faculty by the Council of Legal Education; we could not open either article and rely on the headlines only.",
+    "MySchoolGist reported in July 2024 that the National Universities Commission had given full re-accreditation to five programmes: Law, Economics, History and International Studies, Computer Science and Accounting. It said the university then offered 16 undergraduate programmes and various postgraduate courses, and quoted the Vice-Chancellor, Professor Thaddeus Eze, on the result. Leadership's report on the 18th matriculation ceremony said the university's colleges include Health Sciences, Computing, Natural and Applied Sciences and Management."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    },
+    {
+     "title": "Renaissance University: homepage (official site)",
+     "url": "https://www.rnu.edu.ng/"
+    },
+    {
+     "title": "Renaissance University: The Vice Chancellor (official site)",
+     "url": "https://rnu.edu.ng/vice_chancellor"
+    },
+    {
+     "title": "MySchoolGist: Renaissance University Achieves Full Re-Accreditation for 5 Programmes (30 July 2024)",
+     "url": "https://myschoolgist.com/news/rnu-gets-nuc-accreditation/"
+    },
+    {
+     "title": "Leadership: Renaissance Varsity VC warns against cultism, drug abuse",
+     "url": "https://leadership.ng/renaissance-varsity-vc-warns-against-cultism-drug-abuse"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official admission page says the university is made up of four faculties: Natural and Applied Sciences, Management and Social Sciences, Law and Health Science, with courses accredited by the National Universities Commission. Wikipedia lists three colleges, Natural and Applied Sciences, Management and Social Sciences and Law, and the Vice-Chancellor told the Guardian the university runs five accredited colleges, so the official structure has changed over time and the naming differs between sources.",
+    "The official departments page lists Biochemistry, Computer Science, Industrial Chemistry, Industrial Physics, Microbiology, Cyber Security Science, Software Engineering, Accountancy, Business Administration, Economics, History and International Relations, Mass Communication, Political Science, Psychology, Banking and Finance, Law, Nursing and Medical Laboratory Science. The official site says courses are taught by qualified lecturers and professors in an eco-friendly environment; check each course's current accreditation status with the university and the National Universities Commission before applying."
+   ],
+   "items": [
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Biochemistry, Computer Science, Industrial Chemistry, Industrial Physics, Microbiology, Cyber Security Science and Software Engineering, according to the departments page; Wikipedia gives five older departments."
+    },
+    {
+     "name": "Management and Social Sciences",
+     "detail": "Accountancy, Business Administration, Economics, History and International Relations, Mass Communication, Political Science, Psychology and Banking and Finance."
+    },
+    {
+     "name": "Law",
+     "detail": "The Vice-Chancellor is a professor of law and a former Dean of the faculty. MySchoolGist reported full re-accreditation for Law in July 2024."
+    },
+    {
+     "name": "Health Sciences",
+     "detail": "Nursing and Medical Laboratory Science. The faculty page describes clinical rotations, community engagement and research projects."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Renaissance University: Undergraduate admission (official site)",
+     "url": "https://rnu.edu.ng/undergraduate"
+    },
+    {
+     "title": "Renaissance University: Departments (official site)",
+     "url": "https://rnu.edu.ng/dept"
+    },
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    },
+    {
+     "title": "The Guardian (Nigeria): VC lauds FG for sustaining SIWES scheme, urges payment review",
+     "url": "https://guardian.ng/education/vc-lauds-fg-for-sustaining-siwes-scheme-urges-payment-review/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official undergraduate page lists the requirements: a minimum JAMB score of 150, which the page calls the university's minimum UTME score, five credits in WAEC or NECO in not more than two sittings, and the university chosen as first choice, or a change of institution done on the JAMB portal. It says candidates must upload their O-level result to JAMB CAPS and should contact the admissions officers to confirm the cut-off mark for the course they want.",
+    "Subject requirements depend on the course. The page names five SSCE credits including English Language and Mathematics, plus Physics, Chemistry and Biology for the sciences, Economics for some management courses, Government or History for others, Biology for another group, and Literature-in-English for another. The page says JAMB services such as change of institution, O-level upload and acceptance of admission can be done at the university's JAMB CBT centre at a minimal cost. The site says the 2026/2027 admission is open and that scholarships are available; it gave no dates we could confirm."
+   ],
+   "sources": [
+    {
+     "title": "Renaissance University: Undergraduate admission (official site)",
+     "url": "https://rnu.edu.ng/undergraduate"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The official undergraduate page says fees cover tuition, feeding and accommodation and can be paid in three instalments, while MySchoolGist reported in 2024 that they could be paid in four, so the instalment plan may have changed. The page says payments must be made directly into the school account and tells candidates to call the Bursar to confirm every payment. We do not reproduce account numbers on this page, and we could not find a published fee table, so we give no figure.",
+    "Always confirm the amount and the account in writing with the Bursar's office through the contact details on the official site, and keep every receipt. The Vice-Chancellor told the Guardian that the university's fees were the lowest of any private university, which is the university's own claim and which we have not tested."
+   ],
+   "sources": [
+    {
+     "title": "Renaissance University: Undergraduate admission (official site)",
+     "url": "https://rnu.edu.ng/undergraduate"
+    },
+    {
+     "title": "MySchoolGist: Renaissance University Achieves Full Re-Accreditation for 5 Programmes (30 July 2024)",
+     "url": "https://myschoolgist.com/news/rnu-gets-nuc-accreditation/"
+    },
+    {
+     "title": "The Guardian (Nigeria): VC lauds FG for sustaining SIWES scheme, urges payment review",
+     "url": "https://guardian.ng/education/vc-lauds-fg-for-sustaining-siwes-scheme-urges-payment-review/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official learning-environment page describes a campus with classrooms and laboratories, group study rooms, project labs and communal areas, serene and green surroundings, academic counselling and career guidance, and support for students with special requirements. The campus page says the university provides computerisation of operations, internet connectivity and information and communication technology facilities.",
+    "At the 18th matriculation the Vice-Chancellor said, as Leadership reported, that the university has a zero-tolerance policy for cultism and drugs and is a full-boarding institution with a feeding programme meant to reduce financial pressure on parents. A parent quoted in the same report said he had visited a year earlier and was surprised at the changes on campus. In the Guardian interview the Vice-Chancellor said the university had no history of cultism or strikes, which is his statement and not an independent finding. A notice on the university's blog dated 11 October 2024 is titled 'Parental Approval Required for Student Exit from Campus'; we could not open it to read the details."
+   ],
+   "sources": [
+    {
+     "title": "Renaissance University: Learning environment page (official site)",
+     "url": "https://rnu.edu.ng/conducive_env"
+    },
+    {
+     "title": "Renaissance University: Campus and facilities (official site)",
+     "url": "https://rnu.edu.ng/campus"
+    },
+    {
+     "title": "Leadership: Renaissance Varsity VC warns against cultism, drug abuse",
+     "url": "https://leadership.ng/renaissance-varsity-vc-warns-against-cultism-drug-abuse"
+    },
+    {
+     "title": "The Guardian (Nigeria): VC lauds FG for sustaining SIWES scheme, urges payment review",
+     "url": "https://guardian.ng/education/vc-lauds-fg-for-sustaining-siwes-scheme-urges-payment-review/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The official homepage shows testimonials from unnamed graduates, which we do not use because they name no one and cannot be checked. Neither the site nor Wikipedia gives a list of notable alumni, so we name none. Graduates can send a correction with a source through the Contact page of this directory."
+   ],
+   "sources": [
+    {
+     "title": "Renaissance University: homepage (official site)",
+     "url": "https://www.rnu.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Thaddeus Chukwuka Eze, a professor of law. The university's official page says he was appointed Vice-Chancellor in 2020, after serving as Dean of the Faculty of Law at the university. It says he finished as the best graduating law student at Nnamdi Azikiwe University, Awka, in 2000/2001, holds a PhD in law from the University of Nigeria Enugu Campus, and became a full professor at Anambra State University, now Chukwuemeka Odumegwu Ojukwu University, Igbariam. Wikipedia's infobox gives the same name.",
+    "Leadership's report on the 18th matriculation ceremony and the Guardian's report on an Industrial Training Fund zonal meeting both name him as Vice-Chancellor. Neither page gives a date in its text, and we could not confirm either was published within the last twelve months, so treat the name as the latest we could find and check the university's website for any change. The official page also says he is a pastor in the Deeper Life Bible Church and is married; we omit family details."
+   ],
+   "sources": [
+    {
+     "title": "Renaissance University: The Vice Chancellor (official site)",
+     "url": "https://rnu.edu.ng/vice_chancellor"
+    },
+    {
+     "title": "Leadership: Renaissance Varsity VC warns against cultism, drug abuse",
+     "url": "https://leadership.ng/renaissance-varsity-vc-warns-against-cultism-drug-abuse"
+    },
+    {
+     "title": "The Guardian (Nigeria): VC lauds FG for sustaining SIWES scheme, urges payment review",
+     "url": "https://guardian.ng/education/vc-lauds-fg-for-sustaining-siwes-scheme-urges-payment-review/"
+    },
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ugbawka, Nkanu East and Enugu State",
+   "paragraphs": [
+    "Wikipedia says Renaissance University is at Ugbawka, off the Enugu to Port Harcourt expressway on the way to Ebonyi State, in Nkanu East Local Government Area of Enugu State in Igboland. It says the campus can be reached in about 30 minutes by road from Enugu, the state capital, and is about an hour's drive from Abia State University at Uturu, Ebonyi State University at Abakaliki and the University of Nigeria, Nsukka. It says Aba and Port Harcourt are between two and two and a half hours away by road. Wikipedia gives the coordinates as about 6.31 degrees north and 7.56 degrees east.",
+    "The same article says it is one of two universities in Nkanu land, the other being Enugu State University of Science and Technology at Agbani in Nkanu West Local Government Area. The Nkanu West article says that area's headquarters is Agbani and that Nkanu people are predominantly farmers and butchers.",
+    "Nkanu East is described by Wikipedia as a Local Government Area of Enugu State whose headquarters is in the town of Amagunze. It gives an area of 795 square kilometres and a population of 148,774 at the 2006 census, and a postal code of 402. It lists Ugbawka among the communities of the area, together with Nara Unateze, Nomeh Unateze, Akpawfu, Nkerefi, Mburubu, Owo, Ubahu, Amaechi Idodo, Ama Nkanu, Oruku, Aguikpa, Amagunze and Ihuokpara.",
+    "On local culture and farming, the Nkanu East article says Akpawfu is known for its traditional masquerade, called omaba, for palm wine tapping and for palm produce, including palm oil and nuts, and farming, and that the area is rich in trading. It says Nkerefi borders Ohaozara in Ebonyi State and is prominent for rice and cassava farming. It also says the local council, formed around 1983, has not advanced the area very much in roads, electricity, hospitals, housing and schools, which is the article's assessment rather than ours.",
+    "Enugu State, says Wikipedia, was created on 27 August 1991, covers 7,161 square kilometres and had an estimated population of 4,690,100 in 2022. It lies at the foot of the Udi Plateau and borders Abia State for about 25 kilometres to the south, Ebonyi State to the east, Benue State to the north-east for 84 kilometres, Kogi State to the north-west for 112 kilometres and Anambra State to the west for 139 kilometres. The state economy rests on trading, manufacturing, services and agriculture, notably yams, rice, cocoyam, oil palm and cassava, with coal mining in the Udi Hills a key minor industry.",
+    "The article says the name Enugu comes from Enu Ugwu, 'the top of the hill', that a British mining engineer, Albert Kitson, discovered coal in the Udi Ridge after arriving in 1909, and that the first coal shipment went to Britain by 1914. Enugu acquired township status in 1917. It says Enugu was capital of the Southern Provinces, of the Eastern Region, and of the Republic of Biafra, before becoming capital of the present state, and that the colonial-era Government Reserved Area still shows Georgian building types.",
+    "On climate and land, Wikipedia gives Enugu a tropical wet and dry climate, an average elevation of about 223 metres and a highest point of 592 metres on the Enugu Escarpment, with February the hottest month at about 30.6 degrees Celsius and December the coolest at about 15.9 degrees. It says the city sits on the railway from Port Harcourt and at the intersection of roads from Aba, Onitsha and Abakaliki, about an hour from Onitsha and two hours from Aba.",
+    "The Enugu to Port Harcourt expressway, according to Wikipedia, was built in the late 1970s and links the south-east, and a reconstruction contract was awarded in September 2013 to Arab Contractors Nigeria Limited for about 50.89 billion naira. The article says that in February 2021 the section from Lokpanta to the Enugu border was reported 98 per cent complete, while in September 2021 the House of Representatives ordered a probe of failing portions. Road conditions change, so check them before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    },
+    {
+     "title": "Wikipedia: Nkanu East",
+     "url": "https://en.wikipedia.org/wiki/Nkanu_East"
+    },
+    {
+     "title": "Wikipedia: Nkanu West",
+     "url": "https://en.wikipedia.org/wiki/Nkanu_West"
+    },
+    {
+     "title": "Wikipedia: Enugu State",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State"
+    },
+    {
+     "title": "Wikipedia: Enugu-Port Harcourt Expressway",
+     "url": "https://en.wikipedia.org/wiki/Enugu–Port_Harcourt_Expressway"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions or shuttle times, so we give none. Wikipedia says the campus is at Ugbawka off the Enugu to Port Harcourt expressway, about 30 minutes by road from Enugu, and that Enugu is about an hour from Onitsha and two hours from Aba. The official site gives the postal address as Ugbawka, P.M.B. 01183 Enugu, Enugu State. Confirm the route, arrival date and registration arrangements with the admissions office before you travel, and use only the contact details on the official site."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Renaissance University",
+     "url": "https://en.wikipedia.org/wiki/Renaissance_University"
+    },
+    {
+     "title": "Wikipedia: Enugu State",
+     "url": "https://en.wikipedia.org/wiki/Enugu_State"
+    },
+    {
+     "title": "Renaissance University: homepage (official site)",
+     "url": "https://www.rnu.edu.ng/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Renaissance University?",
+   "a": "At Ugbawka in Nkanu East Local Government Area, Enugu State, off the Enugu to Port Harcourt expressway, according to Wikipedia."
+  },
+  {
+   "q": "Is Renaissance University private or public?",
+   "a": "It is a private university, licensed in 2005 according to Wikipedia and the official site."
+  },
+  {
+   "q": "How far is Renaissance University from Enugu?",
+   "a": "About 30 minutes by road, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Thaddeus Chukwuka Eze, a professor of law appointed in 2020 according to the official page. We could not confirm a source dated within the last twelve months."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "'Ut Omnia Potestis', translated as 'You can be what you want to be', according to Wikipedia."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "The official admission page lists Natural and Applied Sciences, Management and Social Sciences, Law and Health Science."
+  },
+  {
+   "q": "Which programmes were re-accredited in 2024?",
+   "a": "MySchoolGist reported on 30 July 2024 that Law, Economics, History and International Studies, Computer Science and Accounting received full re-accreditation."
+  },
+  {
+   "q": "What is the minimum JAMB score?",
+   "a": "The official undergraduate page gives 150 as the university's minimum UTME score and tells candidates to confirm the cut-off for their course with the admissions officers."
+  },
+  {
+   "q": "What do I need to apply?",
+   "a": "Five credits in WAEC or NECO in not more than two sittings, the university as first choice or a change of institution, and an O-level result uploaded to JAMB CAPS, according to the official page."
+  },
+  {
+   "q": "Is it a boarding university?",
+   "a": "The Vice-Chancellor said it is a full-boarding institution with a feeding programme, according to Leadership's report on the 18th matriculation."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a fee table. The official page says fees cover tuition, feeding and accommodation and can be paid in three instalments. Confirm with the Bursar."
+  },
+  {
+   "q": "What other university is nearby?",
+   "a": "Enugu State University of Science and Technology at Agbani in Nkanu West, which Wikipedia names as the other university in Nkanu land."
+  },
+  {
+   "q": "What does Ugbawka's local area produce?",
+   "a": "Wikipedia says the Nkanu East area is known for palm produce, rice, cassava and farming, and is rich in trading."
+  },
+  {
+   "q": "Which local government area is Ugbawka in?",
+   "a": "Nkanu East, whose headquarters is in Amagunze, according to Wikipedia."
+  }
+ ]
+}

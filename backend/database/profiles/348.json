@@ -1,0 +1,288 @@
+{
+ "id": 348,
+ "kind": "university",
+ "name": "Yobe State University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Yobe State University at a glance",
+   "paragraphs": [
+    "Yobe State University, abbreviated YSU, is a public university at Damaturu, the capital of Yobe State in north-eastern Nigeria. Wikipedia says it was established under Yobe State law in 2006 by Alhaji Bukar Abba Ibrahim, then Executive Governor of the state from 1999 to 2007, gives its motto as 'Knowledge Is Light' and its colours as blue and white, and calls the campus urban. The Peoples Gazette refers to the Yobe State University Law, 2006, as amended, as the statute under which its officers are appointed.",
+    "Wikipedia gives the university about 10,000 undergraduates, 2,400 postgraduates and 1,300 administrative staff, but those figures carry no date, so we treat them as indicative only. Its official site lists journals and centres, among them the Yobe Journal of Educational Studies, a Center for Entrepreneurship Development, a Center for Research in Qur'anic Studies, a Desert Research Monitoring and Control Center and a Center for Capacity Development on Humanitarian Studies.",
+    "The university's official site describes a University Management page, a Governing Council page, a Chancellor page, a Directorate of Affiliate Colleges and a PG School, and it links separate sites for the College of Medical Sciences and the Faculty of Social and Management Sciences. Several of those pages loaded without readable text when we fetched them, so this page relies on the readable official pages, Wikipedia and press reports."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    },
+    {
+     "title": "Peoples Gazette: Yobe varsity appoints Tahir as substantive vice-chancellor",
+     "url": "https://gazettengr.com/yobe-varsity-appoints-tahir-as-substantive-vice-chancellor/"
+    },
+    {
+     "title": "Yobe State University: homepage (official site)",
+     "url": "https://ysu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The official About page says the idea of a state university in Damaturu was recommended to the state government by a committee on a blueprint for educational development in the state, whose sub-committee on higher education reported that a university in Yobe was desirable. It says the state, under Governor Bukar Abba Ibrahim, decided to establish a university to be named Bukar Abba Ibrahim University and set up a planning committee chaired by Professor Muhammad Nur Alkali, which began planning the take-off in January 2007. The page says the National Universities Commission approved the academic brief, the law and the master plan, and that the university is planned over a 25-year period.",
+    "The official About page gives the plan's scope: it covers the vision, mission, philosophy and objectives, administrative structure and research policy of the university, and the faculties, departments and courses at inception and at full maturity over twenty-five years, along with the numbers of staff and students and the resources required in the first ten years. Wikipedia lists 2006 as the year of establishment, so the founding law and the start of academic planning fall in different years.",
+    "MySchoolGist reported on 3 May 2022 that the National Universities Commission had granted full accreditation to Law and four other programmes, English Language, Biology, Computer Science and Statistics, in a letter signed by the Director of Accreditation, which brought the number of fully accredited undergraduate programmes to 41. The then Vice-Chancellor, Professor Mala M. Daura, thanked the commission and Governor Mai Mala Buni. Wikipedia lists the university's faculties as Social and Management Sciences, Agriculture, Arts and Education, Sciences, a College of Medical and Health Sciences and a Faculty of Computing."
+   ],
+   "sources": [
+    {
+     "title": "Yobe State University: About YSU (official site)",
+     "url": "https://ysu.edu.ng/ysu/about-ysu/"
+    },
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    },
+    {
+     "title": "MySchoolGist: NUC accredits YSU Law, 4 other programmes (3 May 2022)",
+     "url": "https://myschoolgist.com/news/nuc-accredits-ysu/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia lists six faculties and colleges: Social and Management Sciences, Agriculture, Arts and Education, Sciences, the College of Medical and Health Sciences and Computing. It lists undergraduate programmes including Accountancy, Agriculture, Anatomy, Arabic Studies, Biochemistry, Business Administration, Computer Science, Economics, Geology and Mining, Hausa, History, Islamic Studies, Shari'a Law, Civil Law, Mathematics and Statistics, Medicine and Surgery, Microbiology, Nursing Science, Physiotherapy, Radiography, Cyber Security, Criminology and Security Studies and a range of education combinations. It describes the list as the university's courses at undergraduate and postgraduate levels; we could not check it against an official current list.",
+    "At postgraduate level, Wikipedia lists postgraduate diplomas, masters and PhD programmes in subjects including Arabic, Islamic Studies, English Language Education, Chemistry, GIS and Remote Sensing, Geography and Management, with a PhD in Marketing, and postgraduate diplomas in Public Policy and Administration, Banking and Finance, Education, Accounting, Food Quality and Safety and Local Government Administration. The official site also advertises a one-year intensive diploma programme. Confirm current accreditation for each course with the university and the National Universities Commission before applying."
+   ],
+   "items": [
+    {
+     "name": "Social and Management Sciences",
+     "detail": "Programmes such as Accountancy, Business Administration, Economics, Political Science, Public Administration and Sociology and Anthropology are listed on Wikipedia."
+    },
+    {
+     "name": "Arts and Education",
+     "detail": "Arabic, English, Hausa, History, Islamic Studies and education combinations such as Education and Biology or Education and Islamic Studies."
+    },
+    {
+     "name": "Sciences and Computing",
+     "detail": "Biochemistry, Chemistry, Mathematics and Statistics, Microbiology, Physics, Computer Science, Cyber Security and Information Technology."
+    },
+    {
+     "name": "College of Medical and Health Sciences",
+     "detail": "Medicine and Surgery, Anatomy, Physiology, Nursing Science, Physiotherapy, Radiography and Medical Laboratory Science."
+    },
+    {
+     "name": "Agriculture and law",
+     "detail": "Agriculture; Shari'a Law and Civil Law are both listed as programmes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    },
+    {
+     "title": "Yobe State University: homepage (official site)",
+     "url": "https://ysu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official admissions page was reachable but carried only a notice that the first-batch admission list for UTME and Direct Entry for the 2024/2025 session had been released, with links to download it. It did not set out entry requirements in readable text, and the university runs an online application portal and a Post-UTME and Direct Entry registration page. We therefore give no entry requirements or cut-off marks. Check the current notice on the university's official admissions page and the JAMB portal, and treat any claim of guaranteed admission as a warning sign."
+   ],
+   "sources": [
+    {
+     "title": "Yobe State University: homepage (official site)",
+     "url": "https://ysu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule on the university's website, so we give no figure and no estimate. State universities may charge indigenes and non-indigenes differently, but we found no statement from the university, so we do not state a rule. Ask the Bursar's office for the current charges in writing, pay only through channels named on the official site, and keep every receipt."
+   ],
+   "sources": [
+    {
+     "title": "Yobe State University: homepage (official site)",
+     "url": "https://ysu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia describes an urban campus in Damaturu with an entry gate and a gallery of images. The official site offers an e-Library that can be used from the university's intranet and a learning management system for the Faculty of Sciences, and it advertises a Yobe AI Workshop. Leadership reported that the Vice-Chancellor toured faculties and units soon after taking office and spoke of plans to upgrade the university clinic into a clinical complex capable of surgical operations, and of strengthening internally generated revenue through the Investment Unit.",
+    "The same report says he warned staff that salaries would be withheld for non-teaching staff who did not report for duty, and expressed concern about recurring mass failures among students, calling for improved teaching standards, proper coverage of course outlines and fair assessment. The official site also lists a Center for Research in Qur'anic Studies that runs capacity building for senior huffaz. We could not read pages on hostels, sports or student groups, so we give no details on them."
+   ],
+   "sources": [
+    {
+     "title": "Yobe State University: homepage (official site)",
+     "url": "https://ysu.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    },
+    {
+     "title": "Leadership: Yobe varsity VC issues warning against staff absenteeism",
+     "url": "https://leadership.ng/yobe-varsity-vc-issues-warning-against-staff-absenteeism/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published list of notable alumni on the official site or on Wikipedia, so we name none, and we do not guess at the careers of graduates. A graduate who wants to be listed can send a correction with a source we can check through the Contact page of this directory."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "Professor Muhammad Bashir Tahir, whose first name some outlets spell Mohammed, is the latest Vice-Chancellor we could confirm. Prime Time News reported that he assumed office as the fifth substantive Vice-Chancellor on Wednesday 28 January 2026 at a handover ceremony in the Senate Chamber, taking over from the Acting Vice-Chancellor, Professor Bukar Jamri, who said he had taken office on 13 February 2025 after the exit of the fourth Vice-Chancellor, Professor Mala Mohammed Daura. Wikipedia's infobox names Tahir, but gives 28 February 2026 as the start of his term, which differs from the 28 January date in the news report.",
+    "The Peoples Gazette reported that Governor Mai Mala Buni approved the appointment after the Governing Council's extraordinary meeting on 15 January, announced by the council chairman Ahmed Goniri. It described him as a professor of general surgery and a fellow of the West African College of Surgeons who had been medical director of the Ultra-Modern Police Hospital, Damaturu. Isa Dallari was appointed substantive Registrar in the same process, according to both reports.",
+    "One caution applies. The university's official site carries a post dated 10 November 2026 with the headline 'Acting VC Urged NUC Accreditation Teams to Do Their Work Freely', but the post's text did not load, and we could not tell which office-holder it refers to or whether there has been a later change. We found no report of a successor to Professor Tahir, so treat him as the latest confirmed head and check the university's website for any change. The directory's row still names Professor Mala M. Daura, who left the post in early 2025 according to these reports."
+   ],
+   "sources": [
+    {
+     "title": "Prime Time News: Prof. Tahir assumes duty as 5th Vice-Chancellor of Yobe State University (28 January 2026)",
+     "url": "https://primetimenews.ng/prof-tahir-assumes-duty-as-5th-vice-chancellor-of-yobe-state-university-ysu/"
+    },
+    {
+     "title": "Peoples Gazette: Yobe varsity appoints Tahir as substantive vice-chancellor",
+     "url": "https://gazettengr.com/yobe-varsity-appoints-tahir-as-substantive-vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    },
+    {
+     "title": "Yobe State University: 'Acting VC urged NUC accreditation teams to do their work freely' (official site, dated 10 November 2026)",
+     "url": "https://ysu.edu.ng/ysu/2026/11/10/acting-vc-urged-nuc-accreditation-teams-to-their-work-freely/"
+    },
+    {
+     "title": "Wikipedia: Mala Mohammed Daura",
+     "url": "https://en.wikipedia.org/wiki/Mala_Mohammed_Daura"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Damaturu and Yobe State",
+   "paragraphs": [
+    "Yobe State University is in Damaturu, which Wikipedia describes as a city in north-eastern Nigeria, the capital of Yobe State and the headquarters of the Damaturu Emirate. It is the seat of the governor and of the state's ministries, departments and agencies, and Wikipedia says it hosts three tertiary institutions, Federal Polytechnic Damaturu, Yobe State University and Shehu Sule College of Nursing, and is home to the Damaturu Central Mosque. Wikipedia gives the university's coordinates as about 11.68 degrees north and 11.95 degrees east.",
+    "On the town's origins, the article says Damaturu came into existence as a colony carved out of the Alagarno district by the British, and links this to the conquest of the Bornu Empire in 1902 by colonial forces under Colonel Thomas Morland. It notes that the line where latitude equals longitude, at 12 degrees north and 12 degrees east, passes through the area to the north.",
+    "On climate, the Damaturu article gives an average annual temperature range of about 14 to 40 degrees Celsius. It says the hot season runs from 12 March to 23 May with average daily highs above 38 degrees, that April is the hottest month with a high of 40 degrees and a low of 24, and that January is the coldest, with a high of 32 and a low of 14. It says the cool season, from 18 July to 26 September, has average highs below 32 degrees, and that the clearer part of the year runs from about 6 November to 5 March, while the cloudier part lasts about eight months from around 5 March to 6 November, with May the cloudiest month at an average of 67 per cent cloud cover. The article recommends mid-December to early February as the best time for warm-weather activities.",
+    "Yobe State, says Wikipedia, was created on 27 August 1991, carved out of Borno State, which was thought too large for easy administration, and also because of ethnic rivalries in the old state. Its capital is Damaturu, its largest city by population is Potiskum and its largest by area is Fune. The state borders Borno to the east for about 421 kilometres, Gombe to the south for 140 kilometres, Bauchi for 188 kilometres and Jigawa for 193 kilometres to the west, and the Republic of Niger to the north for about 352 kilometres.",
+    "The article says the state lies mainly in the dry savanna belt, so conditions are hot and dry for most of the year except in the south, which gets more rain. It describes Yobe as a mainly agricultural state with gypsum at Fika and kaolin at Fune, and produce including gum arabic, groundnuts, beans and cotton. It says one of the largest cattle markets in West Africa is at Potiskum.",
+    "It lists the major ethnic groups as the Kanuri and Karai-karai and the Fulani, with other communities including the Bolewa, Ngizim, Bade, Ngamo, Shuwa, Bura, Marghi, Hausa and Manga. It says Mai Mala Buni took office as governor on 29 May 2019.",
+    "Wikipedia's articles are also direct about security. The Yobe article says President Goodluck Jonathan declared a state of emergency in Yobe, Borno and Adamawa on 14 May 2013 because of the Boko Haram insurgency and lists attacks in the state, including in Damaturu in November and December 2011 and in June 2012. The Damaturu article says that in December 2014 militants carried out attacks in the city and that Yobe State University also came under attack, and that in February 2020 insurgents killed 30 commuters at Auno on the Damaturu to Maiduguri highway. The Yobe article records a further attack on a village in September 2024. These are historical records, not a current assessment, so check current official travel advice before you plan a visit."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Damaturu",
+     "url": "https://en.wikipedia.org/wiki/Damaturu"
+    },
+    {
+     "title": "Wikipedia: Yobe State",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State"
+    },
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. Wikipedia places the university in Damaturu, the state capital, and mentions the Damaturu to Maiduguri highway. Because of the security history described above, confirm the route, travel timing and arrival arrangements with the university, and check current official travel advice, before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Damaturu",
+     "url": "https://en.wikipedia.org/wiki/Damaturu"
+    },
+    {
+     "title": "Wikipedia: Yobe State University",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Yobe State University?",
+   "a": "In Damaturu, the capital of Yobe State in north-eastern Nigeria, according to Wikipedia."
+  },
+  {
+   "q": "Who owns the university?",
+   "a": "It is a public university established by Yobe State under a 2006 state law, according to Wikipedia and the Peoples Gazette."
+  },
+  {
+   "q": "What was it originally going to be called?",
+   "a": "The official About page says the state planned a university named Bukar Abba Ibrahim University, with a planning committee chaired by Professor Muhammad Nur Alkali."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Muhammad Bashir Tahir, who assumed office as the fifth substantive Vice-Chancellor on 28 January 2026, according to Prime Time News. We found no report of a successor, but the official site has a November 2026 post headlined with an 'Acting VC', so check for changes."
+  },
+  {
+   "q": "Who was the Vice-Chancellor before him?",
+   "a": "Professor Mala Mohammed Daura was the fourth Vice-Chancellor, followed by Professor Bukar Jamri as Acting Vice-Chancellor from 2025, according to Prime Time News."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "'Knowledge Is Light', according to Wikipedia."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "Wikipedia lists Social and Management Sciences, Agriculture, Arts and Education, Sciences, a College of Medical and Health Sciences and Computing."
+  },
+  {
+   "q": "Does it offer medicine?",
+   "a": "Wikipedia lists Medicine and Surgery, Nursing Science, Physiotherapy, Radiography and Medical Laboratory Science among its programmes. Check current accreditation with the university."
+  },
+  {
+   "q": "Was Law accredited?",
+   "a": "MySchoolGist reported on 3 May 2022 that the National Universities Commission granted full accreditation to Law and four other programmes."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "Wikipedia gives about 10,000 undergraduates and 2,400 postgraduates, but the figure is undated."
+  },
+  {
+   "q": "What are the entry requirements?",
+   "a": "We could not find them in readable form on the official site, so we give none. Check the current admission notice and the JAMB portal."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published fee schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "When is the best time to visit Damaturu?",
+   "a": "Wikipedia's climate section suggests mid-December to early February for warm-weather activities, with April the hottest month."
+  },
+  {
+   "q": "Is it safe to travel there?",
+   "a": "Wikipedia records past attacks in Damaturu and on the university in 2014. We cannot assess current conditions, so check official travel advice and confirm arrangements with the university."
+  }
+ ]
+}

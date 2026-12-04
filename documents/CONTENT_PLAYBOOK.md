@@ -163,6 +163,17 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
   - Fee tables: parse them with a colspan-aware script and add the line items up. Dominican's "LS" Philosophy table prints a subtotal that exceeds its itemised lines by one fee; report the printed figure and flag the mismatch. Never copy bank account numbers.
   - `load_profiles.mjs` loads in one transaction. A single name mismatch (the message reads `id N is "<database name>", not "<file name>"`) rolls back all 20 profiles, so check the tail of the output for "profiles loaded" and then count loaded rows in the database.
 
+- **Batch 6 traps (collisions, renames, bot checks):**
+  - Wikipedia titles can land on a different institution: "Delta State University" is the Abraka university only via "Delta State University, Abraka", and "Madonna University" can resolve to the US Michigan college. Check the opening sentence of every saved article before using it.
+  - Renamed and re-led institutions leave stale database rows. Kebbi State University of Science and Technology was renamed Abdullahi Fodio University of Science and Technology, Aliero, with an Acting Vice-Chancellor from 31 August 2026; Yobe State University and Kwararafa University have new heads. Record the stale row in `PROGRESS.md` as a proposed change, and still write the profile under the exact database name.
+  - Wikipedia infobox heads are stale again (Kwararafa shows a different Vice-Chancellor from the news reports). Give both versions and the dated source.
+  - Blocked or broken sites that must not be bypassed: `jabu.edu.ng` (reCAPTCHA), `kuw.edu.ng` (HTTP 500), `auk.edu.ng` (TLS failure), `blog.rnu.edu.ng` (HTTP 500), Pan-Atlantic (403), a Cloudflare challenge on Covenant files, Vanguard and `cdel.acu` (403). Say the site could not be read.
+  - Scanned bulletins are not searchable text. Open the PDF page images with the Read tool; an image bulletin is readable that way. Cloudflare-challenged files are not.
+  - Search-tool summaries contain errors (wrong heads, wrong dates). Use them only to find a page, then fetch and read the page. Undated news pages do not satisfy the 12-month head rule; say so in the profile.
+  - A spam page at `intervention.ng` repeated university text with invented details. Treat it as untrusted.
+  - `validate_profile.py` placeholder check is word-bounded (`\bTODO\b` and so on), so those words inside longer words no longer trip it.
+  - Convocation and graduation notices often print a bank account number. Never reproduce it, even in a source title; state only that a payment is required.
+
 Add to this list whenever a site blocks you.
 
 ### 5.4 Research checklist per institution (tick every line)

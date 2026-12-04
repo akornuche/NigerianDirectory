@@ -1,0 +1,295 @@
+{
+ "id": 218,
+ "kind": "university",
+ "name": "Al-Hikmah University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Al-Hikmah University at a glance",
+   "paragraphs": [
+    "Al-Hikmah University is a private Islamic university in Ilorin, the capital of Kwara State in north-central Nigeria. Its official site says it was established in 2005 by the Abdur-Raheem Oladimeji Islamic Foundation (AROIF), received licence No. 010 from the Federal Government on 7 January 2005 and is the first Islamic faith-based university in Nigeria. Wikipedia says it was founded by AROIF together with the World Assembly of Muslim Youth (WAMY) in Jeddah, and the university's motto is 'Learning for Wisdom and Morality'. It began teaching in 2005/2006 with 70 students in three colleges: Humanities, Management Sciences and Natural Sciences.",
+    "The official About page says the university now has 50 undergraduate, 12 diploma and 43 postgraduate programmes and 13 centres, including those for part-time and professional studies, JUPEB studies, ICT and distance learning, Islamic heritage, and peace and security studies. In July 2026 the Vice-Chancellor said, as ThisDay reported, that the university had recorded its highest enrolment in history, with more than 2,000 undergraduate admissions in the last exercise and postgraduate enrolment above 2,700. This page compiles published information and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: About us (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/about-us/"
+    },
+    {
+     "title": "Wikipedia: Al-Hikmah University",
+     "url": "https://en.wikipedia.org/wiki/Al-Hikmah_University"
+    },
+    {
+     "title": "ThisDay: Vice-Chancellor advises Nigerian professors on elections (20 July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/20/dont-be-a-tool-of-politicians-to-subvert-the-outcome-of-elections-vice-chancellor-advises-nigerian-professors/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's own account says it was licensed on 7 January 2005 and began academic activity in the 2005/2006 session with 70 students. Wikipedia says the university has had six Vice-Chancellors and names Professors Musbau Adewumi Akanji, Abdullahi Ahmad, Sulyman Age Abdulkareem, Muhammed Taofeek Olalekan Ibrahim and Noah Yusuf before the present one. It says that in 2023 the university announced a medical school of natural medicine and herbs, and that it began a green campus initiative in August 2023.",
+    "The university's own reports and news coverage describe the latest change of leadership. According to the university's own report on the new Vice-Chancellor's first 100 days, Professor Lateef Folorunsho Oladimeji assumed office on Monday 14 July 2025 as the sixth substantive Vice-Chancellor. That report lists the university's progress in its first months, including a National Universities Commission (NUC) resource-verification visit for its Online Distance Learning Centre, a 94.44 per cent pass rate for nursing students in the midwifery qualifying examination of 9 to 12 September 2025, and a groundbreaking ceremony for an Engineering Faculty workshop on 17 October 2025.",
+    "In July 2026 the Vice-Chancellor told journalists, as ThisDay reported, that all 23 undergraduate and five postgraduate programmes presented to the NUC for accreditation under his administration had secured full accreditation, and that the NUC had approved open and distance learning programmes. On 17 February 2026 the Governing Council held its 77th (emergency) meeting and approved the promotion of five academics to professor and twelve to reader, according to the university."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: About us (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/about-us/"
+    },
+    {
+     "title": "Wikipedia: Al-Hikmah University",
+     "url": "https://en.wikipedia.org/wiki/Al-Hikmah_University"
+    },
+    {
+     "title": "Al-Hikmah University: first 100 days of the new Vice-Chancellor (23 October 2025)",
+     "url": "https://alhikmahuniversity.edu.ng/2025/10/23/first-100-days-of-al-hikmah-universitys-new-vice-chancellor-marked-by-innovation-and-progress/"
+    },
+    {
+     "title": "ThisDay: Vice-Chancellor advises Nigerian professors on elections (20 July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/20/dont-be-a-tool-of-politicians-to-subvert-the-outcome-of-elections-vice-chancellor-advises-nigerian-professors/"
+    },
+    {
+     "title": "Al-Hikmah University: promotion of seventeen academics (18 February 2026)",
+     "url": "https://alhikmahuniversity.edu.ng/2026/02/18/al-hikmah-university-promotes-seventeen-to-professorial-cadre/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official About page lists faculties including Humanities and Social Sciences, Management Sciences, Natural and Applied Sciences, Education, Law, Health Sciences, Agriculture, Nursing, Computing, and Engineering and Technology, together with a Postgraduate School, though its own count of faculties is inconsistent. Wikipedia describes faculties spread across two campuses, Ilorin and Igbaja, and lists the degree programmes below. Confirm current programmes, accreditation and which campus runs each course with the university and the NUC before applying."
+   ],
+   "items": [
+    {
+     "name": "Health Sciences",
+     "detail": "Public Health, Nursing Science, Physiology, Medical Laboratory Science and Human Anatomy; the university's October 2025 report mentions preparations for an MBBS programme."
+    },
+    {
+     "name": "Law",
+     "detail": "LL.B. Common Law and LL.B. Common and Islamic Law."
+    },
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "Computer Science, Software Engineering, Cyber Security, Information Systems, Geology, Petroleum Chemistry, Biology, Industrial Chemistry, Biochemistry, Microbiology, Industrial Mathematics, Physics with Electronics, Physics and Statistics."
+    },
+    {
+     "name": "Humanities and Social Sciences",
+     "detail": "Sociology, Public Administration, Mass Communication, Political Science and Conflict Resolution, Islamic Studies, History and International Relations, Arabic and English."
+    },
+    {
+     "name": "Management Sciences",
+     "detail": "Accounting, Economics, Business Administration, Marketing, and Banking and Finance."
+    },
+    {
+     "name": "Education",
+     "detail": "B.Sc.(Ed.) and B.A.(Ed.) programmes in subjects including Computer Science, Chemistry, Mathematics, Biology, Physics, Islamic Studies, Arabic, English, Educational Management and Guidance and Counselling, plus Library and Information Science."
+    },
+    {
+     "name": "Agriculture and diplomas",
+     "detail": "B.Agriculture, and diploma programmes in Common Law, Common and Islamic Law, Arabic and Islamic Studies, International Relations, Accounting, Business Administration and Computer Science."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: About us (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/about-us/"
+    },
+    {
+     "title": "Wikipedia: Al-Hikmah University",
+     "url": "https://en.wikipedia.org/wiki/Al-Hikmah_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official admission requirements say applicants must have a JAMB result and at least five credits in WASSCE, NECO, GCE, NABTEB or SISC examinations, or the equivalent, at not more than two sittings, in subjects relevant to the programme. English Language at credit level is compulsory for everyone. A credit in Mathematics is compulsory for degree programmes in Management Sciences, Natural and Applied Sciences and some Education courses. Direct Entry is available to applicants with suitable qualifications who obtained the JAMB DE form. The page does not give cut-off marks, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: Admission requirements (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/admission-requirements/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The official site has pages titled Schedule of School Fees, with modes of payment for undergraduates and for postgraduates, but the fee amounts did not appear as readable text when we fetched the page, so we give no figure. Ask the Bursar's office for the current charges in writing, and pay only through the channels the university names."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: About us (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/about-us/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official campus page says the main campus is at Adewole Housing Estate along Adeta Road, Ilorin, with access roads, a library, offices for academic staff, an auditorium that can seat about a thousand people, a mosque at the heart of the campus, a sports centre with an indoor hall, a 25-metre pool and tennis courts, and a clinic offering 24-hour primary health services to the university community. We have not independently verified these descriptions, which come from the university itself.",
+    "The university's work with the National Drug Law Enforcement Agency to counter drug abuse among young people, and with the Economic and Financial Crimes Commission, is recorded in Wikipedia. Wikipedia also says the 13th convocation ceremony graduated 1,584 students and that a sponsorship for indigent female students was announced there, though it gives no year, and the About page speaks of a 10th convocation, so we do not give a date."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: Our campus (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/our-campus-2/"
+    },
+    {
+     "title": "Wikipedia: Al-Hikmah University",
+     "url": "https://en.wikipedia.org/wiki/Al-Hikmah_University"
+    },
+    {
+     "title": "Al-Hikmah University: About us (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/about-us/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a reliable published list of notable alumni, so we name none. The university's October 2025 report mentions an alumnus of its Mass Communication department who won a Kwara State vendors' award for best cinematographer, which we mention only as the university reports it."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: first 100 days of the new Vice-Chancellor (23 October 2025)",
+     "url": "https://alhikmahuniversity.edu.ng/2025/10/23/first-100-days-of-al-hikmah-universitys-new-vice-chancellor-marked-by-innovation-and-progress/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Lateef Folorunsho Oladimeji. A report on the university's site says he assumed office on 14 July 2025 as the sixth substantive Vice-Chancellor. A report dated 18 February 2026 names him as chair of the Appointments and Promotions Committee, and ThisDay of 20 July 2026 quotes him on the first anniversary of his time in office. Wikipedia's infobox still names Noah Yusuf, his predecessor, so it is out of date.",
+    "The official profile says he was born on 9 April 1963 in Lagos, comes from Oko-Ode in Ifelodun Local Government Area of Kwara State, took his first degree, master's degrees and PhD in Islamic Studies and Public Administration at the University of Ilorin, became a professor of Islamic Studies in 2018 and joined Al-Hikmah in 2006 as a pioneer staff member. ThisDay quotes him as saying he has been head of the Department of Islamic Studies, Director of Academic Planning, Deputy Vice-Chancellor and Registrar at the university."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: The Vice-Chancellor (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/the-vice-chancellor/"
+    },
+    {
+     "title": "Al-Hikmah University: first 100 days of the new Vice-Chancellor (23 October 2025)",
+     "url": "https://alhikmahuniversity.edu.ng/2025/10/23/first-100-days-of-al-hikmah-universitys-new-vice-chancellor-marked-by-innovation-and-progress/"
+    },
+    {
+     "title": "Al-Hikmah University: promotion of seventeen academics (18 February 2026)",
+     "url": "https://alhikmahuniversity.edu.ng/2026/02/18/al-hikmah-university-promotes-seventeen-to-professorial-cadre/"
+    },
+    {
+     "title": "ThisDay: Vice-Chancellor advises Nigerian professors on elections (20 July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/20/dont-be-a-tool-of-politicians-to-subvert-the-outcome-of-elections-vice-chancellor-advises-nigerian-professors/"
+    },
+    {
+     "title": "Wikipedia: Al-Hikmah University",
+     "url": "https://en.wikipedia.org/wiki/Al-Hikmah_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ilorin and Kwara State",
+   "paragraphs": [
+    "The university is in Ilorin, which Wikipedia describes as the capital city of Kwara State in the North Central zone and the seat of the Ilorin Emirate. It lies where the northern savanna meets the south-western forest belt, about 300 kilometres north-north-east of Lagos and 500 kilometres from Abuja, and is described as a major hub for transport, trade and education. The 2006 census counted 777,667 people. The city is administered through three local government areas, Ilorin West, Ilorin South and Ilorin East, and the longest of the rivers draining the emirate is the Asa.",
+    "The article says Ilorin is ethnically and culturally plural. Its people speak mainly Yoruba, in the local Ilorin Yoruba dialect, its ruling dynasty is of Fulani origin, and its history, Islamic scholarship, titles and festivals link it to the Hausa-Fulani north. Oral tradition names Ojo Isekuse, a hunter and blacksmith, as an early founder, and popular tradition traces the name to a stone for sharpening iron. By the 18th century Ilorin was a border settlement of the Oyo Empire.",
+    "In the early 19th century, according to Wikipedia, Afonja, the Oyo Aare Ona Kakanfo stationed at Ilorin, rebelled against the Alaafin with the support of the Fulani scholar Shehu Alimi. The alliance collapsed, Afonja was killed, and Alimi's eldest son Abd al-Salam became the first Emir and brought Ilorin into the Sokoto Caliphate. Ilorin repelled an Oyo-led coalition at the Battle of Ilorin around 1835, and its southward expansion was halted at Osogbo in 1840 by the army of Ibadan. The article says that through the 19th century it was a major trading node and a noted centre of Islamic learning, was occupied by the Royal Niger Company in 1897, was incorporated into the Northern Nigeria Protectorate in 1900 and became the capital of Kwara State in 1967. It says the city has had eleven emirs, all from the house of Shehu Alimi. The separate Ilorin Emirate article adds that around 1810 Shehu Alimi and Afonja allied to repel punitive forces from Oyo, that Ilorin's southward expansion met a decisive loss at the Battle of Ogbomosho in the 1830s, and that the emirate's position between the north and the south gave it a lasting strategic significance through the colonial and post-colonial eras.",
+    "Kwara State, says Wikipedia, was created on 27 May 1967 as the West Central State and later renamed with a Hausa word for the River Niger. It is bordered by Kogi to the east, Niger to the north, Ekiti, Osun and Oyo to the south, and the Republic of Benin to the west. The capital is Ilorin, and the state has 16 local government areas. It is the ninth largest state by area but the sixth least populous, with about 3.2 million people in 2016. In 1976 the Idah and Dekina area was carved out to help form Benue State, and in 1991 five local government areas were excised to form Kogi State, while Borgu was merged into Niger State.",
+    "The state article names Yoruba, Nupe, Bariba and Fulani as principal groups, and says the economy is largely based on agriculture, with coffee, cotton, groundnut, cocoa, oil palm and kola nut, and on services, especially in Ilorin, along with livestock herding. It lists tourmaline and tantalite among mineral resources. Wikipedia's article on Irepodun Local Government Area says the Esie Museum, opened in 1945, was the first museum established in Nigeria and holds a large collection of soapstone images, and that the Omu-Aran Egungun Festival is among the area's notable events. It describes the Irepodun area as having a tropical savanna climate with distinct wet and dry seasons, high temperatures year-round and high humidity, and gives its population as 148,610 at the 2006 census."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ilorin",
+     "url": "https://en.wikipedia.org/wiki/Ilorin"
+    },
+    {
+     "title": "Wikipedia: Ilorin Emirate",
+     "url": "https://en.wikipedia.org/wiki/Ilorin_Emirate"
+    },
+    {
+     "title": "Wikipedia: Kwara State",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The official campus page puts the main campus at Adewole Housing Estate along Adeta Road in Ilorin. We could not read a page with directions, travel times or fares, so we give none beyond Wikipedia's note that Ilorin is about 300 kilometres north-north-east of Lagos and 500 kilometres from Abuja. Wikipedia also lists a second campus at Igbaja, but we found no source on how to reach it. Confirm the route and the campus for your programme with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Al-Hikmah University: Our campus (official site)",
+     "url": "https://alhikmahuniversity.edu.ng/our-campus-2/"
+    },
+    {
+     "title": "Wikipedia: Ilorin",
+     "url": "https://en.wikipedia.org/wiki/Ilorin"
+    },
+    {
+     "title": "Wikipedia: Al-Hikmah University",
+     "url": "https://en.wikipedia.org/wiki/Al-Hikmah_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Al-Hikmah University?",
+   "a": "Its main campus is at Adewole Housing Estate along Adeta Road, Ilorin, Kwara State. Wikipedia also lists a campus at Igbaja."
+  },
+  {
+   "q": "Is Al-Hikmah University private or public?",
+   "a": "It is a private university, established by the Abdur-Raheem Oladimeji Islamic Foundation."
+  },
+  {
+   "q": "When was it established?",
+   "a": "In 2005. The university says it received licence No. 010 from the Federal Government on 7 January 2005."
+  },
+  {
+   "q": "Is it an Islamic university?",
+   "a": "Yes. The official site calls it the first Islamic faith-based university in Nigeria, and Wikipedia describes it as a private Islamic university."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Lateef Folorunsho Oladimeji, who assumed office on 14 July 2025 as the sixth substantive Vice-Chancellor, according to the university's own report."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "A JAMB result and five credits at not more than two sittings, including English Language, and Mathematics for some faculties. Direct Entry is available."
+  },
+  {
+   "q": "How many programmes does it offer?",
+   "a": "The official About page says 50 undergraduate, 12 diploma and 43 postgraduate programmes."
+  },
+  {
+   "q": "Has it received NUC accreditation?",
+   "a": "In July 2026 the Vice-Chancellor said all 23 undergraduate and five postgraduate programmes presented for accreditation under his administration were fully accredited, as ThisDay reported."
+  },
+  {
+   "q": "Does it offer distance learning?",
+   "a": "ThisDay reported in July 2026 that the NUC had approved open and distance learning programmes, and the site lists a Centre for ICT and Distance Learning."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not read the fee amounts on the fee schedule page, so we give no figure. Ask the Bursar's office."
+  },
+  {
+   "q": "Does it have a medical programme?",
+   "a": "The university's October 2025 report mentions preparations for an MBBS programme, with the Medical and Dental Council of Nigeria resource-verification team invited. Check current status with the university."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The Vice-Chancellor said in July 2026 that enrolment was the highest in its history, with more than 2,000 undergraduate admissions and postgraduate enrolment above 2,700. No total was given."
+  }
+ ]
+}

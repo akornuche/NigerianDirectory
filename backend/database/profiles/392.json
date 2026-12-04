@@ -1,0 +1,338 @@
+{
+ "id": 392,
+ "kind": "university",
+ "name": "Joseph Ayo Babalola University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Joseph Ayo Babalola University at a glance",
+   "paragraphs": [
+    "Joseph Ayo Babalola University, known as JABU, is a private university at Ikeji-Arakeji in Osun State, in south-western Nigeria. Wikipedia says it was established by the Christ Apostolic Church Worldwide and is named after Joseph Ayo Babalola, the church's first General Evangelist, who lived from 1904 to 1959. It describes the location as Ipo Arakeji and Ikeji-Arakeji, two neighbouring communities, and gives the university's colours as blue, green, red and yellow.",
+    "Tribune reported in 2026 that the university's Visitor, who is also the President of the Christ Apostolic Church Nigeria and Overseas, Pastor Samuel Oladele, said it was conceived as a memorial to Apostle Joseph Ayodele Babalola. The same report quotes the Vice-Chancellor's priorities as academic excellence, research, innovation, entrepreneurship and financial sustainability, and the university's 20th anniversary was themed 'Two Decades of Divine Grace, Growth and Glory'.",
+    "At the January 2026 matriculation the Vice-Chancellor said the university's founding principles are hard work, godliness, integrity and academic excellence. The university's official website was behind a robot-verification check when we tried to read it, and we did not bypass that, so this page relies on Wikipedia and on press reports from the Christ Apostolic Church's news site, Tribune and other outlets, and we say so where it matters."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola University",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola_University"
+    },
+    {
+     "title": "Tribune Online: JABU secures approval to double Law admission quota",
+     "url": "https://tribuneonlineng.com/jabu-secures-approval-to-double-law-admission-quota/"
+    },
+    {
+     "title": "Myschoolnews: JABU holds 20th Matriculation Ceremony (23 January 2026)",
+     "url": "https://myschoolnews.ng/jabu-holds-20th-matriculation-ceremony-vc-pledges-support-for-fresh-students-growth"
+    },
+    {
+     "title": "CAC World News: CAC President charges JABU graduands at 16th Convocation (December 2025)",
+     "url": "https://www.cacworldnews.com/2025/12/cac-president-charges-jabu-graduands-to.html"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Tribune's report of the Visitor's press conference, the idea took shape between 2001 and 2002 under the late Pastor Elijah Howard Lajuwomi Olusheye, then President of the Christ Apostolic Church Nigeria and Overseas. Academic activities began on 25 October 2006 with 247 students in four colleges: Agriculture, Humanities, Natural Sciences, and Social and Management Sciences. The first graduation, in November 2010, produced 197 graduates, 11 of them with first-class degrees.",
+    "Wikipedia gives 2004 as the year of establishment, while Legit.ng gives 2006, so the two founding dates reflect licensing and the start of classes respectively; we could not read the university's own account to confirm that. The Christ Apostolic Church article says the church, founded in Ijebu-Ode in 1918 and formally established in 1941, operates secondary schools and an entrepreneurial university named after its first General Evangelist.",
+    "The Visitor said in 2026 that the university had approval to double its Law admission quota from 50 to 100 students after engagements with the Council of Legal Education, and that it was advancing professional programmes including Nursing Science and Medical Laboratory Science. He also named a collaboration with I-World under the Google for Education initiative.",
+    "In December 2025 the university held its 16th convocation, graduating 863 students, and in January 2026 it held its 20th matriculation. The CAC World News report on the convocation says the Visitor highlighted new programmes in Cybersecurity, Data Science, Public Health and Environmental Health Science, and announced that preparations were under way for a Joseph Ayo Babalola Centre of Excellence meant to link the church's heritage with academic and research innovation."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: JABU secures approval to double Law admission quota",
+     "url": "https://tribuneonlineng.com/jabu-secures-approval-to-double-law-admission-quota/"
+    },
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola University",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola_University"
+    },
+    {
+     "title": "Legit.ng: Joseph Ayo Babalola University courses and fees",
+     "url": "https://www.legit.ng/education/1616099-joseph-ayo-babalola-university-courses-fees-a-comprehensive-breakdown"
+    },
+    {
+     "title": "Wikipedia: Christ Apostolic Church",
+     "url": "https://en.wikipedia.org/wiki/Christ_Apostolic_Church"
+    },
+    {
+     "title": "CAC World News: CAC President charges JABU graduands at 16th Convocation (December 2025)",
+     "url": "https://www.cacworldnews.com/2025/12/cac-president-charges-jabu-graduands-to.html"
+    },
+    {
+     "title": "Myschoolnews: JABU holds 20th Matriculation Ceremony (23 January 2026)",
+     "url": "https://myschoolnews.ng/jabu-holds-20th-matriculation-ceremony-vc-pledges-support-for-fresh-students-growth"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "We could not read the official programme pages, so this section is limited to what press reports and Wikipedia say. The university started with four colleges: Agriculture, Humanities, Natural Sciences, and Social and Management Sciences. Legit.ng's guide mentions a College of Agriculture and Natural Sciences, a College of Humanities and Social Sciences and a College of Environmental Sciences, which offers a postgraduate diploma, an MPhil, an MSc and a PhD in Architecture, and says the university offers nursing at undergraduate level.",
+    "From the press reports we can add that the university has Law, Nursing Science and Medical Laboratory Science, and that it expanded into Cybersecurity, Data Science, Public Health and Environmental Health Science programmes. Wikipedia says the university is accredited by the National Universities Commission. We do not give a full course list, because we could not check one against an official page. Confirm the current accredited programmes with the university and the National Universities Commission before applying."
+   ],
+   "items": [
+    {
+     "name": "Law",
+     "detail": "The Visitor said in 2026 that approval had been obtained to raise the annual admission quota from 50 to 100 students, following engagements with the Council of Legal Education."
+    },
+    {
+     "name": "Health programmes",
+     "detail": "Nursing Science and Medical Laboratory Science are named in Tribune's report as professional programmes being advanced; Public Health and Environmental Health Science are named in the convocation report as newer programmes."
+    },
+    {
+     "name": "Computing and security",
+     "detail": "Cybersecurity and Data Science are named as expansion programmes in the CAC World News convocation report."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Legit.ng lists a College of Environmental Sciences with postgraduate programmes in Architecture."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: JABU secures approval to double Law admission quota",
+     "url": "https://tribuneonlineng.com/jabu-secures-approval-to-double-law-admission-quota/"
+    },
+    {
+     "title": "Legit.ng: Joseph Ayo Babalola University courses and fees",
+     "url": "https://www.legit.ng/education/1616099-joseph-ayo-babalola-university-courses-fees-a-comprehensive-breakdown"
+    },
+    {
+     "title": "CAC World News: CAC President charges JABU graduands at 16th Convocation (December 2025)",
+     "url": "https://www.cacworldnews.com/2025/12/cac-president-charges-jabu-graduands-to.html"
+    },
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola University",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "MySchoolGist reported, in an article updated on 17 May 2026, that the university had started its 2026/2027 undergraduate admission exercise and that the approved minimum UTME score for university admission is 150. The article says that figure is a starting point because admission depends on departmental requirements, and that courses such as Law and Nursing need higher scores and extra screening. It says candidates must hold the O-level credits required for their course, that those who chose the university first can proceed, and that others must use the Change of Institution process on JAMB CAPS.",
+    "This is a third-party summary of an official notice, not the notice itself, so treat the details as indicative. The report says the full application procedure, programmes and screening schedules are on the university's admission portal, and that applicants should watch their CAPS profile and the university's official channels. Use only the official portal to apply, and pay nothing to anyone who promises admission."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: JABU admission for 2026/2027 (updated 17 May 2026)",
+     "url": "https://myschoolgist.com/jabu/post-utme-form-186642/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "Legit.ng describes the university as among the cheapest private universities in Nigeria and publishes fee tables by programme and level, but those tables did not come through as readable text when we fetched the page, and the page is a third-party guide rather than the university's schedule. We therefore give no figure. Ask the Bursar's office for the current schedule in writing, pay only through channels named on the university's official portal, and keep the receipt."
+   ],
+   "sources": [
+    {
+     "title": "Legit.ng: Joseph Ayo Babalola University courses and fees",
+     "url": "https://www.legit.ng/education/1616099-joseph-ayo-babalola-university-courses-fees-a-comprehensive-breakdown"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The Myschoolnews report says the January 2026 matriculation took place at the Oba Oladele Olashore Auditorium. The CAC World News convocation report says the Visitor acknowledged the donation of 25 solar streetlight panels, facilitated through the Nigerian Building and Road Research Institute, which he said strengthens the university's Light Up JABU initiative and improves energy efficiency and campus safety.",
+    "Tribune reports that the Visitor named reliable power, modern laboratories and better learning facilities among the needs of the next phase, and acknowledged rising operating costs and competition among universities. The Christ Apostolic Church article names an International Camp Ground, the Joseph Ayo Babalola International Miracle Camp, on the Ilesa to Akure expressway at Ikeji-Arakeji. Wikipedia's Ikeji-Arakeji article calls the inhabitants mostly farmers and Christians. We could not read the university's pages on hostels, sports or student groups, so we give no details."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: JABU holds 20th Matriculation Ceremony (23 January 2026)",
+     "url": "https://myschoolnews.ng/jabu-holds-20th-matriculation-ceremony-vc-pledges-support-for-fresh-students-growth"
+    },
+    {
+     "title": "CAC World News: CAC President charges JABU graduands at 16th Convocation (December 2025)",
+     "url": "https://www.cacworldnews.com/2025/12/cac-president-charges-jabu-graduands-to.html"
+    },
+    {
+     "title": "Tribune Online: JABU secures approval to double Law admission quota",
+     "url": "https://tribuneonlineng.com/jabu-secures-approval-to-double-law-admission-quota/"
+    },
+    {
+     "title": "Wikipedia: Christ Apostolic Church",
+     "url": "https://en.wikipedia.org/wiki/Christ_Apostolic_Church"
+    },
+    {
+     "title": "Wikipedia: Ikeji-Arakeji",
+     "url": "https://en.wikipedia.org/wiki/Ikeji-Arakeji"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia's page for the university has a heading for notable alumni but lists none, and we found no published list elsewhere, so we name none. The December 2025 convocation report names four honorary doctorate recipients, but honorary degrees are not alumni, so we do not treat them as such."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola University",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola_University"
+    },
+    {
+     "title": "CAC World News: CAC President charges JABU graduands at 16th Convocation (December 2025)",
+     "url": "https://www.cacworldnews.com/2025/12/cac-president-charges-jabu-graduands-to.html"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Olasebikan Alade Fakolujo, whom Wikipedia lists as Vice-Chancellor from 2022. CAC World News's April 2026 report on the appointment of a new Pro-Chancellor says the announcement was made by the Vice-Chancellor, Olasebikan Alade Fakolujo, and the Myschoolnews report of the 23 January 2026 matriculation names him as well. The Visitor, in the December 2025 convocation report, commended him for what he called exemplary and result-oriented leadership, attributing improved academic and infrastructural development to his diligence.",
+    "On governance, CAC World News says Professor Danladi Slim Matawal, a professor of civil engineering and former Director-General of the Nigerian Building and Road Research Institute, has been appointed the university's third substantive Pro-Chancellor and Chairman of the Governing Council, succeeding Professor Joash Ojo Amupitan, who was named Chairman of the Independent National Electoral Commission, and presided over his first Council meeting on 9 April 2026. Wikipedia lists Professor A. O. Adegbulugbe as Chancellor, appointed in 2023."
+   ],
+   "sources": [
+    {
+     "title": "CAC World News: JABU announces appointment of Prof. Danladi Slim Matawal as new Pro-Chancellor (April 2026)",
+     "url": "https://www.cacworldnews.com/2026/04/edit-jabu-announces-appointment-of-prof.html"
+    },
+    {
+     "title": "Myschoolnews: JABU holds 20th Matriculation Ceremony (23 January 2026)",
+     "url": "https://myschoolnews.ng/jabu-holds-20th-matriculation-ceremony-vc-pledges-support-for-fresh-students-growth"
+    },
+    {
+     "title": "CAC World News: CAC President charges JABU graduands at 16th Convocation (December 2025)",
+     "url": "https://www.cacworldnews.com/2025/12/cac-president-charges-jabu-graduands-to.html"
+    },
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola University",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ikeji-Arakeji, Oriade and Osun State",
+   "paragraphs": [
+    "Joseph Ayo Babalola University is at Ikeji-Arakeji in Osun State. Wikipedia describes the town as lying in the Oriade Local Government Area, in the west of Nigeria, with a population of Ijesha people of the Yoruba, mostly farmers and Christians. Its article on the town says the people originally migrated from Ikeji Ile in the early 1900s, that Arakeji is the principal deity of the old town, and that the original settlement was very hilly, good for security but hard to reach and prone to erosion. It says a British administrative officer advised the community in 1918 to move to a more accessible site, and the former Agamo was chosen as the present site of Ikeji-Arakeji. Wikipedia gives the university's coordinates as about 7.42 degrees north and 4.97 degrees east, and Legit.ng places it along the Ilesa to Akure road.",
+    "The Oriade article says the local government area covers 428.7 square kilometres in one infobox and 465 in the text, with a 2006 population of 148,617 and a 2022 estimate of 192,600, and a postal code of 233. It lists the towns of the area, including parts of Ilesa, Ijebu-Jesa, Ipetu-Ijesha, Erin-Ijesa, Ipo Arakeji, Ikeji-Arakeji, Ikeji-Ile and Iwaraja. It names the Erin-Ijesha, or Olumirin, waterfall, which it describes as a seven-step waterfall, and says Olashore International School is in the area.",
+    "The same article says women in towns including Ipetu Ijesa, Ikeji-Ile, Ipo Arakeji and Ikeji-Arakeji weave mats from a local long grass called eni. It says legend dates the discovery of the waterfall to 1140 AD, by a daughter of Oduduwa, and that the fall is said to have medicinal properties; those are traditions, and Wikipedia presents them as such.",
+    "Ilesa, the nearest large city, is described by Wikipedia as a historic city in Osun State and the capital of the Ijesha state-kingdom, ruled by a monarch bearing the title Owa Obokun Adimula. It gives a population of 384,334 in 2016 and an estimate of 416,000 in 2024. The Ilesa article says tradition places the founding of the Ijesha kingdom at about 1300 by Ajibogun, a son of Oduduwa, and that it is known for natural resources, especially gold, with the article saying significant exploration for commercially quantifiable deposits only began in the last decade. It also says the University of Ilesa, formerly the College of Education, Ilesa, was established on 31 March 2022.",
+    "Osun State, says Wikipedia, was formed from the south-east of Oyo State on 27 August 1991 with its capital at Osogbo and is named after the River Osun. It is bordered by Ekiti and Ondo states to the east, Kwara State to the north, Ogun State to the south and Oyo State to the west. It gives the state an estimated population of about 4.7 million in 2016 and describes it as the ninth smallest state by area, inhabited mainly by Yoruba subgroups that include the Ife, Ijesha, Igbomina, Ibolo and Oyo.",
+    "The article says the economy is largely agricultural, with cocoa, cassava, millet, cashew, banana, maize, potato and yam among the main crops, alongside services, artisanal mining and livestock herding, and that Osun is noted for having the second-highest literacy rate in the country. It lists Obafemi Awolowo University at Ile-Ife among the state's landmarks and notes that Osun State University was planned with six campuses across the state.",
+    "On culture, Wikipedia says important events include the Ori Oke and Egungun festival at Iragbiji, Olojo in Ife, Iwude Ijesha in Ilesa, the Agbeleku Festival in Erin Oke and the Osun-Osogbo festival in August, and that the Osun-Osogbo Sacred Grove was declared a World Heritage Site in 2005. The article describes the pre-colonial period as one in which western Yoruba states fought the Kiriji War from 1877 to 1893, after which the area was incorporated into the British Southern Nigeria Protectorate.",
+    "The Christ Apostolic Church article places the church's International Camp Ground, the Joseph Ayo Babalola International Miracle Camp, on the Ilesa to Akure expressway at Ikeji-Arakeji. The article on Babalola says a church retreat centre was built at Ipo Arakeji, where Babalola was called in 1928, and that two neighbouring communities named after him were established by the church where he was called."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikeji-Arakeji",
+     "url": "https://en.wikipedia.org/wiki/Ikeji-Arakeji"
+    },
+    {
+     "title": "Wikipedia: Oriade",
+     "url": "https://en.wikipedia.org/wiki/Oriade"
+    },
+    {
+     "title": "Wikipedia: Ilesa",
+     "url": "https://en.wikipedia.org/wiki/Ilesa"
+    },
+    {
+     "title": "Wikipedia: Osun State",
+     "url": "https://en.wikipedia.org/wiki/Osun_State"
+    },
+    {
+     "title": "Wikipedia: Christ Apostolic Church",
+     "url": "https://en.wikipedia.org/wiki/Christ_Apostolic_Church"
+    },
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola"
+    },
+    {
+     "title": "Legit.ng: Joseph Ayo Babalola University courses and fees",
+     "url": "https://www.legit.ng/education/1616099-joseph-ayo-babalola-university-courses-fees-a-comprehensive-breakdown"
+    },
+    {
+     "title": "Wikipedia: Joseph Ayo Babalola University",
+     "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions or shuttle times, so we give none. From Wikipedia and Legit.ng we can say that the university is at Ikeji-Arakeji, in Oriade Local Government Area, along the Ilesa to Akure road, with Ilesa as the nearest large city. Confirm the route, the arrival date and the registration arrangements with the admissions office through the university's official channels before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikeji-Arakeji",
+     "url": "https://en.wikipedia.org/wiki/Ikeji-Arakeji"
+    },
+    {
+     "title": "Legit.ng: Joseph Ayo Babalola University courses and fees",
+     "url": "https://www.legit.ng/education/1616099-joseph-ayo-babalola-university-courses-fees-a-comprehensive-breakdown"
+    },
+    {
+     "title": "Wikipedia: Ilesa",
+     "url": "https://en.wikipedia.org/wiki/Ilesa"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Joseph Ayo Babalola University?",
+   "a": "At Ikeji-Arakeji in Oriade Local Government Area, Osun State, according to Wikipedia, along the Ilesa to Akure road according to Legit.ng."
+  },
+  {
+   "q": "Who owns the university?",
+   "a": "The Christ Apostolic Church Worldwide established it, according to Wikipedia. The church's President, Pastor Samuel Oladele, is the Visitor."
+  },
+  {
+   "q": "Who is the university named after?",
+   "a": "Joseph Ayo Babalola, the first General Evangelist of the Christ Apostolic Church, who lived from 1904 to 1959, according to Wikipedia."
+  },
+  {
+   "q": "When did the university start?",
+   "a": "Wikipedia gives 2004 as the year of establishment. Tribune says academic activities began on 25 October 2006 with 247 students in four colleges."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Olasebikan Alade Fakolujo, named in CAC World News's April 2026 report and in Myschoolnews's January 2026 matriculation report."
+  },
+  {
+   "q": "Who is the Pro-Chancellor?",
+   "a": "Professor Danladi Slim Matawal, appointed in 2026 as the third substantive Pro-Chancellor, succeeding Professor Joash Ojo Amupitan, according to CAC World News."
+  },
+  {
+   "q": "How many students graduated at the 16th convocation?",
+   "a": "863, of whom 722 were undergraduates and 141 postgraduates, with 57 first-class degrees, according to CAC World News's December 2025 report."
+  },
+  {
+   "q": "Does the university offer Law?",
+   "a": "Yes. In 2026 the Visitor said approval had been obtained to double the Law quota from 50 to 100 students."
+  },
+  {
+   "q": "What is the minimum UTME score?",
+   "a": "MySchoolGist reports that the approved minimum UTME score for university admission is 150 and that departments may require more. Check the official admission portal."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not read a fee schedule from the university, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "Which town is nearest?",
+   "a": "Ilesa, a historic city in Osun State with a 2016 population of 384,334 according to Wikipedia."
+  },
+  {
+   "q": "What is the Light Up JABU initiative?",
+   "a": "The CAC World News convocation report says a donation of 25 solar streetlight panels strengthens the university's Light Up JABU initiative and improves campus safety and energy efficiency."
+  },
+  {
+   "q": "Is the university's website readable?",
+   "a": "When we tried it, the site showed a robot-verification page, so we did not read it. Use the official channels listed by the university for current notices."
+  }
+ ]
+}

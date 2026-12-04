@@ -1,0 +1,315 @@
+{
+ "id": 289,
+ "kind": "university",
+ "name": "Kwararafa University, Wukari",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Kwararafa University, Wukari at a glance",
+   "paragraphs": [
+    "Kwararafa University, Wukari, often written KUW, is a private university in Wukari, in the south of Taraba State in north-eastern Nigeria. Wikipedia says it was established in 2005, is accredited by the National Universities Commission, uses the motto 'Education for Total Development' and has its website at kuw.edu.ng. The name comes from the Kwararafa confederacy, the old multi-ethnic state of the Benue valley that Wikipedia describes as having been taken over, in its last stage, by the Jukun dynasty of Wukari.",
+    "The university has a community character. At a convocation, Trust Radio quotes David Kente, who it says has contributed a lot to the university's development, as calling it the only community university in Taraba State, and the same report quotes the Pro-Chancellor, Andrew Yakubu, saying that he is proud to be a descendant of the Kwararafa Kingdom. Both statements are the speakers' own descriptions, not a classification we could check with the National Universities Commission.",
+    "Wikipedia says the university runs three colleges: Management and Social Sciences, Natural and Applied Science, and Education. Its second-semester notice for 2025/2026, reported by Myschoolnews in April 2026, says the National Universities Commission was expected to send teams for resource verification covering several undergraduate and postgraduate programmes. We could not read the university's own website, which returned a server error each time we tried, so everything below rests on Wikipedia and on news and notice pages we could read."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    },
+    {
+     "title": "Trust Radio: Kwararafa University awards doctorate degrees to former NNPC MD, monarch, Kente (undated report on the second combined convocation)",
+     "url": "https://trustradio.com.ng/en/kwararafa-university-awards-doctorate-degrees-to-former-nnpc-md-monarch-kente"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia gives the founding year as 2005 and does not say who founded the university or how it was set up. We found no history page on the university's own site that we could read, so we do not name founders or a sponsoring body.",
+    "A MySchoolGist notice dated 8 February 2017 announced the maiden convocation ceremony. It told graduates to register on the convocation portal before 20 February 2017, said original certificates would be available for collection from Monday 6 March to Friday 31 March 2017, and said that after that date previously issued statements of result would be invalid. The notice also stated a mandatory convocation fee of 25,000 naira. It gave a bank account for payment, which we do not reproduce; anyone owing a fee should confirm payment details with the Bursar's office and not rely on a nine-year-old notice.",
+    "The second convocation came much later. MySchoolGist announced the '2nd and Combined Convocation Ceremony for 2024' for Saturday 9 November 2024, with the programme starting at 8:00 a.m. at the Convocation Square on the Hyuku Main Campus in Wukari. Trust Radio's report on the second combined convocation, covering the 2017 to 2024 sets, says honorary degrees went to three people: Andrew Yakubu, a former group Managing Director of the Nigerian National Petroleum Corporation, received a Doctor of Science; the Attah-Igala, Mathew Oguche, received a Doctor of Letters; and David Kente, a former director of finance of the National Assembly, received an honorary Doctor of Public Service.",
+    "In the same report the Vice-Chancellor, Professor Shishi Zhema, called the day a historic moment because it was only the second convocation since the one in March 2017, apologised to graduates who had waited for original certificates, said the convocation covered eight graduating sets and promised annual convocations in future. The Myschoolnews notice of April 2026 repeats the intention, saying the university will host a convocation at the end of 2026. We found no report yet that it has taken place. The Trust Radio report is undated; we link it to the 9 November 2024 event because the sets and the 'second combined convocation' wording match, but we did not see a page that states the date directly.",
+    "Trust Radio also says the Pro-Chancellor announced a donation of 10 million naira towards setting up a department for the study of Kwararafa history. We found no later report on whether the department has been established, so treat that as an announced intention."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    },
+    {
+     "title": "MySchoolGist: Notice to graduates of Kwararafa University (8 February 2017)",
+     "url": "https://myschoolgist.com/news/notice-to-graduates-of-kwararafa-university/"
+    },
+    {
+     "title": "MySchoolGist: KUW Convocation Ceremony 2024, date and details (updated 5 November 2024)",
+     "url": "https://myschoolgist.com/news/kuw-convocation-ceremony/"
+    },
+    {
+     "title": "Trust Radio: Kwararafa University awards doctorate degrees to former NNPC MD, monarch, Kente (undated report on the second combined convocation)",
+     "url": "https://trustradio.com.ng/en/kwararafa-university-awards-doctorate-degrees-to-former-nnpc-md-monarch-kente"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia says the university operates three colleges and lists the programmes accredited under each. The list is not dated, and the National Universities Commission was due to carry out resource verification of several programmes in 2026, so confirm the status of a particular programme with the university and the Commission before you apply.",
+    "Management and Social Sciences is the largest by programme count on the Wikipedia list. Natural and Applied Science lists three science programmes. Education lists three Bachelor of Education programmes."
+   ],
+   "items": [
+    {
+     "name": "College of Management and Social Sciences",
+     "detail": "B.Sc Accounting, Economics, Business Administration, Political Science and International Relations, Public Administration, Sociology, Criminology and Security Studies, Mass Communication and Geography."
+    },
+    {
+     "name": "College of Natural and Applied Science",
+     "detail": "B.Sc Biology, Computer Science and Statistics."
+    },
+    {
+     "name": "College of Education",
+     "detail": "B.Ed Educational Management, Guidance and Counselling, and Human Kinetics and Health Education."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We could not read an admission page: the university's website returned a server error and no other page we found sets out entry requirements. We therefore give no cut-off marks, no subject combinations and no application dates, and we do not copy them from third-party aggregators.",
+    "As for any Nigerian university, prospective undergraduates should expect to use the Joint Admissions and Matriculation Board system for admission, but we found no statement from this university about its own route or quota, so confirm with the Registrar. A 2017 notice listed a Registrar's email and a telephone number for enquiries; that notice is old, so ask the university for its current contact details."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: Notice to graduates of Kwararafa University (8 February 2017)",
+     "url": "https://myschoolgist.com/news/notice-to-graduates-of-kwararafa-university/"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We found no published fee schedule on a page we could read, so we give no figure and no estimate. The April 2026 notice tells students to register for courses and pay tuition promptly to avoid late registration charges, which confirms that tuition is payable and that late registration carries a charge, but it states no amounts.",
+    "The only amount we saw is the 25,000 naira convocation fee in the February 2017 notice, which is historical. Ask the Bursar's office for the current schedule in writing and pay only into an account the university confirms to you directly. An undated notice reports that the Governing Council approved an Acting Bursar after the earlier Bursar resigned, so confirm who holds the office before making a payment."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    },
+    {
+     "title": "MySchoolGist: Notice to graduates of Kwararafa University (8 February 2017)",
+     "url": "https://myschoolgist.com/news/notice-to-graduates-of-kwararafa-university/"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University Wukari appoints Nuhu Dung D. Patrick as Acting Bursar (undated)",
+     "url": "https://myschoolnews.ng/kwararafa-university-wukari-appoints-nuhu-dung-d-patrick-as-acting-bursar"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The main campus is the Hyuku Main Campus in Wukari, where the university holds its convocation at the Convocation Square, according to the MySchoolGist notice. Wikipedia gives the university's coordinates as about 7.87 degrees north and 9.78 degrees east, which places it in the Wukari area, but we could not read a campus map or a facilities page.",
+    "We found no verified information about hostels, a library, sports facilities or student clubs, and we do not estimate any. Ask the university for the hostel allocation rules, security arrangements and the cost of accommodation before accepting a place. The April 2026 notice asks students to keep up discipline and avoid social vices, and says that second semester of 2025/2026 resumed on Tuesday 7 April 2026."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: KUW Convocation Ceremony 2024, date and details (updated 5 November 2024)",
+     "url": "https://myschoolgist.com/news/kuw-convocation-ceremony/"
+    },
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published list of notable alumni on Wikipedia or on a page we could read, so we name none. The people who appear in news about the university are honorary degree recipients and officers, such as Andrew Yakubu, David Kente and the Attah-Igala, who are not graduates by that fact. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    },
+    {
+     "title": "Trust Radio: Kwararafa University awards doctorate degrees to former NNPC MD, monarch, Kente (undated report on the second combined convocation)",
+     "url": "https://trustradio.com.ng/en/kwararafa-university-awards-doctorate-degrees-to-former-nnpc-md-monarch-kente"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The latest Vice-Chancellor we could confirm is Professor Shishi Zhema. Myschoolnews' notice about the second semester of 2025/2026, which refers to resumption on 7 April 2026, is issued in his name. Trust Radio's report on the second combined convocation quotes him as Vice-Chancellor and says that since taking over he had worked with management to improve the university's policies and vision, and that he intended to build on the work of his predecessor, whom the report does not name.",
+    "Sources conflict on who holds the office. Our own record lists Professor Yakubu A. Ochefu as head, and Wikipedia's infobox shows 'Prof. Sunday Paul Bako' as Vice-Chancellor, preceded by Professor Ochefu. We could not reconcile this with the news reports, in which Professor Zhema is the serving Vice-Chancellor, so we treat the Wikipedia entry as out of date and do not state a date of appointment.",
+    "The Pro-Chancellor named in the Trust Radio report is Andrew Yakubu, a former group Managing Director of the NNPC. An undated notice reports that the Governing Council approved an Acting Bursar, Mr Nuhu Dung D. Patrick, after the resignation of the former Bursar, Acct. Ali Bako."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: Kwararafa University welcomes students for second semester; set for NUC resource verification and 2026 convocation (April 2026)",
+     "url": "https://myschoolnews.ng/kwararafa-university-welcomes-students-for-second-semester-set-for-nuc-resource-verification-and-2026-convocation"
+    },
+    {
+     "title": "Trust Radio: Kwararafa University awards doctorate degrees to former NNPC MD, monarch, Kente (undated report on the second combined convocation)",
+     "url": "https://trustradio.com.ng/en/kwararafa-university-awards-doctorate-degrees-to-former-nnpc-md-monarch-kente"
+    },
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    },
+    {
+     "title": "Myschoolnews: Kwararafa University Wukari appoints Nuhu Dung D. Patrick as Acting Bursar (undated)",
+     "url": "https://myschoolnews.ng/kwararafa-university-wukari-appoints-nuhu-dung-d-patrick-as-acting-bursar"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Wukari and southern Taraba",
+   "paragraphs": [
+    "Kwararafa University is at Wukari, which Wikipedia describes as both a city and a Local Government Area in Taraba State. The Donga River flows through the area and the Benue River forms a boundary with Nasarawa State to the north-west. The Local Government Area covers 4,308 square kilometres and had a population of 241,546 at the 2006 census. Its postal code is 670. Wikipedia names ten wards: Akwana, Avyi, Bantaje, Chonku, Hospital, Jibu, Kente, Puje, Rafin Kada and Tsokundi.",
+    "Wukari is the base of the Wukari Federation, a traditional state that Wikipedia calls a successor to the Kwararafa state of the Jukun people, whose ruler takes the title Aku Uka. The Kwararafa article describes the confederacy as a multi-ethnic state along the Benue River valley, south of the Hausa states and south-west of the Bornu Empire, which rose to prominence before 1500 and had collapsed by the early nineteenth century. It also records that a minority of scholars have doubted whether the confederation existed at all, because its history is largely pieced together from the accounts of outsiders, and that the link between the 'Kororofa' of the Kano Chronicle and the Jukun was first made by a colonial officer. Oral tradition, it says, credits a professional hunter named Katakpa with founding Wukari.",
+    "On the later history, the Wukari Federation article says the Aku Uka became the regional power in the 1840s, after the Kwararafa state had been destroyed during the Fulani jihad and its aftermath. It says the British incorporated the state into the Nigerian protectorate around 1900, that the state was multi-ethnic by then and included Tiv and Hausa-Fulani people as well as the Jukun, and that in 1958 the Aku Uka was one of four rulers serving as a minister without portfolio in the regional Executive Council. The first Christian missionaries arrived in 1905 and the first mission station opened on 29 May 1906.",
+    "The same article is plain about conflict. It records clashes in 1990 and 1991 over whether Wukari should become part of Tiv-dominated Benue State or Jukun-majority Taraba State, and further clashes among the Jukun, Tiv, Kuteb and Fulani in 2001 and 2002. We mention this because it is part of the area's public record and because anyone planning a stay should read current official travel advice, but we cannot assess present conditions.",
+    "Taraba State, Wikipedia says, was created from the former Gongola State on 27 August 1991 by the military government of General Ibrahim Badamasi Babangida, as an amalgamation of the Wukari, Mambilla and Muri divisions. The capital is Jalingo. The state has sixteen Local Government Areas, about 80 distinct ethnic groups and languages, and borders Nasarawa, Benue, Plateau, Bauchi, Gombe and Adamawa states and, to the south, Cameroon. The Benue, Donga and Taraba are its main rivers, and Wikipedia describes the economy as mainly agricultural, with maize, rice, sorghum, millet, cassava and yam grown in commercial quantity and cattle, sheep and goats reared widely.",
+    "The Wukari article's climate section is the most useful for a visitor. It says the hot season runs from 5 February to 14 April, with average daily highs above 91 degrees Fahrenheit, that March is the hottest month with an average high of 93 and a low of 73, and that the cooler season runs from 24 June to 16 October with highs typically below 84. It describes December, with an average high of 86 and low of 63, as the coldest month, and says that the clearer season lasts from about 12 November to 2 March, while May is the cloudiest month with about 83 per cent cloud cover. Day length stays within 34 minutes of twelve hours all year. Wikipedia lists three other tertiary institutions in the town: Federal University Wukari, the National Open University of Nigeria's Wukari Study Centre and Adigrace College of Education, Byepyi."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Wukari",
+     "url": "https://en.wikipedia.org/wiki/Wukari"
+    },
+    {
+     "title": "Wikipedia: Wukari Federation",
+     "url": "https://en.wikipedia.org/wiki/Wukari_Federation"
+    },
+    {
+     "title": "Wikipedia: Kwararafa",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa"
+    },
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    },
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. Wikipedia places the university in Wukari in southern Taraba State, and describes the A4 highway as running north from Benue State through Taraba, with a stretch called the Wukari to Murtum Biyu road, crossing the Taraba River at Tella and passing Jalingo, the state capital. We have not verified bus or air services to Wukari, so ask the university and a transport operator, and confirm the security situation on your route before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Taraba State",
+     "url": "https://en.wikipedia.org/wiki/Taraba_State"
+    },
+    {
+     "title": "Wikipedia: Wukari",
+     "url": "https://en.wikipedia.org/wiki/Wukari"
+    },
+    {
+     "title": "Wikipedia: Kwararafa University",
+     "url": "https://en.wikipedia.org/wiki/Kwararafa_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Kwararafa University, Wukari?",
+   "a": "In Wukari, in the south of Taraba State, north-eastern Nigeria, according to Wikipedia. The main campus is the Hyuku Main Campus, according to a MySchoolGist notice."
+  },
+  {
+   "q": "Is it a private or public university?",
+   "a": "Wikipedia lists it as a private university. A donor quoted by Trust Radio calls it the only community university in Taraba State, which is his description."
+  },
+  {
+   "q": "When was it established?",
+   "a": "Wikipedia gives 2005."
+  },
+  {
+   "q": "Why is it called Kwararafa?",
+   "a": "It is named for the Kwararafa confederacy, the multi-ethnic state of the Benue valley that the Wukari Federation article says the Jukun dynasty of Wukari took over after its collapse."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Shishi Zhema, in a notice about the second semester of 2025/2026, reported by Myschoolnews. Wikipedia's infobox names another person, which we could not reconcile with the news reports."
+  },
+  {
+   "q": "Who is the Pro-Chancellor?",
+   "a": "Trust Radio's report on the second combined convocation names Andrew Yakubu, a former group Managing Director of the NNPC, as Pro-Chancellor."
+  },
+  {
+   "q": "What colleges does it have?",
+   "a": "Wikipedia lists the College of Management and Social Sciences, the College of Natural and Applied Science and the College of Education."
+  },
+  {
+   "q": "Which programmes are offered?",
+   "a": "Wikipedia lists programmes including Accounting, Economics, Business Administration, Mass Communication, Biology, Computer Science, Statistics and Educational Management. Check current accreditation with the university and the National Universities Commission."
+  },
+  {
+   "q": "Is the university accredited?",
+   "a": "Wikipedia says it is accredited by the National Universities Commission. A notice in April 2026 says commission teams would carry out resource verification for several programmes, so ask about the programme you want."
+  },
+  {
+   "q": "When were its convocations held?",
+   "a": "The maiden convocation was in March 2017, according to a 2017 notice and Trust Radio. The second combined convocation, covering eight graduating sets, was announced for 9 November 2024, and the April 2026 notice says another will be held at the end of 2026."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published schedule, so we give no figure. Ask the Bursar's office in writing and pay only into an account the university confirms to you."
+  },
+  {
+   "q": "What are the entry requirements?",
+   "a": "We could not read an admission page, so we give none. Ask the Registrar."
+  },
+  {
+   "q": "What is the weather in Wukari?",
+   "a": "Wikipedia says the hot season runs from 5 February to 14 April, March is the hottest month, and the cooler season runs from 24 June to 16 October."
+  },
+  {
+   "q": "Is it safe to travel there?",
+   "a": "The Wukari Federation article records clashes in 1990, 1991, 2001 and 2002 in the area. We cannot assess present conditions, so check current official travel advice."
+  }
+ ]
+}

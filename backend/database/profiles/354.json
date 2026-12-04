@@ -1,0 +1,327 @@
+{
+ "id": 354,
+ "kind": "university",
+ "name": "Nigerian Defence Academy",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Nigerian Defence Academy at a glance",
+   "paragraphs": [
+    "The Nigerian Defence Academy, usually called the NDA, is the military university of the Nigerian Armed Forces, in Kaduna in north-western Nigeria. Wikipedia describes it as a military university that trains officer cadets for commissioning into the Army, the Navy and the Air Force, and says it stands at Afaka, in Kaduna State. The Academy's own history page says it was established on 5 February 1964 by an Act of Parliament to train officers for the Armed Forces of Nigeria, and that its first batch of 62 cadets began training on 21 January 1964, a course known as Regular Course 1.",
+    "Unlike most Nigerian universities, the Academy is run through a military chain of command alongside an academic branch. The Commandant leads the Academy, and the academic branch is headed by the Academy Provost, who supervises teaching, research and academic planning according to Wikipedia. The Academy's governance page lists the Minister of Defence as chairman of its Governing Council. Its core values, listed on its mission page, are honour, fortitude, integrity, excellence, commitment and service.",
+    "The Academy's regular programme is a five-year course in which cadets spend four years combining academic and military instruction and a fifth year on military training, after which graduates earn a bachelor's degree and a commission. The Academy also runs a postgraduate school for master's and doctoral degrees. This page is a summary compiled from published sources and is not an official prospectus."
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: History of the Academy (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/history"
+    },
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    },
+    {
+     "title": "Nigerian Defence Academy: Mission, vision and core values (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/mission-vision"
+    },
+    {
+     "title": "Nigerian Defence Academy: Governing Council (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/governance"
+    },
+    {
+     "title": "Nigerian Defence Academy: Regular Combatant admission (read December 2026)",
+     "url": "https://www.nda.edu.ng/admissions/regular-combatant"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the Academy",
+   "paragraphs": [
+    "The Academy's history page says it was set up in 1964 by an Act of Parliament. Wikipedia adds that it was a reorganisation of the Royal Military Forces Training College, which had been renamed the Nigerian Military Training College after independence in 1960, and that it was modelled on the Indian National Defence Academy at Khadakwasla, with officers of the Indian Army assisting early training and Brigadier M. R. Varma as its first Commandant. By the late 1970s, according to Wikipedia, Nigerian instructors had taken over.",
+    "The history page records that until 1979, apart from Regular Course 1, courses ran for two and a half years, with a year and a half of academics and a year of military training, and that cadets then received the Nigerian Defence Academy Certificate of Education. It says the Academy was upgraded to degree-awarding status in 1985, that its Postgraduate School was established in 2005 so that it could award master's and doctoral degrees, and that on 11 February 2007 it moved from its old site at Ribadu Cantonment to its permanent site at Afaka. Wikipedia says the Postgraduate School was established in 2004 and formally opened in 2005.",
+    "On women, the history page says that in 2010 the policy on entry to the Regular Combatant Course was reviewed to admit female applicants, and that the first 20 female cadets were admitted in October 2011. The page also notes the Academy's diamond jubilee, marking 60 years, in 2024. Its history page records that on 26 September 2026 the Academy passed out 967 cadets: 442 of Regular Course 73, 290 of Short Service Commission Course 49 (Army), 148 of Direct Short Service Commission Course 34 (Air Force) and 87 of Branch Commission Course 3 (Air Force), which it describes as the highest number of passing-out cadets. Wikipedia also records that armed gunmen attacked the Academy in 2021, killing officers."
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: History of the Academy (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/history"
+    },
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    },
+    {
+     "title": "Nigerian Defence Academy: News and announcements (read December 2026)",
+     "url": "https://www.nda.edu.ng/news"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Academy's academic branch lists five faculties, with 23 departments in all, and the faculty page names each dean. The Faculty of Arts and Social Sciences is led by Prof. James Kayode Aremu, the Faculty of Science by Prof. Gabriel Adegboyega Ajibade, the Faculty of Engineering and Technology by Engr. Prof. Saminu Ahmed, the Faculty of Military Science and Interdisciplinary Studies by Dr Isah Musa Danjuma, and the Faculty of Management Sciences by Prof. Anfofum Abraham Alexander. These pages are undated, so confirm the current deans before relying on a name."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Arts and Social Sciences",
+     "detail": "Defence and Security Studies, Geography, History and War Studies, Languages, Political Science and Psychology."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Biological Sciences, Chemistry, Physics, Mathematical Science and Biotechnology."
+    },
+    {
+     "name": "Faculty of Engineering and Technology",
+     "detail": "Civil Engineering, Electrical/Electronic Engineering, Mechanical Engineering and Mechatronic Engineering."
+    },
+    {
+     "name": "Faculty of Military Science and Interdisciplinary Studies",
+     "detail": "Computer Science, Cybersecurity, Intelligence and Security Science (established in November 2019, according to its page) and Military Science."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Accounting, Economics, Logistics and Supply Chain Management, and Management Studies."
+    },
+    {
+     "name": "Postgraduate School",
+     "detail": "Master's and PhD programmes, with entry requirements on the Academy's postgraduate admission page."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: Faculties and schools (read December 2026)",
+     "url": "https://www.nda.edu.ng/academics/branch/faculties"
+    },
+    {
+     "title": "Nigerian Defence Academy: All departments (read December 2026)",
+     "url": "https://www.nda.edu.ng/academics/branch/departments"
+    },
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Academy's admission page for the Regular Combatant Course describes a five-year programme open to qualified Nigerians aged 17 to 21 at entry. Applicants need five credits in WAEC, NECO or NABTEB in no more than two sittings, including English Language and Mathematics, relevant science or arts subjects depending on the chosen faculty, and a JAMB UTME score as specified. The page also lists medical requirements, including a minimum height of 1.65 metres for men and 1.60 metres for women, good eyesight and no history of chronic illness, and says an applicant must be a Nigerian citizen. Successful cadets are commissioned as Second Lieutenant in the Army, Midshipman in the Navy or Pilot Officer in the Air Force.",
+    "The home page also links a notice for applications to the 79th Regular Course. For postgraduate study, the Academy's page says MSc programmes last one to two years and need at least a second class lower degree, and that PhD programmes last three to five years and need a relevant master's degree; both ask for an NYSC discharge or exemption certificate and five O'Level credits including English and Mathematics. The postgraduate page is addressed to the 2025/2026 session, so check the current notice before applying."
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: Regular Combatant admission (read December 2026)",
+     "url": "https://www.nda.edu.ng/admissions/regular-combatant"
+    },
+    {
+     "title": "Nigerian Defence Academy: Postgraduate admission (read December 2026)",
+     "url": "https://www.nda.edu.ng/admissions/postgraduate"
+    },
+    {
+     "title": "Nigerian Defence Academy: News and announcements (read December 2026)",
+     "url": "https://www.nda.edu.ng/news"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule for the Nigerian Defence Academy, so we give no figure. The Regular Combatant Course is a military commissioning programme, and the pages we read do not say what cadets pay or do not pay. The postgraduate admission page does not list tuition either. Ask the Academy's registry or the postgraduate school for current charges in writing, and apply only through the official admission pages."
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: Regular Combatant admission (read December 2026)",
+     "url": "https://www.nda.edu.ng/admissions/regular-combatant"
+    },
+    {
+     "title": "Nigerian Defence Academy: Postgraduate admission (read December 2026)",
+     "url": "https://www.nda.edu.ng/admissions/postgraduate"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Cadet life at the Academy is organised through the Cadet Brigade, which Wikipedia says is commanded by an Army officer called the Cadets Brigade Commander. The same article says there were 2,990 regular combatant cadets and 12 allied cadets from Burkina Faso, Sierra Leone, the Republic of Congo, Cameroon and Liberia, though that article is undated. The Academy also has a band, which Wikipedia says provides military music for parades and mess functions, an academy library and a hospital.",
+    "The Academy's news page shows the pace of recent activity. On 16 November 2026 it reported that the Burma Battalion won the skill-at-arms and bayonet-fighting competition for 74 Regular Course, on 26 September 2026 it held a council meeting and published a statement of presidential praise for its training standards, and on 3 December 2026 it signed a memorandum of understanding with the Environmental Health Council of Nigeria. The hospital page lists a contact address and says the hospital serves the Academy and surrounding communities. We could not read pages describing sports facilities, hostels or clubs in detail, so we say nothing more about them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    },
+    {
+     "title": "Nigerian Defence Academy: News and announcements (read December 2026)",
+     "url": "https://www.nda.edu.ng/news"
+    },
+    {
+     "title": "Nigerian Defence Academy: MoU with the Environmental Health Council of Nigeria (3 December 2026)",
+     "url": "https://www.nda.edu.ng/news/nigerian-defence-academy-signs-memorandum-of-understanding-with-environmental-health-council-of-nigeria"
+    },
+    {
+     "title": "Nigerian Defence Academy: Council meeting (26 September 2026)",
+     "url": "https://www.nda.edu.ng/news/nigerian-defence-academy-holds-council-meeting"
+    },
+    {
+     "title": "Nigerian Defence Academy: NDA Hospital (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/nda-hospital"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Wikipedia's alumni list names people who trained at the Academy and later held national office, and we repeat it with that attribution. It lists Abdulrahman Bello Dambazau, former Chief of Army Staff; Alexander Ogomudia, former Chief of Defence Staff and Chief of Army Staff; Sani Abacha, former military ruler of Nigeria; Muhammadu Buhari, former military Head of State and later President; Azubuike Ihejirika, former Chief of Army Staff; Dangiwa Umar, former Governor of Kaduna State; Tukur Yusuf Buratai, former Chief of Army Staff; Ibok-Ete Ekwe Ibas, former Chief of Naval Staff; and Kayode Are, former National Security Adviser. It also names Gideon Orkar, described as the leader of the April 1990 coup, and Maxwell Khobe, a former ECOMOG commander and Chief of Defence Staff of Sierra Leone. We did not check each name against a second source."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Leadership of the Academy",
+   "paragraphs": [
+    "The Academy is led by its Commandant. The Academy's own leadership page lists Major General O.T. Olatoye as Commandant, 'in post since November 2025', and calls him the thirty-fourth Commandant. Wikipedia also names Major General Oluyemi Olatoye as the current Commandant and says he took over in October 2025, so the two sources differ by a month. The Academy's profile says he was commissioned into the Infantry Corps in 1994 as a member of 41 Regular Course, holds a Bachelor of Science in Biological Sciences and a master's degree in security and strategic studies, and has commanded a brigade in Calabar.",
+    "The academic branch is headed by the Academy Provost. The leadership page lists Professor Bolanle Joel Ajibuah as Academy Provost, but the page carries no date, and our database row names a different person as Provost, so we treat the Provost's identity as unconfirmed. The same page lists Air Vice Marshal A.K. Bello as Deputy Commandant and Brigadier General S.B.N. Egbulem as Academy Registrar. The Academy's governance page names the Minister of Defence as chairman of its Governing Council."
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: Principal staff and leadership (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/leadership"
+    },
+    {
+     "title": "Nigerian Defence Academy: Office of the Commandant (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/leadership/ot-olatoye"
+    },
+    {
+     "title": "Nigerian Defence Academy: Governing Council (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/governance"
+    },
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the Academy is: Afaka, Kaduna and Kaduna State",
+   "paragraphs": [
+    "The Nigerian Defence Academy stands at Afaka, in Kaduna State, on the permanent site to which it moved on 11 February 2007 from Ribadu Cantonment, according to the Academy's history page. Wikipedia describes the campus as a large training and academic site with lecture halls, laboratories, cadet hostels, parade grounds, training fields, a central library and sports facilities. Wikipedia lists the Academy among the military formations and institutions in the city of Kaduna, together with the Air Force Institute of Technology.",
+    "Kaduna is the capital of Kaduna State and, according to Wikipedia, a trade centre and a transport hub that serves as the gateway to the northern states. It sits on the Kaduna River in north-western Nigeria. Wikipedia says British colonists founded the city in 1900 and that Sir Frederick Lugard chose the site because it was close to the Lagos-Kano railway. Two Wikipedia articles give slightly different dates for the capital's move: one says it became the capital of the former Northern Region in 1917 and kept that status until 1967, and the other says Lugard moved the Northern Region's capital from Zungeru to Kaduna in 1916. The name is said to come from the Hausa word for crocodiles, kadduna, because crocodiles lived in the river, though another account links it to the Gbagyi word Odna, meaning river.",
+    "The state's own history reaches back much further. Wikipedia says modern Kaduna State contains sites of some of Africa's oldest civilisations, including the Nok civilisation, which it dates to about 1500 BC to about 500 AD, and says the geographer Ya'qubi recorded Hausa kingdoms in the 9th century, before the region was absorbed into the Sokoto Caliphate in the early 1800s. Zazzau, the traditional state that later became Zaria, is said to have been founded in 1536. The article says the old Northern Region was divided into six states in 1967, leaving Kaduna as the capital of North-Central State, which was renamed Kaduna State, and that Katsina State was carved out in 1987. The city article gives other years, 1976 for the renaming and 1991 for Katsina's separation, so we do not give a single year.",
+    "Wikipedia says Kaduna State lies in the north-west geopolitical zone and contains the ancient cities of Zaria, Kafanchan and Nok, with 23 local government areas in the city article's count; it says the local government system was introduced in 1976 under the Murtala Mohammed administration and that the number of areas rose from fourteen in the early 1980s to 23 in 1998. For worship, the article names the Sultan Bello Mosque as the largest and most central mosque in Kaduna, alongside Anglican, Presbyterian, Baptist, Pentecostal and Catholic churches, and the Roman Catholic Archdiocese of Kaduna.",
+    "Elsewhere in the city, Wikipedia lists the Kaduna River, Lugard Hall and Hassan Usman Katsina House among its landmarks, and says the infrastructure network was upgraded under Governor Nasir el-Rufai with an underpass, flyovers and streetlights. The same article describes the Kaduna region's seasons as a wetter summer and a drier winter, and says the city is a junction on the rail network.",
+    "On size and economy, Wikipedia gave the city a 2006 census population of 760,084 and an estimated 1.2 million in 2024. It says Kaduna manufactures textiles, machinery, steel, aluminium, petroleum products and bearings, although the textile industry has declined, and that agriculture, including cotton and groundnuts in the state, remains important. The article adds that Kaduna has an inland dry port, a polo club, a golf club, the Ahmadu Bello Stadium and a large racecourse called Murtala Mohammed Square. For climate it describes a tropical climate with a mean annual temperature of 25.2 degrees Celsius and about 998 millimetres of rain a year, with far more rain in summer than winter. Wikipedia also records that the state has seen violent conflict and kidnappings, including attacks on schools in 2021, so check current travel advice before visiting."
+   ],
+   "sources": [
+    {
+     "title": "Nigerian Defence Academy: History of the Academy (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/history"
+    },
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    },
+    {
+     "title": "Wikipedia: Kaduna",
+     "url": "https://en.wikipedia.org/wiki/Kaduna"
+    },
+    {
+     "title": "Wikipedia: Kaduna State",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia says Kaduna International Airport began operations in 1982 and that the Nigerian Air Force keeps a presence in the city. It also says the standard-gauge railway between Abuja and Kaduna is complete, with trains for Abuja departing from Rigasa Railway Station in Kaduna, and that Kaduna is a junction on the Cape-gauge network, where a branch connects the Lagos-Nguru line to the Port Harcourt-Maiduguri line.",
+    "The Academy's campus is at Afaka, which Wikipedia places in Kaduna State. We could not read a page giving directions to the campus, the distance from the city centre, the airport or the station, or the fare for a taxi, so we give none. Visits to the Academy are controlled, so contact its public relations office or the admission pages before you travel, and confirm current road and security conditions with local sources."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nigerian Defence Academy",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Defence_Academy"
+    },
+    {
+     "title": "Wikipedia: Kaduna",
+     "url": "https://en.wikipedia.org/wiki/Kaduna"
+    },
+    {
+     "title": "Nigerian Defence Academy: History of the Academy (read December 2026)",
+     "url": "https://www.nda.edu.ng/about/history"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the Nigerian Defence Academy?",
+   "a": "It is the military university of the Nigerian Armed Forces, in Kaduna State, which trains officer cadets for the Army, Navy and Air Force and awards degrees, according to its own pages and Wikipedia."
+  },
+  {
+   "q": "When was the Nigerian Defence Academy established?",
+   "a": "The Academy's history page says it was established on 5 February 1964 by an Act of Parliament, and that its first cadets began training on 21 January 1964."
+  },
+  {
+   "q": "Where is the Nigerian Defence Academy located?",
+   "a": "At Afaka, in Kaduna State, in north-western Nigeria. The Academy's history page says it moved to this permanent site from Ribadu Cantonment on 11 February 2007."
+  },
+  {
+   "q": "When did the NDA start awarding degrees?",
+   "a": "The Academy's history page and Wikipedia both say it became a degree-awarding institution in 1985. The Postgraduate School, set up in 2005 according to the history page, awards master's and doctoral degrees."
+  },
+  {
+   "q": "Who is the Commandant of the Nigerian Defence Academy?",
+   "a": "Major General O.T. Olatoye. The Academy's leadership page lists him as Commandant, in post since November 2025, and Wikipedia says he took over in October 2025."
+  },
+  {
+   "q": "How long is the Regular Combatant Course?",
+   "a": "Five years: four years of combined academic and military instruction followed by a year of military training, after which cadets earn a bachelor's degree and a commission."
+  },
+  {
+   "q": "What age and qualifications does the Academy ask for?",
+   "a": "The Regular Combatant admission page says applicants must be aged 17 to 21, Nigerian, medically fit, hold five credits at WAEC, NECO or NABTEB including English and Mathematics, and meet the JAMB UTME score set for the course."
+  },
+  {
+   "q": "When did women first join the Academy?",
+   "a": "The history page says the first 20 female cadets were admitted in October 2011, after a 2010 policy review."
+  },
+  {
+   "q": "What faculties does the Academy have?",
+   "a": "The Academy lists five: Arts and Social Sciences, Science, Engineering and Technology, Military Science and Interdisciplinary Studies, and Management Sciences."
+  },
+  {
+   "q": "Does the Academy offer postgraduate programmes?",
+   "a": "Yes. Its postgraduate admission page describes MSc programmes of one to two years and PhD programmes of three to five years. Check the current admission notice for the session."
+  },
+  {
+   "q": "How many cadets passed out in September 2026?",
+   "a": "The Academy's history page says 967 cadets passed out on 26 September 2026, including 442 of Regular Course 73."
+  },
+  {
+   "q": "How much does the Academy cost?",
+   "a": "We could not find a published fee schedule, so we give no figure. Ask the Academy directly."
+  },
+  {
+   "q": "Who are some well-known former cadets?",
+   "a": "Wikipedia's alumni list includes Muhammadu Buhari, Sani Abacha, Abdulrahman Bello Dambazau, Alexander Ogomudia and Tukur Yusuf Buratai. We did not check each against a second source."
+  },
+  {
+   "q": "Who is the Academy Provost?",
+   "a": "The Academy's leadership page lists Professor Bolanle Joel Ajibuah as Academy Provost, but the page is undated, so confirm with the Academy."
+  }
+ ]
+}
