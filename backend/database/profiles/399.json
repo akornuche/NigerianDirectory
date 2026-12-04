@@ -1,0 +1,283 @@
+{
+ "id": 399,
+ "kind": "university",
+ "name": "Southwestern University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Southwestern University at a glance",
+   "paragraphs": [
+    "Southwestern University, Nigeria, usually shortened to SWUN, is a private university at Okun-Owa in Ogun State, south-western Nigeria. The Leadership newspaper places its campus square at Okun-Owa in Odogbolu Local Government Area. Our database gives 2012 as its year of establishment, and we have not confirmed that year from a source we could read, so we treat it as the database figure.",
+    "The Chancellor is Dr Babatunde Odufuwa, according to both the Guardian and Leadership reports on the university. The Guardian names the Vice-Chancellor as Prof. M. A. Amusa, and Leadership names the Vice-Chancellor as Prof. Amusa Adetunji. Both pages are undated, so we treat those names as the most recent we could find and not as confirmed. Our database lists Odufuwa as the head, which appears to be the Chancellor and not the Vice-Chancellor, and we have flagged the point for the site owner.",
+    "The official home page describes the institution as one that wants to excel as an internationally recognised, intellectually vibrant, community-centred and technologically advanced university that responds to the educational needs of a diverse population. It also says the university is devoted to excellence in teaching, learning and research. The home page links to undergraduate and postgraduate programme lists, an admissions page, fee pages and a learning management system.",
+    "We could not read those inner pages: when our fetch tool opened them the site returned a bot-verification page, which we do not attempt to bypass. This profile therefore relies on the home page we could read, two newspaper reports and general Wikipedia articles on the region, and it leaves out fees, entry requirements and hostel details that we could not verify."
+   ],
+   "sources": [
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    },
+    {
+     "title": "The Guardian Nigeria: Southwestern University secures law programme approval (news site, undated page)",
+     "url": "https://guardian.ng/?p=2724861"
+    },
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "We found no history page we could read for Southwestern University, and the official About page was behind a bot-verification check. We therefore cannot give an account of its founding, its proprietors or the date of its licence from a source we have read. Our database gives 2012 as the year it began, but that is a database record and not a sourced statement.",
+    "The dated and datable events we can report come from the official home page and two news reports. The home page carries a notice headed Law Has Been Fully Approved by NUC, and a notice for the 2025 fourth convocation ceremony. The image used on the Law notice sits in the site's November 2025 uploads folder, which suggests the notice dates from around then, but we cannot confirm the date from the text of the page.",
+    "The Guardian reports that the university has secured approval from the National Universities Commission to start a Law degree programme, and quotes the Chancellor as calling it the realisation of a long-standing vision for a Faculty of Law that produces lawyers of competence, character and compassion. The newspaper says the Vice-Chancellor described the approval as a testament to the university's academic resilience and infrastructure, and that the programme would combine legal theory, research and practical experience through internships, legal clinics and partnerships with law firms and judicial institutions.",
+    "Leadership reports a combined fourth and fifth convocation ceremony at which 865 students graduated at the University Campus Square, Okun-Owa. The home page labels its convocation notice as the 2025 fourth ceremony. The two descriptions differ, so we cannot say whether the 865 graduands belong to a single 2025 event, and we give the numbers as the newspaper states them. The Chancellor, in the same report, spoke on skills and certificates in the job market."
+   ],
+   "sources": [
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    },
+    {
+     "title": "The Guardian Nigeria: Southwestern University secures law programme approval (news site, undated page)",
+     "url": "https://guardian.ng/?p=2724861"
+    },
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official home page menu lists programmes under three headings. Under Pure and Applied Sciences it lists Computer Science, Physics with Electronics, Applied Physics, Microbiology and Biochemistry. Under Social and Management Sciences it lists Accounting, Business Administration, Economics, International Relations, Political Science and Mass Communication. It also lists an LL.B in Law and a Faculty of Allied Health Sciences with a Bachelor of Medical Laboratory Science. The home page lists the faculty headings and programme names but does not describe each programme.",
+    "The home page also lists a School of Postgraduate Studies, with postgraduate diplomas, master's degrees and doctorates in Accounting, Mass Communication, Computer Science, Business Administration, International Relations and Microbiology, an MBA, a Master of International Relations, and an M.Sc. in Peace, Conflict and Strategic Studies. It advertises an HND top-up degree programme as well. We could not read the pages describing any of these, so we say nothing about their length, entry requirements or accreditation status.",
+    "The Law degree, according to the Guardian, has been approved by the National Universities Commission to start. The official notice says it has been fully approved. Check the Commission's list of accredited programmes before applying for any course, since approval to start and full accreditation are different stages."
+   ],
+   "items": [
+    {
+     "name": "Pure and Applied Sciences (home page menu)",
+     "detail": "Computer Science; Physics with Electronics; Applied Physics; Microbiology; Biochemistry."
+    },
+    {
+     "name": "Social and Management Sciences (home page menu)",
+     "detail": "Accounting; Business Administration; Economics; International Relations; Political Science; Mass Communication."
+    },
+    {
+     "name": "Law",
+     "detail": "LL.B Law, which the official home page says is fully approved by the NUC."
+    },
+    {
+     "name": "Faculty of Allied Health Sciences (home page menu)",
+     "detail": "Bachelor of Medical Laboratory Science."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    },
+    {
+     "title": "The Guardian Nigeria: Southwestern University secures law programme approval (news site, undated page)",
+     "url": "https://guardian.ng/?p=2724861"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official home page invites visitors to apply for undergraduate and postgraduate admission through an online portal, and links an admission process page. We could not read that page because the site served a bot-verification check, so we give no UTME subject combinations, cut-off marks or Direct Entry rules.",
+    "Check the admission process on the university's own site before you pay anything, and apply only through the portal it links from the official domain. We also recommend confirming each programme's accreditation status with the National Universities Commission."
+   ],
+   "sources": [
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The official home page links separate pages for undergraduate and postgraduate fees, but we could not read them, since the site served a bot-verification check. We therefore give no figure. Do not rely on fee schedules reposted by third-party sites, which may be out of date. Ask the Bursary for the current schedule in writing and pay only through channels published on the official site."
+   ],
+   "sources": [
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "We found no readable source on hostels, clubs, sports or medical services at Southwestern University. The Leadership report says the convocation was held at the University Campus Square in Okun-Owa, which suggests the campus has a central open space for ceremonies, but the report does not describe the campus facilities. The official home page mentions a learning management system for e-learning, and a statement that students come from across the globe, which is the university's own claim and which we cannot confirm.",
+    "If hostel space, meals, health care or student clubs matter to your decision, ask the university directly and visit the campus before you commit."
+   ],
+   "sources": [
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    },
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "We found no list of alumni we could verify, so we name none. The Leadership report says 865 students graduated at a combined convocation, and the Chancellor, Dr Babatunde Odufuwa, is the principal public figure in both news reports. He is the university's Chancellor, not an alumnus."
+   ],
+   "sources": [
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    },
+    {
+     "title": "The Guardian Nigeria: Southwestern University secures law programme approval (news site, undated page)",
+     "url": "https://guardian.ng/?p=2724861"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The Guardian report names the Vice-Chancellor as Prof. M. A. Amusa, and the Leadership report names the Vice-Chancellor as Prof. Amusa Adetunji. The two give the same surname with different given names or initials, and we cannot tell from the pages whether they refer to the same person. Both pages are undated, so neither meets the rule that a current head needs a source dated within the last twelve months. We therefore say that the most recent reports we found name Professor Amusa, and that we could not confirm who holds the office today.",
+    "Both reports name Dr Babatunde Odufuwa as Chancellor. Our database lists Babatunde Odufuwa in the head field, which appears to record the Chancellor and not the Vice-Chancellor. We have not changed the database, and we recommend that the site owner review the field. The official home page has a link to a Pro-Chancellor's message, which we could not read, so we cannot name the Pro-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "The Guardian Nigeria: Southwestern University secures law programme approval (news site, undated page)",
+     "url": "https://guardian.ng/?p=2724861"
+    },
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    },
+    {
+     "title": "Southwestern University, Nigeria: Home page (official site, retrieved December 2026)",
+     "url": "https://southwesternuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Okun-Owa, Odogbolu and Ogun State",
+   "paragraphs": [
+    "Leadership places the university's campus square at Okun-Owa in Odogbolu Local Government Area of Ogun State. Wikipedia describes Odogbolu as a town and Local Government Area in Ogun State, with an area of 541 square kilometres and a population of 127,123 at the 2006 census. It says the Alaye of Odogbolu is the traditional king, and that Oladipo Diya, the de facto Vice President of Nigeria during the Sani Abacha military government from 1994, was born there. We could not find a Wikipedia article for Okun-Owa, so we cannot describe the village itself, and we rely on the wider region for context.",
+    "The Wikipedia article on Ijebu Ode, which lists the towns under the paramount ruler of Ijebuland, includes Odogbolu among the towns that were originally Ijebu domain. The Ijebu Kingdom article says the kingdom was a Yoruba state formed around the fifteenth century, and that according to legend its ruling dynasty was founded by Obanta, whose personal name was Ogborogan, of Ile-Ife. It describes Ijebu as one of the earliest kingdoms founded in West Africa and says the capital is at Ijebu Ode, where the Awujale has his palace.",
+    "The same article says walls and ditches, known as Sungbo's Eredo, were built around Ijebu Ode, beginning between 800 and 1000 AD, and extended to cover the kingdom; it estimates that about 3.5 million cubic metres of earth and sand were moved. It says the kingdom was one of the most developed in the region, with a complex government in which the Awujale was balanced by the Osugbo, a council of freeborn titled men that served as the kingdom's courts. It quotes a Portuguese account of 1508 that calls the place Geebu and describes a great city surrounded by a great ditch.",
+    "According to the article, the kingdom rose in the eighteenth and nineteenth centuries because of its position on the trade routes between Lagos and Ibadan, and it limited trade by insisting that all goods through the region be handled by Ijebu merchants. That monopoly brought wealth but annoyed the Europeans, and in 1892 the British declared war and captured the capital, burning the meeting hall of the Osugbo. The Ijebu Ode article adds that the battle of Imagbon was fought that year after the British landed at Epe, that the Ijebu recruited 8,000 men with old rifles, and that the Ijebu lost over 900 men.",
+    "The Awujale is the royal title of the monarch of the Ijebu Kingdom, according to Wikipedia, which says the most recent holder, Oba Sikiru Kayode Adetona Ogbagba II, reigned from 1960 until his death in 2025. We do not know who holds the title now, since the article does not say. The Ijebu Ode article says the city has about 394,246 people as of a 2024 estimate and has a tropical savanna climate, and it describes the Agemo festival, held every July with masquerades from sixteen Agemos meeting at Ijebu Ode, and the Ojude Oba festival, held two days after Ileya, in which horses and carts are paraded to the king's palace.",
+    "Ogun State, according to Wikipedia, is in south-western Nigeria, bordered by Lagos State and the Bight of Benin to the south, Ondo to the east, Oyo and Osun to the north, and the Republic of Benin to the west. The capital and largest city is Abeokuta, and the state has 20 local government areas and an estimated 6.4 million people as of 2020. The state was created in 1976 from the old Western State, and the Yoruba are the largest ethnic group, especially the Awori, Egba, Ijebu and Yewa. Most residents are Christians, with a significant Muslim minority.",
+    "The article calls the state a major industrial hub, with a growing base of factories along the Lagos-Ibadan Expressway corridor, and names the Dangote Cement factory at Ibese, the Lafarge factory at Ewekoro, Nestle and Procter and Gamble at Agbara. It says Ogun is the largest producer of kolanut in Nigeria and that limestone, chalk, phosphate and gravel are mined. It describes a tropical wet and dry climate, and says Abeokuta became a major centre of missionary activity and education in the late nineteenth century."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Odogbolu",
+     "url": "https://en.wikipedia.org/wiki/Odogbolu"
+    },
+    {
+     "title": "Wikipedia: Ijebu Ode",
+     "url": "https://en.wikipedia.org/wiki/Ijebu_Ode"
+    },
+    {
+     "title": "Wikipedia: Ijebu Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Ijebu_Kingdom"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    },
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The Leadership report places the campus square at Okun-Owa in Odogbolu Local Government Area of Ogun State. We could not read a page from the university with a street address, directions, shuttle times or fares, and we found no independent source we could read, so we give no route, distance or travel time. Ask the university for directions and check current road conditions and security advice before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Leadership: VC Southwestern University urges academic excellence with skills (news site, undated page)",
+     "url": "https://leadership.ng/?p=512101"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Southwestern University?",
+   "a": "At Okun-Owa in Odogbolu Local Government Area of Ogun State, according to a Leadership newspaper report on its convocation."
+  },
+  {
+   "q": "Is Southwestern University private?",
+   "a": "Our database lists it as a private university. We could not read an official page stating its ownership."
+  },
+  {
+   "q": "When was it established?",
+   "a": "Our database gives 2012. We could not confirm the year from a source we could read."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "Dr Babatunde Odufuwa, named as Chancellor in the Guardian and Leadership reports."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The Guardian names Prof. M. A. Amusa and Leadership names Prof. Amusa Adetunji. Both pages are undated, so confirm the current holder with the university."
+  },
+  {
+   "q": "Does it offer Law?",
+   "a": "Yes. The official home page says Law has been fully approved by the NUC, and the Guardian reports approval to start the Law degree."
+  },
+  {
+   "q": "What programmes does it list?",
+   "a": "The home page lists Computer Science, Physics with Electronics, Applied Physics, Microbiology and Biochemistry, plus Accounting, Business Administration, Economics, International Relations, Political Science and Mass Communication, Law, and Medical Laboratory Science."
+  },
+  {
+   "q": "Does it run postgraduate programmes?",
+   "a": "The home page lists postgraduate diplomas, master's degrees and doctorates in several subjects, including Accounting, Computer Science and Business Administration."
+  },
+  {
+   "q": "Does it offer an HND top-up?",
+   "a": "The home page advertises an HND top-up degree programme. We could not read its details."
+  },
+  {
+   "q": "How many students graduated at the latest convocation reported?",
+   "a": "865, according to Leadership, which describes a combined fourth and fifth convocation. The official home page lists a 2025 fourth convocation."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not read the fee pages and give no figure. Ask the Bursary."
+  },
+  {
+   "q": "What are the admission requirements?",
+   "a": "We could not read the admission page, so we give none. Ask the Admissions Office and use the official portal."
+  },
+  {
+   "q": "Who are its notable alumni?",
+   "a": "We found no verifiable list and name none."
+  },
+  {
+   "q": "Which local government area is it in?",
+   "a": "Odogbolu, which Wikipedia says has an area of 541 square kilometres and 127,123 people at the 2006 census."
+  }
+ ]
+}

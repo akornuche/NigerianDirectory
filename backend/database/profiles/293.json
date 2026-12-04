@@ -1,0 +1,287 @@
+{
+ "id": 293,
+ "kind": "university",
+ "name": "Landmark University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Landmark University at a glance",
+   "paragraphs": [
+    "Landmark University is a private Christian university in Omu-Aran, Kwara State, in the Igbomina area of north-central Nigeria. The official admission brochure, a PDF dated May 2024, says it was established by the Living Faith Church Worldwide, and Wikipedia agrees that it is affiliated with that church. The brochure gives the address as Kilometre 4, Ipetu-Omu-Aran Road, P.M.B. 1001, Omu-Aran. The Chancellor and chairman of the Board of Regents is Dr David Oyedepo, and the Pro-Chancellor is Pastor (Mrs) Faith Oyedepo, according to the brochure.",
+    "The brochure describes the institution as an agriculture-led university. Its vision, in our paraphrase, is to be a leading university by driving an agrarian revolution across Africa through the exploration of the earth's hidden resources, and so to restore the dignity of the black race. The motto is Breaking New Grounds. Wikipedia says the Chancellor has repeatedly said the university aims to improve agriculture in Nigeria and Africa, and that the university encourages students in every discipline to consider agriculture.",
+    "The brochure says the university runs on a full boarding basis and calls itself a home away from home, with staff acting in loco parentis. It says it has received over six thousand Nigerian and international students from Africa, Europe and the United States since it opened. That figure is the university's own and undated beyond the brochure's 2024 date. It is a cumulative count, not the current enrolment, and we found no dated current enrolment figure.",
+    "The brochure sets out seven core values, which are Spirituality, Possibility Mentality, Capacity Building, Integrity, Responsibility, Diligence and Sacrifice. It says attendance at chapel services is compulsory, that students are expected to carry a Bible and notebook, and that the Christian ethos shapes the whole of campus life. A student who does not share the church's beliefs should read that section of the brochure before applying."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    },
+    {
+     "title": "Wikipedia: Landmark University",
+     "url": "https://en.wikipedia.org/wiki/Landmark_University"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The brochure says the National Universities Commission licensed Landmark University on 7 March 2011 to run undergraduate programmes, and that the university opened its doors for full operations on 21 March 2011. Our database gives 2011 as the year of establishment, which matches. The brochure says the university began with colleges covering agricultural sciences, sciences and engineering, and business and social sciences, and that it has since grown into a four-college university.",
+    "The brochure explains the name as coming from the founding purpose of advancing learning through research by breaking new grounds in knowledge and innovation. It says the founding philosophy is built around the proprietors' conviction that the human and natural resources of the nation need to be discovered and developed, and around reducing poverty by turning acquired knowledge into tangible output through research. These are statements of intent by the university, and we cannot verify them independently.",
+    "Wikipedia says the university has pioneered a Certificate and Diploma in Agri-preneurship in Nigeria and has ties with institutions such as the International Institute of Tropical Agriculture and the National Space Research and Development Agency. It says the university has 1,059 hectares of farmland: 320 hectares on the Omu-Aran campus, 354 at Eleyin village on the Omu-Aran-Ilorin road and 385 at Agbonda. The article's figures are described as from nearly seven years after the opening, so they date from roughly 2018 and may have changed.",
+    "A third-party notice dated 28 January 2026 says the sixteenth matriculation was set for Friday 6 February 2026 at 9:00 a.m. at the university chapel in Omu-Aran. We did not find a report of the ceremony, so we do not say it took place."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    },
+    {
+     "title": "Wikipedia: Landmark University",
+     "url": "https://en.wikipedia.org/wiki/Landmark_University"
+    },
+    {
+     "title": "MySchoolGist: Landmark University 16th matriculation (third-party news site, updated 28 January 2026)",
+     "url": "https://myschoolgist.com/news/landmark-university-16th-matriculation-2026/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The brochure groups programmes into four colleges: Agricultural Sciences, Engineering, Business and Social Sciences, and Pure and Applied Sciences. It says the university runs 23 fully accredited programmes. The brochure's contents pages list 26 programme titles across the four colleges, and we cannot say why the two numbers differ, so we give the list and make no count of our own. The mapping of programmes to colleges below comes from the brochure's own contents page.",
+    "The College of Agricultural Sciences lists Agricultural Economics, Agricultural Extension and Rural Development, Animal Science, Crop Horticulture and Landscape, and Soil Science. The College of Engineering lists Agricultural and Bio-systems Engineering, Chemical, Civil, Electrical and Information, Mechanical and Mechatronics Engineering. For the engineering degrees we read, the brochure gives a duration of five years and a UTME subject combination of English Language, Mathematics, Physics and Chemistry.",
+    "The College of Business and Social Sciences lists Accounting, Business Administration, Economics, Finance, International Relations, Mass Communication, Political Science and Sociology. The College of Pure and Applied Sciences lists Biochemistry, Computer Science, Food Science and Nutrition, Industrial Chemistry, Mathematics, Microbiology and Physics. Wikipedia names six agriculture-related programmes, including Crop Science, which differs slightly from the brochure's wording, so check names with the university.",
+    "A third-party news site said on 7 May 2026 that the university's 2026/2027 call listed new programmes, including Electrical and Electronics Engineering, Agricultural and Bio-systems Engineering and Agricultural Extension and Rural Development, each of five years for the engineering degrees. We could not read the university's own notice, so we do not treat these as confirmed additions."
+   ],
+   "items": [
+    {
+     "name": "College of Agricultural Sciences",
+     "detail": "Agricultural Economics; Agricultural Extension and Rural Development; Animal Science; Crop Horticulture and Landscape; Soil Science (brochure, 2024)."
+    },
+    {
+     "name": "College of Engineering",
+     "detail": "Agricultural and Bio-systems; Chemical; Civil; Electrical and Information; Mechanical; Mechatronics (brochure, 2024)."
+    },
+    {
+     "name": "College of Business and Social Sciences",
+     "detail": "Accounting; Business Administration; Economics; Finance; International Relations; Mass Communication; Political Science; Sociology (brochure, 2024)."
+    },
+    {
+     "name": "College of Pure and Applied Sciences",
+     "detail": "Biochemistry; Computer Science; Food Science and Nutrition; Industrial Chemistry; Mathematics; Microbiology; Physics (brochure, 2024)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    },
+    {
+     "title": "Wikipedia: Landmark University",
+     "url": "https://en.wikipedia.org/wiki/Landmark_University"
+    },
+    {
+     "title": "MySchoolGist: Landmark University Post UTME form for 2026/2027 (third-party news site, updated 7 May 2026)",
+     "url": "https://myschoolgist.com/lmu/post-utme-form-186354/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The brochure sets the minimum entry requirement as credit passes in five subjects at SSCE, GCE O'Level, NECO or NABTEB, or an equivalent, in not more than two sittings. The subjects must include English Language and Mathematics, plus subjects relevant to the course. It says some colleges and programmes have their own extra requirements. Candidates must have taken the current year's UTME and reached the prescribed cut-off marks, and should check that their UTME subjects suit the chosen programme.",
+    "The brochure says candidates who did not choose Landmark University in the UTME may still apply. It also says the university runs a Post UTME screening for every applicant and may not admit a candidate who fails the screening. Subject combinations differ by course: the engineering degrees require English Language, Mathematics, Physics and Chemistry in the UTME, and the brochure lists separate O'Level and UTME criteria under each programme.",
+    "For 2026/2027, a third-party news site, updated on 7 May 2026, says the admission portal opened on Monday 11 May 2026, that the application fee was 10,000 naira and the screening fee 2,000 naira, and that the screening date would be announced later. We could not read the university's own notice, so confirm the dates and amounts on the admission portal. We do not give any cut-off mark, because we found no dated official figure."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    },
+    {
+     "title": "MySchoolGist: Landmark University Post UTME form for 2026/2027 (third-party news site, updated 7 May 2026)",
+     "url": "https://myschoolgist.com/lmu/post-utme-form-186354/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We could not confirm any tuition figure from a source we could read. The official brochure we fetched gives no fee schedule, and the university's main website refused a secure connection, so we did not use it. A news article on the 2026/2027 tuition exists, but the site refused automated access and we did not read it.",
+    "The brochure does say, in the Vice-Chancellor's remarks, that the university has a welcoming school-fees payment structure and support from the David Oyedepo Foundation, and one parent's testimonial in the brochure refers to payment by instalment. These are the university's own statements, and the terms are not given. Ask the Bursary for the current schedule, the instalment plan and any scholarship rules before you accept an offer, and pay only through channels shown on the university's official admission portal."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The brochure says the university has eight halls of residence with over 4,500 bed spaces, furnished with beds, wardrobes and desks and within walking distance of learning, leisure and religious facilities. It says the halls have learning and recreational facilities, and there is a list of items students should bring, including bedding, a mosquito net, a kettle of up to 1,500 watts and padlocks. It also lists items that are prohibited, which students should read in the brochure.",
+    "The university's medical centre is described as modern and accredited by the National Health Insurance Scheme, offering diagnostic, curative and counselling services, with a dentistry and a medical laboratory. The library is called the Centre for Learning Resources. The brochure says it subscribes to electronic resources including Ebook Central, EBSCO, ScienceDirect, JSTOR, Hinari, OARE and TEEAL, that Ebook Central alone holds over five million books and documents, and that a 'no megabyte initiative' lets users reach resources without using their own data.",
+    "The Centre for Systems and Information Services provides internet and intranet services and smart classrooms with interactive screens, according to the brochure, and runs the Landmark University Professional Certification Courses for Microsoft, Oracle, Autodesk, Adobe, IC3 and EC-Council exams. The Landmark University Development Venture runs campus outlets: a cafeteria, bakery, pastry section, water factory, shopping mall, butteries, guest house, bookshops, laundry, car wash, boutique and business centre.",
+    "The Dean of Student Affairs named in the brochure is Dr Abimbola P. Oluyori and the Chaplain is Pastor Abraham John-Oze. The brochure describes a Total Man Concept programme covering physical, spiritual and mental development. These descriptions are the university's own, and we have not visited the campus. Because the university is a boarding institution with a strong religious character, ask about dress rules, curfews and chapel attendance before you decide."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The brochure calls graduates Pathfinders and presents several profiles, which are self-reported to the university and are not independently checked. It says Joshua Omolayo, who graduated in 2016 with a first-class degree in Agricultural Economics and Extension, is a plant physiologist at Bayer Crop Science in Leverkusen, Germany, with a doctorate from Mississippi State University. It says Ayomide Otokiti, a 2017 first-class graduate in Electrical and Information Engineering, is a manager at Beiersdorf.",
+    "It also profiles Henry Nweke-Love, a 2015 graduate in International Relations who holds a doctorate and, at the time of the brochure, lectured in the university's Department of Political Science and International Relations and was president of the Landmark University Alumni Association. It profiles Morayo Sanni, a 2015 Chemical Engineering graduate who founded a finance company, and Oluwatobi Joseph Alabi, a 2014 Sociology graduate described as a post-doctoral research fellow at the University of Johannesburg.",
+    "A caption in the brochure says engineering graduates won the Union Bank Campus Innovation Challenge Award in 2018 for a sustainable power project. The brochure also says the alumni association holds an annual summit and a yearly agriculture event for young people. We cannot confirm these from independent sources."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The brochure, dated May 2024, names Professor Kolawole O. Ajanaku, a professor of Industrial Chemistry, as Vice-Chancellor, Professor John O. Ojediran as Deputy Vice-Chancellor and Engr Adebayo Ajala as Registrar. Wikipedia also says the Vice-Chancellor is Kolawole O. Ajanaku and that he replaced Charity Aremu. Our database matches those two sources.",
+    "We could not find any source dated within the last twelve months that names a Vice-Chancellor. The university's own website could not be read because its secure connection failed, and a search for 2026 reports found only a third-party notice of the 2026 matriculation that does not name him. We therefore cannot confirm who holds the office now, and readers should check the university's official announcements.",
+    "The Chancellor, Dr David Oyedepo, and the Pro-Chancellor, Pastor (Mrs) Faith Oyedepo, are named in the brochure with the Board of Regents, which is chaired by the Chancellor. Pastor Daniel Rotimi appears as Secretary of the Board. The brochure describes the Chancellor's spiritual leadership as central to the university's character."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    },
+    {
+     "title": "Wikipedia: Landmark University",
+     "url": "https://en.wikipedia.org/wiki/Landmark_University"
+    },
+    {
+     "title": "MySchoolGist: Landmark University 16th matriculation (third-party news site, updated 28 January 2026)",
+     "url": "https://myschoolgist.com/news/landmark-university-16th-matriculation-2026/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Omu-Aran and Kwara State",
+   "paragraphs": [
+    "Landmark University sits on the Ipetu-Omu-Aran Road at Omu-Aran, in Irepodun Local Government Area of Kwara State. Wikipedia says Omu-Aran is called the head post of Igbomina land, is the headquarters of the Kwara-South Senatorial District and of Irepodun Local Government Area, and lies 86.3 kilometres from Ilorin, the state capital, along the Ilorin-Kabba Federal Highway. The brochure presents the rural setting as an advantage, describing a fertile expanse with suburban characteristics that is an escape from the bustle of the city.",
+    "According to the Wikipedia article on the town, Omu-Aran was the headquarters of the Igbomina/Ekiti Division in what was then the West Central State, now Kwara, and has a history of more than 500 years. It says the community was founded by people migrating from Ile-Ife: a drought struck Ife, the oracle was consulted, and it said Ife was overcrowded and some princes had to leave and settle elsewhere. The article says the residents were mostly farmers because of the vegetation, and were also known for hunting, basket weaving and blacksmith work.",
+    "The same article lists the town's traditions. The Egungun festival, with several types of masquerade, is held about every two years in memory of the ancestors, the Ogbo or Orugbo festival honours Olomu Aperan and the goddess mother Omutoto, and the Alata festival involves a masquerade of palm fronds and ashes. A community day held at intervals of about four years raises funds for local development, and the article says funds raised this way built four or five secondary schools that were handed to the government. The article describes these as local accounts, and we repeat them as the article's claims.",
+    "Wikipedia says the town is ruled by the traditional Olomu of Omu-Aran, and that the people speak the Igbomina dialect of Yoruba. It names Oba AbdulRaheem Oladele Adeoti Akolade Agboluaje as the Olomu who ascended the throne on 22 September 2018, after Oba Charles Oladele Ibitoye, who died on 30 November 2017, and Oba Suleiman Durotoye, who reigned for almost five decades. We did not find a dated source confirming who holds the throne now.",
+    "On climate, the article gives the town an elevation of about 536 metres and a tropical savanna classification, with a hot season from late January to mid-April when daily highs exceed 32 degrees Celsius, March being the hottest month, and a cooler season from late June to mid-October, August being the coolest. Some of the article's other climate figures contradict each other, so we do not repeat them. The brochure's packing list advises students to bring a few warm clothes for the sometimes cold weather of Omu-Aran.",
+    "Kwara State, according to its Wikipedia article, is in north-central Nigeria. It borders Kogi to the east, Niger to the north, mostly across the River Niger and Lake Jebba, Ekiti, Osun and Oyo to the south, and the Republic of Benin to the west. The capital is Ilorin, and the state has 16 local government areas. The article says Kwara is the ninth largest state by area and the sixth least populous, with an estimate of about 3.2 million in 2016, and it gives 2.37 million as the 2006 census figure and 3,390,330 as a July 2024 estimate.",
+    "The article says the state was created on 27 May 1967 from the former Ilorin and Kabba provinces and was first named West Central State before taking the name Kwara, a local name for the River Niger. It says the state has since shrunk through state creation: in 1976 the Idah and Dekina area went to form part of Benue State, and in 1991 five local government areas went to the new Kogi State while Borgu joined Niger State. It describes the economy as mostly agricultural, with coffee, cotton, groundnut, cocoa, oil palm and kola nut, and with cattle, goat and sheep farming, and says services are important in Ilorin."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Omu-Aran",
+     "url": "https://en.wikipedia.org/wiki/Omu-Aran"
+    },
+    {
+     "title": "Wikipedia: Kwara State",
+     "url": "https://en.wikipedia.org/wiki/Kwara_State"
+    },
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The brochure gives the address as Kilometre 4 on the Ipetu-Omu-Aran Road at Omu-Aran. Wikipedia says Omu-Aran is 86.3 kilometres from Ilorin along the Ilorin-Kabba Federal Highway. We could not read a page from the university that gives directions, shuttle times or fares, and we have not verified which buses or taxis serve Omu-Aran, so we give none. Ask the university's Student Affairs or Admissions office and a local transport operator, and check current security advice for your route before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Landmark University: Undergraduate Admission Brochure (official PDF, file dated May 2024)",
+     "url": "https://v2admission.lmu.edu.ng/media/admission-brochure.pdf"
+    },
+    {
+     "title": "Wikipedia: Omu-Aran",
+     "url": "https://en.wikipedia.org/wiki/Omu-Aran"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Landmark University?",
+   "a": "In Omu-Aran, Irepodun Local Government Area, Kwara State, on the Ipetu-Omu-Aran Road, according to its official admission brochure."
+  },
+  {
+   "q": "Who owns Landmark University?",
+   "a": "The Living Faith Church Worldwide, which the brochure says established it. It is a private Christian university."
+  },
+  {
+   "q": "When did it start?",
+   "a": "The brochure says the NUC licensed it on 7 March 2011 and it opened for full operations on 21 March 2011."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "Dr David Oyedepo, who the brochure names as Chancellor and chairman of the Board of Regents."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Kolawole O. Ajanaku is named in the May 2024 brochure and on Wikipedia. We found no source from the last twelve months, so confirm with the university."
+  },
+  {
+   "q": "What colleges does it have?",
+   "a": "Agricultural Sciences, Engineering, Business and Social Sciences, and Pure and Applied Sciences, according to the brochure."
+  },
+  {
+   "q": "How many programmes does it run?",
+   "a": "The brochure says 23 fully accredited programmes, though its contents list 26 titles. We cannot reconcile the figures."
+  },
+  {
+   "q": "Is it a boarding university?",
+   "a": "Yes. The brochure calls it a full boarding university with eight halls of residence and over 4,500 bed spaces."
+  },
+  {
+   "q": "Is chapel attendance required?",
+   "a": "Yes, the brochure says chapel attendance is compulsory as part of students' spiritual development."
+  },
+  {
+   "q": "What are the basic entry requirements?",
+   "a": "Credit passes in five subjects at O'Level in no more than two sittings, including English Language and Mathematics, plus the current UTME and the Post UTME screening, according to the brochure."
+  },
+  {
+   "q": "Can I apply if Landmark was not my UTME first choice?",
+   "a": "Yes, the brochure says candidates who did not choose Landmark in the current year's UTME may still apply."
+  },
+  {
+   "q": "How much are the fees?",
+   "a": "We could not confirm a figure from a source we could read. Ask the Bursary for the current schedule and any instalment plan."
+  },
+  {
+   "q": "Who are its notable alumni?",
+   "a": "The brochure profiles several Pathfinders, such as Joshua Omolayo (2016) and Ayomide Otokiti (2017). The profiles are the university's own and not independently checked."
+  },
+  {
+   "q": "How far is it from Ilorin?",
+   "a": "About 86.3 kilometres along the Ilorin-Kabba Federal Highway, according to Wikipedia's article on Omu-Aran."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "We found no dated figure for current enrolment. The brochure says it has received over six thousand students since it opened."
+  }
+ ]
+}

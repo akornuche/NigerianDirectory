@@ -1,0 +1,305 @@
+{
+ "id": 214,
+ "kind": "university",
+ "name": "African University of Science and Technology",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "African University of Science and Technology at a glance",
+   "paragraphs": [
+    "The African University of Science and Technology, abbreviated AUST, is a private, co-educational research university in Abuja, Nigeria. Its official About page describes it as a pan-African institution whose mission is to advance knowledge through applied research and structured instruction, with a focus on science, engineering and technology and their application to policy. Wikipedia says it was founded in 2007 as the first part of a pan-African university system conceived by the Nelson Mandela Institution, and lists its former name as the African Institute of Science and Technology.",
+    "The university's address, given on its official site, is Km 10 Umaru Musa Yar'Adua Road, Galadimawa, in the Federal Capital Territory. Wikipedia describes the campus as urban. The official home page lists three research centres, the African Centre for Mineral Exploration and Development, the Centre for Artificial Intelligence and Emerging Technologies and the Centre for Climate Change Adaptation and Mitigation Studies, and says more than 100 students of different nationalities study on the campus.",
+    "AUST began as a postgraduate institution. Wikipedia says that from its inception it offered only postgraduate courses and that in December 2022 it graduated 145 people from 11 countries, 38 of them with doctorates. The official site now says it offers 8 undergraduate programmes in science, engineering and management sciences, and the university's own news says ten academic programmes have been newly approved. These figures come from the university and are undated except where stated, so check the current list with the admissions office."
+   ],
+   "sources": [
+    {
+     "title": "AUST: About us (official site)",
+     "url": "https://aust.edu.ng/about-us"
+    },
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    },
+    {
+     "title": "Wikipedia: African University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/African_University_of_Science_and_Technology"
+    },
+    {
+     "title": "AUST: Undergraduate academics (official site)",
+     "url": "https://aust.edu.ng/academics/undergraduate"
+    },
+    {
+     "title": "AUST Media Services: AUST and Samcrete deliberate $100 million Abuja hostel plan (1 December 2026)",
+     "url": "https://info.aust.edu.ng/2026/12/01/aust-and-samcrete-deliberate-100-million-abuja-hostel-plan/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the African University of Science and Technology was founded in 2007 as the first campus of the pan-African Nelson Mandela Institution. The official home page adds that in its early stages two middle-income countries were very active in supporting it: India, through the IIT and IIS systems, and South Africa, through AIMS. The same page says the initiative has had support from the scientific and donor communities, from bilateral relationships and from partnerships with the private sector.",
+    "Wikipedia says the university offered postgraduate programmes in five disciplinary areas: computer science and management of information technology, materials science and engineering, petroleum engineering, pure and applied mathematics, and space and aerospace sciences, together with a master's degree in public administration and public policy. It notes that visiting professors include Africans working in the diaspora. Winston Wole Soboyejo was president and provost from January 2012 to August 2014, according to Wikipedia.",
+    "The move into undergraduate teaching is recent. The official undergraduate page says the university currently offers eight undergraduate programmes, its admissions page says the 2024/2025 admission cycle was open and that first-year applications go through the JAMB portal, and its news feed carries a headline saying the university was set for expansion as the National Universities Commission evaluated its readiness for 11 new undergraduate programmes. We read only the headline, so we do not give the outcome.",
+    "In November 2026 the President told a meeting with a developer and a bank that the university has ten newly approved academic programmes, with plans for ten more each year, and that it had leased buildings outside its campus to handle overflow. That is the university's own account of its growth, reported on its own media site."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: African University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/African_University_of_Science_and_Technology"
+    },
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    },
+    {
+     "title": "AUST: Undergraduate academics (official site)",
+     "url": "https://aust.edu.ng/academics/undergraduate"
+    },
+    {
+     "title": "AUST: Admissions (official site, 2024/2025 session notice)",
+     "url": "https://aust.edu.ng/admissions"
+    },
+    {
+     "title": "AUST Media Services: news feed (December 2026)",
+     "url": "https://info.aust.edu.ng"
+    },
+    {
+     "title": "AUST Media Services: AUST and Samcrete deliberate $100 million Abuja hostel plan (1 December 2026)",
+     "url": "https://info.aust.edu.ng/2026/12/01/aust-and-samcrete-deliberate-100-million-abuja-hostel-plan/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Schools, faculties and programmes",
+   "paragraphs": [
+    "The official site links four faculty pages: Computing and Information Technology; Science and Science Education; Engineering; and Administration, Business and Management Sciences. It also lists a School of Postgraduate Studies and a School of Foundation and Remedial Studies, which offers JUPEB and remedial programmes. The program pages named on the site include the following; we do not know which are undergraduate and which are postgraduate, so the list is a list of programmes the site links, not of degrees currently accepting undergraduates.",
+    "The site says it offers eight undergraduate programmes. We could not read their names from the page, so we do not list them. Check the admissions page for the programmes open to first-year applicants."
+   ],
+   "items": [
+    {
+     "name": "Computing and information technology",
+     "detail": "Computer Science, Software Engineering, Management of Information Technology."
+    },
+    {
+     "name": "Science and science education",
+     "detail": "Mathematical Modelling, Applied Statistics, Geoinformatics and GIS, Pure and Applied Mathematics, Space Physics, Theoretical and Applied Physics."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Aerospace, Mechanical, Civil, Materials Science and Engineering, Petroleum and Energy Resources, Systems Engineering."
+    },
+    {
+     "name": "Administration, business and management sciences",
+     "detail": "Accounting, Business Administration, Public Administration and Public Policy."
+    },
+    {
+     "name": "Foundation and remedial studies",
+     "detail": "JUPEB and Remedial programmes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    },
+    {
+     "title": "AUST: Undergraduate academics (official site)",
+     "url": "https://aust.edu.ng/academics/undergraduate"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official admissions page, written for the 2024/2025 session, says first-year undergraduate applications must be made through the JAMB e-facility portal and that walk-in applicants who did not choose AUST first can change their choice on the JAMB portal. It says the minimum JAMB score for that session was 140 and that applicants with 140 or more who chose AUST first would be given admission automatically once they met the entry requirements for the programme. Direct Entry applicants for 200 Level should email the admissions office or visit it in the Mandela Hall.",
+    "For postgraduate study, the page says applications go directly to the university and are checked by the admissions team and then the relevant department, with a response aimed within two weeks. It states a non-refundable application fee of 10,000 naira. It lists a minimum of Second Class Lower for the postgraduate diploma, taught master's and MSc, with an online common entrance exam for shortlisted MSc applicants, and a Second Class Lower plus a minimum 3.50 CGPA at master's level for the PhD. The page is for 2024/2025, so confirm the current minimum score and requirements before you apply."
+   ],
+   "sources": [
+    {
+     "title": "AUST: Admissions (official site, 2024/2025 session notice)",
+     "url": "https://aust.edu.ng/admissions"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a readable fee schedule: the admissions portal, admissions.aust.edu.ng, loads only through scripts and showed no text to our tools. We therefore give no tuition figure. The only amount we found is the 10,000 naira postgraduate application fee on the admissions page. Ask the Bursar's office in writing for the current schedule for your programme and pay only into an account the university confirms to you directly."
+   ],
+   "sources": [
+    {
+     "title": "AUST: Admissions (official site, 2024/2025 session notice)",
+     "url": "https://aust.edu.ng/admissions"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's media site describes accommodation as a pressure point. In a 1 December 2026 report on a meeting held on Tuesday 10 November, the President is quoted pointing to rising demand for accommodation in Abuja, driven by enrolment growth, newly approved programmes and about eight universities within a five-kilometre radius. The proposed project, which the report describes as an engineering, procurement, construction and finance arrangement involving Standard Bank, is estimated at 100 million US dollars in five phases of about 1,000 beds each. It is a proposal under discussion, not a built hostel, and the report says the university already leases outside buildings for overflow.",
+    "The media site also reports a Department of Accounting orientation for fresh undergraduates on which the Dean of the School of Administration, Business and Management Sciences, Dr Mohammed Haruna, spoke, and the Coordinator of Student Affairs, Mrs Nsima Joseph, outlined the code of conduct and a zero-tolerance policy on misconduct such as inappropriate dressing and fighting. It reports SIWES defences by Civil and Mechanical Engineering students after three-month industrial placements. The library has its own site at lib.aust.edu.ng, which we did not read. We found no verified information on hostel fees or capacity today."
+   ],
+   "sources": [
+    {
+     "title": "AUST Media Services: AUST and Samcrete deliberate $100 million Abuja hostel plan (1 December 2026)",
+     "url": "https://info.aust.edu.ng/2026/12/01/aust-and-samcrete-deliberate-100-million-abuja-hostel-plan/"
+    },
+    {
+     "title": "AUST Media Services: AUST Accounting Department welcomes fresh students (30 November 2026)",
+     "url": "https://info.aust.edu.ng/2026/11/30/aust-accounting-department-welcomes-fresh-students-reaffirms-academic-and-professional-excellence/"
+    },
+    {
+     "title": "AUST Media Services: news feed (December 2026)",
+     "url": "https://info.aust.edu.ng"
+    },
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published alumni list on a page we could read. The university's news feed carries a headline saying an AUST alumnus, Engr. Dr. Yetunde Aladeitan, was inaugurated as national chairman of the Nigerian Institution of Petroleum Engineers; we read only the headline, so we do not give a date or detail. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The President",
+   "paragraphs": [
+    "AUST's chief executive carries the title President, not Vice-Chancellor. The latest we could confirm is Professor Azikiwe Peter Onwualu, FAS. The university's own media site, in a report dated 1 December 2026 about a meeting held on 10 November, names him as AUST President and quotes his opening remarks. The same media feed's headline says he visited the Chief of Air Staff to explore a partnership with the Nigerian Air Force; we read only the headline.",
+    "Wikipedia's infobox shows Onwualu as acting president and says he was acting president as of December 2022. We did not find a dated notice confirming his appointment as substantive President, so we describe him as President on the strength of the university's own 2026 report, and the database row names him as well."
+   ],
+   "sources": [
+    {
+     "title": "AUST Media Services: AUST and Samcrete deliberate $100 million Abuja hostel plan (1 December 2026)",
+     "url": "https://info.aust.edu.ng/2026/12/01/aust-and-samcrete-deliberate-100-million-abuja-hostel-plan/"
+    },
+    {
+     "title": "AUST Media Services: news feed (December 2026)",
+     "url": "https://info.aust.edu.ng"
+    },
+    {
+     "title": "Wikipedia: African University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/African_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Abuja",
+   "paragraphs": [
+    "African University of Science and Technology is in Abuja, the capital of Nigeria. Wikipedia describes it as strategically situated at the geographic midpoint of the country within the Federal Capital Territory and as the seat of the Federal Government, with key national institutions spread across more than 50 districts. It replaced Lagos as the capital on 12 December 1991. The Federal Military Government promulgated Decree No. 6 on 4 February 1976 to start moving the capital, the initial planning was carried out under the governments of Generals Murtala Mohammed and Olusegun Obasanjo, and Wikipedia says the foundation of Abuja was laid under the administration of Shehu Shagari in 1979, with construction beginning that year and the initial stages not complete until the late 1980s.",
+    "On why the capital moved, Wikipedia says plans had existed since independence for a capital in a place neutral to all major ethnic parties and near all regions, and that the location in the centre of the country was designated in the early 1970s. It adds that Lagos's population growth had made that city overcrowded and that the government wanted to move economic development inland, with a logic similar to Brazil's planned capital. The move was controversial, and the article records that the biggest opposition was led by Obafemi Awolowo.",
+    "Abuja is a planned city, built mainly in the 1980s from a master plan prepared by International Planning Associates, commissioned in June 1977 by the Federal Capital Development Authority. Wikipedia says the central area and business district were designed in more detail by the Japanese architect Kenzo Tange and his team. The city is defined by Aso Rock, a 400-metre monolith, and Zuma Rock, a 725-metre monolith north of the city on the expressway to Kaduna. At the 2006 census the city had 776,298 people, and the article says the urban agglomeration was estimated at 3,770,000 in 2022. It names the Abawa, Basa, Gwandara and Gbagyi as indigenous groups, and says the city has a large and growing community of ECOWAS nationals.",
+    "The districts are laid out in phases. Phase 1 holds the inner districts of Central Area, Maitama, Asokoro, Wuse, Wuse II, Garki, Garki II, Guzape and Guzape II, spreading from the foot of Aso Rock. Wikipedia names Nyanya, Karu, Gwagwalada, Kubwa and Jikwoyi as suburban districts, and lists satellite settlements along the Airport Road, now the Umaru Musa Yar'Adua Expressway, among them Lugbe, Chika, Kuchigworo and Pyakassa. The university's road carries the same name, but we did not find a source that places Galadimawa on the Wikipedia list of settlements, so we do not say which district it is in.",
+    "Abuja hosts the Nigerian National Mosque and the Nigerian National Christian Centre, and the headquarters of ECOWAS and the regional headquarters of OPEC are there, according to Wikipedia. Landmarks it lists include the Millennium Tower, the Central Bank of Nigeria headquarters, the Presidential Complex, the National Stadium, Aso Rock and Zuma Rock. The National Universities Commission headquarters is in the Maitama District.",
+    "For climate, Wikipedia gives a tropical wet and dry climate with a warm, humid rainy season, a blistering dry season and a brief harmattan between them, marked by dust haze and cloudless skies. The rainy season runs from April to October, with daytime temperatures of 28 to 30 degrees Celsius and night lows around 22 to 23. In the dry season daytime temperatures can reach 40 degrees and nights can fall to 20. The medium altitude and undulating terrain have a moderating influence. The article also reports a study finding upward trends in minimum and mean temperatures between 1993 and 2013 and a downward trend in rainfall in the data for 1986 to 2016.",
+    "Wikipedia says the Nnamdi Azikiwe International Airport serves Abuja, that trains for Kaduna leave from Idu Railway Station on the completed Abuja to Kaduna section of the planned Lagos to Kano railway, and that the Abuja light rail opened in 2018, was shut in 2020 during the COVID-19 epidemic and resumed on 29 May 2024."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    },
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    },
+    {
+     "title": "AUST Media Services: AUST and Samcrete deliberate $100 million Abuja hostel plan (1 December 2026)",
+     "url": "https://info.aust.edu.ng/2026/12/01/aust-and-samcrete-deliberate-100-million-abuja-hostel-plan/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. The university's address is Km 10 Umaru Musa Yar'Adua Road, Galadimawa, Federal Capital Territory. Wikipedia names the Nnamdi Azikiwe International Airport as the main airport and Idu Railway Station as the departure point for trains to Kaduna, and says the light rail resumed on 29 May 2024. We have not verified buses or taxis serving the campus, so ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "AUST: homepage (official site)",
+     "url": "https://aust.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is AUST?",
+   "a": "In Abuja, at Km 10 Umaru Musa Yar'Adua Road, Galadimawa, Federal Capital Territory, according to the university's site."
+  },
+  {
+   "q": "Is AUST a private university?",
+   "a": "Wikipedia lists it as private, and the official About page calls it a private, pan-African, co-educational research university."
+  },
+  {
+   "q": "When was it founded?",
+   "a": "Wikipedia gives 2007, as the first campus of the pan-African Nelson Mandela Institution."
+  },
+  {
+   "q": "Who runs the university?",
+   "a": "The head carries the title President. Professor Azikiwe Peter Onwualu is named as President in a report on the university's media site dated 1 December 2026."
+  },
+  {
+   "q": "What was it called before?",
+   "a": "Wikipedia lists the former name as the African Institute of Science and Technology."
+  },
+  {
+   "q": "Does AUST offer undergraduate degrees?",
+   "a": "Yes. The official site says it offers eight undergraduate programmes and the university says ten programmes have been newly approved. It began as a postgraduate-only institution."
+  },
+  {
+   "q": "What are the faculties?",
+   "a": "The site links Computing and Information Technology, Science and Science Education, Engineering, and Administration, Business and Management Sciences."
+  },
+  {
+   "q": "What JAMB score is needed?",
+   "a": "The 2024/2025 admissions page said 140 for that session. Check the current notice."
+  },
+  {
+   "q": "What are the postgraduate entry requirements?",
+   "a": "A minimum of Second Class Lower for diploma, taught master's and MSc, and a Second Class Lower plus a 3.50 CGPA at master's level for the PhD, according to the 2024/2025 admissions page. The application fee is 10,000 naira."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a readable schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "Does AUST have hostels?",
+   "a": "The university's media site reports a proposed 100 million dollar student housing project and says the university leases outside buildings for overflow. We found no verified hostel fees or capacity."
+  },
+  {
+   "q": "What research centres does it have?",
+   "a": "The home page lists centres for mineral exploration, for artificial intelligence and emerging technologies, and for climate change adaptation and mitigation studies."
+  },
+  {
+   "q": "When does Abuja have the rainy season?",
+   "a": "April to October, according to Wikipedia, with harmattan between the rainy and dry seasons."
+  },
+  {
+   "q": "How do I get to Abuja?",
+   "a": "Wikipedia names the Nnamdi Azikiwe International Airport, and a train from Idu Railway Station to Kaduna on the Lagos to Kano railway route."
+  }
+ ]
+}

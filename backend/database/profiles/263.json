@@ -1,0 +1,281 @@
+{
+ "id": 263,
+ "kind": "university",
+ "name": "Federal University, Dutse",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University, Dutse at a glance",
+   "paragraphs": [
+    "Federal University, Dutse, usually shortened to FUD or FUDUTSE, is a federal university in Dutse, the capital of Jigawa State in north-western Nigeria. Wikipedia says it is one of nine universities created by the Federal Government in 2011, and its Dutse article gives November 2011 as the establishment date. It offers undergraduate and postgraduate programmes, including master's degrees and PhDs.",
+    "A note on sources: when we retrieved the official website at fud.edu.ng, the page was an empty application shell that described itself as a homepage concept built in React, with no readable text. We therefore could not read official pages on history, faculties, fees or leadership. Where this page quotes the university's own announcements, it does so through news sites that republished them, and each such item is named and attributed. Treat anything below that carries a news-site source as reported, not confirmed on the university's own pages.",
+    "Wikipedia's article says the pioneer intake of 205 students in four programmes in three faculties had grown to about 3,200 students by the fifth academic year of operation, with 1,332 academic and non-teaching staff. Those are older figures from that article and are not current enrolment."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    },
+    {
+     "title": "Wikipedia: Dutse",
+     "url": "https://en.wikipedia.org/wiki/Dutse"
+    },
+    {
+     "title": "Federal University Dutse: official website home page (retrieved December 2026)",
+     "url": "https://fud.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the Federal Government created Federal University Dutse in 2011 as one of nine new federal universities. Its first Vice-Chancellor, Professor Jibrilla Dahiru Aminu (OFR), is described as the pioneer. The first convocation was held on 16 January 2016, and in his speech at that ceremony the pioneer Vice-Chancellor said the university had scored over 80 percent in an assessment of facilities and academic effectiveness by the National Universities Commission, according to Wikipedia. That is the university's own claim as repeated by the article, and we have not seen the assessment itself.",
+    "The article says the School of Postgraduate Studies was established in 2014/2015 and ran 10 postgraduate programmes, that the university added doctoral degrees in biotechnology and microbiology, and that it has an agreement with North Dakota State University. It also says the university set up a College of Medicine and Allied Medical Sciences in its fifth academic calendar.",
+    "Leadership has changed since. The sections below describe the appointment of the fourth substantive Vice-Chancellor, which took effect in February 2026."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    },
+    {
+     "title": "Wikipedia: Dutse",
+     "url": "https://en.wikipedia.org/wiki/Dutse"
+    },
+    {
+     "title": "MySchoolGist: FUD appoints Prof Ahmed Muhammed Gumel as 4th VC (news site, updated 16 December 2025)",
+     "url": "https://myschoolgist.com/news/fud-appoints-4th-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia names the Faculties of Agriculture, Arts and Social Sciences, Management Sciences and Life Sciences among its faculties, and says the university runs the College of Medicine and Allied Medical Sciences with three faculties: Basic Medical Sciences, Basic Clinical Sciences and Clinical Sciences. The article says the college's clinical training takes place mainly at the Rasheed Shekoni Federal University Teaching Hospital in Dutse, which the Federal Government took over and designated a teaching hospital.",
+    "The MySchoolGist fee report, dated 28 October 2026, groups programmes under headings such as agriculture, economics and development studies, accounting and business, education, computer science and related computing programmes, medicine and allied medical sciences, and the sciences. It names programmes that include Cyber Security, Artificial Intelligence, Data Science, Software Engineering, Medical Laboratory Science, Doctor of Physiotherapy, Radiography and Optometry. That is a news site's summary of a fee schedule, so check the university for the current programme list. A separate notice says new programmes were still awaiting final approval to appear on JAMB's central admissions system."
+   ],
+   "items": [
+    {
+     "name": "College of Medicine and Allied Medical Sciences",
+     "detail": "Faculties of Basic Medical Sciences, Basic Clinical Sciences and Clinical Sciences, according to Wikipedia."
+    },
+    {
+     "name": "Faculties named by Wikipedia",
+     "detail": "Agriculture, Arts and Social Sciences, Management Sciences, and Life Sciences."
+    },
+    {
+     "name": "School of Postgraduate Studies",
+     "detail": "Established in 2014/2015, according to Wikipedia."
+    },
+    {
+     "name": "Library",
+     "detail": "Wikipedia says the main library is at the central campus, with seven divisions headed by a University Librarian."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    },
+    {
+     "title": "MySchoolGist: FUD school fees for 2026/2027 (news site, 28 October 2026)",
+     "url": "https://myschoolgist.com/news/fud-school-fees-2026-2027-194448/"
+    },
+    {
+     "title": "Myschool News: FUDUTSE releases approved admission cut-off marks, 2026/2027 (news site)",
+     "url": "https://myschool.ng/index.php/news/fudutse-releases-approved-admission-cut-off-marks-2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "MySchoolGist reported on 4 July 2026 that FUD invited UTME and Direct Entry candidates to online screening for the 2026/2027 session, running from Tuesday 7 July 2026 to Monday 10 August 2026 and compulsory for all seekers of admission. The report says UTME candidates must have chosen FUD as their first choice and must have the approved UTME score for the programme. Direct Entry candidates need at least a Lower Credit at ND level, or at least 8 points in NCE, IJMB or an equivalent qualification. All candidates need five O Level credits, including English Language and Mathematics, in not more than two sittings.",
+    "The same report says screening costs 3,000 naira, paid through a Remita invoice, with bank or platform charges extra. A second news item says the university released approved cut-off marks for 2026/2027 in an attached PDF and that new programmes were awaiting approval to appear on the JAMB admission system. We did not read that PDF, so we give no cut-off mark for any programme. The registration window had closed by the time of writing, so check the university for later notices, including the newly approved programmes."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: FUD Post UTME/DE form 2026/2027 (news site, 4 July 2026)",
+     "url": "https://myschoolgist.com/news/fud-post-utme-de/"
+    },
+    {
+     "title": "Myschool News: FUDUTSE releases approved admission cut-off marks, 2026/2027 (news site)",
+     "url": "https://myschool.ng/index.php/news/fudutse-releases-approved-admission-cut-off-marks-2026-2027"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "MySchoolGist reported on 28 October 2026 that the university had released its 2026/2027 fee schedule for fresh and returning students, with fees that vary by faculty, programme and level. The amounts did not load in the text we retrieved, so we give no figure. The report adds that some faculty schedules list two entries both labelled 'Returning Student' without naming the levels, and it advises affected students to confirm the amount for their own programme and level with the university. We could not read an official schedule. Ask the Bursar's office in writing and keep the receipt."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: FUD school fees for 2026/2027 (news site, 28 October 2026)",
+     "url": "https://myschoolgist.com/news/fud-school-fees-2026-2027-194448/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the main library is at the central campus and has seven divisions, including collection development, technical services, readers' services, an education and information division and serials management. The same article describes the university's campus as being in the old town of Dutse. The Myschoolnews item on the handover to the new Vice-Chancellor gives the Nuhu Muhammadu Sanusi Auditorium at the university as the venue.",
+    "We found no verified information on hostels, their cost or student societies. The October 2026 fee report lists a hostel maintenance charge for students in university accommodation, which shows that university hostels exist, but it does not say how many students they hold. Ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    },
+    {
+     "title": "Myschoolnews: Federal University Dutse announces handover ceremony for new Vice-Chancellor (news site, undated)",
+     "url": "https://myschoolnews.ng/federal-university-dutse-announces-handover-ceremony-for-new-vice-chancellor"
+    },
+    {
+     "title": "MySchoolGist: FUD school fees for 2026/2027 (news site, 28 October 2026)",
+     "url": "https://myschoolgist.com/news/fud-school-fees-2026-2027-194448/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. Wikipedia mentions the first convocation on 16 January 2016 but names no graduates. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Ahmed Muhammed Gumel, whose name is also spelled Ahmad Muhammad Gumel in some reports. MySchoolGist, in a report last updated on 16 December 2025, says the fourth Governing Council approved his appointment as the fourth substantive Vice-Chancellor at an extraordinary meeting on 13 December 2025, with effect from 10 February 2026. It says 21 applicants were shortlisted and interviewed, and that the Council Chair is Professor Shuaibu Oba Abdulraheem.",
+    "The report says Professor Gumel joined FUD in 2015, studied at the University of Malaya, and had been Deputy Vice-Chancellor for Central Administration, Dean of Students' Affairs and a head of department. Myschoolnews reported that the outgoing Vice-Chancellor, Professor Abdulkarim Sabo Mohammed, announced a handover ceremony for him. The item gives no date in the text we retrieved.",
+    "Our database lists Professor Abdulkarim Sabo Mohammad. The appointment above is dated after his term, so we propose to the owner that the record be updated. We found no official page confirming the handover or any later change, and we have not changed the record ourselves."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: FUD appoints Prof Ahmed Muhammed Gumel as 4th VC (news site, updated 16 December 2025)",
+     "url": "https://myschoolgist.com/news/fud-appoints-4th-vice-chancellor/"
+    },
+    {
+     "title": "Myschoolnews: Federal University Dutse announces handover ceremony for new Vice-Chancellor (news site, undated)",
+     "url": "https://myschoolnews.ng/federal-university-dutse-announces-handover-ceremony-for-new-vice-chancellor"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Dutse and Jigawa State",
+   "paragraphs": [
+    "The university's campus is in Dutse, the capital of Jigawa State. Wikipedia says Dutse is also the seat of the Dutse Emirate, the largest city in the state with an estimated population of 153,000 in 2009, followed by Hadejia, Gumel and Birnin Kudu. Wikipedia also lists a Research Institute for Date Palm sub-station and a state polytechnic in the town.",
+    "The article says the town takes its name from the rocky terrain, since dutse is the Hausa word for rock, with igneous rock widely visible, and that the area is well known for date trees, called dabino. It describes the area as undulating with hilly walls and says the state's name, Jigawa, is linked to that topography. It says the population is mostly Hausa and Fulani and mostly farmers. For climate, it says the dry season is hot and the wet season muggy and cloudy, with annual temperatures typically between 12 and 39 degrees Celsius, May the hottest month and January the coldest.",
+    "Jigawa State, says its article, was created on 27 August 1991 under General Ibrahim Babangida's military government, from the north-eastern part of Kano State. It has 27 local governments and borders Kano for 355 kilometres, Katsina for 164, Bauchi to the east, Yobe for 193 kilometres to the north-east and, to the north, the Zinder Region of Niger for 70 kilometres. The state covers about 22,410 square kilometres. The Dutse article says the campaign for a Jigawa state was chaired by Malam Inuwa-Dutse, a former Commissioner of Agriculture and Natural Resources in the old Kano State, began in the late 1970s and was interrupted by coups.",
+    "On people, the Jigawa article calls the state the eighth most populous, mostly Hausa and Fulani and overwhelmingly Muslim, with Kanuri mostly in the Hadejia Emirate, and it gives an overall population of about 3.6 million, with about 90 percent of residents in rural areas. It says Jigawa is one of twelve states governed under Sharia law, that Hadejia, formerly Biram, is counted among the traditional seven true Hausa states, and that the Dutsen Habude cave paintings at Birnin Kudu date back to the Neolithic period.",
+    "On land and economy, the article says the south of the state is basement complex and the north-east sedimentary rock of the Chad Formation, with the Hadejia, Kafin Hausa and Iggi rivers feeding marshland. Most of the state lies in the Sudan savannah with some Guinea savannah to the south. The economy depends on agriculture, and the article says semi-arid conditions send workers to neighbouring states such as Kano for off-season work, that arable land is under pressure, and that perennial floods have damaged farmland. It also reports an overall literacy rate of about 37 percent in 2002.",
+    "On the state's creation, the Dutse article adds that when statehood came in August 1991, many of the local governments in the original proposal were phased out and new ones introduced, and it lists Albasu, Ajingi, Wudil, Sumaila, Kachako and Takai among the areas left out. The Jigawa article says forest cover in the state is below the national average of 14.8 percent, that the north is highly vulnerable to desert encroachment, and that most of the state's population lives in rural areas. For public services it cites a 2002 survey, which found that about 63 percent of households had access to safe drinking water such as piped water, hand-pump boreholes and protected wells, and that about 40 percent of the population had access to medical services, rising to about 55 percent in urban areas. Those figures are more than two decades old and describe the state, not the university.",
+    "For higher education, the article lists two federal universities, Federal University Dutse and Federal University of Technology Babura, and two state universities, Sule Lamido University at Kafin Hausa and Khadija University at Majia in Taura Local Government Area. It names a federal polytechnic at Kazaure and state polytechnics at Hadejia and Dutse. Governor Umar Namadi is shown in the article's information box as the current governor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Dutse",
+     "url": "https://en.wikipedia.org/wiki/Dutse"
+    },
+    {
+     "title": "Wikipedia: Jigawa State",
+     "url": "https://en.wikipedia.org/wiki/Jigawa_State"
+    },
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. Wikipedia places the campus in the town of Dutse and does not describe airports, rail or bus services. We have not verified how to reach the campus from Kano or other cities, so ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Dutse",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_Dutse"
+    },
+    {
+     "title": "Wikipedia: Dutse",
+     "url": "https://en.wikipedia.org/wiki/Dutse"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Federal University Dutse?",
+   "a": "In Dutse, the capital of Jigawa State in north-western Nigeria, according to Wikipedia."
+  },
+  {
+   "q": "Is it a federal university?",
+   "a": "Yes. Wikipedia says it is one of nine universities created by the Federal Government in 2011."
+  },
+  {
+   "q": "When did it begin?",
+   "a": "It was created in 2011. Wikipedia's Dutse article gives November 2011."
+  },
+  {
+   "q": "When was the first convocation?",
+   "a": "16 January 2016, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Ahmed Muhammed Gumel, appointed fourth substantive Vice-Chancellor with effect from 10 February 2026, according to MySchoolGist."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Professor Jibrilla Dahiru Aminu (OFR), the pioneer Vice-Chancellor, according to Wikipedia."
+  },
+  {
+   "q": "Does FUD have a medical college?",
+   "a": "Yes. Wikipedia describes a College of Medicine and Allied Medical Sciences with clinical training at the Rasheed Shekoni Federal University Teaching Hospital."
+  },
+  {
+   "q": "What are the entry requirements?",
+   "a": "Five O Level credits including English Language and Mathematics in not more than two sittings, plus the approved UTME score, according to a news report on the 2026/2027 screening."
+  },
+  {
+   "q": "When was 2026/2027 screening?",
+   "a": "From 7 July to 10 August 2026, according to MySchoolGist."
+  },
+  {
+   "q": "How much is the screening fee?",
+   "a": "3,000 naira, plus bank or platform charges, according to MySchoolGist."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not read the amounts, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "Wikipedia says about 3,200 students in the fifth academic year, an old figure. We found no current official count."
+  },
+  {
+   "q": "When was Jigawa State created?",
+   "a": "27 August 1991, according to Wikipedia."
+  },
+  {
+   "q": "What is the climate in Dutse?",
+   "a": "Hot dry season and muggy wet season, with annual temperatures typically between 12 and 39 degrees Celsius, according to Wikipedia."
+  }
+ ]
+}

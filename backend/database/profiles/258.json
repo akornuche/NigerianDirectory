@@ -1,0 +1,303 @@
+{
+ "id": 258,
+ "kind": "university",
+ "name": "Federal University of Petroleum Resources Effurun",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University of Petroleum Resources, Effurun at a glance",
+   "paragraphs": [
+    "The Federal University of Petroleum Resources, Effurun, known as FUPRE, is a federal university in Effurun, Delta State, in the Niger Delta region of southern Nigeria. Its official About page says it was established in March 2007 under a Federal Government initiative to build a specialised university that would produce high-level manpower and expertise for the oil and gas sector in Nigeria and worldwide. The university's address is on the Warri-Port Harcourt Express Way, East-West Road, Effurun.",
+    "The university describes itself as the first of its kind in Africa, and a 2026 admission notice on its site says it is the first university of its kind in Africa and the sixth in the world. Wikipedia says the same, calling it the first petroleum university in Africa and sixth in the world. These are the university's and Wikipedia's descriptions, and we did not find an independent ranking that confirms the count.",
+    "The official site lists five colleges: Science, Computing, Engineering and Technology, Maritime and Offshore Studies, and Petroleum Administration and Management. It also carries a Library, a postgraduate school with its own site, a business school for energy, and subdegree and professional certification programmes. Wikipedia's article is older and describes two colleges and eighteen departments, so the site's list is the better guide to the current structure."
+   ],
+   "sources": [
+    {
+     "title": "FUPRE: About us (official site)",
+     "url": "https://fupre.edu.ng/about-us"
+    },
+    {
+     "title": "Wikipedia: Federal University of Petroleum Resources, Effurun",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Petroleum_Resources,_Effurun"
+    },
+    {
+     "title": "FUPRE: 2026/2027 Post-UTME and Direct Entry admission screening application (official site)",
+     "url": "https://fupre.edu.ng/fupre-2026-2027-post-utme-direct-entry-admission-screening-application/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says FUPRE was established and approved at the Federal Executive Council meeting of 14 March 2007 and admitted its first undergraduates in 2008. The official About page gives March 2007 and says the university at first occupied the PTI Conference Centre in Effurun, a few kilometres from the permanent site. It says the new site covered large areas of land generously leased by the chiefs and people of Uviwe kingdom.",
+    "Wikipedia adds that the National Universities Commission approved the sharing of facilities between the Petroleum Training Institute, Effurun and FUPRE until FUPRE moved to its permanent site at Ugbomro, in Uvwie Local Government Area, in 2010. It says the library began on 6 September 2010 with the assumption of duty by a Principal Librarian and became operational in October 2011 after staff were recruited, opening with about 3,000 books, 85 journals and an offline database of over 2,000 electronic journal articles in oil and gas, general sciences, engineering, ICT and earth science.",
+    "The About page explains the logo and colours. It says the logo combines a gear wheel for technology, a blue section for the sea and the physical environment of the Niger Delta, an open book for knowledge and a flame of enlightenment, and that the colours are black and dusty gold, black for crude oil and gold for the downstream products such as gas, petrol, diesel and kerosene. Its philosophy is to advance knowledge and produce graduates who are technopreneurs with concern for environmentally friendly technological solutions.",
+    "The most recent change we could confirm is an expansion in programmes. The official site posted that the National Universities Commission had approved four new undergraduate degree programmes, in a letter dated 11 September 2026 signed on behalf of the Executive Secretary by the Director of Academic Planning, Abubakar M. Girei, following a resource assessment. The programmes are to run full time from the 2026/2027 session, and the notice says that apart from Mechatronics, which runs for five academic sessions, the rest run for four. We could not read the other three programme names from the text we retrieved."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University of Petroleum Resources, Effurun",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Petroleum_Resources,_Effurun"
+    },
+    {
+     "title": "FUPRE: About us (official site)",
+     "url": "https://fupre.edu.ng/about-us"
+    },
+    {
+     "title": "FUPRE: NUC approves four new undergraduate programmes (official site, letter dated 11 September 2026)",
+     "url": "https://fupre.edu.ng/nuc-approves-four-new-undergraduate-programmes-for-fupre/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The official site lists five colleges and a Departments page. Wikipedia lists an older structure of two colleges and eighteen departments, and records awards including the Nigerian Society of Engineers best engineering department award in 2015 and prizes at the 2nd Africa Shell Eco-marathon in 2015. We did not find a current, readable list of every department, so we list only the colleges and the programme requirements we could read.",
+    "The admission requirements page lists O'Level and A'Level subject requirements by programme. Programmes named on it include Environmental Management and Toxicology and Electrical and Electronics Engineering, and the College of Engineering and Technology entry is five credits in English Language, Mathematics, Physics, Chemistry and one other listed subject. The July 2026 admission notice names a College of Petroleum Administration and Management and says some programmes accept no Direct Entry candidates."
+   ],
+   "items": [
+    {
+     "name": "College of Science",
+     "detail": "Science programmes, for example Environmental Management and Toxicology, with subject-specific O'Level and A'Level requirements."
+    },
+    {
+     "name": "College of Computing",
+     "detail": "Computing programmes."
+    },
+    {
+     "name": "College of Engineering and Technology",
+     "detail": "Engineering programmes; five credits including English Language, Mathematics, Physics and Chemistry are the usual base."
+    },
+    {
+     "name": "College of Maritime and Offshore Studies",
+     "detail": "Maritime and offshore programmes."
+    },
+    {
+     "name": "College of Petroleum Administration and Management",
+     "detail": "Management and administration programmes for the petroleum sector."
+    }
+   ],
+   "sources": [
+    {
+     "title": "FUPRE: About us (official site)",
+     "url": "https://fupre.edu.ng/about-us"
+    },
+    {
+     "title": "FUPRE: Admission requirements (official site)",
+     "url": "https://fupre.edu.ng/admission-requirements"
+    },
+    {
+     "title": "FUPRE: 2026/2027 Post-UTME and Direct Entry admission screening application (official site)",
+     "url": "https://fupre.edu.ng/fupre-2026-2027-post-utme-direct-entry-admission-screening-application/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Petroleum Resources, Effurun",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Petroleum_Resources,_Effurun"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The 2026/2027 Post-UTME and Direct Entry notice on the official site says the sale of Post-UTME forms commenced on Monday 25 May 2026. It sets these conditions: a UTME score of at least 160, FUPRE as first choice or a completed change of institution on the JAMB portal, at least five O'Level credits including English Language and Mathematics in not more than two sittings, and an age of 16 or above by 30 September 2026. Direct Entry applicants must present certificates, diplomas or degrees assured by the NUC, NBTE or NCCE, and some programmes accept no Direct Entry candidates.",
+    "A supplementary exercise for candidates who missed the first screening was posted on 2 August 2026, with an application deadline at midnight on Sunday 23 August and screening on Monday 24 and Tuesday 25 August 2026. A further notice says the released cut-off marks are the merit cut-off for the current phase only, that admission continues through later phases under other approved criteria and an expanded quota, and that candidates who scored 160 or above in the UTME, took the post-UTME and meet the requirements have a strong prospect of admission, subject to the approved criteria and available places.",
+    "The same notice warns that some people are demanding money from parents under the false pretext of securing admission, says admission is not for sale, and lists admissions@fupre.edu.ng for reports. We do not copy the telephone numbers. The admission requirements page also describes Basic Studies and JUPEB routes, with a minimum of five O'Level credits in not more than two sittings. Always apply through the official portal."
+   ],
+   "sources": [
+    {
+     "title": "FUPRE: 2026/2027 Post-UTME and Direct Entry admission screening application (official site)",
+     "url": "https://fupre.edu.ng/fupre-2026-2027-post-utme-direct-entry-admission-screening-application/"
+    },
+    {
+     "title": "FUPRE: Supplementary Post-UTME / Direct Entry screening 2026/2027 (official site, 2 August 2026)",
+     "url": "https://fupre.edu.ng/fupre-supplementary-post-utme-direct-entry-screening-2026-2027/"
+    },
+    {
+     "title": "FUPRE: warns against admission-related extortion (official site, 2026/2027 admission exercise)",
+     "url": "https://fupre.edu.ng/fupre-warns-against-admission-related-extortion-reassures-prospective-candidates-of-admission-opportunities/"
+    },
+    {
+     "title": "FUPRE: Admission requirements (official site)",
+     "url": "https://fupre.edu.ng/admission-requirements"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a published fee schedule among the pages we could read, and the admissions portal is a separate application we did not enter. We therefore give no tuition figure. As a federal university it may charge fees other than tuition, such as acceptance, registration and accommodation, but we found no statement of amounts, so we do not estimate them. Ask the Bursar's office in writing for the current schedule and pay only through channels the university confirms on its official site."
+   ],
+   "sources": [
+    {
+     "title": "FUPRE: About us (official site)",
+     "url": "https://fupre.edu.ng/about-us"
+    },
+    {
+     "title": "FUPRE: warns against admission-related extortion (official site, 2026/2027 admission exercise)",
+     "url": "https://fupre.edu.ng/fupre-warns-against-admission-related-extortion-reassures-prospective-candidates-of-admission-opportunities/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "FUPRE's permanent campus is at Ugbomro, Uvwie Local Government Area, according to Wikipedia. The official site describes a library and, in an undated post, the university's participation in the TETFund TERAS research and academic platform, which the post says gives staff and students access to digital resources, computing for research and AI and data science tools. We summarise the post's claims about the platform and did not test them.",
+    "An undated official post reports a courtesy visit by the Delta State chapter of the Association of Professional Bodies of Nigeria to the Vice-Chancellor to update a memorandum of understanding on internships, mentorship and skills training. In it the Vice-Chancellor says the university is expanding beyond petroleum studies into the wider energy and maritime sectors, and is integrating professional certifications and safety education into its programmes. We found no verified information on hostels, fees for accommodation or student clubs, so ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University of Petroleum Resources, Effurun",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Petroleum_Resources,_Effurun"
+    },
+    {
+     "title": "FUPRE: FUPRE goes digital with TERAS (official site, undated)",
+     "url": "https://fupre.edu.ng/fupre-goes-digital-with-teras-transforming-research-and-innovation-for-the-future/"
+    },
+    {
+     "title": "FUPRE: FUPRE and APBN partner up (official site, undated)",
+     "url": "https://fupre.edu.ng/fupre-apbn-partner-up-to-boost-student-employability-and-practical-skills/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We could not find a published list of notable alumni on Wikipedia or on a page we could read, so we name none. Wikipedia lists staff and student awards, such as the Society of Petroleum Engineers young member awards for 2016 and 2017, but these do not name graduates we can verify. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University of Petroleum Resources, Effurun",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Petroleum_Resources,_Effurun"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The latest Vice-Chancellor we could confirm on a page we read is Professor Ezekiel Agbalagba. The official news post about the courtesy visit by the Association of Professional Bodies of Nigeria names him as FUPRE's Vice-Chancellor and quotes him, but the post is undated, so we cannot show it falls within the last twelve months. Our database also lists him as head, with the first name spelled Ezekiel Oghenenyerhovwo.",
+    "We found no dated official page for 2026 that names the Vice-Chancellor, and the principal officers page returned only the menu without names. Anyone who needs the current officeholder, for example to address a letter, should check the university's principal officers page directly or ask the Registrar."
+   ],
+   "sources": [
+    {
+     "title": "FUPRE: FUPRE and APBN partner up (official site, undated)",
+     "url": "https://fupre.edu.ng/fupre-apbn-partner-up-to-boost-student-employability-and-practical-skills/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Effurun, Warri and Delta State",
+   "paragraphs": [
+    "FUPRE is in Effurun, which Wikipedia describes as a town and the headquarters of Uvwie Local Government Area in Delta State. It borders its twin city Warri and serves as an entrance to it. It shares boundaries with Agbarho to the east, Udu to the south, Ughelli South to the south-east, Okpe to the north and Warri to the west. The article says the proximity of the two towns and the road networks linking them formed a conurbation collectively called Warri by people from other parts of the state and country, although each town is under a different traditional and political authority.",
+    "Wikipedia says most inhabitants of Effurun are Christians of various denominations, with some practising a mixture of African traditional religion, notably the Igbe religion common among the Urhobo. The city and its surroundings are known nationwide for their distinctive Pidgin English. For climate the Effurun article says the wet season is overcast and warm, the dry season is hot and partly cloudy, and it is oppressive year-round.",
+    "Warri is the larger city. Wikipedia calls it an oil hub in the South-South, an annex of the Delta State Government House and one of the major hubs of the petroleum industry in Nigeria. It says Warri, Udu, Okpe and Uvwie are the commercial capital of Delta State, with over 311,970 people in 2006, and that the area is the indigenous territory of the Urhobo, Itsekiri and Ijaw. The name, it says, comes from the Itsekiri ancestral capital of Ode Itsekiri, called Iwerre by locals, whose mispronunciation by European explorers gave Warri.",
+    "On history, the Warri article records that Britain proclaimed the Oil Coast Protectorate in June 1885, that colonial administration worked through local chiefs such as Nana Olomu of Ebrohimi, and that in 1906 the British took a lease of a trading station opened in 1898 at the mouth of the Okere creeks, which was named Warri after the Itsekiri capital, which the Itsekiri then called Big Warri. The city served as capital of the colonial Warri Province in the early 1900s.",
+    "The economic base of Warri, the article says, is a refinery and other oil and gas companies. The Warri Refinery and Petrochemicals is at Ekpan and Ubeji, the Delta Steel Company is in the Ovwian-Aladja area of Udu, and a general passenger airport is at Osubi. A standard gauge railway from Ajaokuta to the port of Warri, about 275 kilometres, was officially inaugurated in September 2020 with its terminal at Udu. The article also notes that, because of conflict in the late 1990s, especially in 1999, most oil companies left the town and nearby regions.",
+    "The area has a tropical monsoon climate with a mean annual temperature of 26.7 degrees Celsius and annual rainfall of 2,770 millimetres. High temperatures are typically between 28 and 32 degrees, and the dry season lasts from about November to April.",
+    "Delta State, says Wikipedia, was formed from the former Bendel State on 27 August 1991 and is named after the Niger Delta. It borders Edo to the north, Anambra and Rivers to the east, Bayelsa to the south and Ondo to the west, with about 160 kilometres of coast on the Bight of Benin. It had an estimated 7.8 million people as of 2024, ranking twelfth by population and 23rd by area, and its economy is based on crude oil and natural gas, with oil palm, yam, cassava and fishing as secondary activities. Flooding is an important characteristic of the state's climate.",
+    "On the people of the state, Wikipedia says the area has long been inhabited by the Isoko and Urhobo in the centre, the Anioma people in the north, and the Ijaw, Itsekiri and also Urhobo in the south-west, and that before colonial rule it was divided among monarchies such as the Kingdom of Warri, Aboh and Agbon. It puts the Urhobo-Isoko at about 2.3 million across 13 local government areas, and the Igbo-speaking Anioma people at about 1.8 million across nine. It says the state came out of agitation for a separate state by the peoples of the old Delta Province, that an 'Anioma State' was also proposed, and that the then military President, General Ibrahim Babangida, recognised Delta State on its creation."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Effurun",
+     "url": "https://en.wikipedia.org/wiki/Effurun"
+    },
+    {
+     "title": "Wikipedia: Warri",
+     "url": "https://en.wikipedia.org/wiki/Warri"
+    },
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    },
+    {
+     "title": "Wikipedia: Federal University of Petroleum Resources, Effurun",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Petroleum_Resources,_Effurun"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university giving directions, shuttle times or fares, so we give none. The official address is Warri-Port Harcourt Express Way, East-West Road, Effurun, Delta State. Wikipedia places a general passenger airport at Osubi, in the Warri area, and says the Ajaokuta to Warri railway was inaugurated in September 2020 with its terminal at Udu. We have not verified flights or buses to the campus, so ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "FUPRE: About us (official site)",
+     "url": "https://fupre.edu.ng/about-us"
+    },
+    {
+     "title": "Wikipedia: Warri",
+     "url": "https://en.wikipedia.org/wiki/Warri"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is FUPRE?",
+   "a": "In Effurun, Uvwie Local Government Area, Delta State, on the Warri-Port Harcourt Express Way, according to the official site."
+  },
+  {
+   "q": "Is FUPRE a federal university?",
+   "a": "Yes. The official site says it was established under a Federal Government initiative in March 2007."
+  },
+  {
+   "q": "What is it known for?",
+   "a": "The university describes itself as the first of its kind in Africa, a specialised university for the oil and gas sector. Wikipedia says it is the first petroleum university in Africa and sixth in the world."
+  },
+  {
+   "q": "When did it start admitting students?",
+   "a": "Wikipedia says it admitted its first undergraduates in 2008."
+  },
+  {
+   "q": "Where is the permanent campus?",
+   "a": "At Ugbomro in Uvwie Local Government Area, where it moved in 2010, according to Wikipedia."
+  },
+  {
+   "q": "What colleges does it have?",
+   "a": "The official site lists Science, Computing, Engineering and Technology, Maritime and Offshore Studies, and Petroleum Administration and Management."
+  },
+  {
+   "q": "Are there new programmes?",
+   "a": "Yes. The official site says the NUC approved four new undergraduate programmes in a letter dated 11 September 2026, to run from the 2026/2027 session."
+  },
+  {
+   "q": "What JAMB score is needed?",
+   "a": "The 2026/2027 Post-UTME notice says at least 160 in the 2026 UTME, with FUPRE as first choice."
+  },
+  {
+   "q": "What are the O'Level requirements?",
+   "a": "At least five credits including English Language and Mathematics, in not more than two sittings, and subject-specific requirements by programme on the admission requirements page."
+  },
+  {
+   "q": "Is admission for sale?",
+   "a": "No. The university's notice says admission is not for sale and asks candidates to report anyone demanding money to admissions@fupre.edu.ng."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Ezekiel Agbalagba is named in an undated official post. We found no dated 2026 page confirming him."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published schedule, so we give no figure. Ask the Bursar's office in writing."
+  },
+  {
+   "q": "What is the weather in Warri?",
+   "a": "Wikipedia gives a tropical monsoon climate with about 2,770 millimetres of rain a year and a dry season from about November to April."
+  },
+  {
+   "q": "How do I get there?",
+   "a": "Wikipedia places a passenger airport at Osubi in the Warri area, and a rail terminal at Udu on the Ajaokuta to Warri line."
+  }
+ ]
+}

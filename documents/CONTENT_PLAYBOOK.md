@@ -174,6 +174,18 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
   - `validate_profile.py` placeholder check is word-bounded (`\bTODO\b` and so on), so those words inside longer words no longer trip it.
   - Convocation and graduation notices often print a bank account number. Never reproduce it, even in a source title; state only that a payment is required.
 
+- **Batch 7 traps (stale heads, naming, blocked or compromised sites):**
+  - Check the host list before giving up on a blocked site. Landmark University's main site (`lmu.edu.ng`) fails TLS, but its admission brochure is readable on `v2admission.lmu.edu.ng` (a dated PDF). McPherson's `www.mcu.edu.ng` is a one-line redirect to `mcu.edu.ng/main`, which is fully readable. Never bypass a TLS failure; try the other official hosts.
+  - Bot walls differ by client. `southwesternuniversity.edu.ng` serves a "Bot Verification" page to the fetch helper on inner pages, and the home page also carried hidden gambling-spam links in its footer (possible compromise). Use only what is readable, say the pages could not be read, and tell the owner. Do not retry with a different client to get round the wall.
+  - Wikipedia's "Salem University" resolves to the West Virginia college; use "Salem University, Lokoja". Wikipedia articles for the new federal universities can carry invented material (the Ibadan article has an unrelated "digital archiving" paragraph), so use only passages that read as encyclopaedic and check them against the page.
+  - Database heads are often the Chancellor, not the Vice-Chancellor (Southwestern University lists its Chancellor), or carry an old "(Ag.)" (Kwara State University). Record each as a proposed row change; do not edit rows without the owner's approval.
+  - Official "leadership" pages disagree with official news. Glorious Vision University's Visitor and Pro-Chancellor pages name people who differ from its own November 2025 news. Report both versions and name no single holder.
+  - Fee schedules as PDFs with a wide table (McPherson 2026/2027): do not read column headers by eye. Use `pdftotext -bbox` and match each value to its header by x-position, then check one column by adding its components. Printed totals may not equal the sum of components (Tech-U, 500 to 1,000 naira out); give the printed totals and say so.
+  - A fee table row can have a blank tuition cell and a total equal to the common charges alone (McPherson Religion and Peace Studies); report it as printed and tell the reader to confirm.
+  - Template placeholder text sits on real sites ("Kingster University" lorem ipsum on Tech-U University Life and on GVU programme pages). Ignore it and never quote it.
+  - Official sites that were JavaScript shells, 403 or 500 in this batch: `fud.edu.ng` (JS shell), `fuoye.edu.ng` (403), `nwu.edu.ng` deep pages (500), `api.nannews.ng` (500), and parts of `funai.edu.ng`. Say the site could not be read.
+  - Brand or naming mismatches: Yusuf Maitama Sule University is now officially Northwest University, Kano; Federal University, Lafia is officially "Federal University of Lafia"; Kebbi's and Salem's years differ between the database and the official page. Write the profile under the exact database name and record the rename as a proposed change.
+
 Add to this list whenever a site blocks you.
 
 ### 5.4 Research checklist per institution (tick every line)
