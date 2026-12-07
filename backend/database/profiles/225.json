@@ -1,0 +1,330 @@
+{
+ "id": 225,
+ "kind": "university",
+ "name": "Augustine University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Augustine University at a glance",
+   "paragraphs": [
+    "Augustine University, Ilara-Epe, shortened to AUI, is a private Catholic university in Ilara, a town in Epe Local Government Area of Lagos State in south-western Nigeria. Wikipedia says it was approved on 25 February 2015 by the Federal Government through the National Universities Commission, and the university's own history page says it is owned by the Catholic Archdiocese of Lagos. Its motto is Pro Scientia Et Moribus, which the page translates as For Learning and Character.",
+    "The university's Programmes page says it offers 23 programmes across 13 departments in four faculties: Humanities, Management and Social Sciences; Science; Engineering; and Allied Health Sciences. It also has a postgraduate school in Computer Science offering a Postgraduate Diploma and an M.Sc. The campus is fully residential, according to the university's accommodation page.",
+    "The Vice-Chancellor named on the university's pages is the Reverend Father Professor Anthony Alaba Akinwale, OP. We found no current student count from the university, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Augustine University Ilara",
+     "url": "https://en.wikipedia.org/wiki/Augustine_University_Ilara"
+    },
+    {
+     "title": "Augustine University: History page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=4&head=+History"
+    },
+    {
+     "title": "Augustine University: Programmes page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=8&head=Programmes"
+    },
+    {
+     "title": "Augustine University: Faculties, Schools and Centres page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=6&head=Faculties%2C+Schools+and+Centres"
+    },
+    {
+     "title": "Augustine University: Accommodation and Feeding page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=12&head=Accommodation+and+Feeding"
+    },
+    {
+     "title": "Augustine University: BOT & Governing Council page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=37&head=BOT+%26+Governing+Council"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's history page credits the idea to His Eminence Anthony Cardinal Olubunmi Okogie, who was Archbishop of Lagos until August 2012 and who is described as the visionary and project initiator. It says the Catholic Archdiocese of Lagos has promoted education since 1973, set up primary and secondary schools, and established St. Augustine's College of Education, Akoka, described as the first privately owned college of education in Nigeria, before deciding to establish the university. It says a planning and implementation committee was set up under a retired University of Ibadan professor, Professor Joseph O. Obemeata.",
+    "According to the home page, the university was licensed for take-off on 5 March 2015 and inaugurated on 23 October 2015. Academic activities began when 100-level students resumed into approved programmes on 30 November 2015, and the maiden matriculation took place on 1 April 2016. Wikipedia gives the NUC approval date as 25 February 2015.",
+    "The history page says the site covers 153.84 hectares along Igbonla Road in Ilara-Epe, mostly former farmland acquired from individuals and surrounding communities, with the Ilara community at its centre and other communities including Odo-Ragunsin on the Ijebu Ode-Epe Road, Odo-Yangunsin, Igboye, Ibonwon and Odo-Suola nearby.",
+    "The university states its mission as to foster student learning through high quality, career-oriented education that integrates personal development, technology, business and management, and its vision as to be a leading global provider of career-oriented educational services. Those are the university's own statements."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: History page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=4&head=+History"
+    },
+    {
+     "title": "Augustine University: official home page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Augustine University Ilara",
+     "url": "https://en.wikipedia.org/wiki/Augustine_University_Ilara"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Faculties page says Augustine University has four faculties, and the Programmes page says it offers 23 programmes across 13 departments. The programmes we could identify from the Programmes page and news posts are listed below. We did not read a single complete list of all 23, so confirm any programme with the admissions office.",
+    "The Programmes page says the NUC approved Nursing Science and Computer Engineering. In a news post dated 23 November 2026, the university reported receiving an NUC accreditation team for its Biochemistry and Banking and Finance programmes, which it says had been accredited earlier and were due for re-accreditation under the Commission's policy.",
+    "The Postgraduate School in Computer Science offers a Postgraduate Diploma and an M.Sc., according to the Faculties page. The home page also lists an affiliation with the St. Gregory Music School and the AUI Journal of Social Sciences."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Humanities, Management and Social Sciences",
+     "detail": "Programmes described on the Programmes page: Accounting, Banking and Finance, Business Administration, Economics, English Studies, Mass Communication, Philosophy and Political Science."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Biochemistry is named in the university's accreditation news; the screening requirements table also lists Fisheries and Aquaculture among the Faculty of Science entries."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Computer Engineering, approved by the NUC, according to the Programmes page."
+    },
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Nursing Science, approved by the NUC, according to the Programmes page."
+    },
+    {
+     "name": "Postgraduate School in Computer Science",
+     "detail": "Postgraduate Diploma and M.Sc."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: Faculties, Schools and Centres page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=6&head=Faculties%2C+Schools+and+Centres"
+    },
+    {
+     "title": "Augustine University: Programmes page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=8&head=Programmes"
+    },
+    {
+     "title": "Augustine University: AUI receives NUC accreditation team (news post of 23 November 2026)",
+     "url": "https://augustineuniversity.edu.ng/News?read=260"
+    },
+    {
+     "title": "Augustine University: official home page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's Undergraduate Screening Requirements page says candidates must be at least 16 years old by 30 September of the admission year and that all admissions go through JAMB. For 100 level, candidates need at least five O Level credits, including English and Mathematics for specified courses, at not more than two sittings, a UTME result in the relevant subjects and success in the university's Post-UTME screening, and must choose Augustine University as first choice on the JAMB portal and upload their O Level result.",
+    "For 200 level by Direct Entry, candidates need the five O Level credits plus at least two A Level passes in relevant subjects, or an NCE, or a good first degree in another field, and must obtain the JAMB Direct Entry form. The page then gives programme-specific subject tables for each faculty; for example, it lists Mathematics and Physics at A Level for some science programmes and Economics for economics-related programmes. Check the table for your own course.",
+    "The home page carries a fraud alert saying not to pay application fees into any individual's account and that all applications and payments are made through the university's website. It describes the procedure as applying through Admissions and Apply Now, after which candidates are contacted for screening by email or SMS. A separate JUPEB programme and a part-time admission portal are also linked. We did not find a published 2026/2027 cut-off mark."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: Undergraduate Screening Requirements page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=10&head=Undergraduate+Screening+Requirements"
+    },
+    {
+     "title": "Augustine University: official home page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The Undergraduate Payments and Fees page says the fee schedule, which covers all programmes, is a PDF to download, with separate files for Nigerian and international students, and that school fees are exclusive of feeding. The two files are linked through Google Drive, and we could not read their contents, so we give no tuition figure. Ask the Bursary in writing or download the schedule directly.",
+    "The accommodation page lists annual hostel rates. Assumption Hall 1 (female) and Divine Mercy Hall (male), with five students per room, bunk beds and bathrooms outside the rooms, are listed at 350,000 naira a year. Assumption Hall 2 (female) and Our Lady of Perpetual Help Hall (male), with four students per room, single beds and ensuite bathrooms, are listed at 650,000 naira a year. The page's date is not shown, so confirm the current rate."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: Undergraduate Payments & Fees page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=9&head=Undergraduate+Payments+%26+Fees"
+    },
+    {
+     "title": "Augustine University: Accommodation and Feeding page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=12&head=Accommodation+and+Feeding"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The accommodation page says every student resides on campus and feeds at the university's main cafeteria, with prepaid meal cards provided after registration. It also says the university is reworking its feeding plan, which is now optional, so students who prefer to manage their own feeding funds may do so. The page lists kitchenettes for washing utensils, where cooking is not allowed, laundry and ironing rooms, reading rooms, television rooms and games rooms, and it bans items such as refrigerators, electric kettles, gas cookers and cars from the hostels. Students sign a tenancy agreement on arrival.",
+    "The home page says the library holds 5,723 titles in over 15,000 volumes of processed materials, with about 10,000 volumes still being processed, an e-library with access to over 30 databases, and 10,000 novels, and mentions ICT, science and medical laboratories. Those are the university's own figures and we have not counted them.",
+    "The Programmes page says the Mass Communication department has a television studio, radio studio, newsroom and photo studio. News posts show student activity: a team from the university won the grand prize of 500,000 naira at the Pan-Atlantic University Hackathon 3.0 on 23 and 24 October 2026, with the project CheckAM, a product verification tool, and a second team presented NATION OS, a public spending tracker. A November 2026 post says Mass Communication students were commended by a MOWAA team after a field photography exercise in which 2,068 of 2,072 photographs were successfully aligned.",
+    "The 2026/2027 academic calendar on the site lists registration of returning 200 to 400 level students on 29 and 30 September 2026, a first semester of 14 weeks ending on Friday 29 January 2027, second semester resumption in March 2027, and the end of second-semester lectures on Friday 11 June 2027 after 13 weeks. The calendar also marks a mid-semester spiritual retreat, the Solemnity of the Assumption and the feast of the patron saint, St. Augustine of Hippo, reflecting the university's Catholic character."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: Accommodation and Feeding page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=12&head=Accommodation+and+Feeding"
+    },
+    {
+     "title": "Augustine University: official home page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/"
+    },
+    {
+     "title": "Augustine University: Programmes page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=8&head=Programmes"
+    },
+    {
+     "title": "Augustine University: AUI emerges overall winner at PAU Hackathon 3.0 (news post, October 2026)",
+     "url": "https://augustineuniversity.edu.ng/News?read=257"
+    },
+    {
+     "title": "Augustine University: Mass Communication students earn MOWAA commendation (news post, November 2026)",
+     "url": "https://augustineuniversity.edu.ng/News?read=261"
+    },
+    {
+     "title": "Augustine University: approved academic calendar for 2026/2027 (news post)",
+     "url": "https://augustineuniversity.edu.ng/News?read=245"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. The university links an alumni portal on its home page, but the portal's contents are not public. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: official home page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is the Reverend Father Professor Anthony Alaba Akinwale, OP. The university's news post of 23 November 2026 reports him welcoming an NUC accreditation team in that role, which gives a dated source within the last twelve months. The BOT and Governing Council page lists him as a member of the Governing Council and as the chief executive officer and academic head of the university.",
+    "The same page says the Chairman of the Governing Council is Rt Hon Dame Winifred Akpani and that the Board of Trustees is chaired by Sir Steve Omojafor, with the Alara of Ilara, Oba Olufolarin Olukayode Ogunsanwo, among its members. The Offices and Admin page names the Archbishop of Lagos, Most Reverend Dr Alfred Adewale Martins, as Proprietor and Visitor, and Mr Femi Otedola as Chancellor. The Registrar is Mrs Margaret Itohan Aziba, who is also the Secretary to the Governing Council.",
+    "Our database lists Professor Christopher Odetunde. We found no current official page naming him, while the university's own pages and a dated news post name Professor Akinwale, so we propose to the owner that the record be updated. We have not changed it ourselves."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: AUI receives NUC accreditation team (news post of 23 November 2026)",
+     "url": "https://augustineuniversity.edu.ng/News?read=260"
+    },
+    {
+     "title": "Augustine University: BOT & Governing Council page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=37&head=BOT+%26+Governing+Council"
+    },
+    {
+     "title": "Augustine University: Offices & Admin page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=16&head=Offices+%26+Admin"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ilara-Epe and Lagos State",
+   "paragraphs": [
+    "The campus is in Ilara, in Epe Local Government Area on the eastern side of Lagos State. The university's history page places it along Igbonla Road in Ilara-Epe. Wikipedia's article on Epe says the town lies on the north side of the Lekki Lagoon, about 90 kilometres from Ibadan, with about 181,409 people at the 2006 census, and that Augustine University is among the higher institutions with a presence in the Epe area, alongside Lagos State University, Yaba College of Technology and Lagos State University of Education. Note that Wikipedia's page for Ilara is only a disambiguation page that lists towns in Ondo and Ogun states, so this profile uses the university's own address and the Epe article for local background.",
+    "On history, the Epe article says the town was once known as Igbo Obo, the Forest of Monkeys, and that hunters from Ijebu led by Uraka settled in the area. It says the name Epe came from Oko-Eepe in the 15th century, that Kosoko, the Yoruba king driven from Lagos by the British in 1851, took refuge in Epe, and that he was pardoned in 1869 and returned to Lagos. It also says that in 1892 Epe was the embarkation point for the military expedition sent by Governor Gilbert Carter to defeat the Awujale of Ijebu at Ijebu-Ode.",
+    "The article says Epe has two major communities with their own monarchs, Eko Epe and Ijebu Epe, within the same town, and that the paramount ruler is the Oloja of Epe land. It lists festivals celebrated in Epe, including Kayo-kayo, Ebi Day, Ojude-Oba and Epe Day. For the economy, it says modern Epe is a collecting point for fish, cassava, maize, green vegetables, coconuts, cocoa, palm produce, rubber and firewood sent to Lagos, and that the town is best known for building shallow-draft motorised barges for the coastal lagoons. It also notes a sculpture of two giant fish at the entrance to Epe from the Lekki-Epe Expressway.",
+    "Lagos State, says Wikipedia, is in south-western Nigeria and is the smallest of the 36 states by area but the first or second most populous, depending on the source. It is bounded by the Bight of Benin to the south, by the border with the Republic of Benin to the west and by Ogun State to the north and east, so it is the only state that borders just one other state. Nearly a quarter of its area is lagoons, creeks and rivers, the largest being the Lagos and Lekki lagoons, and it has a tropical monsoon climate in which the rainy season runs from April to October with annual rainfall of 1,800 to 2,000 millimetres, and a dry season from November to March with harmattan winds.",
+    "The article says Lagos State was created on 27 May 1967 under Decree No. 14 of 1967, and that before that Epe, Ikeja, Agege, Mushin, Ikorodu, Surulere and Badagry had been administered by the Western Region government. The population is mostly Yoruba, with large communities of Edo, Efik, Fulani, Hausa, Igbo, Ijaw, Ibibio and Nupe people and, historically, groups of Saro (Sierra Leonean) and Amaro (Brazilian) origin. The article describes the state as one of the fastest-growing urban areas in the world and a major financial, cultural, education and transport hub with one of the largest economies in Africa.",
+    "For the longer history, the article says the area was mostly fishing villages and ports controlled at various times by the Benin Empire and the Oyo Empire until the city of Lagos grew into a kingdom of its own in the early 1800s. After the British attack and the Treaty of Cession, the Lagos Colony was formally established, it was incorporated into the Southern Nigeria Protectorate in 1906, and the protectorate merged into British Nigeria in 1914 with the city of Lagos as its capital. Lagos remained the capital at independence in 1960."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: History page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=4&head=+History"
+    },
+    {
+     "title": "Wikipedia: Epe, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Epe,_Lagos_State"
+    },
+    {
+     "title": "Wikipedia: Lagos State",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university gives its postal address as PMB 1010, Epe, Lagos State, and its history page places the site along Igbonla Road in Ilara-Epe, near communities on the Ijebu Ode-Epe Road. We could not read directions, shuttle times or fares, so we give none. Wikipedia's Epe article mentions the Lekki-Epe Expressway as the road into Epe, and the university also offers a virtual tour on its website. Ask the university and a transport operator for the current route."
+   ],
+   "sources": [
+    {
+     "title": "Augustine University: official home page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/"
+    },
+    {
+     "title": "Augustine University: History page (retrieved December 2026)",
+     "url": "https://augustineuniversity.edu.ng/Content?read=4&head=+History"
+    },
+    {
+     "title": "Wikipedia: Epe, Lagos",
+     "url": "https://en.wikipedia.org/wiki/Epe,_Lagos_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Augustine University?",
+   "a": "In Ilara, Epe Local Government Area, Lagos State, along Igbonla Road, according to the university's history page."
+  },
+  {
+   "q": "Who owns Augustine University?",
+   "a": "The Catholic Archdiocese of Lagos, with the Archbishop of Lagos as Proprietor and Visitor, according to the university's own pages."
+  },
+  {
+   "q": "When did it start teaching?",
+   "a": "It was inaugurated on 23 October 2015 and 100-level students resumed on 30 November 2015, according to the university's home page."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Rev. Fr. Prof. Anthony Alaba Akinwale, OP, named in the university's news post of 23 November 2026."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "Pro Scientia Et Moribus, meaning For Learning and Character, according to its history page."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "Four: Humanities, Management and Social Sciences; Science; Engineering; and Allied Health Sciences."
+  },
+  {
+   "q": "Does it offer Nursing Science?",
+   "a": "Yes. The Programmes page says the NUC approved Nursing Science, in the Faculty of Allied Health Sciences."
+  },
+  {
+   "q": "What is the minimum age for admission?",
+   "a": "At least 16 years old by 30 September of the admission year, according to the screening requirements page."
+  },
+  {
+   "q": "How many O Level credits are needed?",
+   "a": "At least five, including English and, for specified courses, Mathematics, at not more than two sittings."
+  },
+  {
+   "q": "How much are the hostel fees?",
+   "a": "The accommodation page lists 350,000 naira a year for five-to-a-room halls and 650,000 naira for four-to-a-room ensuite halls; confirm the current rate."
+  },
+  {
+   "q": "How much is tuition?",
+   "a": "The tuition schedule is in PDF files on the university's fees page that we could not read, so we give no figure."
+  },
+  {
+   "q": "Is the campus residential?",
+   "a": "Yes. The university says every student resides on campus and feeds at the main cafeteria."
+  },
+  {
+   "q": "What is the weather like in Epe?",
+   "a": "Tropical monsoon climate for Lagos State, with rains from April to October and a dry harmattan season from November to March, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Registrar?",
+   "a": "Mrs Margaret Itohan Aziba, according to the university's Governing Council page."
+  }
+ ]
+}

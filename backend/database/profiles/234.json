@@ -1,0 +1,369 @@
+{
+ "id": 234,
+ "kind": "university",
+ "name": "Kashim Ibrahim University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Kashim Ibrahim University at a glance",
+   "paragraphs": [
+    "Kashim Ibrahim University (KIU) is a state-owned public university in Maiduguri, the capital of Borno State in north-eastern Nigeria. Its About page says it was established in 2016 as Borno State University and renamed Kashim Ibrahim University in 2025, and that it is developing an academic identity centred on quality teaching, relevant research, innovation, student development and community service. Its motto, in English and Arabic transliteration, is \"Knowledge has no Boundary\" (Al-ilmu Laisa Lahu Hudud).",
+    "Wikipedia says the renaming was approved in January 2025 by the Governor of Borno State, Babagana Zulum, to honour Sir Kashim Ibrahim, the first Governor of Northern Nigeria. Older sources still use Borno State University, so the two names refer to one institution.",
+    "The website's menu lists 13 faculties and colleges, plus a Directorate of General Studies. Pages for six of the faculties show a combined 20 departments and 36 published undergraduate programmes, and the Admissions page repeats the figure of 36 published undergraduate programmes. Seven faculties on the menu (Engineering, Arts, Allied Health Sciences, Basic Clinical Sciences, Pharmacy, Communication and Media Studies, and Clinical Sciences) do not show department or programme counts in the listing we read. Wikipedia's article says the university has five faculties and over 20 departments, so the two sources differ.",
+    "The Vice-Chancellor named on the university's Leadership page is Professor Babagana Gutti, according to the page, and Wikipedia says he was appointed in October 2024. We found no published enrolment figure on the pages we could read, so we state no student number."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: About KIU page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/about.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: home page and site menus (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/"
+    },
+    {
+     "title": "Kashim Ibrahim University: Undergraduate Admissions page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/admissions.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: University Leadership page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/leadership.php"
+    },
+    {
+     "title": "Wikipedia: Kashim Ibrahim University",
+     "url": "https://en.wikipedia.org/wiki/Kashim_Ibrahim_University"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's About page gives a short account. It was established in 2016 as Borno State University, a state-owned public university in Maiduguri, and was renamed Kashim Ibrahim University in 2025. The page describes the university's values as striving for high standards in teaching, research and administration, accountability and ethical conduct, innovation and practical solutions, and service to communities. It says KIU aims to produce graduates who combine knowledge with character, practical competence and a sense of responsibility to society.",
+    "Wikipedia adds a few dated events. The pioneer Vice-Chancellor was Prof. Umar Kyari Sandabe. In June 2021 the university's senate building was inaugurated by the then President of Nigeria, Muhammadu Buhari. In October 2024 Prof. Babagana Gutti was appointed Vice-Chancellor, and in January 2025 the Governor approved the change of name. The article quotes the stated mission of Borno State University as providing a modern, free and dynamic environment with facilities for training and research so that students acquire knowledge and skills that make them self-employable and relevant to the development of Borno State. We did not find the establishing law or the NUC approval letter, so we do not state a legal date.",
+    "The university's website menus describe a Programme Finder, an Academic Explorer that moves from faculty to department to programme, a programme comparison tool and a digital campus companion called KIU Explorer. The Newsroom page we read carries three undated headlines: one about a new era of teaching, research and community impact, one about research priorities focused on resilient communities and sustainable development, and one encouraging prospective students to use official KIU channels. Because the items carry no dates, we do not treat them as dated events.",
+    "The Campus page says the main campus is in Maiduguri and that approved coordinates can be added later through the site's content system, so the university has not yet published map coordinates there. Wikipedia gives the university's coordinates as about 11.85 degrees north and 13.00 degrees east. We have no sourced campus area, building list or opening date for individual blocks."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: About KIU page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/about.php"
+    },
+    {
+     "title": "Wikipedia: Kashim Ibrahim University",
+     "url": "https://en.wikipedia.org/wiki/Kashim_Ibrahim_University"
+    },
+    {
+     "title": "Kashim Ibrahim University: Newsroom page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/news.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: Campus Map & Locations page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/campus.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: home page and site menus (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The faculty pages describe departments and undergraduate programmes in six faculties, and the Agriculture and Education pages show four-year durations. The Faculty of Agriculture has 4 departments and 7 programmes. The Faculty of Education has 2 departments and 8 programmes. The Faculty of Sciences has 5 departments and 9 programmes. The Faculty of Social Sciences has 4 departments and 6 programmes. The College of Medical Sciences has 3 departments and 3 programmes, and the Faculty of Management Sciences has 2 departments and 3 programmes.",
+    "Several faculty pages name the person shown under Academic Leadership: Professor Baba Goni Shettima for Agriculture, Professor Ahmadu Kiltho for Sciences and Professor Ibrahim Umara for Management Sciences. The Education and Medical Sciences pages show a Dean profile link without a name, and the pages say approved leadership details can be published through the university's content system. We have not checked these names against dated appointments, so treat them as the names the pages show.",
+    "Seven other units appear in the site menu without published department or programme counts: the faculties of Engineering, Arts, Allied Health Sciences, Basic Clinical Sciences, Pharmacy, Communication and Media Studies, and Clinical Sciences. Wikipedia's list of courses is older and includes Animal and Environmental Biology, Criminology and Security Studies, Peace Studies and Conflict Resolution, Plant Science and Biotechnology, and education combinations such as Education and Computer Science and Education and English Language. We do not map programmes to colleges beyond what each faculty page states."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Agricultural Economics, Agricultural Extension, Agriculture, Animal Science, Crop Production, Crop Protection and Soil Science (seven programmes in four departments)."
+    },
+    {
+     "name": "Faculty of Education",
+     "detail": "Education Biology, Chemistry, Computer Science, Economics, English, Islamic Studies, Mathematics and Physics (eight programmes in two departments)."
+    },
+    {
+     "name": "Faculty of Sciences",
+     "detail": "Animal and Environmental Biology, Biochemistry, Biotechnology, Computer Science, Mathematics, Plant Sciences and Biotechnology and Statistics are named on the page; its nine programmes also include chemistry and physics, which the page describes (five departments)."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Criminology and Security Studies, Peace and Conflict Resolution and Political Science are named on the page (six programmes in four departments)."
+    },
+    {
+     "name": "College of Medical Sciences",
+     "detail": "Human Anatomy and Medicine and Surgery are named on the page (three programmes in three departments)."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Business Administration and Public Administration are named on the page (three programmes in two departments)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: Faculty of Agriculture page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-agriculture"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Education page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-education"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Sciences page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-sciences"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Social Sciences page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-social-sciences"
+    },
+    {
+     "title": "Kashim Ibrahim University: College of Medical Sciences page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/college-of-medical-sciences"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Management Sciences page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-management-sciences"
+    },
+    {
+     "title": "Kashim Ibrahim University: home page and site menus (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Kashim Ibrahim University",
+     "url": "https://en.wikipedia.org/wiki/Kashim_Ibrahim_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Admissions page is deliberately general. It says the exact requirements and dates depend on the academic session, that KIU does not use the website to replace session-specific JAMB or screening notices, and that candidates should confirm the current cycle in official notices. It describes five stages: discover a programme, prepare by checking eligibility, screening through the official portal, monitoring admission notices, and enrolment through approved registration steps. It also points applicants to a Post-UTME and Direct Entry screening portal on the university's own subdomain.",
+    "The page warns applicants to rely only on official KIU portals, notices and contact channels, and not on unverified social-media posts, unofficial agents or third-party payment instructions. It also tells applicants to verify the web address before submitting data or payment. We did not find programme cut-off marks, O Level subject lists, Direct Entry rules or an application deadline on the pages we could read, so we state none. Confirm current requirements in the JAMB brochure and the university's notices before applying.",
+    "The programme catalogue the page refers to lists 36 published undergraduate programmes. The Academic Explorer and Programme Finder tools on the site let applicants browse faculty, department and programme details and compare up to three programmes side by side. The School of Post-Graduate Studies has its own page, and we did not read it, so we state nothing about postgraduate programmes."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: Undergraduate Admissions page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/admissions.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: home page and site menus (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We did not find a published fee schedule on the pages we could read. The Admissions page points applicants to official channels for session-specific information and carries no tuition or levy amounts, and the faculty pages we read show programme descriptions and durations but no fees. We therefore state no amounts.",
+    "Because the Admissions page warns against third-party payment instructions, the safest course for any payment is to confirm the account details and amount through the university's official portal or Bursary before paying. We do not reproduce any account or telephone numbers."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: Undergraduate Admissions page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/admissions.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Agriculture page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-agriculture"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Education page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-education"
+    },
+    {
+     "title": "Kashim Ibrahim University: Faculty of Sciences page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/faculty/faculty-of-sciences"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The site's menus describe a student experience section, a campus information page, a university library, a gallery and a student portal. The directory lists a Directorate of Students Affairs described as covering student welfare and support, clubs, leadership and engagement, a Directorate of Information and Communication Technology, a Directorate of Entrepreneurship and a Directorate of Works, Physical Planning and Development. The Campus page's own directory of locations lists only the University Library and the ICT Directorate so far.",
+    "We could not read the Student Experience or University Library pages, and we found no dated information on hostel capacity, hostel fees, clubs, sports facilities or the library's holdings. We do not describe them. Wikipedia's article on Maiduguri says the city has wide, well-maintained streets with flood management ditches, with electricity from grid connections, solar power and generators, and that a 2009 survey of property markets placed Maiduguri third most expensive for buying and renting after Abuja and Lagos. That 2009 survey is old and tells us nothing about student housing today.",
+    "The security situation is relevant to any student or family weighing a move to Maiduguri. Wikipedia describes the city as the centre of the Boko Haram insurgency, which began there with the group's founding in 2002, and records attacks on the city in 2014 and 2015, a state of emergency declared for north-east Nigeria, including Borno State, on 14 May 2013, and a bomb explosion at a mosque near Gamboru market on 24 December 2025 that killed 5 people and injured 35. The same article says the insurgency has slightly abated since 2016. We do not assess current risk. Check official security guidance and the university's own notices before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: home page and site menus (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/"
+    },
+    {
+     "title": "Kashim Ibrahim University: Campus Map & Locations page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/campus.php"
+    },
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Borno State",
+     "url": "https://en.wikipedia.org/wiki/Borno_State"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni",
+   "paragraphs": [
+    "We found no alumni association page, graduate list or convocation report on the university's website, and the Newsroom items we read are undated headlines. We therefore name no alumni and state no graduate numbers.",
+    "The university was established in 2016 and, according to the About page, is building its identity around graduates who combine knowledge with character. With the name change dating from 2025, many of its earliest graduates will have completed their degrees under the Borno State University name, so employers and alumni may see both names on certificates and in records."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: About KIU page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/about.php"
+    },
+    {
+     "title": "Kashim Ibrahim University: Newsroom page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/news.php"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor and principal officers",
+   "paragraphs": [
+    "The Vice-Chancellor named on the university's Leadership page is Professor Babagana Gutti, shown with the post-nominal letters FNSChE and FNSE. Wikipedia says the Vice-Chancellor was appointed in October 2024, and the page is part of a site whose footer reads 2026. The Leadership page itself is undated and we found no dated 2026 news item that names the Vice-Chancellor, so we cannot confirm the name with a source dated inside the last twelve months. We state the name as the university's own page shows it.",
+    "The Leadership page lists five principal officers: Professor Shettima Bulama as Deputy Vice-Chancellor (Central Administration), Professor Shuaibu Garba Ngulde as Deputy Vice-Chancellor (Academic Services), Mrs. Jallaba M. Sheikh as Registrar, Dunoma Kyari Dunoma as Bursar, and Dr. Hamsatu K. Ali as Librarian. The page says approved portraits, names and designations are managed centrally through the website's content system. We have not checked these appointments against dated announcements.",
+    "Wikipedia says the pioneer Vice-Chancellor was Prof. Umar Kyari Sandabe. We found no official page for the Pro-Chancellor or the Chairman of the Governing Council, so we name neither."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: University Leadership page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/leadership.php"
+    },
+    {
+     "title": "Wikipedia: Kashim Ibrahim University",
+     "url": "https://en.wikipedia.org/wiki/Kashim_Ibrahim_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Maiduguri and Borno State",
+   "paragraphs": [
+    "KIU is in Maiduguri, which Wikipedia describes as the capital and largest city of Borno State in north-eastern Nigeria. The city sits along the seasonal Ngadda River, which disappears into the Firki swamps in the area around Lake Chad. Wikipedia says the British founded Maiduguri in 1907 as a military outpost. It also says the city actually consists of two settlements, Yerwa to the west and Old Maiduguri to the east, that Yerwa was founded in 1907 by Abubakar Garbai of Borno as the capital of the Bornu Kingdom on the site of a small village called Kalwa, and that this involved moving the capital of the Kanuri people from Kukawa.",
+    "The article says the British chose Old Maiduguri as their military headquarters in 1908, replacing Mafoni, and that it became the seat of the British Resident Commissioner over British Bornu the same year. In 1957 Yerwa was designated the name of the urban centre and Maiduguri the name of the surrounding rural area, and in 1964 the railway reached the city, which Wikipedia says helped it become a major commercial centre. It adds that the city lies at the end of a railway line connecting Port Harcourt, Enugu, Kafanchan, Kuru, Bauchi and Maiduguri. It estimates a population of about two million for the metropolitan area in 2022.",
+    "Wikipedia describes a hot semi-arid climate. It says the hot season runs from about 13 March to 26 May, with May the warmest month at a typical high of 39.4 degrees Celsius, and the cool season from about 20 July to 23 September. January is the coldest month, with a typical low of 15 degrees Celsius. It records an extreme high of 47 degrees Celsius on 28 May 1983 and a low of 5 degrees Celsius on 26 December 1979. The residents are mostly Muslim, including Kanuri, Hausa, Shuwa, Bura, Marghi and Fulani people, with a considerable Christian population and people from southern states such as the Igbo, Ijaw and Yoruba. The city has three markets, one of them a modern Monday market.",
+    "On higher education, the Maiduguri article says the University of Maiduguri was founded in 1975 and lists other institutions that include the College of Medical Sciences, Borno State University, Ramat Polytechnic, the College of Agriculture, the College of Education, Muhammad Goni College of Legal and Islamic Studies and the College of Nursing and Midwifery. Borno State University is the earlier name of KIU.",
+    "Borno State, says Wikipedia, is in the North-East geopolitical zone. It borders Yobe to the west, Gombe to the south-west and Adamawa to the south, and its eastern, northern and north-eastern borders form parts of the international borders with Cameroon, Niger and Chad, which makes it the only Nigerian state to border three countries. It is the second-largest state by area after Niger State and, with an estimated 5.86 million people in 2016, the eleventh most populous. The northern part is semi-desert Sahelian savanna, the centre and south West Sudanian savanna, with part of the Mandara Plateau in the south-east and the Nigerian portion of Lake Chad in the far north-east.",
+    "On history, Wikipedia says the area was part of the Kanem Empire from the 700s, that the Bornu Empire emerged in the late 1300s and ruled the wider area for about 500 years, and that the Fulani jihad of the early 1800s weakened it. The current Kanemi dynasty took control of the Borno Emirate in the early 19th century. Rabih conquered Borno in 1893, and in 1902 the British incorporated it into the Northern Nigeria Protectorate and in 1907 established the capital at Maiduguri, which remains the state capital. About 85 per cent of the population is Muslim, and the Kanuri are the largest group, with Shuwa Arabs and many smaller groups in the south.",
+    "The Borno State article describes an economy that relied heavily on livestock and crops before the insurgency, with Maiduguri a major regional trade and service centre. It says years of insurgency affected development and displaced farmers, and gives the state the thirteenth lowest Human Development Index in Nigeria. The article reports that in July 2014 the then governor said 176 teachers had been killed and 900 schools destroyed since 2011, and that most schools in the state closed after the Chibok kidnapping in April 2014. It also describes a climate with rainfall variability, a rainy season starting around June or July, and a harmattan season between December and February."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Borno State",
+     "url": "https://en.wikipedia.org/wiki/Borno_State"
+    },
+    {
+     "title": "Wikipedia: Kashim Ibrahim University",
+     "url": "https://en.wikipedia.org/wiki/Kashim_Ibrahim_University"
+    },
+    {
+     "title": "Kashim Ibrahim University: Campus Map & Locations page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/campus.php"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's Campus page says the main campus is in Maiduguri, Borno State, and that approved coordinates have not yet been added for directions. Wikipedia gives the university's coordinates as about 11.8488 degrees north and 13.0040 degrees east. We did not find a street address, a motor park name, fares or an official directions page, so we give none.",
+    "Wikipedia says Maiduguri is the end of a railway line from Port Harcourt through Enugu, Kafanchan, Kuru and Bauchi, and that the A3 road runs from Yobe State at Ngamdu through Benisheikh, Maiduguri, Mafa and Dikwa to Gamboru as part of the Trans-Sahel Highway. These describe the corridors rather than current services, and we did not verify train or flight schedules. Check official security guidance and the university's notices before planning a journey, and use the contact channels on the university's website to confirm arrival arrangements."
+   ],
+   "sources": [
+    {
+     "title": "Kashim Ibrahim University: Campus Map & Locations page (retrieved December 2026)",
+     "url": "https://kiu.edu.ng/campus.php"
+    },
+    {
+     "title": "Wikipedia: Kashim Ibrahim University",
+     "url": "https://en.wikipedia.org/wiki/Kashim_Ibrahim_University"
+    },
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Borno State",
+     "url": "https://en.wikipedia.org/wiki/Borno_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Kashim Ibrahim University?",
+   "a": "In Maiduguri, the capital of Borno State in north-eastern Nigeria, according to the university's About page."
+  },
+  {
+   "q": "Was it formerly Borno State University?",
+   "a": "Yes. The About page says it was established in 2016 as Borno State University and renamed Kashim Ibrahim University in 2025."
+  },
+  {
+   "q": "Who is the university named after?",
+   "a": "Wikipedia says the name honours Sir Kashim Ibrahim, the first Governor of Northern Nigeria."
+  },
+  {
+   "q": "Who owns the university?",
+   "a": "It is a state-owned public university, according to its About page and Wikipedia, owned by the Borno State Government."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "Knowledge has no Boundary (Al-ilmu Laisa Lahu Hudud), according to the About page."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Babagana Gutti, according to the Leadership page. Wikipedia says the appointment was in October 2024, and we could not confirm the name with a dated 2026 item."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "The website menu lists 13 faculties and colleges plus a Directorate of General Studies, and six of them show 20 departments and 36 undergraduate programmes."
+  },
+  {
+   "q": "Does it offer Medicine and Surgery?",
+   "a": "The College of Medical Sciences page names Medicine and Surgery and Human Anatomy among its three programmes."
+  },
+  {
+   "q": "Does it have an Education faculty?",
+   "a": "Yes. The Faculty of Education page lists eight programmes in two departments, including Education Biology, Chemistry, English, Mathematics and Islamic Studies."
+  },
+  {
+   "q": "What are the JAMB cut-off marks?",
+   "a": "We did not find published cut-offs. The Admissions page tells applicants to confirm JAMB and screening requirements in official notices for the current session."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We did not find a published fee schedule, so we state no amounts. Confirm through the official portal or Bursary."
+  },
+  {
+   "q": "How do I avoid admission scams?",
+   "a": "The Admissions page warns applicants to use only official KIU portals, notices and channels and to avoid unofficial agents and third-party payment instructions."
+  },
+  {
+   "q": "What is Maiduguri known for?",
+   "a": "Wikipedia describes it as the capital and largest city of Borno State, founded in 1907, with an estimated metropolitan population of about two million in 2022."
+  },
+  {
+   "q": "What is the climate like in Maiduguri?",
+   "a": "Hot semi-arid, according to Wikipedia, with the hottest weather from about mid-March to late May and a record high of 47 degrees Celsius."
+  },
+  {
+   "q": "Is Maiduguri safe to study in?",
+   "a": "We do not assess current risk. Wikipedia records Boko Haram attacks in the city, including a mosque bombing on 24 December 2025, and says the insurgency has slightly abated since 2016. Check official security guidance and the university's notices."
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "id": 265,
+ "kind": "university",
+ "name": "Federal University, Gashua",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University, Gashua at a glance",
+   "paragraphs": [
+    "Federal University, Gashua, shortened to FUGA or FUGASHUA, is a federal university in Gashua, a town in Bade Local Government Area of Yobe State in north-eastern Nigeria. Wikipedia says it was established in February 2013 under the federal programme that approved twelve new federal universities, and gives its motto as Al-ilmu Falah, which it translates as Knowledge is Success. The official site gives its address as Sabon Gari, Nguru-Gashua, Damasak Road, Gashua, and the university's own bulletin says along Nguru Road.",
+    "Wikipedia describes a degree-awarding institution with five faculties: Agriculture, Arts and Humanities, Management Sciences, Sciences, and Social Sciences. In a bulletin dated 15 October 2026 the university announced that the National Universities Commission had approved eleven new undergraduate programmes from the 2026/2027 session. The Vice-Chancellor named on the official site is Professor Yaqub Ahmed Geidam.",
+    "We found no current student count from the university, so we give none. Wikipedia says the first intake of 240 students matriculated in June 2015 and that 990 students matriculated in February 2018. Those are matriculation numbers for single intakes, not the total enrolment."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University, Gashua",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gashua"
+    },
+    {
+     "title": "Federal University Gashua: Management page (VC's welcome message; retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/management/"
+    },
+    {
+     "title": "Federal University Gashua: FUGA Bulletin special edition, NUC approves 11 new undergraduate programmes (15 October 2026)",
+     "url": "https://fugashua.edu.ng/nuc-approves-11-new-undergraduate-programmes-for-fuga/"
+    },
+    {
+     "title": "Federal University Gashua: Contact page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/contact-us/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says Federal University Gashua was established during the administration of President Goodluck Jonathan, after the Federal Government approved twelve new federal universities spread across the six geopolitical zones to widen access to tertiary education. It gives February 2013 as the founding date and says Professor Shehu Abdul Rahman was appointed pioneer Vice-Chancellor on 18 February 2013.",
+    "According to the same article, teaching did not start at once. The first set of 240 students was matriculated in June 2015, and by February 2018 the university matriculated 990 students in a single intake. The article says the University Library was established in 2013 to support teaching, learning and research.",
+    "A news report on the latest Vice-Chancellor describes him as the fourth substantive holder of the office, which implies that the university has had four substantive Vice-Chancellors since 2013. We found no official page that lists all of them, so we name only the pioneer from Wikipedia and the current and immediately previous holders from the reports below. The report says the previous Vice-Chancellor, Professor Maimuna Waziri, was due to finish a five-year tenure on 10 February 2026.",
+    "The university runs its own journals, the Gashua Journal of Irrigation and Desertification Studies and the Gashua Journal of Sciences and Humanities, both linked from its home page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University, Gashua",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gashua"
+    },
+    {
+     "title": "Myschoolnews: Federal University Gashua appoints Professor Yakubu Ahmed Gaidam as 4th substantive Vice-Chancellor (news site, undated)",
+     "url": "https://myschoolnews.ng/federal-university-gashua-appoints-professor-yakubu-ahmed-gaidam-as-4th-substantive-vice-chancellor"
+    },
+    {
+     "title": "Federal University Gashua: official home page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia's article lists five faculties and their undergraduate programmes. The official site's faculty pages we could read were thin: the main faculties page showed only a heading for the Faculty of Management and Social Science, and the Faculty of Science page mixes generic welcome text with a course list that did not appear in the text we retrieved. For that reason the lists below come from Wikipedia and should be checked with the university.",
+    "On 15 October 2026 the university's bulletin announced that the NUC had approved eleven new full-time undergraduate programmes from the 2026/2027 session, in a letter dated 11 September 2026 and following a resource verification visit by a panel of experts: B.Sc. Banking and Finance, Cyber Security, Taxation, Biotechnology, Procurement Management, Entrepreneurship, Information Communication Technology, Securities and Investment Management, Software Engineering, Peace Studies and Conflict Resolution, and Development Studies.",
+    "The research page names a Centre for Irrigation and Desertification Studies, described as the flagship centre for dryland challenges with water resource management, sustainable cropping systems and climate change mitigation as focus areas, and a Directorate of Research and Linkages. The home page lists links to a distance learning programme and an e-learning portal."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Agricultural Economics and Extension, Agronomy, Animal Science, Fisheries and Aquaculture, Forestry and Wildlife Management, and Home Economics and Management, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Arts and Humanities",
+     "detail": "English Language, History and International Studies, and Islamic Studies, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Accounting, Business Administration and Public Administration, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Sciences",
+     "detail": "Biochemistry, Biology, Chemistry, Physics, Mathematics and Computer Science, according to Wikipedia."
+    },
+    {
+     "name": "Faculty of Social Sciences",
+     "detail": "Economics and Development Studies, Geography, Political Science, Psychology and Sociology, according to Wikipedia."
+    },
+    {
+     "name": "Eleven newly approved programmes",
+     "detail": "Announced in the university's bulletin of 15 October 2026 for the 2026/2027 session, listed above."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University, Gashua",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gashua"
+    },
+    {
+     "title": "Federal University Gashua: FUGA Bulletin special edition, NUC approves 11 new undergraduate programmes (15 October 2026)",
+     "url": "https://fugashua.edu.ng/nuc-approves-11-new-undergraduate-programmes-for-fuga/"
+    },
+    {
+     "title": "Federal University Gashua: Research page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/research/"
+    },
+    {
+     "title": "Federal University Gashua: official home page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's notice dated 5 September 2026 invited candidates who had applied for degree programmes for 2026/2027 to register for online screening between Monday 7 September 2026 and Wednesday 7 October 2026. UTME candidates needed a score of 150 or above. Direct Entry candidates needed to have chosen the university as first choice and to hold at least a Lower Credit in HND or National Diploma, a Credit or Merit in NCE, or IJMB with 6 points and above. All candidates needed five relevant O Level credits, including Mathematics and English, in not more than two sittings. The registration fee was 2,000 naira. The notice says candidates would later be invited for physical screening or an aptitude test, and it is signed by the Registrar, Dr Abubakar Mamuda.",
+    "A separate post dated 14 October 2026 is titled Extension of Post-UTME Screening Exercise, which means the original deadline was moved; we did not read its content, so we give no new date. The university also advertised admission into the eleven newly approved programmes on 15 October 2026, and a post titled UTME First Batch Admission 2026/2027 Academic Session is dated 9 November 2026, which we also did not read. Those windows have passed, so the useful step now is to watch the official site for the next intake.",
+    "The admission page itself is short: it says a candidate should have no more than two sittings of O Level and, for those with an ND, HND or NCE, a statement of result, then lists the steps of the online application, from the application form and passport photograph to choosing a programme and paying."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gashua: Post UTME screening for 2026/2027 admissions exercise (notice of 5 September 2026)",
+     "url": "https://fugashua.edu.ng/post-utme-screening-for-2026-2027-admissions-exercise/"
+    },
+    {
+     "title": "Federal University Gashua: Admission page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/admission/"
+    },
+    {
+     "title": "Federal University Gashua: official home page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/"
+    },
+    {
+     "title": "Federal University Gashua: FUGA Bulletin special edition, NUC approves 11 new undergraduate programmes (15 October 2026)",
+     "url": "https://fugashua.edu.ng/nuc-approves-11-new-undergraduate-programmes-for-fuga/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a current fee schedule on the university's website, so we give no figure for 2026/2027. The most recent schedule we could read is a news site's report on the 2023/2024 session, last updated on 24 October 2023. It said new students would pay a total of 52,800 naira and returning students 41,050 naira, with extra charges such as a 3,750 naira laboratory charge for some science-related programmes and a 12,000 naira field trip fee for certain faculties, and a 5,000 naira late registration fee. These are old-session amounts quoted by a news site; they are not a current schedule, and we do not know how they compare with the present session.",
+    "For the current amount, ask the Bursar's office in writing, or check the student portal linked from the university's home page, and keep any receipt."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: FUGASHUA school fees schedule for 2023/2024 (news site, last updated 24 October 2023)",
+     "url": "https://myschoolgist.com/news/fugashua-school-fees/"
+    },
+    {
+     "title": "Federal University Gashua: official home page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The official home page links a student management system, a learning management system, an alumni portal and a Post UTME portal, and it lists a distance learning programme. Wikipedia says the University Library was established in 2013 and is headed by a University Librarian, named in the article as Dr Adam Gambo Saleh, with both physical and online services.",
+    "The Registrar's memo of 21 October 2026 sets the calendar for 2026/2027: academic activities start on Monday 16 November 2026, returning students register from that day and lectures begin on Monday 23 November 2026, and new students register and begin lectures on 7 December 2026.",
+    "We found no verified information about hostels, their cost, student societies or sports on the university's own pages, so we give none. Ask the university before you apply."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University, Gashua",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gashua"
+    },
+    {
+     "title": "Federal University Gashua: official home page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/"
+    },
+    {
+     "title": "Federal University Gashua: Notice on resumption for the 2026/2027 session (Registrar's memo of 21 October 2026)",
+     "url": "https://fugashua.edu.ng/notice-on-resumption-for-2026-2027-academic-session/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. The university has an alumni portal, but we did not find a list of named graduates on it. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gashua: official home page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University, Gashua",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gashua"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Yaqub Ahmed Geidam, who signs the welcome message on the university's management page and is listed on its Governing Council page. An official news post dated 2 May 2026 reports that Professor Geidam, as Vice-Chancellor, attended the 36th Attestation and Oath-Taking Ceremony of the Faculty of Veterinary Medicine at the University of Maiduguri, where 84 new veterinary doctors were inducted. That is the most recent dated official mention we read.",
+    "Daily Trust reported that the Governing Council had approved his appointment, in a statement signed by the university's Head of Information and Protocol Unit, and that he had been a professor of Veterinary Medicine for over two decades and dean of the Faculty of Veterinary Medicine at the University of Maiduguri. Myschoolnews describes him as the 4th substantive Vice-Chancellor, succeeding Professor Maimuna Waziri, whose five-year tenure was to end on 10 February 2026, and spells his name Yakubu Ahmed Gaidam. The two reports are undated in the text we retrieved. The Vice-Chancellor of a federal university serves a single five-year term, according to Myschoolnews.",
+    "Our database lists Professor Maimuna Waziri. The reports above and the official pages show that she has been succeeded, so we propose to the owner that the record be updated to Professor Yaqub Ahmed Geidam. We have not changed it ourselves. The Registrar is Dr Abubakar Mamuda, according to the university's notices of September and October 2026."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gashua: Management page (VC's welcome message; retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/management/"
+    },
+    {
+     "title": "Federal University Gashua: Governing Council page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/governing-council/"
+    },
+    {
+     "title": "Federal University Gashua: news post, Vice-Chancellor attends UNIMAID veterinary induction (2 May 2026)",
+     "url": "https://fugashua.edu.ng/fuga-vice-chancellor-attends-unimaid-veterinary-induction-ceremony/"
+    },
+    {
+     "title": "Daily Trust: Geidam appointed VC of Federal University Gashua (news site)",
+     "url": "https://dailytrust.com/geidam-appointed-vc-of-federal-university-gashua-yobe/"
+    },
+    {
+     "title": "Myschoolnews: Federal University Gashua appoints Professor Yakubu Ahmed Gaidam as 4th substantive Vice-Chancellor (news site, undated)",
+     "url": "https://myschoolnews.ng/federal-university-gashua-appoints-professor-yakubu-ahmed-gaidam-as-4th-substantive-vice-chancellor"
+    },
+    {
+     "title": "Federal University Gashua: Notice on resumption for the 2026/2027 session (Registrar's memo of 21 October 2026)",
+     "url": "https://fugashua.edu.ng/notice-on-resumption-for-2026-2027-academic-session/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Gashua, Bade and Yobe State",
+   "paragraphs": [
+    "The campus is in Gashua, a town in northern Yobe State. Wikipedia says Gashua lies on the Yobe River a few miles below the point where the Hadejia River and the Jama'are River come together, at an average elevation of about 299 metres, and that its population in 2006 was about 125,000. It describes Gashua as one of the largest and most developed towns in Yobe State, and says it has been headquarters of Bade Local Government Area since 1976. The town lies near the Nguru-Gashua Wetlands, which the article calls an economically and ecologically important wetland system.",
+    "On climate, Wikipedia says the hottest months are March and April, with temperatures of 38 to 40 degrees Celsius, while in the rainy season from June to September temperatures fall to 23 to 28 degrees with rainfall of 500 to 1,000 millimetres. The article on Bade Local Government Area describes a semi-arid climate with warm to hot conditions all year, an average annual temperature of 37 degrees, about 694 millimetres of rain a year, around 245 arid days a year and an average humidity of 33 percent. It says trees are scarce because of long droughts and the landscape is mostly sandy with occasional grasses and shrubs.",
+    "Bade Local Government Area has its headquarters in Gashua and covers towns and villages including Kumariya, Dogona, Gabaruwa, Amshi, Azam, Gapchia and Garinkur, according to Wikipedia. It says most residents are farmers and businessmen and that Bade, Fulani, Hausa, Kanuri and Duwai are spoken there, with Islam the widely practised religion and fishing and cultural festivals taking place. The Bade language article says Bade is a West Chadic language spoken in Yobe and Jigawa states, that its traditional ruler is the Emir of Bade, that it has about 356,000 speakers and that it is vulnerable, with many words borrowed from Kanuri and, more recently, influence from Hausa.",
+    "Yobe State was created on 27 August 1991 from the old Borno State under General Ibrahim Babangida's administration. Wikipedia says the old Borno was one of Nigeria's largest states by area and too large for easy administration, and that ethnic rivalries within it also contributed to the decision. The capital is Damaturu and the largest city by population is Potiskum, where one of the largest cattle markets in Africa is located. The state has 17 local government areas, covers 45,502 square kilometres, and had 2,321,339 people at the 2006 census with a 2022 estimate of 3,649,600. It borders Bauchi, Borno, Gombe and Jigawa states, and the Republic of Niger to the north for about 352 kilometres.",
+    "The article says the state lies mainly in the dry savanna belt, so conditions are hot and dry for most of the year except in the south, which has more rainfall. It is a mainly agricultural state whose produce includes gum arabic, groundnuts, beans and cotton, with gypsum in Fika and kaolin in Fune. The main ethnic groups are Kanuri, Karai-karai and Fulani, alongside Bolewa, Ngizim, Bade, Ngamo, Shuwa, Bura, Marghi, Hausa and Manga. Sharia law was established in the state in 2000, and the article says there are also Christians.",
+    "Wikipedia records that on 14 May 2013 President Jonathan declared a state of emergency in Yobe, Borno and Adamawa states because of the Boko Haram insurgency, and lists attacks in Yobe over the years, including those in Damaturu in 2011 and 2012, Potiskum in 2012, 2014 and 2015, Buni Yadi in 2014 and Dapchi in 2018. It also reports an attack on a village on 3 September 2024. Readers planning a visit should check current official security advice rather than rely on this history.",
+    "For other tertiary institutions, the state article lists the College of Education and Legal Studies in Nguru, the Federal College of Education (Technical) in Potiskum, the Federal Polytechnic Damaturu, Mai-Idris Alooma Polytechnic, the Shehu Sule College of Nursing and Midwifery in Damaturu, the Umar Suleiman College of Education, Yobe State University and Federal University Gashua."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gashua",
+     "url": "https://en.wikipedia.org/wiki/Gashua"
+    },
+    {
+     "title": "Wikipedia: Bade, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Bade,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Bade language",
+     "url": "https://en.wikipedia.org/wiki/Bade_language"
+    },
+    {
+     "title": "Wikipedia: Yobe State",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We could not read a page from the university with directions, shuttle times or fares, so we give none. The official address is Sabon Gari, Nguru-Gashua, Damasak Road, Gashua. Wikipedia's Yobe State article lists the Gashua-Jakusko Road among the state's routes and says the Western Railway Line from Kano through Jigawa State terminates at Nguru, which is near Gashua, but it does not describe any scheduled service. Ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gashua: Contact page (retrieved December 2026)",
+     "url": "https://fugashua.edu.ng/contact-us/"
+    },
+    {
+     "title": "Wikipedia: Yobe State",
+     "url": "https://en.wikipedia.org/wiki/Yobe_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Federal University Gashua?",
+   "a": "In Gashua, Bade Local Government Area, Yobe State, according to Wikipedia. The official address is Sabon Gari, Nguru-Gashua, Damasak Road, Gashua."
+  },
+  {
+   "q": "When was Federal University Gashua established?",
+   "a": "February 2013, according to Wikipedia, as one of twelve new federal universities approved by the Federal Government."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Yaqub Ahmed Geidam, named on the university's management page; an official post of 2 May 2026 reports him attending a ceremony as Vice-Chancellor."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Professor Shehu Abdul Rahman, appointed on 18 February 2013, according to Wikipedia."
+  },
+  {
+   "q": "How many faculties does it have?",
+   "a": "Wikipedia lists five: Agriculture, Arts and Humanities, Management Sciences, Sciences and Social Sciences."
+  },
+  {
+   "q": "Has NUC approved new programmes?",
+   "a": "Yes. The university's bulletin of 15 October 2026 says the NUC approved eleven new full-time undergraduate programmes from the 2026/2027 session, including Cyber Security, Software Engineering and Biotechnology."
+  },
+  {
+   "q": "What UTME score was needed for 2026/2027 screening?",
+   "a": "150 and above, according to the university's notice of 5 September 2026."
+  },
+  {
+   "q": "What were the 2026/2027 screening dates?",
+   "a": "Online screening ran from 7 September to 7 October 2026, and an extension notice was posted on 14 October 2026."
+  },
+  {
+   "q": "How much was the screening registration fee?",
+   "a": "2,000 naira, according to the notice of 5 September 2026."
+  },
+  {
+   "q": "When does the 2026/2027 session start?",
+   "a": "Academic activities start on Monday 16 November 2026, lectures for returning students on 23 November, and new students register on 7 December 2026, according to the Registrar's memo of 21 October 2026."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We found no current official schedule. A news site reported 52,800 naira for new and 41,050 naira for returning students in 2023/2024; ask the Bursar's office for today's amount."
+  },
+  {
+   "q": "Who runs the library?",
+   "a": "Wikipedia names Dr Adam Gambo Saleh as University Librarian; the library was established in 2013."
+  },
+  {
+   "q": "When was Yobe State created?",
+   "a": "27 August 1991, from the old Borno State, according to Wikipedia."
+  },
+  {
+   "q": "What is the weather like in Gashua?",
+   "a": "Hot and semi-arid: March and April reach 38 to 40 degrees Celsius, and the June to September rains bring 500 to 1,000 millimetres, according to Wikipedia."
+  }
+ ]
+}

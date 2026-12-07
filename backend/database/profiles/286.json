@@ -1,0 +1,429 @@
+{
+ "id": 286,
+ "kind": "university",
+ "name": "Kings University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Kings University at a glance",
+   "paragraphs": [
+    "Kings University is a private, faith-based university at Ode-Omu, also written Odeomu, in Osun State, south-western Nigeria. Its About page says it was established in 2015 by the King's Ministries Trust, also known as Kingsway International Christian Centre (KICC), a Protestant evangelical ministry, and that it received a provisional licence from the Federal Government through the National Universities Commission (NUC) on 4 March 2015. Teaching began in 2016. The university's address is Osogbo-Gbongan Road, Odeomu, Osun State.",
+    "The university's stated mission is to be recognised for academic excellence and human capital development that has an economic, intellectual and social impact on society. Its stated vision is to raise quality leaders who will transform Nigeria and continue to sustain her as a technologically advanced nation. Its motto, as given on the Faculty of Humanities, Management and Social Sciences page, is \"Raising Leaders, Transforming Minds\".",
+    "The Chancellor is Pastor Matthew Ashimolowo, the founder of KICC. The Vice-Chancellor is Professor Adenike Kuku, according to the university's Vice Chancellor page. The Pro-Chancellor and Chairman of the Governing Council is Pastor (Dr.) Dipo Oluyomi. The Registrar is Ms. Temitayo Remi Olowola and the Bursar is Mr. Oluwayimika Temitope Ajani. Details of each, as published by the university, are in the sections below.",
+    "A note on what this page does not claim. We could not find a sourced enrolment figure, and the university's own pages do not publish one that we could read. We have not stated a student number. The university site also carries a block of placeholder text about another institution at the top of its pages; we ignored it and used only the text that describes Kings University itself."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: About page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/about.php"
+    },
+    {
+     "title": "Kings University: History page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/history.php"
+    },
+    {
+     "title": "Kings University: Faculties page and the three faculty overview pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/faculty-ahss.php"
+    },
+    {
+     "title": "Kings University: The Vice Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/vice-chancellor"
+    },
+    {
+     "title": "Kings University: The Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/the-chancellor.php"
+    },
+    {
+     "title": "Kings University: The Pro Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/pro-chancellor.php"
+    },
+    {
+     "title": "Kings University: The Registry page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/registrar.php"
+    },
+    {
+     "title": "Kings University: Bursar page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/bursar.php"
+    },
+    {
+     "title": "Wikipedia: Kings University",
+     "url": "https://en.wikipedia.org/wiki/Kings_University"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The History page says Kings University was granted a provisional licence by the Federal Government of Nigeria through the NUC on 4 March 2015. Before the university opened, an Implementation Committee was set up under the chairmanship of Professor Sola Akinrinade, whom the page describes as the pioneer Vice-Chancellor of Osun State University, to draft the strategic blueprint that guides the institution.",
+    "According to the History page, academic activities began on 1 February 2016 at a temporary site at Km 7 on the Gbongan-Oshogbo Road. At the start the university had 67 academic and non-academic staff and a pioneer class of 88 matriculated students. The About page gives the same dates. The university's vacancy notices say instead that it commenced academic activities in March 2016. We give both: the History and About pages say 1 February 2016, and the vacancy notices say March 2016.",
+    "Wikipedia describes the university as a private university founded in 2015 and established by Kingsway International Christian Centre, a church owned by Pastor Matthew Ashimolowo, who is also its chancellor. Wikipedia's article on KICC says the church was started in 1992 by Matthew Ashimolowo in London, which matches the Chancellor page on the university's site, which says he founded KICC in London in 1992 with eleven members. Wikipedia gives different starting numbers (200 adults and 100 children), so we do not repeat any of the early membership figures here.",
+    "The university lists several later milestones. A blog item on its site says the NUC approved additional undergraduate programmes, namely Nursing Science, Public Health and Medical Laboratory Science, from the 2023/2024 academic session. The Events page lists the university's 11th Matriculation Ceremony and 10th Annual Lecture Series, and a first Kings University Interdisciplinary Conference (KUIC 2026), which the blog describes as the maiden edition of that conference. The pages we read do not give dates for these events, so we do not state them.",
+    "The History page also describes a learning management system called KULMS, smart classrooms fitted with multimedia projectors, and campus internet and intranet. It says graduates receive professional certifications, such as ICAN and global IT certifications, and entrepreneurial training in fashion design, paint production and bead making. These are the university's own descriptions and we have not independently verified them."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: History page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/history.php"
+    },
+    {
+     "title": "Kings University: About page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/about.php"
+    },
+    {
+     "title": "Kings University: The Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/the-chancellor.php"
+    },
+    {
+     "title": "Wikipedia: Kingsway International Christian Centre",
+     "url": "https://en.wikipedia.org/wiki/Kingsway_International_Christian_Centre"
+    },
+    {
+     "title": "Wikipedia: Kings University",
+     "url": "https://en.wikipedia.org/wiki/Kings_University"
+    },
+    {
+     "title": "Kings University: vacancy notice for academic positions",
+     "url": "https://kingsuniversity.edu.ng/blog_detail.php?id=17"
+    },
+    {
+     "title": "Kings University: Blog and Events pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/blogs.php"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's website describes three faculties. The Faculty of Humanities, Management and Social Sciences says it is one of the two pioneer faculties set up when the university began in 2015, and says all its programmes have full NUC accreditation. It names Accounting, Entrepreneurship, Criminology and Security Studies, Economics, English, International Relations and Mass Communication among its programmes.",
+    "The Faculty of Science's pages list the Departments of Biological Sciences, Chemical Sciences, and Information Systems and Technology. The Faculty of Allied Health Sciences lists the Departments of Nursing Science, Medical Laboratory Science and Public Health. The Acting Dean of both the Faculty of Science and the Faculty of Allied Health Sciences is shown on the faculty pages as Dr. E. O. Bikomo.",
+    "The university's own pages use slightly different faculty names in different places. The navigation lists the Faculty of Arts, Humanity and Social Sciences, while the faculty page itself says Faculty of Humanities, Management and Social Sciences, and the FAQ page calls the first two the Faculty of Science and Computing and the Faculty of Arts, Humanities and Social Sciences. We have used the names on the faculty pages themselves and avoided guessing which programme belongs to which faculty beyond what each page states.",
+    "The FAQ page lists programmes such as Computer Science, Cybersecurity, Biotechnology, Microbiology, English, History, Criminology, Political Science, Nursing Science, Medical Laboratory Science and Public Health. A vacancy notice names B.Sc. Entrepreneurship, B.Sc. Criminology and Security, B.Sc. Mass Communication and B.Sc. International Relations. Because the university's lists differ from page to page, check the current programme list with the admissions office before applying."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Departments of Nursing Science, Medical Laboratory Science and Public Health."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Departments of Biological Sciences, Chemical Sciences, and Information Systems and Technology."
+    },
+    {
+     "name": "Faculty of Humanities, Management and Social Sciences",
+     "detail": "Accounting and Finance, Business and Entrepreneurial Studies, Criminology and Security Studies, Economics and Mass Communication departments, according to the faculty pages."
+    },
+    {
+     "name": "JUPEB",
+     "detail": "A pre-degree programme with its own site, jupeb.kingsuniversity.edu.ng, linked from the university's navigation."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Kings University: Faculties page and the three faculty overview pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/faculty-ahss.php"
+    },
+    {
+     "title": "Kings University: Programmes page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/programmes.php"
+    },
+    {
+     "title": "Kings University: FAQ page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/FAQ.php"
+    },
+    {
+     "title": "Kings University: vacancy notice for academic positions",
+     "url": "https://kingsuniversity.edu.ng/blog_detail.php?id=17"
+    },
+    {
+     "title": "Kings University: Blog and Events pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/blogs.php"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The FAQ page says UTME candidates must have sat the current UTME and scored at or above the university or JAMB cut-off, and must hold five O Level credits, including English and Mathematics, in not more than two sittings. Direct Entry candidates must hold an NCE, an ND (minimum of Lower Credit), an HND, or JUPEB or IJMB results in relevant fields.",
+    "To apply, the FAQ page tells candidates to go to the admission portal, choose the fresh student or application link, create an account, pay the application fee, upload credentials (JAMB result, O Level result and birth certificate) and wait for the screening notification by email. A candidate who did not choose Kings University in JAMB can use the JAMB change-of-institution process and then register for screening on the university portal.",
+    "The FAQ page says the university offers a structured payment plan, with tuition typically paid in instalments, for example 60 per cent in the first semester and 40 per cent in the second. The word \"typically\" and the example are the university's own, so confirm the plan for your session with the Bursary.",
+    "We did not find a dated 2026/2027 post-UTME notice on the university's own pages, so we do not state a screening date, a cut-off mark or an application fee. Check the admission portal, which the FAQ page names as portal.kingsuniversity.edu.ng, for the current notice."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: FAQ page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/FAQ.php"
+    },
+    {
+     "title": "Kings University: official home page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The university's Tuition and Fees page sets out a fee structure for the 2026/2027 academic session. A notice on the page says there is a slight increase in tuition, accommodation, medical care, tie and scarf, project (Science) and SIWES charges for that session. The page presents separate tables for the Faculty of Allied Health Sciences and for the Faculty of Sciences, Humanities, Management and Social Sciences.",
+    "For the Faculty of Allied Health Sciences, the 100 level table shows tuition of ₦800,000 for Nursing Science, ₦650,000 for Medical Laboratory Science and ₦450,000 for Public Health, with totals of ₦1,710,000, ₦1,560,000 and ₦1,360,000 respectively. The 200 level table shows totals of ₦2,140,000, ₦1,640,000 and ₦1,240,000 in the same order. The line items include accommodation, development levy, caution fee, medical care, examination fee, ICT development and maintenance, and other charges.",
+    "For the Faculty of Sciences, Humanities, Management and Social Sciences, the 100 level table has three columns, headed Humanities, Mgt. Sc. & Soc. Sc. and Science, and three totals of ₦1,160,000, ₦1,185,000 and ₦1,310,000. We could not confirm from the page which total belongs to which column. The page also lists additional charges: a field trip fee of ₦100,000 for International Relations students and a SIWES fee of ₦50,000 for students in the Faculty of Science, Accounting, Mass Communication, Entrepreneurship and Criminology and Security Studies. The entrepreneurship fee is payable by Entrepreneurship students from 200 to 400 level, and the final year project fee applies to 400 level students only.",
+    "These figures are the totals printed on the university's page as we read it in December 2026. The table cells are laid out in a way that is easy to misread, so we show only the totals we could read, and we leave out the 300 and 400 level totals and the direct entry table. Fees can change from session to session, so confirm the current amounts with the Bursary before paying."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: Tuition & Fees page, 2026/2027 session (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/fees.php"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The FAQ page says Kings University is a residential institution and that all undergraduate students are required to live in the university's hostels, which it describes as modern and well equipped, so as to support safety, discipline and full participation in campus life. The fee tables include an accommodation line item, which is consistent with that statement.",
+    "The About page says the university's staff act as servant-leaders who model compassion, humility and discipline, and that students are encouraged to show good moral conduct, provide service to the community and take part in sporting activities. As a faith-based institution, the page adds, it is committed to helping students grow in Christ-likeness. Families who do not share the faith should read the About page and the FAQ page before applying, because they describe the campus ethos.",
+    "The History page describes the technology on campus: the KULMS learning management system, smart classrooms with multimedia projectors, and campus internet and intranet. The university also lists a library page with links to open online libraries and journals, a Directorate of Research, Innovation and Technology Transfer, and a Directorate of Works. The Events page mentions a main hall, called the University Main Hall or University Hall, as the venue for university events.",
+    "We could not read dated information on hostel capacity, bus services, clubs or sports facilities, so we do not describe them. The university's gallery page is the place to see photographs of the campus."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: FAQ page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/FAQ.php"
+    },
+    {
+     "title": "Kings University: About page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/about.php"
+    },
+    {
+     "title": "Kings University: History page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/history.php"
+    },
+    {
+     "title": "Kings University: Blog and Events pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/blogs.php"
+    },
+    {
+     "title": "Kings University: Tuition & Fees page, 2026/2027 session (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/fees.php"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni",
+   "paragraphs": [
+    "The university's Alumni page carries unsigned testimonials rather than a list of named graduates. One says the writer received a scholarship from the Chancellor to study at Kings University even though they were not a member of KICC and not related to him, and graduated in 2022 with first class honours. We do not name anyone, because the page does not.",
+    "The History page says the university has graduated multiple sets of students, and the Events page refers to its 11th Matriculation Ceremony. We did not find a dated list of graduates, an alumni association page with officers, or a convocation notice dated 2026 on the university's own site, so we cannot describe how many have graduated or where they work.",
+    "The Chancellor page says he gives a yearly Chancellor Lecture Series, and the Events page refers to a 10th Annual Lecture Series."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: Alumni page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/alumni.php"
+    },
+    {
+     "title": "Kings University: History page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/history.php"
+    },
+    {
+     "title": "Kings University: The Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/the-chancellor.php"
+    },
+    {
+     "title": "Kings University: Blog and Events pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/blogs.php"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor and principal officers",
+   "paragraphs": [
+    "The university's Vice Chancellor page says Professor Adenike Kuku is the Vice-Chancellor of Kings University, a position she has held since January 2020. It describes her as a Professor of Biochemistry specialising in Protein Science and Engineering who built her academic career at Obafemi Awolowo University, Ile-Ife, and who has served as external examiner and assessor for appointments and promotions in universities in Nigeria and Africa.",
+    "The same page links to a Vanguard News report headed \"Kings University Confirms Adenike Kuku as Vice Chancellor\", dated 20 January 2021. Wikipedia says she assumed office in January 2021 after serving as acting Vice-Chancellor in the previous year. So the official page dates her start to January 2020, while the Wikipedia article puts the substantive appointment in January 2021; both agree on a confirmation around January 2021 after an earlier acting period.",
+    "We could not find a source dated within the last twelve months that confirms who holds the post today. The official page is undated, although the site footer reads 2026 and a blog headline on the site says the Vice-Chancellor was decorated with a membership award of the Organization for Women in Science for the Developing World. We have therefore treated the name as the one the university's site currently shows, not as a dated confirmation.",
+    "Other officers named on the university's own pages are the Chancellor, Pastor Matthew Ashimolowo; the Pro-Chancellor and Chairman of the Governing Council, Pastor (Dr.) Dipo Oluyomi, who is also the Global Superintendent of KICC; the Registrar, Ms. Temitayo Remi Olowola, formerly of the National Open University of Nigeria; and the Bursar, Mr. Oluwayimika Temitope Ajani. The Governing Council page says the Registrar is Secretary to Council, and that the University Librarian and the Bursar attend its meetings as non-members."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: The Vice Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/vice-chancellor"
+    },
+    {
+     "title": "Wikipedia: Kings University",
+     "url": "https://en.wikipedia.org/wiki/Kings_University"
+    },
+    {
+     "title": "Kings University: The Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/the-chancellor.php"
+    },
+    {
+     "title": "Kings University: The Pro Chancellor page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/pro-chancellor.php"
+    },
+    {
+     "title": "Kings University: Governing Council page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/governing-council.php"
+    },
+    {
+     "title": "Kings University: The Registry page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/registrar.php"
+    },
+    {
+     "title": "Kings University: Bursar page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/bursar.php"
+    },
+    {
+     "title": "Kings University: Blog and Events pages (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/blogs.php"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ode-Omu, Ayedaade and Osun State",
+   "paragraphs": [
+    "Kings University stands at Ode-Omu, on the Osogbo-Gbongan Road in Osun State. Wikipedia's article on Kings University gives its coordinates as about 7°33′N 4°24′E and says it is in the Odeomu area of Osun State. The article on Ode-Omu says the town is in Ayedaade Local Government Area, at about 7°32′N 4°24′E.",
+    "Wikipedia says Ode-Omu was established in 1909 as a result of a relocation treaty signed between Ibadan and Ife in 1886, and that its original name was Aiyegunle. The settlement came out of the civil unrest between the neighbouring Yoruba cities of Ife and Modakeke, and most of the families in Ode-Omu have links to Modakeke. The article names two families, Ijugbe and Ajonbadi, led by Dada Ajonbadi and Oke, as the first settlers, and says St. David's Anglican Church was the first church in the town. It describes the town as well known to travellers because it lies on one of the main routes to Osogbo, the state capital.",
+    "That history ties Ode-Omu to Modakeke, which Wikipedia says was founded in 1845 next to Ile-Ife, as a settlement of people displaced by the wars that followed the collapse of the Old Oyo Empire. The article says the name comes from the chirping of storks at the site, and that the settlers were also known as Akoraye, a contraction meaning that the stork found space. It says the Ooni of Ife, Oba Akinmoyero, received them and gave them land to farm, and that many were recruited into Ife's army. The article gives Modakeke a population of about 120,000, 45 kilometres from Osogbo and 90 kilometres from Ibadan.",
+    "Ode-Omu falls under Ayedaade Local Government Area, whose headquarters, says Wikipedia, are at Gbongan in the northern part of the area. The area covers 1,113 square kilometres and had a population of 150,392 at the 2006 census, with the postal code 221. The article says the area has two seasons, dry and rainy, and an average temperature of 29 degrees Celsius.",
+    "The Gbongan article tells the older story of the headquarters town. It says Gbongan was founded by Olufioye, a prince of Old Oyo and a son of Alaafin Abiodun, who left Oyo with followers after the Alaafin's death in 1789. After raids in about 1823 the people sought refuge in Ile-Ife, and around 1825 they rebuilt Gbongan on a new forest site rather than the old savannah-edge site. The article says that by the middle of the 19th century Gbongan had become one of the biggest towns in the region and that streams such as Oyunlola, Akinjole, Alaanu and Oleyo supply the town with water.",
+    "Osun State itself was created on 27 August 1991 from part of the old Oyo State, says Wikipedia, and takes its name from the River Osun. Its capital is Osogbo. The article gives the population as about 4.7 million in 2016 and says the economy is largely based on agriculture, mainly cocoa, cassava, millet, cashew, banana, maize, potato and yam. The article says the state is home to the campus of Obafemi Awolowo University at Ile-Ife, where, according to the university's own page, Professor Kuku built her academic career.",
+    "Osogbo, says its Wikipedia article, became the capital in 1991 and is about 88 kilometres by road north-east of Ibadan and 108 kilometres south of Ilorin. The city is known for the annual Osun-Osogbo festival on the River Osun, centred on the sacred grove of the river goddess, which Wikipedia says was declared a UNESCO World Heritage Site in 2005. It is also known for adire, the tie-and-dye cloth, which is why it is sometimes called the home of tie and dye. Ile-Ife is described by Wikipedia as an ancient Yoruba city founded between 1000 BC and 500 BC, with a population of over 500,000 at the 2006 census, the highest in Osun State."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ode Omu",
+     "url": "https://en.wikipedia.org/wiki/Odeomu"
+    },
+    {
+     "title": "Wikipedia: Kings University",
+     "url": "https://en.wikipedia.org/wiki/Kings_University"
+    },
+    {
+     "title": "Wikipedia: Ayedaade",
+     "url": "https://en.wikipedia.org/wiki/Aiyedaade"
+    },
+    {
+     "title": "Wikipedia: Gbongan",
+     "url": "https://en.wikipedia.org/wiki/Gbongan"
+    },
+    {
+     "title": "Wikipedia: Modakeke",
+     "url": "https://en.wikipedia.org/wiki/Modakeke"
+    },
+    {
+     "title": "Wikipedia: Osun State",
+     "url": "https://en.wikipedia.org/wiki/Osun_State"
+    },
+    {
+     "title": "Wikipedia: Osogbo",
+     "url": "https://en.wikipedia.org/wiki/Osogbo"
+    },
+    {
+     "title": "Wikipedia: Ile-Ife",
+     "url": "https://en.wikipedia.org/wiki/Ifẹ̀"
+    },
+    {
+     "title": "Kings University: History page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/history.php"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's address is Osogbo-Gbongan Road, Odeomu, Osun State. The History page places the original temporary site at Km 7 on the Gbongan-Oshogbo Road, and Wikipedia says Ode-Omu lies on one of the main routes to Osogbo. Osogbo is the state capital, about 88 kilometres by road from Ibadan according to Wikipedia.",
+    "We did not find official directions, shuttle times, motor park names or fares, so we do not give any. The university lists its admissions email address and a telephone number on its Contact page; we do not reproduce the number here. Call or email before you travel, and check any directions against the university's own contact page."
+   ],
+   "sources": [
+    {
+     "title": "Kings University: official home page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/"
+    },
+    {
+     "title": "Kings University: History page (retrieved December 2026)",
+     "url": "https://kingsuniversity.edu.ng/history.php"
+    },
+    {
+     "title": "Wikipedia: Ode Omu",
+     "url": "https://en.wikipedia.org/wiki/Odeomu"
+    },
+    {
+     "title": "Wikipedia: Osogbo",
+     "url": "https://en.wikipedia.org/wiki/Osogbo"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Kings University?",
+   "a": "At Ode-Omu (Odeomu) on the Osogbo-Gbongan Road in Osun State, according to the university's website."
+  },
+  {
+   "q": "Who owns Kings University?",
+   "a": "Its About page says it was established by the King's Ministries Trust, also known as Kingsway International Christian Centre (KICC), a Protestant evangelical ministry."
+  },
+  {
+   "q": "When was Kings University licensed?",
+   "a": "The university says it received a provisional licence from the Federal Government through the NUC on 4 March 2015."
+  },
+  {
+   "q": "When did teaching start?",
+   "a": "The History and About pages say 1 February 2016. The university's vacancy notices say March 2016."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The university's site names Professor Adenike Kuku, a Professor of Biochemistry. We could not find a source dated within the last year confirming the current holder."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "Pastor Matthew Ashimolowo, the founder of KICC, according to the Chancellor page."
+  },
+  {
+   "q": "Who chairs the Governing Council?",
+   "a": "Pastor (Dr.) Dipo Oluyomi, the Pro-Chancellor, according to the university's Pro Chancellor and Governing Council pages."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "Allied Health Sciences, Science, and Humanities, Management and Social Sciences, according to the faculty pages. Page titles vary slightly across the site."
+  },
+  {
+   "q": "Does it offer Nursing?",
+   "a": "Yes. The Faculty of Allied Health Sciences lists a Department of Nursing Science, and the university says the NUC approved Nursing Science, Public Health and Medical Laboratory Science from the 2023/2024 session."
+  },
+  {
+   "q": "What O Level credits are required?",
+   "a": "Five credits including English and Mathematics in not more than two sittings, says the FAQ page."
+  },
+  {
+   "q": "Can I apply through Direct Entry?",
+   "a": "Yes. The FAQ page lists NCE, ND (minimum Lower Credit), HND, and JUPEB or IJMB results in relevant fields."
+  },
+  {
+   "q": "How much is tuition for 2026/2027?",
+   "a": "At 100 level the page lists ₦800,000 for Nursing Science, ₦650,000 for Medical Laboratory Science and ₦450,000 for Public Health. Total fees for those programmes are ₦1,710,000, ₦1,560,000 and ₦1,360,000."
+  },
+  {
+   "q": "Can fees be paid in instalments?",
+   "a": "The FAQ page says the university offers a structured payment plan, with an example of 60 per cent in the first semester and 40 per cent in the second. Confirm with the Bursary."
+  },
+  {
+   "q": "Is hostel accommodation compulsory?",
+   "a": "The FAQ page says all undergraduates are required to live in the university's hostels."
+  },
+  {
+   "q": "Which local government is Ode-Omu in?",
+   "a": "Ayedaade Local Government Area, whose headquarters are at Gbongan, according to Wikipedia."
+  },
+  {
+   "q": "How do I apply?",
+   "a": "Through the admission portal named on the FAQ page: create an account, pay the application fee, upload credentials and wait for the screening notification."
+  }
+ ]
+}
