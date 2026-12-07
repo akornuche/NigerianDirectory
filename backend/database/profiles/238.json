@@ -213,13 +213,17 @@
    "title": "The Vice-Chancellor",
    "paragraphs": [
     "The Vice-Chancellor named in a 2026 news report is Professor Ngozika Mbajiorgu. Edugist, citing a statement published on the university's website that PUNCH Online saw, quotes her describing the arbitration examination results as a major milestone for the institution. The report is undated in the text we retrieved but refers to the 2026 examination, so it is within the last twelve months.",
-    "A web search showed pages on the university's own site announcing a new Vice-Chancellor, but those pages returned an error when we tried to open them, so we could not read the announcement or confirm the date of her appointment. Wikipedia's article quotes an earlier Vice-Chancellor, Professor Olatunji Oyelana, which shows that the post has changed hands.",
-    "Our database lists Professor Ngozika Marian Mbajiorgu, which matches the news report. We found no official page naming a Registrar that we could read, so we name none."
+    "A web search showed pages on the university's own site announcing a new Vice-Chancellor, but those pages returned an error when we tried to open them, so we could not read the announcement or confirm the date of her appointment. The university's Our Team page, which we read in December 2026 and which carries no date, lists Prof. F.N. Ndubuisi as Vice-Chancellor and a member of the Governing Council, with Prof. Ike Ndolo as Pro-Chancellor and chairman and Mr Aloysius Udeoke as Registrar and secretary. Because that page is undated and the 2026 news report names a different Vice-Chancellor, we cannot say which is current, so we give both and recommend confirming with the university. Wikipedia's article quotes an earlier Vice-Chancellor, Professor Olatunji Oyelana, which shows that the post has changed hands.",
+    "Our database lists Professor Ngozika Marian Mbajiorgu, which matches the news report but not the undated Our Team page. We give the Registrar as listed on that page and not as confirmed, because the page carries no date."
    ],
    "sources": [
     {
      "title": "Edugist: Christopher University law student emerges Nigeria's best arbitration candidate (news site, 2026)",
      "url": "https://edugist.org/law-student-emerges-nigerias-best/"
+    },
+    {
+     "title": "Christopher University: Our Team (official site, undated, read December 2026)",
+     "url": "https://christopheruniversity.edu.ng/our-team/"
     },
     {
      "title": "Wikipedia: Christopher University",
@@ -282,7 +286,7 @@
   },
   {
    "q": "Who is the Vice-Chancellor?",
-   "a": "Professor Ngozika Mbajiorgu, named in a 2026 news report by Edugist; we could not read the university's own announcement."
+   "a": "Professor Ngozika Mbajiorgu, named in a 2026 news report by Edugist; we could not read the university's own announcement. The university's undated Our Team page lists Prof. F.N. Ndubuisi instead, so confirm with the university."
   },
   {
    "q": "How many schools does it have?",
