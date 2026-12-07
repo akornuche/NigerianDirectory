@@ -1,0 +1,415 @@
+{
+ "id": 512,
+ "kind": "university",
+ "name": "University of Medical Sciences, Ondo",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "University of Medical Sciences, Ondo at a glance",
+   "paragraphs": [
+    "The University of Medical Sciences, Ondo, known as UNIMED, is a public university owned by the Ondo State Government. It is a specialised institution for medical and health sciences at Laje Road, Ondo City, Ondo State, south-western Nigeria. Its Establishment Facts page says the Ondo State Governor, Dr. Olusegun Mimiko, signed the establishing law in 2014, that the National Universities Commission (NUC) recognised it on 22 April 2015, and that it began academic activities in the 2015/2016 session.",
+    "The university states its mission as providing integrated education and research of exceptional quality in all health-related sciences, and its slogan as advancing health through education, research and service. Its faculties include Clinical Sciences, Dental Sciences, Basic Medical Sciences, Basic Clinical Sciences, Allied Health Sciences, Medical Rehabilitation, Nursing Science, Pharmacy and Science, and there is a School of Public Health and a School of Postgraduate Studies. It runs campuses at Laje (Ondo), Akure and Odosida.",
+    "The Vice-Chancellor is Professor Ebunoluwa Aderonke Adejuyigbe, a Professor of Paediatrics, who is named in university news items dated October and November 2026. The Registrar is Mr. Vincent Ifedayo Ojo according to the Registry page. We could not find a sourced enrolment figure on the university's pages, so we state none.",
+    "Two claims about being first deserve care. The university's admission notice calls it the first specialised medical and health sciences institution in West Africa, while Wikipedia calls it the third specialised medical university in Africa and Nigeria's first specialised medical university accredited by the NUC. We report both as the claims of their sources."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Establishment Facts page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/establishment-facts"
+    },
+    {
+     "title": "UNIMED: Mission & Vision page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/mission-vision"
+    },
+    {
+     "title": "UNIMED: Available programmes, Post-UTME portal 2026/2027 (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/postutme/programmes.php"
+    },
+    {
+     "title": "UNIMED: Office of the Vice-Chancellor page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/VCO"
+    },
+    {
+     "title": "UNIMED: Registry page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/REG"
+    },
+    {
+     "title": "Wikipedia: University of Medical Sciences, Ondo",
+     "url": "https://en.wikipedia.org/wiki/University_of_Medical_Sciences,_Ondo"
+    },
+    {
+     "title": "UNIMED: Post-UTME / Direct Entry notice for 2026/2027, How to Apply page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/postutme/howtoapply.php"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The Establishment Facts page explains why the university was created. It says Ondo State had been noted by the World Bank as having the worst healthcare indices in the South-West, that Governor Mimiko, who took office in February 2009, set up Mother and Child Hospitals at Akure and Ondo and the Abiye (Safe Motherhood) project, and that a specialised university was meant to sustain that work by training health professionals together under one philosophy. It also gives a doctor-to-patient ratio of 1:14,000 for the state, against 1:5,000 recommended by the World Health Organization. These are the university's own figures and we have not verified them.",
+    "The same page says the state considered setting up a college of medicine in one of its existing universities, at Akungba or Okitipupa, but decided on a new university. A consortium led by Professor Eugene Okpere of the NUC, assisted by Professor Odugbemi, then Vice-Chancellor of the Ondo State University of Science and Technology, developed the academic briefs, and a consultant, Okoh Investment, prepared the master plan for the Laje Road site. On 22 April 2015 the NUC recognised the university as the 40th state university and the 139th university in Nigeria, and advised it to invite the NUC to assess its resources before admitting medical students, according to the quoted letter.",
+    "The page says Professor Friday Okonofua was appointed the first Vice-Chancellor in March 2015, together with Dr. Funke Oyebade as the first Registrar. The Vice-Chancellor's page lists the previous holders of the office as Professor Friday Okonofua from 2015 to 2020 and Professor Adesegun Olayiwola Fatusi from 2020 to 2025. The Odosida campus page adds that the university began operating directorates of campuses in August 2022, in the third year of Professor Fatusi's tenure. Wikipedia describes Professor Okonofua as the pioneer Vice-Chancellor and also, in another sentence, as the first substantive Chancellor, so we rely on the university's own page for his role.",
+    "Later milestones come from the university's recent news items. A news item says the university took delivery of a hostel for medical students sponsored by the Tertiary Education Trust Fund, which the Vice-Chancellor called the first hostel built and fully owned by the university, completed a little over a year into her tenure. Other items report the induction of 59 nurses after a 100 per cent pass rate in the Nursing and Midwifery Council of Nigeria qualifying examinations, of 77 medical and dental practitioners, and, in November 2026, of new community health scientists and of physiotherapists, prosthetists and orthotists."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Establishment Facts page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/establishment-facts"
+    },
+    {
+     "title": "UNIMED: Office of the Vice-Chancellor page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/VCO"
+    },
+    {
+     "title": "UNIMED: Directorates of Odosida Campus and Akure Campus pages (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/directorate/DOC"
+    },
+    {
+     "title": "Wikipedia: University of Medical Sciences, Ondo",
+     "url": "https://en.wikipedia.org/wiki/University_of_Medical_Sciences,_Ondo"
+    },
+    {
+     "title": "UNIMED news: takes delivery of TETFund-sponsored medical students' hostel",
+     "url": "https://www.unimed.edu.ng/news/103"
+    },
+    {
+     "title": "UNIMED news: inducts 59 nurses, records 100% pass rate",
+     "url": "https://www.unimed.edu.ng/news/111"
+    },
+    {
+     "title": "UNIMED news: inducts new community health scientists (ceremony of 17 November 2026)",
+     "url": "https://www.unimed.edu.ng/news/112"
+    },
+    {
+     "title": "UNIMED news: inducts new physiotherapists, prosthetists and orthotists (November 2026)",
+     "url": "https://www.unimed.edu.ng/news/113"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Post-UTME portal for 2026/2027 lists the programmes open to undergraduates. The Faculty of Clinical Sciences offers Medicine and Surgery, and the Faculty of Dental Sciences is listed on its own. The Faculty of Medical Rehabilitation offers Doctor of Physiotherapy, Prosthetics and Orthotics, Occupational Therapy and Speech and Language Therapy. The Faculty of Allied Health Sciences lists Medical Laboratory Science, Radiography and Radiation Science, Human Nutrition and Dietetics, Health Information Management, Complementary and Alternative Medicine and Health Care Administration and Hospital Management. The Faculty of Nursing Science, the Faculty of Basic Clinical Sciences and the Faculty of Basic Medical Sciences (with Human Medical Genetics) also appear.",
+    "The science and technology programmes include Animal and Environmental Biology, Cell Biology and Genetics, Environmental Management and Toxicology, Information Technology, Plant Biology and Biotechnology, Science Laboratory Technology, and technology tracks in Biochemistry, Biology and Computational Biology, Chemistry and Microbiology. The School of Public Health lists Community Health Science and Environmental Health Science. The fee schedule also lists Pharmacy, Computer Science and Dental Therapy and Dental Technology.",
+    "The Faculty of Clinical Sciences page says the university has earned full NUC accreditation for the medicine and surgery programme and describes a five-year integrated MBBS curriculum with clinical postings. The Odosida campus page says that campus houses the Faculty of Science, the Faculty office of Allied Health Sciences, the Department of Medical Laboratory Sciences, the Department of Human Nutrition and Dietetics and the Bursary. The Akure campus page says it houses the Institute of Distance Learning and Continuing Education, with pre-degree, B.Sc. conversion and diploma programmes, as well as community nursing and midwifery programmes with the Ondo State Ministry of Health.",
+    "The university also lists institutes, including the Institute of Distance Learning and Continuing Education, the Institute of Sports Science and Medicine, and the Institute of Community Health Innovation and Development, as well as research centres such as the Centre for Molecular Biosciences and Medical Genomics and the Centre for Herbal Medicine and Drug Development."
+   ],
+   "items": [
+    {
+     "name": "Clinical and Dental Sciences",
+     "detail": "Medicine and Surgery (MBBS), Dentistry, Dental Therapy and Dental Technology."
+    },
+    {
+     "name": "Medical Rehabilitation",
+     "detail": "Doctor of Physiotherapy, Prosthetics and Orthotics, Occupational Therapy, Audiology and Speech and Language Therapy."
+    },
+    {
+     "name": "Allied Health Sciences",
+     "detail": "Medical Laboratory Science, Radiography and Radiation Science, Human Nutrition and Dietetics, Health Information Management, Complementary and Alternative Medicine, and Health Care Administration and Hospital Management."
+    },
+    {
+     "name": "Nursing Science and Public Health",
+     "detail": "Nursing Science, Community Health Science and Environmental Health Science."
+    },
+    {
+     "name": "Basic Medical Sciences and Science",
+     "detail": "Anatomy, Biochemistry, Physiology, Human Medical Genetics, and science and technology programmes such as Information Technology and Science Laboratory Technology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Available programmes, Post-UTME portal 2026/2027 (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/postutme/programmes.php"
+    },
+    {
+     "title": "UNIMED: School fees schedule for new and returning students, 2026/2027 session (PDF, retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/unimed_doc/2026_2027_schedule_of_fees.pdf"
+    },
+    {
+     "title": "UNIMED: Faculty of Clinical Sciences page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/faculties/FCSC"
+    },
+    {
+     "title": "UNIMED: Directorates of Odosida Campus and Akure Campus pages (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/directorate/DOC"
+    },
+    {
+     "title": "UNIMED: Campus Tour page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/student/campus-tour"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The 2026/2027 Post-UTME and Direct Entry notice says candidates who chose the university as first choice in the 2026 UTME and scored 150 or above are eligible, and that candidates who did not choose it may also apply if they will change to it as first choice. All courses require UTME English Language, Biology, Chemistry and Physics. Candidates for 100 and 200 level need at least five credits in WAEC, NECO or GCE in Mathematics, English, Biology, Chemistry and Physics in not more than two sittings, and the notice says Medicine and Surgery, Dentistry and Doctor of Physiotherapy require those credits in one sitting.",
+    "Direct Entry into 200 level is open to candidates with an A Level certificate such as Cambridge, JUPEB or IJMB with at least 10 points, or an ND, HND or degree with at least a second class lower, and they must also meet the faculty's O Level requirements. Direct Entry candidates must have their official transcripts sent to the Registrar's office or by email before the screening date. Candidates must be at least 16 years old by 30 September 2026.",
+    "The notice says the 2026 Post-UTME screening would be held virtually and on site from Monday 3 to Friday 7 August 2026, and that candidates apply through the Post-UTME portal by paying online with a Visa or Mastercard (Verve cards are not accepted) and logging in with their JAMB registration number. The page still carries two screening dates from September 2019 and a venue at the Federal University of Technology, Akure, which appear to be left over from an older notice, so we ignore them. The university warns candidates not to pay into any unauthorised account.",
+    "The notice does not state the screening fee in the text we could read, so we do not give one. We do not reproduce the telephone numbers shown on the notice."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Post-UTME / Direct Entry notice for 2026/2027, How to Apply page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/postutme/howtoapply.php"
+    },
+    {
+     "title": "UNIMED: Available programmes, Post-UTME portal 2026/2027 (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/postutme/programmes.php"
+    },
+    {
+     "title": "UNIMED: School fees schedule for new and returning students, 2026/2027 session (PDF, retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/unimed_doc/2026_2027_schedule_of_fees.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The university publishes a school fees schedule for new and returning students for the 2026/2027 session as a PDF. It gives separate figures for indigenes and non-indigenes of Ondo State and by level. The Faculty of Science (other courses) is listed at ₦240,000 a year for both groups, and Computer Science and Information Technology at ₦490,000 for indigenes and ₦540,000 for non-indigenes at 100 level, falling to ₦390,000 and ₦440,000 in later levels.",
+    "For the health programmes the 100 level figures for indigenes and non-indigenes respectively are ₦1,540,000 and ₦1,640,000 for the Faculty of Nursing Sciences, ₦1,240,000 and ₦1,540,000 for Medical Laboratory Sciences, ₦1,440,000 and ₦1,640,000 for Physiotherapy and Doctor of Physiotherapy, ₦990,000 and ₦1,140,000 for Radiography and Radiation Science, ₦1,240,000 for indigenes of Pharmacy (₦1,540,000 for non-indigenes) and ₦2,240,000 and ₦2,640,000 for Medicine and Surgery and Dentistry. Figures for later levels are lower in many programmes.",
+    "Acceptance fees are listed as ₦80,000 for some programmes and ₦100,000 for others. The schedule contains a few typing slips, such as a decimal point in place of a comma in one figure, so we quote only clearly printed amounts. The university's scholarship page also describes a NextGenS scholarship scheme launched on 14 September 2022 for selected science programmes, with fees of ₦150,000 per session, as long as the student keeps a minimum of second class lower in each session. Confirm current figures with the Bursary before paying."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: School fees schedule for new and returning students, 2026/2027 session (PDF, retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/unimed_doc/2026_2027_schedule_of_fees.pdf"
+    },
+    {
+     "title": "UNIMED: Scholarship page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/student/scholarship"
+    },
+    {
+     "title": "UNIMED: Bursary page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/BUR"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The Campus Life page lists annual events: a matriculation ceremony, health awareness and medical outreach, interfaculty sports, a research and innovation week, and convocation. It says students can join clubs, sports and community service, and that hostels have furnished rooms, water, electricity and internet. It also mentions a guest house for visitors. Those are the university's own descriptions and we have not verified them.",
+    "A news item on the university's site says it took delivery of a hostel for medical students funded by the Tertiary Education Trust Fund, and quotes the Vice-Chancellor saying it is the first hostel built and fully owned by the university. The Akure campus page says students from the faculties of clinical sciences, dental science, nursing and allied health use hostel facilities there during clinical postings. We could not find hostel fees or capacity.",
+    "The Vice-Chancellor addressed a self-defence training programme for female students at the Federal University of Technology, Akure, on 29 October 2026, urging students to speak up against sexual harassment and violence. The university's library says it holds about 6,000 print volumes and provides access to about 40 databases, plus an e-book collection of offline textbooks, and is preparing an institutional repository."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Campus Life page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/student/campus-life"
+    },
+    {
+     "title": "UNIMED news: takes delivery of TETFund-sponsored medical students' hostel",
+     "url": "https://www.unimed.edu.ng/news/103"
+    },
+    {
+     "title": "UNIMED: Directorates of Odosida Campus and Akure Campus pages (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/directorate/DOC"
+    },
+    {
+     "title": "UNIMED news: VC urges female students to speak up (address of 29 October 2026)",
+     "url": "https://www.unimed.edu.ng/news/108"
+    },
+    {
+     "title": "UNIMED: Library page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/LIB"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni",
+   "paragraphs": [
+    "The Campus Life page carries testimonials from graduates of nursing, animal and environmental biology and medicine, which praise practical-oriented teaching. An October 2026 news item reports that Oluwatayo Ayodele Michael, a physiotherapy student, received the NBTI NextGen Innovator Award at ExCeL London on 9 October 2026 for a cocoa-husk biochar filter for treating textile wastewater, and a separate interview on the site profiles a physiotherapy graduate who developed a cocoa pod-based water treatment solution.",
+    "The university says it inducted 59 nurses with a 100 per cent pass rate in the Nursing and Midwifery Council examinations, 77 medical and dental practitioners, and new community health scientists on 17 November 2026. We could not find an alumni association page or a count of graduates, so we state neither."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Campus Life page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/student/campus-life"
+    },
+    {
+     "title": "UNIMED news: physiotherapy student wins NBTI NextGen Innovator Award (9 October 2026)",
+     "url": "https://www.unimed.edu.ng/news/102"
+    },
+    {
+     "title": "UNIMED news: How I turned cocoa farm waste into water purification solution",
+     "url": "https://www.unimed.edu.ng/news/109"
+    },
+    {
+     "title": "UNIMED news: inducts 59 nurses, records 100% pass rate",
+     "url": "https://www.unimed.edu.ng/news/111"
+    },
+    {
+     "title": "UNIMED news: inducts new community health scientists (ceremony of 17 November 2026)",
+     "url": "https://www.unimed.edu.ng/news/112"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor and principal officers",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Ebunoluwa Aderonke Adejuyigbe, a Professor of Paediatrics from Akoko North East Local Government Area, according to her profile on the university's Vice-Chancellor page. It describes her as a former Executive Director of the Central Office of Research at Obafemi Awolowo University, Ile-Ife, a Consultant Paediatrician at its teaching hospital, a Fellow of the Nigerian Academy of Medicine and a former Dean of its Faculty of Clinical Sciences. She is named as Vice-Chancellor in university news items dated 29 October, 24 November and 27 November 2026, so the name is confirmed by sources dated within the last twelve months.",
+    "The Registry page names the Registrar as Mr. Vincent Ifedayo Ojo, who writes of serving under the Vice-Chancellor, Professor Ebunoluwa Adejuyigbe. The Bursary page names the Bursar as M. S. O. Shittu, with the qualifications HND, PGDFM, B.Sc., M.Sc., ACITN and FCA. The page is undated. The official list of past Vice-Chancellors shows Professor Friday Okonofua (2015 to 2020) and Professor Adesegun Olayiwola Fatusi (2020 to 2025).",
+    "The Governing Council page was empty of members when we read it, so we cannot name the Chairman of Council or the Pro-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Office of the Vice-Chancellor page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/VCO"
+    },
+    {
+     "title": "UNIMED: Registry page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/REG"
+    },
+    {
+     "title": "UNIMED: Bursary page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/principal-officer/BUR"
+    },
+    {
+     "title": "UNIMED news: VC congratulates Prof. Wasiu Adebimpe (24 November 2026)",
+     "url": "https://www.unimed.edu.ng/news/110"
+    },
+    {
+     "title": "UNIMED news: Management honours Fasoranti (visit of 27 November 2026)",
+     "url": "https://www.unimed.edu.ng/news/114"
+    },
+    {
+     "title": "UNIMED news: VC urges female students to speak up (address of 29 October 2026)",
+     "url": "https://www.unimed.edu.ng/news/108"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ondo City, Ondo State",
+   "paragraphs": [
+    "The permanent site is on Laje Road in Ondo City, Ondo State, with the postal address PMB 536. The Establishment Facts page says it covers 574.1 hectares and lies about 50 kilometres from Akure, the state capital. It says the site is bounded on the north by vacant land with spur heights, on the west by a stream, on the east by developed properties and on the south by the Adeyemi College of Education, now Adeyemi University of Education, and that it includes the already functioning Medical Village for tertiary health care. Wikipedia places Ondo at about 7.09 degrees north and 4.80 degrees east.",
+    "Wikipedia says Ondo Town is the second largest city in Ondo State and a trade centre for the surrounding region, where yams, cassava, grain, tobacco and cotton are grown, with the cotton used to weave the cloth known as Aso Oke. It calls the town the largest producer of cocoa products in the region. The king of the town carries the title Osemawe, and the article gives a popular story of how that title arose from a remark about twins. Its other institutions include the National Institute for Educational Planning and Administration, set up in 1992 with UNESCO, Wesley University, which is owned by the Methodist Church of Nigeria, Adeyemi Federal University of Education and Ondo City Polytechnic. Ondo Boys' High School, founded in 1919, is described as one of Africa's 50 oldest schools.",
+    "Ondo State, says Wikipedia, was created on 3 February 1976 from the former Western State, while the university's own page gives 6 February 1976, so the exact day is disputed between the two. The article says the state borders Ekiti, Kogi, Edo, Delta, Ogun and Osun states and the Atlantic Ocean, has the nickname Sunshine State, and has 18 local government areas, the major ones including Akoko, Akure, Okitipupa, Ondo, Ilaje, Idanre and Owo. It says the Idanre inselberg hills are the highest geographical point in the western half of Nigeria at over 1,000 metres, and that cocoa production, farming, asphalt mining and coastal activities are part of the economy.",
+    "The university's page gives the state a population of 3.4 million, ranking it 20th, and a land area of 15,500 square kilometres, while Wikipedia ranks it 18th most populated. The university's page says the main ethnic groups are the Yoruba subgroups of Akoko, Akure, Ikale, Ilaje, Ondo and Owo, with Ijaw minority populations on the coast, and adds that the state has over 880 primary schools and 190 secondary schools. These figures are the university's.",
+    "Akure, the capital, is described by Wikipedia as the largest city in the state, with a population of 403,000 at the 2006 census. The article says rock engravings from before the Mesolithic period and the oldest Homo sapiens fossil found in West Africa, dated to about 11,000 years ago, were discovered on its outskirts, and that oral history credits a person named Alakure with founding the city, with the present dynasty established by Omoremilekun Asodeboyede, a descendant of Oduduwa who left Ile-Ife. The university's Akure campus is on the former School of Nursing premises on Igbatoro Road.",
+    "The tertiary institutions the university lists in the state include Elizade University at Ilara-Mokin, the Federal University of Technology, Akure, Adekunle Ajasin University at Akungba-Akoko, the Ondo State University of Science and Technology at Okitipupa, Achievers University at Owo, Rufus Giwa Polytechnic at Owo and Wesley University of Science and Technology at Ondo. Wikipedia lists the Federal University of Technology, Akure, Adekunle Ajasin University, the Ondo State University of Science and Technology and UNIMED as the prominent government universities of the state."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Establishment Facts page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/establishment-facts"
+    },
+    {
+     "title": "UNIMED: Campus Tour page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/student/campus-tour"
+    },
+    {
+     "title": "Wikipedia: Ondo, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Ondo_City"
+    },
+    {
+     "title": "Wikipedia: Ondo State",
+     "url": "https://en.wikipedia.org/wiki/Ondo_State"
+    },
+    {
+     "title": "Wikipedia: Akure",
+     "url": "https://en.wikipedia.org/wiki/Akure"
+    },
+    {
+     "title": "UNIMED: Available programmes, Post-UTME portal 2026/2027 (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/postutme/programmes.php"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's postal address is Laje Road, Ondo City, Ondo State, PMB 536. The Establishment Facts page says the permanent site is about 50 kilometres from Akure. Its Akure campus is on Igbatoro Road, and its Odosida campus is in Odosida in Ondo State. The Adeyemi University of Education campus lies along its southern boundary, which is a useful landmark.",
+    "We did not find official directions, motor park names, fares or travel times, so we give none. The Campus Tour page lists general telephone numbers and an email address for enquiries, which we do not reproduce here. Contact the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "UNIMED: Establishment Facts page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/establishment-facts"
+    },
+    {
+     "title": "UNIMED: Campus Tour page (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/student/campus-tour"
+    },
+    {
+     "title": "UNIMED: Directorates of Odosida Campus and Akure Campus pages (retrieved December 2026)",
+     "url": "https://www.unimed.edu.ng/directorate/DOC"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is the University of Medical Sciences, Ondo?",
+   "a": "On Laje Road in Ondo City, Ondo State, about 50 kilometres from Akure, according to the university's Establishment Facts page."
+  },
+  {
+   "q": "Who owns UNIMED?",
+   "a": "The Ondo State Government. Governor Olusegun Mimiko signed the establishing law in 2014, says the university."
+  },
+  {
+   "q": "When was UNIMED recognised?",
+   "a": "On 22 April 2015 by the National Universities Commission, as the 40th state university and 139th in Nigeria, according to the university."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Ebunoluwa Aderonke Adejuyigbe, a Professor of Paediatrics, named in university news items of October and November 2026."
+  },
+  {
+   "q": "Who were the earlier Vice-Chancellors?",
+   "a": "Professor Friday Okonofua (2015 to 2020) and Professor Adesegun Olayiwola Fatusi (2020 to 2025), according to the university's list."
+  },
+  {
+   "q": "Who is the Registrar?",
+   "a": "Mr. Vincent Ifedayo Ojo, according to the Registry page."
+  },
+  {
+   "q": "What does UNIMED teach?",
+   "a": "Medicine and Surgery, Dentistry, Nursing Science, Physiotherapy, Medical Laboratory Science, Radiography, Pharmacy, Public Health and related science programmes."
+  },
+  {
+   "q": "What UTME subjects are required?",
+   "a": "English Language, Biology, Chemistry and Physics for all courses, according to the 2026/2027 notice."
+  },
+  {
+   "q": "What UTME score qualifies for Post-UTME?",
+   "a": "150 or above, if the university was the candidate's first choice, according to the 2026/2027 notice."
+  },
+  {
+   "q": "Is Direct Entry available?",
+   "a": "Yes, into 200 level, for candidates with a minimum of 10 points at A Level, JUPEB or IJMB, or an ND, HND or degree with at least a second class lower."
+  },
+  {
+   "q": "When was the 2026 Post-UTME screening?",
+   "a": "From Monday 3 to Friday 7 August 2026, virtual and on site, according to the notice."
+  },
+  {
+   "q": "What is the minimum age?",
+   "a": "At least 16 years old by 30 September 2026, according to the notice."
+  },
+  {
+   "q": "How much are fees?",
+   "a": "They vary by programme. At 100 level the schedule lists ₦240,000 for most science courses, ₦1,540,000 for Nursing Sciences for indigenes and ₦2,240,000 for Medicine and Surgery for indigenes."
+  },
+  {
+   "q": "Do indigenes pay less?",
+   "a": "Yes. The 2026/2027 schedule lists separate, lower figures for indigenes of Ondo State in most programmes."
+  },
+  {
+   "q": "Does UNIMED have hostels?",
+   "a": "Yes. The university describes hostels and says it took delivery of its first university-owned medical students' hostel in 2026."
+  },
+  {
+   "q": "How large is the campus?",
+   "a": "The permanent site at Laje Road covers 574.1 hectares, according to the university."
+  }
+ ]
+}

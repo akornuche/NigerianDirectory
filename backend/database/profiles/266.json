@@ -1,0 +1,328 @@
+{
+ "id": 266,
+ "kind": "university",
+ "name": "Federal University, Gusau",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University, Gusau at a glance",
+   "paragraphs": [
+    "Federal University, Gusau, shortened to FUGUS, is a federal university in Gusau, the capital of Zamfara State in north-western Nigeria. Its website calls it a public, conventional, coeducational, research university and gives its address as along the Zaria-Sokoto road, Gusau. Wikipedia says it was one of the last six proposed new federal universities of 2010 and was established in 2013, during the presidency of Goodluck Jonathan, as part of the second phase of the programme.",
+    "The university's own Students Population page, posted in April 2025, lists undergraduate enrolment of 8,038 for the 2023/2024 session, made up of 5,462 male and 2,576 female students, against 991 in 2014/2015, the first year in the table. The same table shows 8,129 for 2019/2020. These are the university's figures for a past session, not a current count.",
+    "The Vice-Chancellor is Professor Tukur Adamu, who the university's own statements of October 2026 name in that role. He formally assumed office in February 2026 as the fourth substantive Vice-Chancellor, according to Radio Nigeria Kaduna."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gusau: official home page (retrieved December 2026)",
+     "url": "https://fugusau.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal University Gusau",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gusau"
+    },
+    {
+     "title": "Federal University Gusau: Students Population page (posted 8 April 2025)",
+     "url": "https://fugusau.edu.ng/students-population/"
+    },
+    {
+     "title": "Federal University Gusau: news, VC charges reconstituted ACTU Committee (statement of 28 October 2026)",
+     "url": "https://fugusau.edu.ng/fugus-matriculates-new-students/"
+    },
+    {
+     "title": "Radio Nigeria Kaduna: Professor Tukur Adamu assumes office as Vice Chancellor FUGUS (11 February 2026)",
+     "url": "https://www.radionigeriakaduna.gov.ng/2026/02/11/professor-tukur-adamu-assumes-office-as-vice-chancellor-fugus/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the Federal Government's plan to create new universities was first proposed in 2010 and began with nine universities in February 2011, while the second phase, which included Federal University Gusau, came in 2013. The article says it started with three faculties: Humanities and Education, Management and Social Science, and Science.",
+    "The article says the university library was established in 2014 but began operating in September 2015, when academic activities started, initially in a classroom block with a few shelves and reading tables for 50 readers at a time. Enrolment on the university's own table follows that start: 991 undergraduates in 2014/2015, 1,598 in 2015/2016, 3,174 in 2016/2017 and 4,512 in 2017/2018.",
+    "On leadership, the university's own post of 11 December 2020 announced Professor Mu'azu Gusau as the third substantive Vice-Chancellor. Radio Nigeria Kaduna reported in February 2026 that he had completed a five-year tenure and handed over to Professor Tukur Adamu, appointed by the Governing Council at its 32nd regular meeting on 9 to 12 December 2025. The same report says some individuals had taken the university to court over the selection process, and the new Vice-Chancellor appealed to them to reconsider; we have not seen any court record.",
+    "A post of 13 May 2024 on the website announces the second (3rd and 4th) combined convocation ceremonies, covering the 2019/2020 and 2021/2022 academic sessions. Wikipedia also records that on 22 September 2023, 24 students, 10 workers and one security guard were kidnapped from the university by gunmen."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Gusau",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gusau"
+    },
+    {
+     "title": "Federal University Gusau: Students Population page (posted 8 April 2025)",
+     "url": "https://fugusau.edu.ng/students-population/"
+    },
+    {
+     "title": "Federal University Gusau: Council announces Prof. Mu'azu Gusau as third substantive Vice-Chancellor (post of 11 December 2020)",
+     "url": "https://fugusau.edu.ng/council-announces-prof-muazu-gusau-as-third-substantive-vice-chancellor/"
+    },
+    {
+     "title": "Radio Nigeria Kaduna: Professor Tukur Adamu assumes office as Vice Chancellor FUGUS (11 February 2026)",
+     "url": "https://www.radionigeriakaduna.gov.ng/2026/02/11/professor-tukur-adamu-assumes-office-as-vice-chancellor-fugus/"
+    },
+    {
+     "title": "Federal University Gusau: second (3rd and 4th) combined convocation ceremonies (post of 13 May 2024)",
+     "url": "https://fugusau.edu.ng/second-3rd-4th-combined-convocation-ceremonies/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's Programmes page, posted in November 2022, lists programmes under the Faculties of Education, Humanities, Management and Social Sciences, and Science. Wikipedia lists Humanities, Education, Science, and Management and Social Sciences with their departments. The 2026/2027 cut-off page, which is more recent, also lists programmes that do not appear on the 2022 page, including MBBS, B.Sc. Nursing Science, Bachelor of Dental Surgery, Doctor of Physiotherapy and B.Sc. Human Nutrition and Dietetics. We could not read an official page that says which faculty or college those programmes belong to, so we do not assign them to one.",
+    "Because faculty pages change, confirm any programme with the Admissions Unit before you apply."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Education",
+     "detail": "B.A.Ed. Arabic, English and Islamic Studies; B.Sc.Ed. Biology, Chemistry, Economics, Mathematics and Physics, according to the 2022 Programmes page."
+    },
+    {
+     "name": "Faculty of Humanities",
+     "detail": "English and Literature, History and International Studies, Islamic Studies, and Language and Cultures, according to the 2022 Programmes page."
+    },
+    {
+     "name": "Faculty of Management and Social Sciences",
+     "detail": "Accounting and Finance, Business Administration, Economics, Political Science, Public Administration and Sociology, according to the 2022 Programmes page."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Biochemistry, Plant Science and Biotechnology, Chemistry, Computer Science, Geological Sciences, Mathematics and Microbiology, according to the 2022 Programmes page."
+    },
+    {
+     "name": "Programmes on the 2026/2027 cut-off list",
+     "detail": "MBBS, Nursing Science, Dental Surgery, Doctor of Physiotherapy, Human Nutrition and Dietetics, Zoology, Geology and Hausa, among others."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gusau: Programmes page (posted 14 November 2022)",
+     "url": "https://fugusau.edu.ng/programmes/"
+    },
+    {
+     "title": "Wikipedia: Federal University Gusau",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gusau"
+    },
+    {
+     "title": "Federal University Gusau: 2026/2027 Programme Cut-off Points (Registrar's Admissions Unit; page modified 10 October 2026)",
+     "url": "https://fugusau.edu.ng/2026-2027-programme-cut-off-points/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Registrar's Admissions Unit publishes cut-off points on the university website under three categories: Catchment Area, Educationally Less Advantaged and National Merit. The 2026/2027 page, modified on 10 October 2026, lists most arts and education programmes at 150 in all three categories. Some programmes are higher: B.Sc. Computer Science is 170 for the catchment area, 180 for educationally less advantaged and 190 for national merit; B.Sc. Microbiology and Biochemistry are 160, 170 and 180; and B.Sc. Accounting and several social science programmes are 150, 160 and 170. B.Sc. Nursing Science is 190, 200 and 210; Doctor of Physiotherapy is 170, 180 and 190; and MBBS is 210, 220 and 240.",
+    "The 2025/2026 page, posted on 8 August 2025, shows different figures for several programmes; for example, its MBBS row reads 180, 220 and 240. This shows that cut-offs change year to year, so use the page for your own session. We did not find a 2026/2027 screening notice or an official statement of entry requirements to quote, so for O Level subjects, Direct Entry rules and registration fees we give no detail. Check the Admissions Unit for the current notice.",
+    "The website also advertises postgraduate programmes; a call for applications for the 2024/2025 session was posted on 29 July 2024, and the university has a postgraduate school page."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gusau: 2026/2027 Programme Cut-off Points (Registrar's Admissions Unit; page modified 10 October 2026)",
+     "url": "https://fugusau.edu.ng/2026-2027-programme-cut-off-points/"
+    },
+    {
+     "title": "Federal University Gusau: 2025/2026 Programme Cut-off Points (posted 8 August 2025)",
+     "url": "https://fugusau.edu.ng/2025-2026-programme-cut-off-points/"
+    },
+    {
+     "title": "Federal University Gusau: official home page (retrieved December 2026)",
+     "url": "https://fugusau.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "We could not find a current fee schedule on the university's site, so we give no 2026/2027 figure. The most recent schedule we could read is a news site's report of the 2022/2023 amounts, last updated on 29 January 2023. It lists charges by faculty and level, with, for example, 208,000 naira for a final-year returning MBBS student and a hostel maintenance fee of 60,000 naira for students in university accommodation. Those are old-session amounts quoted by a news site, and the university may have changed them since.",
+    "Websites that claim to have the 2026/2027 schedule give estimates rather than the university's own figures, so do not pay on their say-so. Ask the Bursary in writing for the current schedule and keep every receipt."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: FUGUS school fees schedule for 2022/2023 (news site, last updated 29 January 2023)",
+     "url": "https://myschoolgist.com/news/fugus-school-fees/"
+    },
+    {
+     "title": "Federal University Gusau: official home page (retrieved December 2026)",
+     "url": "https://fugusau.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "Wikipedia says the main library is in a multipurpose hall beside the Faculty of Humanities and Education and serves the faculties and departments, and that the e-library offers online and offline databases including EBSCOHOST, HINARI, AGORA and OARE. Services include circulation, loans, photocopying, user education, reference and internet search. The article says the library received donations from the Emeka Offor Foundation and the Gusau Institute and benefited from TETFund library intervention from 2016 and 2017.",
+    "The university's own posts show a Council Chambers in the Senate Building, where the Anti-Corruption and Transparency Unit was inaugurated on 27 October 2026, and a Consultancy Services Unit that trained and certified 710 auxiliary social workers across the 14 local government areas of Zamfara State, in a programme sponsored by the Zamfara State Government with UNICEF, according to the Vice-Chancellor's speech reported on 15 October 2026. The home page lists a Centre for Entrepreneurial Development.",
+    "We found no verified information about hostels beyond the fee line above, student societies or sports on the university's own pages, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal University Gusau",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gusau"
+    },
+    {
+     "title": "Federal University Gusau: news, VC charges reconstituted ACTU Committee (statement of 28 October 2026)",
+     "url": "https://fugusau.edu.ng/fugus-matriculates-new-students/"
+    },
+    {
+     "title": "Federal University Gusau: news, FUGUS seeks sustained collaboration on child protection (statement of 15 October 2026)",
+     "url": "https://fugusau.edu.ng/fugus-seeks-sustained-collaboration-with-stakeholders-to-promote-child-protection-strengthen-social-service-workforce/"
+    },
+    {
+     "title": "Federal University Gusau: official home page (retrieved December 2026)",
+     "url": "https://fugusau.edu.ng/"
+    },
+    {
+     "title": "MySchoolGist: FUGUS school fees schedule for 2022/2023 (news site, last updated 29 January 2023)",
+     "url": "https://myschoolgist.com/news/fugus-school-fees/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. The university's website has an alumni page, but we did not find named graduates on it. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gusau: official home page (retrieved December 2026)",
+     "url": "https://fugusau.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Tukur Adamu. The university's statement of 28 October 2026 reports him charging the reconstituted Anti-Corruption and Transparency Unit at the inauguration on 27 October 2026, and its statement of 15 October 2026 reports his speech at a graduation of social workers, read on his behalf by the Deputy Vice-Chancellor (Academic), Professor Aliyu Usman Moyi. Both name him as Vice-Chancellor, which gives us a dated source within the last twelve months.",
+    "Radio Nigeria Kaduna, in a report of 11 February 2026, says he formally assumed office as the fourth substantive Vice-Chancellor, succeeding Professor Mu'azu Gusau Abubakar, and calls him a professor of parasitology who had been Deputy Vice-Chancellor for Research, Innovation and Development at Usmanu Danfodiyo University, Sokoto. It says the Governing Council appointed him at its 32nd regular meeting on 9 to 12 December 2025.",
+    "In his speech at the ACTU inauguration, according to the university's statement, he said the university ranked first among tertiary institutions in the ICPC Ethics and Integrity Compliance Scorecard in 2023 and 2025. That is his claim as reported by the university; we have not seen the scorecard. The statement names the Registrar as Nafisa Barau Suleiman. Our database lists Professor Tukur Adamu, which matches."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gusau: news, VC charges reconstituted ACTU Committee (statement of 28 October 2026)",
+     "url": "https://fugusau.edu.ng/fugus-matriculates-new-students/"
+    },
+    {
+     "title": "Federal University Gusau: news, FUGUS seeks sustained collaboration on child protection (statement of 15 October 2026)",
+     "url": "https://fugusau.edu.ng/fugus-seeks-sustained-collaboration-with-stakeholders-to-promote-child-protection-strengthen-social-service-workforce/"
+    },
+    {
+     "title": "Radio Nigeria Kaduna: Professor Tukur Adamu assumes office as Vice Chancellor FUGUS (11 February 2026)",
+     "url": "https://www.radionigeriakaduna.gov.ng/2026/02/11/professor-tukur-adamu-assumes-office-as-vice-chancellor-fugus/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Gusau and Zamfara State",
+   "paragraphs": [
+    "The campus is in Gusau, the capital of Zamfara State and also the name of the Local Government Area, which Wikipedia says has an area of 3,364 square kilometres and had 383,162 people at the 2006 census. The article says Gusau lies north of a line drawn from Kebbi to Kano, that the Hausa are its indigenous inhabitants, and that it was founded around 1799 by Mallam Muhammadu Sambo Dan Ashafa, a disciple of Usman dan Fodio, and became prominent after the fall of Yandoto in 1806. It had a role as an agricultural and commercial centre in the Sokoto Caliphate, drawing farmers and Fulani herders, and before the colonial period its economy was mainly farming alongside builders, thatchers, butchers, blacksmiths, drummers and praise-singers.",
+    "In the caliphate, says the article, the town was divided into five wards, Shiyar Magaji, Uban Dawaki, Galadima, Mayana and Sarkin Fada, linking people to the Sarkin Katsinan Gusau, who is the Emir of Gusau, and sent a share of its revenue to the Sultan of Sokoto. Colonial rule brought tarred roads, railways, modern stores and businesses, residences, offices, schools and a hospital, and the article says a cattle tax, the jangali, was introduced in 1907. It says the Emir today is Alhaji Dr Abdulkadir Ibrahim Bello, crowned by Governor Dauda Lawal on 29 July 2025 after the death of his father.",
+    "On climate, the article says Gusau has a tropical savanna climate (Koppen Aw), with a hot, partly cloudy dry season and a cloudy wet season. Wikipedia's Zamfara article adds that temperatures reach 38 degrees Celsius and above between March and May, that the rains run from late May to September, and that the Harmattan runs from December to April, with March and April the hottest months. It also warns that dust and particulate matter pose health risks to the lungs.",
+    "Zamfara State, says Wikipedia, is in the North-West geopolitical zone, bordered by Sokoto to the north-west and west, Kebbi to the south-west, Niger and Kaduna to the south and Katsina to the east, with a short section of its northern border on the international border with Niger. It is named after the Zamfara River and the historic Kingdom of Zamfara and is the seventh largest of the 36 states by area and the twentieth most populous, with an estimated 5.5 million people in 2023. The article says the Zamfara Kingdom was established in the 11th century, that its capital shifted over time, that Gobir destroyed Birnin Zamfara in the first half of the 18th century and the court moved to Anka, and that the area joined the Sokoto Caliphate after the 1804 jihad.",
+    "The state was separated from Sokoto State in 1996 under General Sani Abacha's military administration, with an area of 38,418 square kilometres, and its first governor was Jibril Yakubu, according to the article. It says Zamfara in 1999 became the first Nigerian state to adopt Sharia criminal law. The population is mainly Hausa and Fulani with small minorities of Gbagyi, Igbo, Kamuku, Nupe, Tiv, Yoruba and Zarma, and the vast majority is Muslim. Over 80 percent of residents are engaged in agriculture, growing cotton, groundnut, maize, millet and rice and herding livestock, and the state's slogan is Farming is Our Pride.",
+    "The article also records that artisanal gold mining expanded rapidly from the late 2000s and led to a severe lead poisoning outbreak among children in 2010, and that since the 2010s Zamfara has been one of the centres of armed banditry in north-western Nigeria, with mass killings and kidnappings. Anyone planning to visit should check current official security advice for the route and the area."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Gusau",
+     "url": "https://en.wikipedia.org/wiki/Gusau"
+    },
+    {
+     "title": "Wikipedia: Zamfara State",
+     "url": "https://en.wikipedia.org/wiki/Zamfara_State"
+    },
+    {
+     "title": "Wikipedia: Federal University Gusau",
+     "url": "https://en.wikipedia.org/wiki/Federal_University,_Gusau"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university gives its address as along the Zaria-Sokoto road, Gusau, Zamfara. We could not read a page with directions, shuttle times or fares, so we give none. Wikipedia says the colonial era brought road and railway links to Gusau, but it does not describe current services. Ask the university and a transport operator, and check current official security advice for your route."
+   ],
+   "sources": [
+    {
+     "title": "Federal University Gusau: official home page (retrieved December 2026)",
+     "url": "https://fugusau.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Gusau",
+     "url": "https://en.wikipedia.org/wiki/Gusau"
+    },
+    {
+     "title": "Wikipedia: Zamfara State",
+     "url": "https://en.wikipedia.org/wiki/Zamfara_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Federal University Gusau?",
+   "a": "In Gusau, the capital of Zamfara State, along the Zaria-Sokoto road, according to the university's website."
+  },
+  {
+   "q": "When was Federal University Gusau established?",
+   "a": "2013, in the second phase of the federal programme of new universities, according to Wikipedia."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Tukur Adamu, named in the university's statements of October 2026 and reported to have taken office in February 2026."
+  },
+  {
+   "q": "Who was the previous Vice-Chancellor?",
+   "a": "Professor Mu'azu Gusau Abubakar, announced as third substantive Vice-Chancellor in December 2020 and reported by Radio Nigeria Kaduna to have completed a five-year tenure."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The university's own table lists 8,038 undergraduates for 2023/2024; we found no current figure."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "Its 2022 Programmes page lists Education, Humanities, Management and Social Sciences, and Science."
+  },
+  {
+   "q": "Does it offer medicine?",
+   "a": "Yes. MBBS is on the university's 2026/2027 cut-off list, with Nursing Science, Dental Surgery and Doctor of Physiotherapy."
+  },
+  {
+   "q": "What is the 2026/2027 cut-off for MBBS?",
+   "a": "210 for the catchment area, 220 for educationally less advantaged and 240 for national merit, according to the university's cut-off page."
+  },
+  {
+   "q": "What is the cut-off for Computer Science?",
+   "a": "170, 180 and 190 across the three categories for 2026/2027, according to the university's cut-off page."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We found no current official schedule. A news site reported 2022/2023 amounts, for example 60,000 naira hostel maintenance; ask the Bursary for today's figures."
+  },
+  {
+   "q": "Has the university held convocation?",
+   "a": "Yes. A post of 13 May 2024 announces the second (3rd and 4th) combined convocation covering 2019/2020 and 2021/2022."
+  },
+  {
+   "q": "When was Zamfara State created?",
+   "a": "1996, separated from Sokoto State under General Sani Abacha's administration, according to Wikipedia."
+  },
+  {
+   "q": "Who founded Gusau?",
+   "a": "Wikipedia says it was founded around 1799 by Mallam Muhammadu Sambo Dan Ashafa, a disciple of Usman dan Fodio."
+  },
+  {
+   "q": "What is the climate in Gusau?",
+   "a": "Tropical savanna, hot all year, with rains from late May to September, according to Wikipedia."
+  }
+ ]
+}

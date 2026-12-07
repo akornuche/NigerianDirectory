@@ -1,0 +1,332 @@
+{
+ "id": 238,
+ "kind": "university",
+ "name": "Christopher University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Christopher University at a glance",
+   "paragraphs": [
+    "Christopher University is a private university at Mowe in Ogun State, south-western Nigeria, on the Lagos-Ibadan Expressway. Wikipedia says it was founded in 2015 and is recognised by the National Universities Commission. The university's own address is KM 34 Lagos-Ibadan Expressway, Ibokun Aro, P.M.B. 3008, RCCG Post Office, Mowe, Ogun State, and its home page describes it as a specialised institution for management, science and technology education.",
+    "The home page says it has six schools, Business Studies, Humanities, Social Sciences, Science and Technology, Law, and Allied Health Sciences, and the Schools page says six schools and twenty-plus programmes. Wikipedia, quoting an earlier Vice-Chancellor, says 25 programmes across six schools. The university describes its campus as fully residential. It also offers JUPEB, postgraduate and flexible-learning programmes, according to its home page.",
+    "The Vice-Chancellor named by a news report in 2026 is Professor Ngozika Mbajiorgu. We found no current student count from the university, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: official home page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Christopher University",
+     "url": "https://en.wikipedia.org/wiki/Christopher_University"
+    },
+    {
+     "title": "Christopher University: Schools / Faculties page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/"
+    },
+    {
+     "title": "Christopher University: Admission Requirement page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/admission-requirement/"
+    },
+    {
+     "title": "Edugist: Christopher University law student emerges Nigeria's best arbitration candidate (news site, 2026)",
+     "url": "https://edugist.org/law-student-emerges-nigerias-best/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says Christopher University was founded in 2015. The university's School of Business Studies page says the school was established in 2015 at the inception of the university, with three departments: Accounting, Business Administration, and Banking and Finance. It says the Department of Accounting was established in March 2015 and began full academic activities in the 2016/2017 session.",
+    "The university says its founding vision was to become a powerhouse in management, science and technology education, shaping managers, innovators, scholars and entrepreneurs, and states its mission as to create a specialised institution committed to academic innovation, skill-based training and a tradition of excellence in teaching and research with private-sector participation. Those are the university's own statements.",
+    "Recent events on the website include a matriculation ceremony post dated 17 September 2026, titled the 32nd Matriculation Ceremony, and a post of 10 May 2026 about the 2026 convocation, which says diplomas, higher diplomas and awards of academic excellence were to be conferred on the graduating class. We did not find a page listing the university's past heads or founders, and we do not name any.",
+    "Several pages on the university's website were too thin to use as sources: the Our Team and Library pages carried no content, and the About page did not return usable text when we fetched it, so this profile relies on the pages named in the source lists."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Christopher University",
+     "url": "https://en.wikipedia.org/wiki/Christopher_University"
+    },
+    {
+     "title": "Christopher University: School of Business Studies page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/school-of-business-studies/"
+    },
+    {
+     "title": "Christopher University: official home page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/"
+    },
+    {
+     "title": "Christopher University: 2026 Convocation Ceremony (post of 10 May 2026)",
+     "url": "https://christopheruniversity.edu.ng/christopher-university-2026-convocation-ceremony/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Schools and programmes",
+   "paragraphs": [
+    "The university's schools page lists six schools. Several programme pages give details. The School of Business Studies houses the departments of Accounting, Business Administration, and Banking and Finance, and its Accounting page says the B.Sc. (Hons) Accounting is a four-year programme for UTME candidates and three years for Direct Entry candidates. The School of Humanities page describes a B.A. (Hons) English/Literature programme with the same durations. The School of Social Sciences page describes a B.Sc. Political Science programme.",
+    "The School of Science and Technology page describes the Computer Science programme, and the School of Law page describes the Law programme. The pages for the School of Science and Technology and the School of Allied Health Sciences also contain unedited template filler text (Latin placeholder paragraphs), which we ignored; the Allied Health page mentions a BNSc (nursing) programme outcome list. A notice of 30 October 2026 refers to admission into Nursing and Law programmes for 2026/2027.",
+    "Wikipedia lists programmes that include Accounting/Finance, Banking/Finance, Business Administration, Economics, Computer Science, Information Science and Media Studies, Philosophy, History and Diplomatic Studies, English Language/Literature, Marketing, Psychology, Mass Communication, International Relations, Sociology, Law, Nursing Science, Public Health, Medical Laboratory Science and Political Science. That list is from an older version of the article, so confirm any programme with the university."
+   ],
+   "items": [
+    {
+     "name": "School of Business Studies",
+     "detail": "Departments of Accounting, Business Administration, and Banking and Finance, according to the university; established in 2015."
+    },
+    {
+     "name": "School of Humanities",
+     "detail": "B.A. (Hons) English/Literature is described on its page."
+    },
+    {
+     "name": "School of Social Sciences",
+     "detail": "B.Sc. Political Science is described on its page."
+    },
+    {
+     "name": "School of Science and Technology",
+     "detail": "Computer Science is described on its page."
+    },
+    {
+     "name": "School of Law",
+     "detail": "A Law programme is described on its page, and a notice of 30 October 2026 refers to Law admissions."
+    },
+    {
+     "name": "School of Allied Health Sciences",
+     "detail": "Nursing is referred to on its page and in the notice of 30 October 2026."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: Schools / Faculties page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/"
+    },
+    {
+     "title": "Christopher University: School of Business Studies page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/school-of-business-studies/"
+    },
+    {
+     "title": "Christopher University: School of Humanities page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/school-of-humanities/"
+    },
+    {
+     "title": "Christopher University: School of Social Sciences page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/school-of-social-sciences/"
+    },
+    {
+     "title": "Christopher University: School of Science and Technology page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/school-of-science-and-technology/"
+    },
+    {
+     "title": "Christopher University: School of Law page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/school-of-law/"
+    },
+    {
+     "title": "Christopher University: Notice on Law and Nursing Science programme admission (post of 30 October 2026)",
+     "url": "https://christopheruniversity.edu.ng/notice-on-law-and-nursing-science-programme-admission/"
+    },
+    {
+     "title": "Wikipedia: Christopher University",
+     "url": "https://en.wikipedia.org/wiki/Christopher_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Admission Requirement page, which was headed Applications now open for 2026/2027 when we retrieved it, says candidates must have sat the most recent UTME and have at least five credit passes in relevant subjects in SSCE, GCE, O Level, NECO, NABTEB or equivalent, in not more than two sittings, including English and Mathematics and three other relevant subjects. Candidates who did not choose the university in UTME registration can change institution at a JAMB-approved CBT centre. The page lists a registration fee of 25,000 naira, which it says is non-refundable, and names designated bank accounts, which we do not reproduce.",
+    "For Direct Entry, the page says candidates need the O Level credits plus a recognised National Diploma with Upper Credit, an NCE, or IJMB or JUPEB passes. Transfers from any NUC-accredited university are allowed with a CGPA of at least 1.50 on a 5.00 scale. The page says candidates may apply with awaiting O Level results, provided the results are uploaded to the portal and JAMB CAPS before final screening ends, and that applicants should check the JAMB admission portal for their status. We did not find a published cut-off mark."
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: Admission Requirement page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/admission-requirement/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "School fees",
+   "paragraphs": [
+    "The Payment Tuition page is headed Fee Schedule for 2026/2027 Session and says fees are structured by school, with all fees payable in two instalments, 60 percent at the start and 40 percent afterwards. It also lists a lab coat for science programmes as a separate item. The amounts did not load in the text we retrieved, so we give no tuition figure.",
+    "The admission page's frequently asked questions say fees can be split, with 60 percent paid at the beginning of the first semester and 40 percent before the second-semester examinations. A notice of 30 October 2026 told candidates offered admission into Nursing and Law for 2026/2027 to pay 60 percent of their school fees on or before Monday 2 November 2026 or risk having the place given to others. Ask the Bursary in writing for the current figures for your programme."
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: Payment Tuition page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/payment-tuition/"
+    },
+    {
+     "title": "Christopher University: Admission Requirement page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/admission-requirement/"
+    },
+    {
+     "title": "Christopher University: Notice on Law and Nursing Science programme admission (post of 30 October 2026)",
+     "url": "https://christopheruniversity.edu.ng/notice-on-law-and-nursing-science-programme-admission/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The Admission page says the university is fully residential and that on-campus accommodation is compulsory for undergraduates, in what it calls hostel facilities provided for all undergraduate students. The Students page lists, in the university's own words, a library with individual study carrels, laboratories in physics, chemistry, biology and computer science, basketball and volleyball courts, a football pitch and indoor recreation, an auditorium used for matriculations and guest lectures, a cafeteria, academic advisers, a counselling service, a 24-hour on-campus clinic, and career services including mock interviews and internship placement support.",
+    "The Schools page adds access to recreational facilities, including a football stadium, basketball and lawn tennis courts and indoor sports. These are the university's descriptions and we have not inspected them. We did not find the number of hostels or their cost.",
+    "A news report describes a final-year law student, Samuel Arua, scoring 100 percent in the 2026 Professional Qualification Examination of the Nigerian Institute of Chartered Arbitrators, finishing first among 989 candidates, with nine other law students earning distinctions, under an arrangement that lets 400- and 500-level law students sit the examination early. The report quotes the university's motto as Linking Theory with Practice."
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: Admission Requirement page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/admission-requirement/"
+    },
+    {
+     "title": "Christopher University: Students page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/students/"
+    },
+    {
+     "title": "Christopher University: Schools / Faculties page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/schools-faculties/"
+    },
+    {
+     "title": "Edugist: Christopher University law student emerges Nigeria's best arbitration candidate (news site, 2026)",
+     "url": "https://edugist.org/law-student-emerges-nigerias-best/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no published list of notable graduates that we could check, so we name none. A graduate who wants to be listed can send a correction with a source we can check through the Contact page."
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: official home page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor named in a 2026 news report is Professor Ngozika Mbajiorgu. Edugist, citing a statement published on the university's website that PUNCH Online saw, quotes her describing the arbitration examination results as a major milestone for the institution. The report is undated in the text we retrieved but refers to the 2026 examination, so it is within the last twelve months.",
+    "A web search showed pages on the university's own site announcing a new Vice-Chancellor, but those pages returned an error when we tried to open them, so we could not read the announcement or confirm the date of her appointment. Wikipedia's article quotes an earlier Vice-Chancellor, Professor Olatunji Oyelana, which shows that the post has changed hands.",
+    "Our database lists Professor Ngozika Marian Mbajiorgu, which matches the news report. We found no official page naming a Registrar that we could read, so we name none."
+   ],
+   "sources": [
+    {
+     "title": "Edugist: Christopher University law student emerges Nigeria's best arbitration candidate (news site, 2026)",
+     "url": "https://edugist.org/law-student-emerges-nigerias-best/"
+    },
+    {
+     "title": "Wikipedia: Christopher University",
+     "url": "https://en.wikipedia.org/wiki/Christopher_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Mowe and Ogun State",
+   "paragraphs": [
+    "The campus is at Mowe on the Lagos-Ibadan Expressway, at kilometre 34 according to the university's address. Wikipedia's article on Obafemi Owode lists Mowe among the towns of Obafemi Owode Local Government Area, alongside Adigbe, Oba, Kobape, Obafemi, Ogunmakin, Ajebo, Owode, Ibafo, Iro and Mokoloki. It says the Local Government has its headquarters at Owode Egba, an area of 1,410 square kilometres and a population of 228,851 at the 2006 census, with an estimate of 399,800 in 2022. (A search for the Wikipedia article called Mowe leads to an unrelated page about a bird, so this profile does not use it.)",
+    "The article says the Local Government was created through Edict No. 9 of 1976 and that before that the area was administered by the Oba Provincial Authority, the Owode District Council and the Obafemi District Council. It says the area is bounded to the north by Odeda Local Government and Oyo State, to the east by Sagamu and Ikenne, and to the south by Ifo and Lagos State, and that it has about 1,204 towns and villages on 104,787 hectares of largely agricultural land. People are mostly Egba, so Yoruba with the Egba dialect is the common language, and the traditional institution is mostly governed by baales, with towns such as Iro, Ibafo, Ofada and Mokoloki also named in the article.",
+    "On local life, the article mentions Ogodo, Egungun and Bolojo dances, and describes the area as generally regarded as the land of Ofada rice, with cassava, rice, cocoyam, plantain, maize and vegetables as major food crops and palm produce and cocoa as the main cash crops. It lists markets at Siun, Ogunmakin, Obafemi, Mokoloki, Mowe, Ibafo and Owode, and hotels including the Owode Motel and the Don-Emilia Royal Hotel at Mowe-Ibafo. On roads, it lists the Lagos-Ibadan Expressway, the Abeokuta-Sagamu road and the Sagamu-Papalanto road among federal roads, and the Ofada-Mowe road among state roads.",
+    "Ogun State, says Wikipedia, is in south-western Nigeria, bordered by Lagos State and the Bight of Benin to the south, Ondo State to the east, Oyo and Osun to the north, and the Republic of Benin to the west. Its capital and largest city is Abeokuta and it has 20 local government areas. It is the 24th largest state by area but among the top fifteen by population, with an estimated 6.4 million people in 2020. The state was created in 1976 and the Yoruba, particularly the Awori, Egba, Ijebu and Yewa, are the largest group, with a Christian majority and a significant Muslim minority.",
+    "On geography, the Ogun State article says the state lies mainly in the tropical Nigerian lowland forests ecoregion, with parts of the north in a forest-savanna mosaic and some of the coastal south in the mangrove ecoregion, and that the Ogun and Yewa rivers are the major waterways. For health services in Obafemi Owode, the Local Government article lists 22 health clinics and 12 health posts, with 4 medical doctors and 46 para-medical staff, though it does not date those figures, so treat them as indicative only.",
+    "The article describes Ogun as a major industrial hub, especially along the Lagos-Ibadan Expressway corridor, where the university stands, with agriculture important in rural areas for cassava, cocoa, maize and Ofada rice. On history, it says that in the late nineteenth century British expeditions took control of the area, that Abeokuta became a major centre of missionary activity and education, and that in the 1930s Ogun was a centre of the Nigerian women's movement under Funmilayo Ransome-Kuti. It also says the state has the eighth highest GDP in Nigeria and mid-range human development."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Obafemi Owode",
+     "url": "https://en.wikipedia.org/wiki/Obafemi_Owode"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    },
+    {
+     "title": "Christopher University: official home page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's address is KM 34 Lagos-Ibadan Expressway, Ibokun Aro, Mowe, Ogun State. We could not read a page with directions, shuttle times or fares, so we give none. Wikipedia lists the Lagos-Ibadan Expressway among the federal roads through Obafemi Owode Local Government Area and the Ofada-Mowe road among the state roads. Ask the university and a transport operator for the current route and journey times."
+   ],
+   "sources": [
+    {
+     "title": "Christopher University: official home page (retrieved December 2026)",
+     "url": "https://christopheruniversity.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Obafemi Owode",
+     "url": "https://en.wikipedia.org/wiki/Obafemi_Owode"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Christopher University?",
+   "a": "At Mowe, Ogun State, at KM 34 on the Lagos-Ibadan Expressway, according to the university's address."
+  },
+  {
+   "q": "Is Christopher University private?",
+   "a": "Yes. Wikipedia describes it as a private university founded in 2015 and recognised by the NUC."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Ngozika Mbajiorgu, named in a 2026 news report by Edugist; we could not read the university's own announcement."
+  },
+  {
+   "q": "How many schools does it have?",
+   "a": "Six: Business Studies, Humanities, Social Sciences, Science and Technology, Law, and Allied Health Sciences."
+  },
+  {
+   "q": "How long is the Accounting degree?",
+   "a": "Four years for UTME candidates and three years for Direct Entry candidates, according to the university's Accounting page."
+  },
+  {
+   "q": "What is the registration fee?",
+   "a": "25,000 naira, described as non-refundable, on the university's Admission Requirement page."
+  },
+  {
+   "q": "Can fees be paid in instalments?",
+   "a": "Yes. The university says 60 percent is paid at the start of the first semester and 40 percent before second-semester examinations."
+  },
+  {
+   "q": "Is accommodation compulsory?",
+   "a": "Yes. The university says it is fully residential and provides hostels for all undergraduates."
+  },
+  {
+   "q": "Does it accept transfer students?",
+   "a": "Yes, from NUC-accredited universities with a CGPA of at least 1.50 on a 5.00 scale, according to the admission page."
+  },
+  {
+   "q": "What do Direct Entry candidates need?",
+   "a": "Five O Level credits plus an ND with Upper Credit, an NCE, or IJMB or JUPEB passes."
+  },
+  {
+   "q": "How much is tuition?",
+   "a": "The fee schedule page did not show amounts in the text we retrieved, so we give no figure."
+  },
+  {
+   "q": "What is the university's motto?",
+   "a": "Linking Theory with Practice, according to a news report quoting the Vice-Chancellor."
+  },
+  {
+   "q": "Which local government is Mowe in?",
+   "a": "Wikipedia lists Mowe among the towns of Obafemi Owode Local Government Area, Ogun State."
+  },
+  {
+   "q": "When was Ogun State created?",
+   "a": "1976, according to Wikipedia; its capital is Abeokuta."
+  }
+ ]
+}
