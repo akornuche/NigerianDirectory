@@ -7,6 +7,8 @@ import { GONE_SLUGS } from '@/lib/goneSlugs';
  * 1. 410 Gone for profiles of records removed for good (see lib/goneSlugs.ts)
  * 2. 301 from old /schools/* URLs to /education/schools/*
  * 3. 301 from /states to the state list on the universities page
+ * 4. noindex for /contact URLs that carry a query string (?school=..., ?subject=...):
+ *    they are the same form as /contact/, which stays indexable.
  */
 
 // /education/{schools|universities}/{state}/{locality}/{slug}/... or the
@@ -52,6 +54,14 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, { status: 301 });
   }
 
+  // The listing pages link to /contact/?school=<slug> and ?subject=report_error.
+  // Each is the same form, so keep every variant out of the index.
+  if ((pathname === '/contact' || pathname === '/contact/') && request.nextUrl.search) {
+    const response = NextResponse.next();
+    response.headers.set('x-robots-tag', 'noindex, follow');
+    return response;
+  }
+
   return NextResponse.next();
 }
 
@@ -61,6 +71,8 @@ export const config = {
     '/schools/:path*',
     '/states',
     '/states/',
+    '/contact',
+    '/contact/',
     // Record profiles (and their sub-pages), for the 410 check only.
     '/education/schools/:state/:locality/:slug/:rest*',
     '/education/universities/:state/:locality/:slug/:rest*',
