@@ -5,8 +5,36 @@ import { toSlugSegment } from '@/lib/slug';
 import { verticals } from '@/config/verticals';
 import AdBanner from '@/components/ads/AdBanner';
 
+const SITE = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
+
 export const metadata: Metadata = {
+  title: { absolute: 'Nigerian Directory: Universities and Secondary Schools in Nigeria' },
+  description:
+    'A directory of Nigerian universities and secondary schools across the 36 states and the FCT. Each page gives history, location and admission information with its sources.',
   alternates: { canonical: '/' },
+};
+
+// Site-level structured data: who publishes the directory and what the site is.
+const siteLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE}/#organization`,
+      name: 'Nigerian Directory',
+      url: `${SITE}/`,
+      logo: { '@type': 'ImageObject', url: `${SITE}/naijadir-mark.png` },
+      areaServed: { '@type': 'Country', name: 'Nigeria' },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE}/#website`,
+      name: 'Nigerian Directory',
+      url: `${SITE}/`,
+      inLanguage: 'en-NG',
+      publisher: { '@id': `${SITE}/#organization` },
+    },
+  ],
 };
 
 type StateCount = { state: string; schools: string; universities: string };
@@ -92,6 +120,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLd) }} />
       {/* ── Hero: the overprint sheet. The head hangs from column 1 and runs
              onto a green field that starts on column 8; where it crosses,
              its letters print in paper. ───────────────────────────────── */}
@@ -379,6 +408,33 @@ export default async function HomePage() {
             <Link href="/advertise/" className="btn-secondary">
               Advertise with us
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── How a record is checked ─────────────────────────────────── */}
+      <section className="border-t border-rule py-20 lg:py-28">
+        <div className="shell grid grid-cols-1 gap-x-8 gap-y-8 lg:grid-cols-12">
+          <h2 className="text-5xl lg:col-span-4 lg:text-[3.25rem]">How a record is checked</h2>
+          <div className="space-y-5 text-lg text-ink-2 lg:col-span-7 lg:col-start-6">
+            <p>
+              A university or school is listed only after its existence is confirmed against an
+              independent source, such as the regulator&apos;s published list, the institution&apos;s own
+              website or a published reference work. Records that cannot be confirmed are not
+              published.
+            </p>
+            <p>
+              The longer profile pages cite the pages their facts came from, under each section.
+              Where a fact could not be verified, such as a current head, a fee schedule or a
+              hostel count, the page says so and does not estimate it.
+            </p>
+            <p>
+              To report a mistake, send the correction with your source through the{' '}
+              <Link href="/contact/" className="underline">contact page</Link>. To look for an
+              institution, start from the{' '}
+              <Link href="/education/universities/" className="underline">universities list</Link> or
+              the <Link href="/education/schools/" className="underline">secondary schools list</Link>.
+            </p>
           </div>
         </div>
       </section>
