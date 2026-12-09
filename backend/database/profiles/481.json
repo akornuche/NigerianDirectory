@@ -1,0 +1,412 @@
+{
+ "id": 481,
+ "kind": "university",
+ "name": "Minaret University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Minaret University at a glance",
+   "paragraphs": [
+    "Minaret University is a private, faith-based university at Ikirun, in Ifelodun Local Government Area of Osun State. It is owned by the Ahmadiyya Muslim Jama'at of Nigeria. The Tribune and Voice of Nigeria describe it as the first university established by the Ahmadiyya Muslim Community worldwide, and the Vice-Chancellor repeated that description in a keynote address on 1 October 2026. The university's own site says it is committed to entrepreneurial and pragmatic education through hands-on training and a work-study approach, and that it is open to people of all faiths.",
+    "The National Universities Commission (NUC) handed provisional licences to 11 new private universities on 30 April 2025, and Minaret University was one of them. A letter from the NUC dated 4 November 2025 then approved it to begin academic activities, according to a report quoting its pioneer Dean of Science and Computing. The first students were matriculated on 30 April 2026. The registrar's statement, reported by Leadership, counted 12 students in that pioneer intake.",
+    "The university teaches in two faculties, Science and Computing and Management and Social Sciences, and lists nine undergraduate programmes: Computer Science, Cyber Security, Data Science and Information Technology in the first, and Accounting, Economics, Business Administration, Marketing, and Logistics and Supply Chain Management in the second. Its motto is Seeking Knowledge for the Benefit of Humanity. The postal address is P.M.B. 5206, along Ikirun/Osogbo Road, Ikirun.",
+    "The home page carries a block of statistics that cannot be right for a university that matriculated its first 12 students in April 2026: it shows 2024 as the year founded and also 9,000 students in 2022, 1,500 staff and 300,000 alumni. Several programme pages are template text from another institution, with a different name and a foreign address. We treat that block and those pages as placeholders and do not use them."
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: home page (retrieved December 2026)",
+     "url": "https://minaretuniversity.edu.ng/"
+    },
+    {
+     "title": "Minaret University: The University page",
+     "url": "https://minaretuniversity.edu.ng/the-university/"
+    },
+    {
+     "title": "Tribune Online: Minaret, extending the frontiers of faith-based private universities in Nigeria",
+     "url": "https://tribuneonlineng.com/minaret-extending-the-frontiers-of-faith-based-private-universities-in-nigeria"
+    },
+    {
+     "title": "Voice of Nigeria: The making of Minaret University, Ikirun",
+     "url": "https://von.gov.ng/the-making-of-minaret-university-ikirun/"
+    },
+    {
+     "title": "Ahmadiyya Muslim Jama'at Nigeria: Minaret University secures official recognition as NUC grants operational licence",
+     "url": "https://ahmadiyya.ng/minaret-university-secures-official-recognition-as-nuc-grants-operational-license/"
+    },
+    {
+     "title": "Boldscholar News: NUC approves commencement of academic activities for Minaret University (6 November 2025)",
+     "url": "https://boldscholarnews.com/nuc-approves-commencement-of-academic-activities-for-minaret-university"
+    },
+    {
+     "title": "Leadership: Minaret Varsity Matriculates 12 Pioneer Students",
+     "url": "https://leadership.ng/minaret-varsity-matriculates-12-pioneer-students/"
+    },
+    {
+     "title": "Minaret University: Vice-Chancellor's keynote at the MKAN Academic Seminar (4 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/prof-abdur-rahman-abdullah-calls-for-universities-to-move-from-scholarship-to-societal-impact/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The accounts of how the idea began differ slightly. Voice of Nigeria says the Nigerian Jama'at proposed an international university at its Annual Majlis Shoora in 2013 and that the Worldwide Head of the Ahmadiyya Muslim Community, Hazrat Mirza Masroor Ahmad, blessed the plan. The Tribune says the idea was proposed in 2016 by the Ibadan circuit at the annual Shoora and was carried to the worldwide head by the then national Amir, Professor Mashuud Adenrele Fasola, at the UK Jalsa Salana. We report both dates as the sources give them.",
+    "Voice of Nigeria says the name Minaret International University was approved by the worldwide head on 31 March 2017 and that the university's foundation was registered with the Corporate Affairs Commission in Abuja. Several communities, including Ilaro, Yewa, Agbonbiti, Ile-Ife and Ikirun, pressed for the university, according to the Tribune. Ikirun and Agbonbiti each offered 500 acres. Ikirun was preferred for its access, with the Osogbo-Ikirun expressway and the railway corridor named, while Agbonbiti in Ile-Ife was designated for agricultural and farm settlement projects as a satellite site.",
+    "The foundation-laying ceremony took place in Ikirun on 9 March 2021, attended by the then Osun State Governor Adegboyega Oyetola, according to Voice of Nigeria. The Tribune credits three governors with the take-off: Rauf Aregbesola for the land documentation, Oyetola for allocating Akinorun Grammar School, Ikirun, as a temporary site, and the incumbent, Ademola Adeleke, for completing administrative processes. It also credits the late Akirun of Ikirun, Oba Abdul Rauf Olawale Adedeji II, with helping secure government support.",
+    "President Bola Tinubu approved the establishment of Minaret University and ten other private universities on 3 March 2025. The 30 April 2025 licence ceremony was held at the Idris Abdulkadir Auditorium in Maitama, Abuja. The Ahmadiyya Jama'at's account says the licences were provisional and that each new university would be paired with an older one for mentoring. Voice of Nigeria says the university passed thirteen evaluation stages with the NUC.",
+    "The inauguration was announced for Thursday 5 February 2026 at the temporary campus in Ikirun, to be led by the Ooni of Ife, the Sultan of Sokoto and Governor Adeleke, with the pioneer Vice-Chancellor formally presented. We have not read a report of the event itself, so we state it as scheduled. The maiden matriculation of 30 April 2026 is the first dated event we found that is reported after the fact."
+   ],
+   "sources": [
+    {
+     "title": "Voice of Nigeria: The making of Minaret University, Ikirun",
+     "url": "https://von.gov.ng/the-making-of-minaret-university-ikirun/"
+    },
+    {
+     "title": "Tribune Online: Minaret, extending the frontiers of faith-based private universities in Nigeria",
+     "url": "https://tribuneonlineng.com/minaret-extending-the-frontiers-of-faith-based-private-universities-in-nigeria"
+    },
+    {
+     "title": "Ahmadiyya Muslim Jama'at Nigeria: Minaret University secures official recognition as NUC grants operational licence",
+     "url": "https://ahmadiyya.ng/minaret-university-secures-official-recognition-as-nuc-grants-operational-license/"
+    },
+    {
+     "title": "Newstrends: Ooni, Sultan, Governor Adeleke to flag off Minaret University in Osun State",
+     "url": "https://newstrends.ng/ooni-sultan-governor-adeleke-flag-off-minaret-university-in-osun-state/"
+    },
+    {
+     "title": "Leadership: Minaret Varsity Matriculates 12 Pioneer Students",
+     "url": "https://leadership.ng/minaret-varsity-matriculates-12-pioneer-students/"
+    },
+    {
+     "title": "Boldscholar News: NUC approves commencement of academic activities for Minaret University (6 November 2025)",
+     "url": "https://boldscholarnews.com/nuc-approves-commencement-of-academic-activities-for-minaret-university"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's menus and the 2025/26 fee schedule list two faculties. The Faculty of Science and Computing has a Department of Computing, and the Faculty of Management and Social Sciences has a Department of Accounting and Economics and a Department of Business Administration, Management and Marketing. The pioneer Dean of Science and Computing is named in a November 2025 report as Prof. Sir Bashiru Aremu.",
+    "Computer Science, Cyber Security, Data Science and Information Technology are priced in the fee schedule, as are Accounting, Economics, Business Administration, Marketing, and Logistics and Supply Chain Management. The first matriculation covered Computer Science, Information Technology, Cyber Security and Accounting, so those are the programmes known to have enrolled students so far.",
+    "Descriptions of the plan differ. The home page says the university begins with 15 academic programmes and will launch with two faculties, giving the second as Arts, Management and Social Sciences, while its menus say Management and Social Sciences. A Tribune report published before the launch said the university would start with three faculties: Humanities, Sciences and Education. We therefore rely on the menus and the fee schedule, which agree with each other.",
+    "The University page says the university offers undergraduate and postgraduate programmes, and the site has menu entries for postgraduate admissions, pre-degree and part-time programmes. Those pages had no readable content when we looked, so we cannot say what is on offer beyond the nine undergraduate programmes."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Science and Computing",
+     "detail": "Computer Science, Cyber Security, Data Science and Information Technology; Department of Computing."
+    },
+    {
+     "name": "Faculty of Management and Social Sciences",
+     "detail": "Accounting, Economics, Business Administration, Marketing, and Logistics and Supply Chain Management; Department of Accounting and Economics, and Department of Business Administration, Management and Marketing."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: The University page",
+     "url": "https://minaretuniversity.edu.ng/the-university/"
+    },
+    {
+     "title": "Minaret University: home page (retrieved December 2026)",
+     "url": "https://minaretuniversity.edu.ng/"
+    },
+    {
+     "title": "Minaret University: School Fees 2025/26 page",
+     "url": "https://minaretuniversity.edu.ng/school-fees-2025-26/"
+    },
+    {
+     "title": "Boldscholar News: NUC approves commencement of academic activities for Minaret University (6 November 2025)",
+     "url": "https://boldscholarnews.com/nuc-approves-commencement-of-academic-activities-for-minaret-university"
+    },
+    {
+     "title": "Tribune Online: Minaret, extending the frontiers of faith-based private universities in Nigeria",
+     "url": "https://tribuneonlineng.com/minaret-extending-the-frontiers-of-faith-based-private-universities-in-nigeria"
+    },
+    {
+     "title": "Leadership: Minaret Varsity Matriculates 12 Pioneer Students",
+     "url": "https://leadership.ng/minaret-varsity-matriculates-12-pioneer-students/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The home page gives the minimum UTME score as 150, with five O'Level credits (WAEC, NECO or NABTEB) in relevant subjects and an appropriate JAMB subject combination. It says applicants select a programme, create an applicant profile, fill in the application form, pay the application fee, submit and then track their admission status on the admissions portal. We found no published application fee or Direct Entry requirements.",
+    "A statement from the Office of the Registrar on 17 October 2026 set Saturday 28 November 2026 as the resumption date for fresh students admitted for 2026/2027, and listed the registration steps. Students first go to the Student Affairs Unit with a Hostel Allocation Slip, then to the Admission Office for verification, then to the Faculty Office, and finally to their department for documentation and an academic briefing.",
+    "At the Admission Office, students need the 2026 JAMB UTME result slip or evidence of JAMB Direct Entry, the JAMB admission letter, the university's admission letter, a printout of their O'Level results, a completed Entrance Screening Form and evidence of payment of all applicable fees. The notice also asks for a birth certificate or declaration of age, a certificate of local government of origin, and a letter of attestation from a senior public officer, a clergy or a legal practitioner. The Admissions Office number given is 07034831449.",
+    "The university also lists a foreign students section with an application form and international admission requirements. Those pages were blank when we read them, so we do not describe the requirements."
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: home page (retrieved December 2026)",
+     "url": "https://minaretuniversity.edu.ng/"
+    },
+    {
+     "title": "Minaret University: resumption and registration guidelines for fresh students, 2026/2027 (17 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-ikirun-announces-resumption-and-registration-guidelines-for-fresh-students-2026-2027-session/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The only published fee schedule we found is for the 2025/26 session. Computer Science, Data Science, Cyber Security and Information Technology cost ₦550,000 for the session if paid in full. Accounting, Economics, Business Administration, Marketing, and Logistics and Supply Chain Management cost ₦500,000.",
+    "Part payment is allowed. For the ₦550,000 programmes, 40 per cent (₦220,000) is paid at registration and 60 per cent (₦330,000) on resumption for the second semester. For the ₦500,000 programmes the instalments are ₦200,000 and ₦300,000. The schedule is headed Tuition, and we did not find hostel, acceptance, application or other charges on it.",
+    "We could not find a 2026/2027 schedule, so the amounts above may have changed. The 2026/2027 registration guidelines ask for evidence of payment for bed space and of all applicable fees but do not state the amounts. Confirm current charges with the Bursary before paying, and pay only through the official student payment portal named on the site."
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: School Fees 2025/26 page",
+     "url": "https://minaretuniversity.edu.ng/school-fees-2025-26/"
+    },
+    {
+     "title": "Minaret University: resumption and registration guidelines for fresh students, 2026/2027 (17 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-ikirun-announces-resumption-and-registration-guidelines-for-fresh-students-2026-2027-session/"
+    },
+    {
+     "title": "Minaret University: home page (retrieved December 2026)",
+     "url": "https://minaretuniversity.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university is operating from a temporary site while the permanent campus is developed. The Tribune says Akinorun Grammar School, Ikirun, was allocated as the temporary take-off site, and the permanent site is on 500 acres beside the Federal Government College, Ikirun, according to Voice of Nigeria. The home page says the university is developing commercial farms, a four-storey Senate Building and a 2,000-seat library, and plans future campuses in the Ife Kingdom and Ogun State.",
+    "Students are housed in hostels: the registration guidelines tell fresh students to present a Hostel Allocation Slip and a completed Hostel Admittance Form, downloaded from the portal, together with evidence of payment for bed space, to the Hostel Preceptor or Preceptress. We found no published hostel capacity or room fees.",
+    "The site's menus list a Students' Affairs Division, a Directorate of Sports, a Career Services and Linkages Unit and a Library, but the pages were empty when we read them. The NESSCO Foundation donated 100 laptops, received on 29 May 2026 at the Ahmadiyya headquarters in Ojokoro, Lagos, which the university says will support teaching, learning and research.",
+    "Faith is part of campus life. A report of 25 September 2026 describes the Chancellor and the Pro-Chancellor leading Friday prayers with staff and students. The Vice-Chancellor says the university is open to people of all faiths and emphasises honesty, integrity, service and respect for others. The home page describes the philosophy as combining academic excellence, tolerance, inclusivity and cultural respect with practical skills."
+   ],
+   "sources": [
+    {
+     "title": "Tribune Online: Minaret, extending the frontiers of faith-based private universities in Nigeria",
+     "url": "https://tribuneonlineng.com/minaret-extending-the-frontiers-of-faith-based-private-universities-in-nigeria"
+    },
+    {
+     "title": "Voice of Nigeria: The making of Minaret University, Ikirun",
+     "url": "https://von.gov.ng/the-making-of-minaret-university-ikirun/"
+    },
+    {
+     "title": "Minaret University: home page (retrieved December 2026)",
+     "url": "https://minaretuniversity.edu.ng/"
+    },
+    {
+     "title": "Minaret University: resumption and registration guidelines for fresh students, 2026/2027 (17 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-ikirun-announces-resumption-and-registration-guidelines-for-fresh-students-2026-2027-session/"
+    },
+    {
+     "title": "Minaret University: 100 laptops donated by the NESSCO Foundation (29 September 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-foundation-receives-100-laptops/"
+    },
+    {
+     "title": "Minaret University: Chancellor and Pro-Chancellor visit the campus (30 September 2026)",
+     "url": "https://minaretuniversity.edu.ng/amir-and-chancellor-leads-jumuah-prayer-at-minaret-university-ikirun/"
+    },
+    {
+     "title": "Minaret University: Vice-Chancellor's keynote at the MKAN Academic Seminar (4 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/prof-abdur-rahman-abdullah-calls-for-universities-to-move-from-scholarship-to-societal-impact/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The university has no graduates yet. Its first students matriculated on 30 April 2026, and a first degree takes several years, so there are no alumni to name. The home page figure of 300,000 alumni is template text and we do not use it.",
+    "The people the sources name are officers and founders. They include the Chancellor, who is also the Amir of the Ahmadiyya Muslim Jama'at Nigeria, the Pro-Chancellor, the pioneer Vice-Chancellor, the pioneer Bursar and the pioneer Dean of Science and Computing."
+   ],
+   "items": [
+    {
+     "name": "Prof. Abdur-Rahman Oladele Abdullah",
+     "detail": "Pioneer Vice-Chancellor; Professor of Animal Breeding, Quantitative Genetics and Biometrics, previously at Babcock University."
+    },
+    {
+     "name": "Alhaji (Barr.) Abdul Azeez Alatoye Folorunso",
+     "detail": "Chancellor and Amir of the Ahmadiyya Muslim Jama'at, Nigeria, per the university's report of 25 September 2026."
+    },
+    {
+     "name": "Alhaji Hassan Adebayo Sunmonu",
+     "detail": "Pro-Chancellor, per the same report."
+    },
+    {
+     "name": "Mr Wahab Oloyede Azeez",
+     "detail": "Pioneer Bursar, formerly Deputy Bursar at the Federal University of Agriculture, Abeokuta."
+    },
+    {
+     "name": "Prof. Sir Bashiru Aremu",
+     "detail": "Pioneer Dean of the Faculty of Science and Computing, per a November 2025 report."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: Chancellor and Pro-Chancellor visit the campus (30 September 2026)",
+     "url": "https://minaretuniversity.edu.ng/amir-and-chancellor-leads-jumuah-prayer-at-minaret-university-ikirun/"
+    },
+    {
+     "title": "MySchoolNews: FUNAAB Deputy Bursar appointed pioneer Bursar of Minaret University, Ikirun",
+     "url": "https://myschoolnews.ng/funaab-deputy-bursar-appointed-pioneer-bursar-of-minaret-university-ikirun"
+    },
+    {
+     "title": "Boldscholar News: NUC approves commencement of academic activities for Minaret University (6 November 2025)",
+     "url": "https://boldscholarnews.com/nuc-approves-commencement-of-academic-activities-for-minaret-university"
+    },
+    {
+     "title": "Minaret University: Vice-Chancellor's profile page",
+     "url": "https://minaretuniversity.edu.ng/vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor and principal officers",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Abdur-Rahman Oladele Abdullah, the pioneer holder of the office. The university's news items of 29 September and 4 October 2026 name him, so a source dated within the last twelve months confirms him. His profile page says he was born on 11 November 1967, studied animal science at the University of Ibadan (B.Sc. 1991, M.Sc. 1994, Ph.D. 2004) and joined Babcock University in 2005, becoming a full professor in January 2013 and pioneer Head of Animal Science there from 2012 to 2016.",
+    "The same page says he has served on the National Majlis Amila of the Ahmadiyya Muslim Jama'at of Nigeria as Zira'at (Agriculture) Secretary and sat on the planning and steering committees for the university from January 2017 until his appointment. News reports spell his name Abdul Rahman Abdullah, and we use the spelling on the university's own site.",
+    "The Registrar named in the matriculation report is Mr Oluyide Olu-Lawal, and the October 2026 notice came from the Office of the Registrar. The pioneer Bursar is Mr Wahab Oloyede Azeez. The Chancellor is Alhaji Abdul Azeez Alatoye, who is also the Amir, and the Pro-Chancellor is Alhaji Hassan Adebayo Sunmonu. Our directory record has no head listed, and we recommend adding the Vice-Chancellor's name."
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: Vice-Chancellor's profile page",
+     "url": "https://minaretuniversity.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "Minaret University: Vice-Chancellor's keynote at the MKAN Academic Seminar (4 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/prof-abdur-rahman-abdullah-calls-for-universities-to-move-from-scholarship-to-societal-impact/"
+    },
+    {
+     "title": "Minaret University: 100 laptops donated by the NESSCO Foundation (29 September 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-foundation-receives-100-laptops/"
+    },
+    {
+     "title": "Leadership: Minaret Varsity Matriculates 12 Pioneer Students",
+     "url": "https://leadership.ng/minaret-varsity-matriculates-12-pioneer-students/"
+    },
+    {
+     "title": "Minaret University: Chancellor and Pro-Chancellor visit the campus (30 September 2026)",
+     "url": "https://minaretuniversity.edu.ng/amir-and-chancellor-leads-jumuah-prayer-at-minaret-university-ikirun/"
+    },
+    {
+     "title": "MySchoolNews: FUNAAB Deputy Bursar appointed pioneer Bursar of Minaret University, Ikirun",
+     "url": "https://myschoolnews.ng/funaab-deputy-bursar-appointed-pioneer-bursar-of-minaret-university-ikirun"
+    },
+    {
+     "title": "Minaret University: resumption and registration guidelines for fresh students, 2026/2027 (17 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-ikirun-announces-resumption-and-registration-guidelines-for-fresh-students-2026-2027-session/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ikirun and Osun State",
+   "paragraphs": [
+    "Minaret University is in Ikirun, which Wikipedia describes as a town in Osun State and the headquarters of the Ifelodun Local Government Area. The same article says Ikirun is bordered by Inisa to the north, Osogbo to the south, Iragbiji to the east and Eko-Ende to the west. It lies in a valley between two hills, Obagun to the north and Aafo to the south, with the Alaroka and Idi-olo mountains to the east.",
+    "According to the article, the town was founded by Akinorun, from whom the name Ikirun derives, and Akinorun's sons Akinbiyi and Akinyemi ruled it after him. The article says the wet season is warm, oppressive and overcast and the dry season hot and muggy, with temperatures typically between 64 and 91 degrees Fahrenheit. March is the hottest month, with an average high of 90 and a low of 72, and August is the coolest, with a high of 81 and a low of 69.",
+    "Wikipedia lists the Federal Government College, Ikirun, Akinorun Grammar School and African Church Grammar School among the schools in the town, and Voice of Nigeria says the university's permanent site is next to the Federal Government College and a police post. The Wikipedia article also describes Ikirun's Egugun festival, a seven-day masquerade festival held each May, and the Ikirun day festival, first held on 18 April 1992, which brings home people who live elsewhere. The late Akirun of Ikirun, Oba Abdul Rauf Olawale Adedeji II, is credited by the Tribune with helping win government support for the university.",
+    "Voice of Nigeria says Ikirun was chosen after several locations were considered because of its strategic position, four-lane road access, railway connectivity and reliable power, together with 500 acres provided by the community. The Tribune says Ikirun was favoured over Agbonbiti, in Ile-Ife, because the Osogbo-Ikirun expressway and the railway corridor made it more accessible, while Agbonbiti was remote, with road access and power supply challenges, and was designated a satellite site for agriculture.",
+    "Osun State, according to Wikipedia, is in south-western Nigeria. It is bounded by Ekiti and Ondo states to the east, Kwara State to the north, Ogun State to the south and Oyo State to the west, mostly across the Osun River. It was formed from part of the old Oyo State on 27 August 1991 and takes its name from the River Osun. The state capital is Osogbo. The article calls Osun the ninth smallest state by area and the 25th most populous, with an estimated 4.7 million people in 2016.",
+    "The state is mainly inhabited by Yoruba people, with Ife, Ijesha, Oyo, Ibolo and Igbomina subgroups, and Yoruba and English are its official languages. Wikipedia says its economy is largely based on agriculture, mainly cocoa, cassava, millet, cashew, banana, maize, potato and yam, and that it has a large population of both Muslims and Christians. It cites the World Bank's 2018 data that extreme poverty was around 4 per cent in Osun against a national average of 31 per cent.",
+    "The article names the campus of Obafemi Awolowo University at Ile-Ife among the state's landmarks and highlights the annual Osun-Osogbo festival, held each August along the banks of the Osun River, which draws visitors from Brazil, Cuba and elsewhere. It says Osogbo is on the 1,067-millimetre Western Line railway from Lagos to Kano. The Osun State article lists other festivals of the state, including the Ori Oke and Egungun festival in Iragbiji, which the Ikirun article gives as Ikirun's eastern neighbour, the Olojo festival in Ife and the Iwude Ijesha festival in Ilesha, and it says traditional rulers in the state follow either Islam or Christianity. For the wider history, it says the area now in Osun was split between several western Yoruba states, including parts of the Oyo Empire, before colonial rule, and that between 1877 and 1893 Western Yoruba states fought in the Kiriji War."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikirun",
+     "url": "https://en.wikipedia.org/wiki/Ikirun"
+    },
+    {
+     "title": "Wikipedia: Osun State",
+     "url": "https://en.wikipedia.org/wiki/Osun_State"
+    },
+    {
+     "title": "Voice of Nigeria: The making of Minaret University, Ikirun",
+     "url": "https://von.gov.ng/the-making-of-minaret-university-ikirun/"
+    },
+    {
+     "title": "Tribune Online: Minaret, extending the frontiers of faith-based private universities in Nigeria",
+     "url": "https://tribuneonlineng.com/minaret-extending-the-frontiers-of-faith-based-private-universities-in-nigeria"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The postal address is P.M.B. 5206, along Ikirun/Osogbo Road, Ikirun, Ifelodun LGA, Osun State. Wikipedia places Osogbo, the state capital, immediately south of Ikirun, and Voice of Nigeria describes four-lane road access and a railway connection for the town. We found no university transport schedule, so ask the university before you travel, especially as it operates from a temporary site.",
+    "The numbers on the university's site are 08034409688 and 07034831449, and the e-mail addresses are contact@minaretuniversity.edu.ng and info@minaretuniversity.edu.ng. The Admissions Office number in the October 2026 notice is 07034831449."
+   ],
+   "sources": [
+    {
+     "title": "Minaret University: home page (retrieved December 2026)",
+     "url": "https://minaretuniversity.edu.ng/"
+    },
+    {
+     "title": "Minaret University: resumption and registration guidelines for fresh students, 2026/2027 (17 October 2026)",
+     "url": "https://minaretuniversity.edu.ng/minaret-university-ikirun-announces-resumption-and-registration-guidelines-for-fresh-students-2026-2027-session/"
+    },
+    {
+     "title": "Wikipedia: Ikirun",
+     "url": "https://en.wikipedia.org/wiki/Ikirun"
+    },
+    {
+     "title": "Voice of Nigeria: The making of Minaret University, Ikirun",
+     "url": "https://von.gov.ng/the-making-of-minaret-university-ikirun/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who owns Minaret University?",
+   "a": "The Ahmadiyya Muslim Jama'at of Nigeria. Voice of Nigeria and the Tribune describe it as the first university established by the Ahmadiyya Muslim Community worldwide. The university says it admits people of all faiths."
+  },
+  {
+   "q": "When was Minaret University licensed?",
+   "a": "The NUC handed provisional licences to 11 new private universities on 30 April 2025, including Minaret University. An NUC letter dated 4 November 2025 approved it to start academic activities, per a report."
+  },
+  {
+   "q": "When did the first students matriculate?",
+   "a": "On 30 April 2026, according to Leadership. The registrar's statement counted 12 students in the pioneer intake, in Computer Science, Information Technology, Cyber Security and Accounting."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Abdur-Rahman Oladele Abdullah, the pioneer Vice-Chancellor, named on the university's site and in its news items of 29 September and 4 October 2026."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "Computer Science, Cyber Security, Data Science, Information Technology, Accounting, Economics, Business Administration, Marketing, and Logistics and Supply Chain Management, in two faculties."
+  },
+  {
+   "q": "What is the minimum UTME score?",
+   "a": "The home page states a minimum UTME score of 150, five O'Level credits in relevant subjects and an appropriate JAMB subject combination."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "The 2025/26 schedule lists ₦550,000 for the computing programmes and ₦500,000 for the management and social sciences programmes, with 40 per cent due at registration. We found no 2026/27 schedule."
+  },
+  {
+   "q": "When do fresh students resume?",
+   "a": "A notice of 17 October 2026 set Saturday 28 November 2026 as the resumption date for fresh students admitted for the 2026/2027 session."
+  },
+  {
+   "q": "Where is Minaret University?",
+   "a": "Along Ikirun/Osogbo Road, Ikirun, Ifelodun Local Government Area, Osun State. It operates from a temporary site while the permanent site beside the Federal Government College is developed."
+  },
+  {
+   "q": "Does it have hostels?",
+   "a": "Yes. Fresh students are told to present a Hostel Allocation Slip and evidence of bed-space payment to the Hostel Preceptor. We found no published capacity or hostel fee."
+  },
+  {
+   "q": "Can I trust the statistics on the home page?",
+   "a": "No. It shows 9,000 students and 300,000 alumni, which cannot be true for a university whose first 12 students matriculated in April 2026, so we ignore those figures."
+  },
+  {
+   "q": "Has it any alumni?",
+   "a": "Not yet. The first students matriculated in April 2026, so the university has not graduated a class."
+  }
+ ]
+}
