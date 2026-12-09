@@ -1,0 +1,352 @@
+{
+ "id": 448,
+ "kind": "university",
+ "name": "Vision University",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Vision University at a glance",
+   "paragraphs": [
+    "Vision University is a private, faith-based university at Ikogbo, in the Ado-Odo/Ota Local Government Area of Ogun State. Its Chancellor page says the proprietor is The Truth Visionary Mission (TTVM), which it describes as committed to winning souls for Christ and to providing missionary schools, hospitals and higher institutions in Nigeria. The founder and Chairperson of the Board of Trustees is named as Dr Ngozi Okafor, and the Vice-Chancellor is Professor Olatunji Oyelana, who assumed duty on 2 March 2026.",
+    "The National Universities Commission (NUC) licensed it, and both the university's own news item and Oasis Magazine, in June 2023, describe it as newly licensed. Lagos State University (LASU) began mentoring it under the NUC policy that pairs new universities with older ones. The university held its third matriculation in April 2026, and the Vice-Chancellor told The Sun that about 900 students were matriculated.",
+    "The Academics page lists programmes in three faculties: Basic and Applied Sciences, Basic Medical and Health Sciences, and Humanities and Social Sciences. The Vice-Chancellor told the matriculation ceremony that the programmes have undergone resource verification and approval by the NUC, with re-accreditation scheduled for late 2026, and that the Nursing, Medical Laboratory Science and Public Health programmes have been recognised by the relevant professional bodies.",
+    "The university describes its philosophy as combining science and technology with moral orientation. Its mission is to provide specialised training in different programme areas capable of producing visionary graduates with a drive for innovation, and its vision is to be a leading research-intensive and solution-driven university in Africa. Some wording on the About page, such as a claim to be the only university where a design school comes together with premier colleges, reads like template text, so we do not use it."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: home page, including the notice on fraudulent requests (retrieved December 2026)",
+     "url": "https://visionuniversity.edu.ng/"
+    },
+    {
+     "title": "Vision University: About page",
+     "url": "https://visionuniversity.edu.ng/about/"
+    },
+    {
+     "title": "Vision University: The Chancellor page (message of the founder)",
+     "url": "https://visionuniversity.edu.ng/the-chancellor-vision-university/"
+    },
+    {
+     "title": "Vision University: The Vice Chancellor page",
+     "url": "https://visionuniversity.edu.ng/the-vice-chancellor-vision-university/"
+    },
+    {
+     "title": "Vision University: LASU begins mentoring newly licensed Vision University (4 August 2023)",
+     "url": "https://visionuniversity.edu.ng/lasu-begins-mentoring-newly-licensed-varsity-vision-university/"
+    },
+    {
+     "title": "Oasis Magazine: LASU begins mentoring newly licensed varsity Vision University (June 2023)",
+     "url": "https://oasismagazine.com.ng/2023/06/lasu-begins-mentoring-newly-licensed-varsity-vision-university/"
+    },
+    {
+     "title": "The Sun: VC warns against drugs, cultism as Vision varsity matriculates 900 (18 April 2026)",
+     "url": "https://thesun.ng/vc-warns-against-drugs-cultism-as-vision-varsity-matriculates-900/"
+    },
+    {
+     "title": "Vision University: Academics page (programmes and entry requirements)",
+     "url": "https://visionuniversity.edu.ng/academics/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's own news item and Oasis Magazine report that, soon after receiving its licence from the NUC, the university entered a mentoring relationship with Lagos State University. The relationship formally began on Monday 26 June 2023 with a visit by a delegation led by the Project Implementation Committee Chairman, Prof. Olusegun Awolusi, and the Proprietress, Dr Ngozi Okafor, to the LASU Vice-Chancellor, Prof. Ibiyemi Olatunji-Bello, and the university management.",
+    "The report says the delegation identified areas of need for LASU's supervision and mentorship, and that Prof. Olatunji-Bello said LASU, at 40 years, had come of age and was equipped to mentor the new institution. She constituted a Technical Advisory Committee headed by the Deputy Vice-Chancellor (Administration), Prof. Adenike Boyo. Dr Okafor said the relationship was expected, under the NUC guidelines, to last for five years.",
+    "In her message on the Chancellor page, Dr Okafor thanks the NUC and the members of the Project Implementation Committee for their effort in actualising the licensing and take-off of the university. The page says the proprietor believes education should be the shared responsibility of all segments of society, not only of government, and that the efforts invested in lower levels of education will have a significant impact at university level.",
+    "The Vice-Chancellor's page records a change in leadership in 2026. Professor Olatunji Oyelana, who the page says was Vice-Chancellor of Christopher University, Mowe, from 2021 to 2026, assumed duty at Vision University on Monday 2 March 2026. The Sun's report of 18 April 2026 names him as Vice-Chancellor at the third matriculation. We found no source naming his predecessor, and our directory record, which lists a different name, is out of date.",
+    "At the matriculation, the Vice-Chancellor said some students had previously been suspended or expelled for violating university rules, particularly for violent offences, and that the university has zero tolerance for drug abuse and cultism. He also said the university plans to reapply for approval to start a Law programme and announced additional hostel facilities donated by the founder, whom The Sun names as Mrs Ngozi Okafor."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: LASU begins mentoring newly licensed Vision University (4 August 2023)",
+     "url": "https://visionuniversity.edu.ng/lasu-begins-mentoring-newly-licensed-varsity-vision-university/"
+    },
+    {
+     "title": "Oasis Magazine: LASU begins mentoring newly licensed varsity Vision University (June 2023)",
+     "url": "https://oasismagazine.com.ng/2023/06/lasu-begins-mentoring-newly-licensed-varsity-vision-university/"
+    },
+    {
+     "title": "Vision University: The Chancellor page (message of the founder)",
+     "url": "https://visionuniversity.edu.ng/the-chancellor-vision-university/"
+    },
+    {
+     "title": "Vision University: The Vice Chancellor page",
+     "url": "https://visionuniversity.edu.ng/the-vice-chancellor-vision-university/"
+    },
+    {
+     "title": "The Sun: VC warns against drugs, cultism as Vision varsity matriculates 900 (18 April 2026)",
+     "url": "https://thesun.ng/vc-warns-against-drugs-cultism-as-vision-varsity-matriculates-900/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Academics page groups programmes into three faculties. In the Faculty of Basic and Applied Sciences the departments are Biological Sciences (Biotechnology and Microbiology), Chemical Sciences (Industrial Chemistry), Computer Science and Mathematics (Computer Science, Cyber Security and Mathematics) and Physics (Physics and Electronics).",
+    "The Faculty of Basic Medical and Health Sciences has departments of Nursing Science, Medical Laboratory Science and Public Health, offering Nursing Science, Medical Laboratory Science and Public Health. The Faculty of Humanities and Social Sciences has departments of Accounting and Finance, Business Administration, Economics, History, Languages, Mass Communication and Sociology, with programmes including Accounting, Business Administration, Entrepreneurship, History and International Relations, Mass Communication, and Criminal and Security Studies.",
+    "The page lists entry requirements for each department, for example five credits including English Language and two of Physics, Biology and Mathematics for Biotechnology, Microbiology and Industrial Chemistry. For Accounting, the page asks for five credits including one science subject and one other relevant subject, with Mathematics and a social science subject in the UTME. The programme names for Economics and Languages were not readable in the text we collected, so we list only the departments.",
+    "The Vice-Chancellor said in April 2026 that the programmes have undergone resource verification and approval by the NUC, and that re-accreditation is scheduled for late 2026. The university has said it plans to reapply for approval to begin a Law programme. A search result also quotes a Vanguard report that all 19 programmes across three faculties have NUC approval, but we could not open that report, so we do not state the number as fact."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Basic and Applied Sciences",
+     "detail": "Biotechnology, Microbiology, Industrial Chemistry, Computer Science, Cyber Security, Mathematics, and Physics and Electronics."
+    },
+    {
+     "name": "Faculty of Basic Medical and Health Sciences",
+     "detail": "Nursing Science, Medical Laboratory Science and Public Health."
+    },
+    {
+     "name": "Faculty of Humanities and Social Sciences",
+     "detail": "Departments of Accounting and Finance, Business Administration, Economics, History, Languages, Mass Communication and Sociology; programmes include Accounting, Business Administration, Entrepreneurship, History and International Relations, Mass Communication, and Criminal and Security Studies."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Vision University: Academics page (programmes and entry requirements)",
+     "url": "https://visionuniversity.edu.ng/academics/"
+    },
+    {
+     "title": "The Sun: VC warns against drugs, cultism as Vision varsity matriculates 900 (18 April 2026)",
+     "url": "https://thesun.ng/vc-warns-against-drugs-cultism-as-vision-varsity-matriculates-900/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Undergraduate Admission page says the 2026/2027 admission exercise opened on 30 May 2026; the page itself carries the typing error 30/05/20256, and the home page says 30 May 2026. Candidates must be at least 16 by 31 October of the admission year, hold at least five credits at SSCE, including English Language, Mathematics and three subjects related to the course, in not more than two sittings, and have sat the UTME.",
+    "Candidates must score at least 150 in the UTME, choose the correct subject combination and meet the cut-off mark for their course, then go through the university's screening exercise. Candidates who did not choose Vision University first can change institution on the JAMB portal. Direct Entry applicants must give details of their previous institution on the application form, and transfer applicants must send transcripts to the registrar and write an application to the Registrar.",
+    "The statutory documents listed are the JAMB change of institution, JAMB admission letter if available, an acceptance letter, a reference letter, a birth certificate, the WAEC or NECO certificate, the current UTME result with passport, six passport photographs, a letter of sponsorship from a parent or guardian and the application fee. The page names an application processing fee of ₦10,000, to be paid to the university's account, which it gives. Applicants upload documents as PDF files and a passport in JPEG format, print a confirmation page and wait for an email with the screening date.",
+    "The home page also carries a notice that people have been asking parents, guardians and prospective students for money for admission, and says such requests did not come from the university. It says admission into Vision University is free and that any authorised payment should be made only through the official university account stated on its website. That statement sits oddly with the ₦10,000 application fee on the admission page, so ask the admissions office to confirm what is payable before paying. The admissions contact is admissions@visionuniversity.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: Undergraduate Admission page, 2026/2027",
+     "url": "https://visionuniversity.edu.ng/undergraduate-admission/"
+    },
+    {
+     "title": "Vision University: home page, including the notice on fraudulent requests (retrieved December 2026)",
+     "url": "https://visionuniversity.edu.ng/"
+    },
+    {
+     "title": "Vision University: Contact page",
+     "url": "https://visionuniversity.edu.ng/contact/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published schedule of tuition or other fees for any programme. The only amount the university states is the ₦10,000 application processing fee on the Undergraduate Admission page, payable to the account it names. The Admissions page mentions a financial aid programme but says nothing of its terms and looks like template text.",
+    "The notice on the home page says admission is free and that any authorised payment should be made only through the official university account on its website. It adds that people have been asking for money and sending payment links, and it asks the public to ignore unauthorised requests. For fees, ask the university directly, using the contact details on the Contact page, and check the account name against the one on the website."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: Undergraduate Admission page, 2026/2027",
+     "url": "https://visionuniversity.edu.ng/undergraduate-admission/"
+    },
+    {
+     "title": "Vision University: home page, including the notice on fraudulent requests (retrieved December 2026)",
+     "url": "https://visionuniversity.edu.ng/"
+    },
+    {
+     "title": "Vision University: Contact page",
+     "url": "https://visionuniversity.edu.ng/contact/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The About page says the university's residential system creates more opportunities for learning with peers and professors from different backgrounds. In April 2026 the Vice-Chancellor announced additional hostel facilities donated by the founder. We found no published hostel capacity or charges.",
+    "The Campus Life page on the website carries text from a template for another institution, so we do not use it. The same is true of the Library page. The menu lists an electronic library, but we did not read its content.",
+    "The Vice-Chancellor's matriculation address stressed discipline: he said the university has zero tolerance for drug abuse, cultism and other offences that could tarnish its image, and that some students had been suspended or expelled. The founder urged students to uphold good character alongside academic excellence, saying character plays a crucial role in determining success.",
+    "The Contact page gives the hours of operation as Monday to Friday, 08:00 to 20:00, and Saturday and Sunday, 14:00 to 16:00. The About page says visits can be scheduled as a prospective student or guardian by using the contact details."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: About page",
+     "url": "https://visionuniversity.edu.ng/about/"
+    },
+    {
+     "title": "The Sun: VC warns against drugs, cultism as Vision varsity matriculates 900 (18 April 2026)",
+     "url": "https://thesun.ng/vc-warns-against-drugs-cultism-as-vision-varsity-matriculates-900/"
+    },
+    {
+     "title": "Vision University: Contact page",
+     "url": "https://visionuniversity.edu.ng/contact/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The university had held three matriculation ceremonies by April 2026, according to The Sun's report of the Vice-Chancellor's address, but we found no report of a first graduation. We therefore name no alumni.",
+    "The people the sources name are the founder, the Vice-Chancellor and the officials who took part in the 2023 mentoring visit."
+   ],
+   "items": [
+    {
+     "name": "Prof. Olatunji Oyelana",
+     "detail": "Vice-Chancellor since 2 March 2026; formerly Vice-Chancellor of Christopher University, Mowe, according to the university's page."
+    },
+    {
+     "name": "Dr Ngozi Okafor",
+     "detail": "Founder and Chairperson of the Board of Trustees; called Proprietress in 2023 reports."
+    },
+    {
+     "name": "Prof. Olusegun Awolusi",
+     "detail": "Chairman of the Project Implementation Committee in 2023."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Sun: VC warns against drugs, cultism as Vision varsity matriculates 900 (18 April 2026)",
+     "url": "https://thesun.ng/vc-warns-against-drugs-cultism-as-vision-varsity-matriculates-900/"
+    },
+    {
+     "title": "Vision University: LASU begins mentoring newly licensed Vision University (4 August 2023)",
+     "url": "https://visionuniversity.edu.ng/lasu-begins-mentoring-newly-licensed-varsity-vision-university/"
+    },
+    {
+     "title": "Vision University: The Vice Chancellor page",
+     "url": "https://visionuniversity.edu.ng/the-vice-chancellor-vision-university/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Olatunji Oyelana. The university's Vice-Chancellor page says he assumed duty on Monday 2 March 2026, and The Sun's report of 18 April 2026 quotes him as Vice-Chancellor, so a source dated within the last twelve months confirms him. Our directory record lists a different name, Prof. Benjamin Ekenym, for which we found no source, and we recommend updating it.",
+    "The page says he is a native of Ijebu-Oni in Ogun Waterside Local Government Area, holds a doctorate in Plant Biology from the University of Lagos (1997) and was appointed a full professor in 2012 by Elizade University. It says he started his career at the University of Lagos as a Graduate Assistant in 1991 and has pioneered three universities: Elizade University, Ilara-Mokin (2012-2016), Chrisland University, Abeokuta (2016-2017) and the University of Africa, Toru-Orua (2017-2021). It also says he led or supervised NUC resource verification and accreditation exercises, and was Vice-Chancellor of Christopher University, Mowe, from 2021 to 2026.",
+    "The page says he has served on university senates, governing councils and boards of trustees, edits and reviews for journals, and is a UNESCO scholar. We have not verified these statements independently beyond the page and The Sun's report."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: The Vice Chancellor page",
+     "url": "https://visionuniversity.edu.ng/the-vice-chancellor-vision-university/"
+    },
+    {
+     "title": "The Sun: VC warns against drugs, cultism as Vision varsity matriculates 900 (18 April 2026)",
+     "url": "https://thesun.ng/vc-warns-against-drugs-cultism-as-vision-varsity-matriculates-900/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ikogbo, Ado-Odo/Ota and Ogun State",
+   "paragraphs": [
+    "Vision University is at Ikogbo, in the Ado-Odo/Ota Local Government Area of Ogun State, according to the Contact page. Wikipedia describes Ado-Odo/Ota as one of the 20 local government areas of the state. It says the area came into existence on 19 May 1989 from the merging of Ota, part of the defunct Ifo/Ota Local Government, with Ado-Odo/Igbesa areas of the Yewa South Local Government, that it borders metropolitan Lagos, and that it is the second largest local government area in Ogun State, headquartered at Ota.",
+    "The article gives its area as 878 square kilometres and a population of 526,565 at the 2006 census, though its summary box shows a different population figure of 896,700, so we do not rely on either. It says the area is primarily agrarian, producing cash and food crops such as cocoa, kola nut, palm oil, coffee, cassava, timber, maize and vegetables, and that mineral resources include kaolin, silica sand, gypsum and glass sand.",
+    "According to the article, the area is populated mainly by the Awori, a Yoruba subgroup described as its original inhabitants, with Egbado, Egba and Egun communities. It lists the area's traditional obaship institutions, including the Olofin of Ado-Odo, the Olota of Ota and the Onikogbo of Ikogbo. It mentions the Egungun festival in Ota, the Oduduwa festival in Ado-Odo, the Ijamido and Ogbodo shrines, and the vicarage of St James Anglican Church in Ota, built in 1842 and described as the second oldest storey building in West Africa.",
+    "The article names Bells University of Technology, Covenant University and Crawford University among the universities and tertiary institutions in the area, along with Allover Central Polytechnic. Wikipedia's article on Ota, the local government headquarters, says it is a city of an estimated 163,783 residents and part of metropolitan Lagos, and historically the capital of the Awori Yoruba. It says that as of 1999 Sango-Ota had the third largest concentration of industries in Nigeria, and that it has a large market at a road junction north of the tollgate on the Lagos-Abeokuta Expressway.",
+    "The Ota article says industrial growth began in the early 1970s, when businesses built factories there partly because it was less congested than the industrial estates in Lagos, after lobbying by the Manufacturers Association of Nigeria and the then governor, Chief Bisi Onabanjo. It says the main occupations are trading and farming and that two large markets, Kayero Market in Sango and Oba T.T. Dada Market along Idiroko Road, blend together as the Sango-Ota Market. It adds that Bishop Samuel Ajayi Crowther translated the Bible from English to Yoruba in Ota, and that St James Primary School, established in 1843, was one of the first schools in Nigeria.",
+    "The Ota article describes the Egungun festival as the town's best known, with more than 178 family masquerades, and the Iganmode Cultural Festival, a week-long festival each December whose first edition in 1992 was called Iganmode Day. It says Iganmode Grammar School, founded in 1960, is the oldest secondary school in the town.",
+    "Ogun State, on Wikipedia's account, is a state in south-western Nigeria bordered by Lagos State and the Bight of Benin to the south, Ondo State to the east, Oyo and Osun states to the north and the Republic of Benin to the west. It was formed on 3 February 1976 from part of the former Western State, and its capital and largest city is Abeokuta. The article calls it the 24th largest state by area, with about 6.4 million people as of 2020, and places Ado-Odo/Ota in Ogun West with the Yewa.",
+    "The article calls the state a major industrial hub, the second most industrialised after Lagos State, with one of the lowest incidences of extreme poverty, about 5 per cent against a national average of 31 per cent in 2018 World Bank data. It says Ogun has nine registered universities, the highest of any state, and lists Bells University of Technology in Ota, Covenant University and Babcock University among them. The Sango Ota-Idi-Iroko road is listed among its principal roads, and the Red Line terminus of the Lagos suburban railway is at Agbado."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: Contact page",
+     "url": "https://visionuniversity.edu.ng/contact/"
+    },
+    {
+     "title": "Wikipedia: Ado-Odo/Ota",
+     "url": "https://en.wikipedia.org/wiki/Ado-Odo/Ota"
+    },
+    {
+     "title": "Wikipedia: Ota, Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ota,_Ogun_State"
+    },
+    {
+     "title": "Wikipedia: Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ogun_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The address given on the Contact page is Ikogbo, Ado Odo/Otta Local Government, Ogun State. Wikipedia says the local government headquarters, Ota, is on the Lagos-Abeokuta Expressway and that the area borders metropolitan Lagos, so the university is within reach of the Lagos area. We found no sourced distance, directions or transport schedule, so confirm directions with the university.",
+    "The general contact telephone number on the site is +234 803 386 9290. The e-mail addresses are info@visionuniversity.edu.ng for general enquiries, admissions@visionuniversity.edu.ng for admissions and registrar@visionuniversity.edu.ng for transcripts."
+   ],
+   "sources": [
+    {
+     "title": "Vision University: Contact page",
+     "url": "https://visionuniversity.edu.ng/contact/"
+    },
+    {
+     "title": "Wikipedia: Ado-Odo/Ota",
+     "url": "https://en.wikipedia.org/wiki/Ado-Odo/Ota"
+    },
+    {
+     "title": "Wikipedia: Ota, Ogun State",
+     "url": "https://en.wikipedia.org/wiki/Ota,_Ogun_State"
+    },
+    {
+     "title": "Vision University: Undergraduate Admission page, 2026/2027",
+     "url": "https://visionuniversity.edu.ng/undergraduate-admission/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who owns Vision University?",
+   "a": "The Chancellor page names The Truth Visionary Mission (TTVM) as the proprietor, and Dr Ngozi Okafor as founder and Chairperson of the Board of Trustees. It describes the university as faith-based."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Olatunji Oyelana, who the university's page says assumed duty on 2 March 2026. The Sun quoted him as Vice-Chancellor at the April 2026 matriculation."
+  },
+  {
+   "q": "When was Vision University licensed?",
+   "a": "Reports from June 2023 describe it as newly licensed by the NUC. Lagos State University began mentoring it on 26 June 2023, a relationship expected to last five years."
+  },
+  {
+   "q": "How many students were matriculated in 2026?",
+   "a": "About 900, according to The Sun's report of 18 April 2026 on the university's third matriculation ceremony."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "Programmes in three faculties, including Nursing Science, Medical Laboratory Science, Public Health, Computer Science, Cyber Security, Accounting, Business Administration and Mass Communication."
+  },
+  {
+   "q": "What is the minimum UTME score?",
+   "a": "The Undergraduate Admission page says candidates must score at least 150 in the UTME, with five SSCE credits including English Language and Mathematics, and meet the course cut-off."
+  },
+  {
+   "q": "What is the application fee?",
+   "a": "The admission page states ₦10,000 payable to the university's account, but the home page says admission is free. Confirm with the admissions office before paying."
+  },
+  {
+   "q": "Is there any warning about fraud?",
+   "a": "Yes. The home page says people have requested money for admission and sent payment links, that such requests did not come from the university, and that payments should go only to the official account."
+  },
+  {
+   "q": "Where is Vision University?",
+   "a": "At Ikogbo, in the Ado-Odo/Ota Local Government Area of Ogun State, according to its Contact page."
+  },
+  {
+   "q": "Is the Law programme available?",
+   "a": "Not yet. In April 2026 the Vice-Chancellor said the university plans to reapply for approval to commence a Law programme."
+  },
+  {
+   "q": "Does it have hostels?",
+   "a": "Its About page mentions a residential system, and the Vice-Chancellor announced additional hostel facilities donated by the founder in April 2026. No capacity or fees are published."
+  },
+  {
+   "q": "When are the programmes due for re-accreditation?",
+   "a": "The Vice-Chancellor said re-accreditation by the NUC is scheduled for late 2026, after resource verification and approval of the programmes."
+  }
+ ]
+}

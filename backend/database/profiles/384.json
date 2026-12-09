@@ -1,0 +1,415 @@
+{
+ "id": 384,
+ "kind": "university",
+ "name": "Federal University of Applied Sciences, Kachia",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University of Applied Sciences, Kachia at a glance",
+   "paragraphs": [
+    "The Federal University of Applied Sciences, Kachia (FUASK) is a federal university in Kachia, in the southern part of Kaduna State. Its website says it was established by an Act of Parliament of 2025, after President Bola Ahmed Tinubu signed a bill sponsored by Senator Sunday Marshall Katung, who represents Kaduna South. It says an earlier bill in the 8th and 9th Assemblies, sponsored by Senator Danjuma Laah, had proposed a university of science and technology, and that Senator Katung's bill gave the university a new and specific focus on specialised education and manpower needs. The website's header calls it the Federal University of Applied Sciences, Kaduna, while its text says Kachia.",
+    "The university inherited the infrastructure of NOK University, which the Federal Government took over in 2024, according to its About page. Wikipedia lists the university under Kachia as the former Nok University Kachia. The page says the site covers 173 hectares in Kachia town, about 110 kilometres from Kaduna and 90 kilometres from Kafanchan.",
+    "Its stated vision is to become a globally recognised institution in knowledge, skills and innovation, and its mission is to equip graduates with knowledge and skills for innovation. Its motto is Knowledge and Innovation for Development. The Vice-Chancellor named across its pages is Professor William Barnabas Qurix, who Wikipedia calls the pioneer Vice-Chancellor, appointed in March 2025.",
+    "The university lists degree programmes grouped under a College of Medicine and several faculties, including Allied Health Sciences, Computing, Pharmacy, Architecture, Agriculture, Environmental Science and Sciences. The National Universities Commission (NUC) approved 18 programmes for the 2025/2026 session, according to a statement on the website, and the fee schedule for 2026/2027 lists many more than that, so we describe both lists below.",
+    "We could not find a published student count. The 2026/2027 fee schedule for returning students covers 200 level, which shows the first cohort had moved up a year by the 2026/2027 session."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: home page and footer (retrieved December 2026)",
+     "url": "https://fuask.edu.ng/"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: About Us page",
+     "url": "https://fuask.edu.ng/about-us.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Leadership page (undated)",
+     "url": "https://fuask.edu.ng/leadership.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Accreditation page (NUC approves 18 programmes)",
+     "url": "https://fuask.edu.ng/accreditation.php"
+    },
+    {
+     "title": "Wikipedia: William Barnabas Qurix",
+     "url": "https://en.wikipedia.org/wiki/William_Barnabas_Qurix"
+    },
+    {
+     "title": "Wikipedia: Kachia",
+     "url": "https://en.wikipedia.org/wiki/Kachia"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The About page gives the university's legal origin. It says the university was established by an Act of Parliament of 2025 and that the bill's sponsor, Senator Sunday Marshall Katung, represents Kaduna South in the 10th Assembly. It says an earlier bill sponsored by Senator Danjuma Laah in the 8th and 9th Assemblies had proposed a University of Science and Technology. The directory records 2025 as the year of establishment, which matches the page.",
+    "The page says the university took over the infrastructure of NOK University, a private institution that the Federal Government took over in 2024. We did not find the university's own account of what NOK University was, so we state only what the page says. Wikipedia's entry for Kachia lists the Federal University of Applied Sciences Kachia as the town's tertiary institution, formerly Nok University Kachia.",
+    "Professor William Barnabas Qurix was appointed pioneer Vice-Chancellor by President Tinubu in March 2025, according to Wikipedia, and the article quotes a Vanguard report of 26 March 2025 saying he resumed work. Wikipedia says he is a former Vice-Chancellor of Kaduna State University and of Bingham University (2018-2024). The Leadership page names Bishop Matthew Hassan Kukah as Pro-Chancellor and Chairman of Council.",
+    "The Accreditation page reproduces a news report that the NUC approved 18 full-time programmes for the newly established university. It says the pioneer Vice-Chancellor announced the approval in a statement signed by the Registrar, Professor Sanusi Gambo, in Abuja, that the programmes would begin from the 2025/2026 academic session, and that the approval followed a successful resource verification of new programmes and revalidation of existing ones. The Vice-Chancellor is quoted saying that the inclusion of medicine, pharmacy and software engineering marks a turning point.",
+    "The first academic year can be traced through the university's published calendar. The calendar for the 2025/2026 session lists post-UTME screening from 28 July to 16 August 2025, registration of new students from 15 September to 22 October 2025, and lectures from 29 September to 21 December 2025. The procedure page tells newly admitted students that registration begins on campus at 8 am on 15 September 2025.",
+    "The About page also records a development plan: the university is expected to develop a strategic plan, and a College of Medicine is expected to be established at a location close to the Federal Medical Centre, Kafanchan, which it says has been adopted as the teaching hospital. The page spells the hospital's town Kafancha. These are plans, and we found no dated report that the teaching hospital arrangement is operating."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: About Us page",
+     "url": "https://fuask.edu.ng/about-us.php"
+    },
+    {
+     "title": "Wikipedia: William Barnabas Qurix",
+     "url": "https://en.wikipedia.org/wiki/William_Barnabas_Qurix"
+    },
+    {
+     "title": "Wikipedia: Kachia",
+     "url": "https://en.wikipedia.org/wiki/Kachia"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Leadership page (undated)",
+     "url": "https://fuask.edu.ng/leadership.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Accreditation page (NUC approves 18 programmes)",
+     "url": "https://fuask.edu.ng/accreditation.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Academic Calendar page",
+     "url": "https://fuask.edu.ng/calendar.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Procedure for newly admitted students",
+     "url": "https://fuask.edu.ng/procedure.php"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Faculties and Departments page lists ten groupings: a College of Medicine, Community Medicine, and the Faculties of Agriculture, Allied Health Sciences, Architecture, Computing, Environmental Science, General Studies, Pharmacy and Sciences. The fee schedule uses slightly different names, for example Faculty of Basic Medical Sciences and Faculty of Pharmaceutical Science, so faculty names are not yet consistent across the site.",
+    "In the College of Medicine, the programmes are B.Sc. Anatomy, B.Sc. Physiology and Medicine and Surgery (MBBS). The Faculty of Allied Health Sciences lists Community Health Science, Health Information Management, Medical Laboratory Science, Nursing Science, Radiography and Doctor of Physiotherapy. The Faculty of Computing lists Artificial Intelligence, Computer Science, Cyber Security, Information Technology and Software Engineering. The Faculty of Sciences lists Biotechnology, Industrial Chemistry, Microbiology and Nuclear Science.",
+    "The Faculty of Agriculture lists Animal Science, Crop Science and Fisheries. The Faculty of Architecture lists Architecture, Furniture Design and Landscape Architecture. The Faculty of Environmental Science lists Entrepreneurship, Environmental Resource Management, Procurement Management, Quantity Surveying and Supply Chain Management, and the Faculty of Pharmacy lists the Doctor of Pharmacy.",
+    "The NUC approval reproduced on the Accreditation page names 18 programmes: Medicine and Surgery, Software Engineering, Doctor of Pharmacy, Information Technology, Computer Science, Cyber Security, Environmental Resource Management, Microbiology, Biotechnology, Anatomy, Physiology, Medical Laboratory Science, Radiography, Health Information Management, Nursing Sciences, Architecture, Quantity Surveying and Industrial Chemistry. Others on the faculty list, such as Artificial Intelligence and Nuclear Science, are not in that 18, and the How to Apply page refers to newly approved programmes, so check each programme's approval status before applying.",
+    "Counts on the site are placeholders in places. The Academics page says 32 majors, minors and undergraduate programmes, and the faculty page says 10 degree programmes, neither of which matches the lists above. The Graduate page and the Campus Experience page carry template text, so we do not describe postgraduate programmes."
+   ],
+   "items": [
+    {
+     "name": "College of Medicine",
+     "detail": "Anatomy, Physiology and Medicine and Surgery (MBBS)."
+    },
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Community Health Science, Health Information Management, Medical Laboratory Science, Nursing Science, Radiography and Doctor of Physiotherapy."
+    },
+    {
+     "name": "Faculty of Computing",
+     "detail": "Artificial Intelligence, Computer Science, Cyber Security, Information Technology and Software Engineering."
+    },
+    {
+     "name": "Faculty of Sciences",
+     "detail": "Biotechnology, Industrial Chemistry, Microbiology and Nuclear Science."
+    },
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Animal Science, Crop Science and Fisheries."
+    },
+    {
+     "name": "Faculty of Architecture",
+     "detail": "Architecture, Furniture Design and Landscape Architecture."
+    },
+    {
+     "name": "Faculty of Environmental Science",
+     "detail": "Entrepreneurship, Environmental Resource Management, Procurement Management, Quantity Surveying and Supply Chain Management."
+    },
+    {
+     "name": "Faculty of Pharmacy",
+     "detail": "Doctor of Pharmacy (Pharm.D.)."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Faculties and Departments page",
+     "url": "https://fuask.edu.ng/faculty.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Schedule of School Fees for the 2026/2027 session",
+     "url": "https://fuask.edu.ng/tuition-fees.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Accreditation page (NUC approves 18 programmes)",
+     "url": "https://fuask.edu.ng/accreditation.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: How to Apply page, 2026/2027 undergraduate admission exercise",
+     "url": "https://fuask.edu.ng/how-to-apply.php"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The How to Apply page announces the 2026/2027 undergraduate admission exercise. It tells candidates to use the JAMB portal and the Central Admission Processing System (CAPS) to change course or institution, to upload their O'Level results on CAPS and to print evidence of the change. UTME candidates must have taken the 2026 UTME and scored at least 170 and hold five relevant O'Level credits including Mathematics and English in not more than two sittings.",
+    "Direct Entry candidates must have completed the JAMB Direct Entry form, hold five relevant O'Level credits including Mathematics and English in not more than two sittings, and have an A-level result, which the page lists as IJMB, a National Diploma with at least a Lower Credit, or Cambridge A-levels.",
+    "A second post-UTME screening for 2026 was scheduled for 17 to 19 August 2026 at the university's auditorium, starting at 9 am each day: Allied Health Sciences, Medicine and Pharmacy on 17 August, Computing, Sciences and Architecture on 18 August, and Agriculture and Environmental Sciences on 19 August. Applicants registered on the university's application portal, paid an application fee of ₦2,000 and brought printed forms, O'Level results, the UTME result slip, two passport photographs, birth and indigene certificates and the payment receipt.",
+    "A later notice of 30 September 2026, signed by the Deputy Registrar (Academic Affairs), invited candidates who had not yet attended physical screening to report between Wednesday 30 September and Friday 9 October 2026, from 9 am to 4 pm daily. An earlier post of 30 August 2026 told screened candidates to check the JAMB CAPS portal for the admission outcome. The university says failing to attend screening may affect a candidate's admission prospects.",
+    "After admission, new students follow a set procedure. They accept admission on CAPS, log in to the applicant portal to print the admission letter and pay the school fees, acceptance fee and accommodation fee at the payments portal, 100 per cent of each, before completing academic clearance, departmental clearance and hostel processing on campus."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: How to Apply page, 2026/2027 undergraduate admission exercise",
+     "url": "https://fuask.edu.ng/how-to-apply.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Post-UTME physical screening notice (30 September 2026)",
+     "url": "https://fuask.edu.ng/news-details.php?slug=post-utme-physical-screening-notice"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Campus News page",
+     "url": "https://fuask.edu.ng/news.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Procedure for newly admitted students",
+     "url": "https://fuask.edu.ng/procedure.php"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The 2026/2027 schedule of school fees lists charges per programme for 100 level. School fees range from ₦140,000 for Crop Science, Animal Science and Fisheries and Aquaculture to ₦270,000 for MBBS, and accommodation is ₦100,000 for every programme, so the 100-level totals run from ₦240,000 for the agriculture programmes to ₦370,000 for MBBS. For example, the total is ₦305,000 for Microbiology, Biotechnology, Industrial Chemistry and Nuclear Science, and ₦310,000 for Nursing Sciences.",
+    "Other 100-level totals include ₦300,000 for Radiography, Medical Laboratory Science, Health Information Science, Doctor of Physiotherapy and Community Health Science; ₦320,000 for Physiology, Anatomy and Pharmacy; ₦300,000 for Architecture and Furniture Design and ₦260,000 for Landscape Architecture; ₦260,000 for Information Technology, Computer Science and Cyber Security and ₦300,000 for Software Engineering and Artificial Intelligence; and ₦300,000 for the environmental science programmes.",
+    "The 200-level schedule is lower for continuing students. For example, school fees are ₦187,000 for the science programmes, ₦192,000 for Nursing Sciences, ₦182,000 for the other allied health programmes and ₦252,000 for MBBS, each with the ₦100,000 accommodation charge. The schedule also has Direct Entry rows, but their amounts did not appear in the text we read, so we do not quote them.",
+    "Foreign students pay in dollars. The schedule lists $950 in school fees and $300 for accommodation, a total of $1,250, for the science, allied health, basic medical sciences and pharmacy programmes we could read. The procedure page says new students must pay 100 per cent of school fees, acceptance fee and accommodation fee. It does not state the acceptance fee amount, so we do not.",
+    "These are the university's own schedules for the 2026/2027 session. A disclaimer on 7 October 2026 warns that a fake Facebook account was using the Vice-Chancellor's name, so pay only through the official payments portal and never to a personal account."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Schedule of School Fees for the 2026/2027 session",
+     "url": "https://fuask.edu.ng/tuition-fees.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Procedure for newly admitted students",
+     "url": "https://fuask.edu.ng/procedure.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Disclaimer about a fake Facebook account (7 October 2026)",
+     "url": "https://fuask.edu.ng/news-details.php?slug=disclaimer"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The Accommodation page says hostels are available to house male and female students on campus, and the fee schedule charges ₦100,000 for accommodation for each programme. The procedure page says students take their payment receipts to the Students' Affairs division to process hostel accommodation and are then issued an accommodation or residency permit. We found no published hostel capacity.",
+    "The Health Services page says the university has clinic facilities for staff and students and that qualified medical personnel are on the ground, even for emergencies. The site links to a university library, an e-learning system, and an AI policy and research policy, though we could not read the policy texts.",
+    "The page for the campus experience, student activities and support is filled with placeholder text, so we have no sourced description of clubs, sports or student groups. The Campus Experience menu lists topics such as food services, housing, information technologies and campus safety, but the pages carry no details.",
+    "The About page says there are various military training institutions in Kachia and that the paramount ruler of Kachia is known as the Agom Kachia. The university notice of resumption for returning students says the 2026/2027 session started on Saturday 5 September 2026, with students asked to pay fees and register courses from their dashboards."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Accommodation page",
+     "url": "https://fuask.edu.ng/accommodation.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Health Services page",
+     "url": "https://fuask.edu.ng/health.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Procedure for newly admitted students",
+     "url": "https://fuask.edu.ng/procedure.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Notice of resumption for returning students, 2026/2027 (7 September 2026)",
+     "url": "https://fuask.edu.ng/news-details.php?slug=notice-of-resumption-for-returning-students-2026-2027-academic-session"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: About Us page",
+     "url": "https://fuask.edu.ng/about-us.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: home page and footer (retrieved December 2026)",
+     "url": "https://fuask.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The website has an Alumni menu item and a Graduate page, but neither carried any content we could read. Since the first students began in 2025, we found no convocation announcement or graduate list, so we name no alumni.",
+    "The people the sources name are officers. The Vice-Chancellor, Professor William Barnabas Qurix, is described by Wikipedia as a university administrator and researcher born on 4 November 1961, with an M.Sc. and Ph.D. in architecture from Ahmadu Bello University and a master's degree in law from the University of Jos. The Pro-Chancellor is Bishop Matthew Hassan Kukah, according to the Leadership page."
+   ],
+   "items": [
+    {
+     "name": "Prof. William Barnabas Qurix",
+     "detail": "Pioneer Vice-Chancellor, appointed March 2025; formerly Vice-Chancellor of Kaduna State University and of Bingham University, per Wikipedia."
+    },
+    {
+     "name": "Bishop Matthew Hassan Kukah",
+     "detail": "Pro-Chancellor and Chairman of Council, per the Leadership page."
+    },
+    {
+     "name": "Senator Sunday Marshall Katung",
+     "detail": "Sponsor of the bill that created the university, per the About page."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: William Barnabas Qurix",
+     "url": "https://en.wikipedia.org/wiki/William_Barnabas_Qurix"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Leadership page (undated)",
+     "url": "https://fuask.edu.ng/leadership.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: home page and footer (retrieved December 2026)",
+     "url": "https://fuask.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor and principal officers",
+   "paragraphs": [
+    "The university's Leadership page lists Professor W. B. Qurix, OFR, FNIA, as Vice-Chancellor. A disclaimer published on the university's website on 7 October 2026 refers to the Vice-Chancellor as Prof. William Barnabas Qurix, OFR, FNIA, so a source dated within the last twelve months names him. The directory records the name as Williams Barnabas Qurix, and Wikipedia gives William Barnabas Qurix or Williams Barnabas Qurix.",
+    "The Leadership page, which is undated, lists Bishop Matthew Hassan Kukah as Pro-Chancellor and Chairman of Council, Professor Sanusi Gambo as Registrar, Mallam Ibrahim Dalhat as Bursar and Professor Danial Abubakar as Librarian, with Professor Babafemi Taiwo, Mr. Clement Etuh and Mrs. Zara Bukar as members. The 2026 admission notice is signed by Prof. Adamu Sanusi Gambo as Registrar, and a notice of 30 September 2026 is signed by Mrs. Elizabeth G. Mailafiya as Deputy Registrar (Academic Affairs). The disclaimer is signed by Adamu Nuhu Bargo as Director, Public Affairs.",
+    "The footer of the website shows the address and telephone numbers of Bingham University, where the Vice-Chancellor previously served, which looks like a template carry-over. We therefore use the contact details in the header, which are the Registrar's e-mail address and a general inquiries number."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Leadership page (undated)",
+     "url": "https://fuask.edu.ng/leadership.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Disclaimer about a fake Facebook account (7 October 2026)",
+     "url": "https://fuask.edu.ng/news-details.php?slug=disclaimer"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: How to Apply page, 2026/2027 undergraduate admission exercise",
+     "url": "https://fuask.edu.ng/how-to-apply.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: Post-UTME physical screening notice (30 September 2026)",
+     "url": "https://fuask.edu.ng/news-details.php?slug=post-utme-physical-screening-notice"
+    },
+    {
+     "title": "Wikipedia: William Barnabas Qurix",
+     "url": "https://en.wikipedia.org/wiki/William_Barnabas_Qurix"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: home page and footer (retrieved December 2026)",
+     "url": "https://fuask.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Kachia and southern Kaduna",
+   "paragraphs": [
+    "The university's address is KM100, Keffi/Kachia Road, Kachia, in Kaduna State. Its About page calls Kachia a semi-urban town with a mixed population of tribes such as Adara, Jaba, Bajju, Gbagyi, Ikulu and Fulani, and says the town has potential for industrial as well as agricultural development, with a few agro-based industries such as ginger processing plants and rice mills. It says the paramount ruler is called the Agom Kachia and that various military training institutions are in the town.",
+    "Wikipedia describes Kachia, called Akhwee in the Adara language, as a town and local government area in the southern part of Kaduna State at about 9.87 degrees north and 7.95 degrees east, with the motto Home of Ginger. It gives the area as 4,570 square kilometres and the population as 252,568 at the 2006 census. The local government area shares boundaries with Zangon Kataf to the east, Kajuru to the north-east, Kagarko to the south, Jaba to the south-east, Chikun to the north-west and the Munya and Paikoro local government areas of Niger State to the west. The Gurara River is pictured on the article.",
+    "The article says most people in Kachia are Adara, Tinor-Myamya, Gbagyi and Ham, with others including the Bajju, Bakulu and Hausa, and that Christianity has the largest number of adherents, with Islam also practised and African traditional religion growing. It says temperatures range from about 58 to 96 degrees Fahrenheit through the year, with March the hottest month and December the coldest.",
+    "Ginger is described as a major economic crop because of the high yield of the root in the local soil, with corn, sorghum, millet and soybeans as other products. The article says that in 2023 an outbreak of a fungal disease destroyed much of the ginger crop in Kachia and neighbouring areas of southern Kaduna State, with about 95 per cent of the ginger grown in the state that year reported lost. It adds that Kachia is one of the largest towns in southern Kaduna, where small and medium-scale businesses contribute to the economy.",
+    "Kaduna State, according to Wikipedia, was created in 1967 as North-Central State, which also included the present Katsina State, and reached its current borders in 1987. The state capital is Kaduna city. The article says the state is home to some of Africa's oldest civilisations, including the Nok civilisation, which it dates from about 1500 BC to about 500 AD, and says the Hausa kingdoms documented by Ya'qubi in the ninth century existed until the region was absorbed into the Sokoto Caliphate in the early nineteenth century. It says the colonial government made Kaduna city the capital of Northern Nigeria in 1916.",
+    "The article names Zaria, Kafanchan and Nok among the state's ancient cities and says the state's economy depends on agriculture, especially cotton and groundnut production. It lists many peoples of southern Kaduna State, among them the Adara, Bakulu and Gbagyi. Wikipedia gives the most widespread etymology of Kaduna as a corruption of the Hausa plural for crocodile after the Kaduna River, and a second version linked to the Gbagyi name Odna.",
+    "Wikipedia adds that the Kachia Local Government Area consists of 12 electoral wards, and that Kaduna State as a whole consists of 23 local government areas and covers 46,053 square kilometres. The article on Kaduna State also calls the state the Centre of Learning because of its many educational institutions, among them Ahmadu Bello University, established in 1962, and it lists the Federal University of Education, Zaria among them. The Wikipedia entry for Kachia lists the Federal University of Applied Sciences Kachia as the town's tertiary institution.",
+    "The university's About page places the campus about 110 kilometres from Kaduna and 90 kilometres from Kafanchan, the town where the Federal Medical Centre it hopes to use as a teaching hospital is located. It says the site is easily accessible from Abuja through Bwari-Jere and Kurmin Jibrin road, about 180 kilometres, or through Abuja-Keffi-Kwoi, about 170 kilometres. These are the university's own distance figures, which we have not measured."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: About Us page",
+     "url": "https://fuask.edu.ng/about-us.php"
+    },
+    {
+     "title": "Wikipedia: Kachia",
+     "url": "https://en.wikipedia.org/wiki/Kachia"
+    },
+    {
+     "title": "Wikipedia: Kaduna State",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: home page and footer (retrieved December 2026)",
+     "url": "https://fuask.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's address is KM100, Keffi/Kachia Road, Kachia, Kaduna State. According to its About page, the campus is about 110 kilometres from Kaduna and 90 kilometres from Kafanchan, and it can be reached from Abuja by the Bwari-Jere and Kurmin Jibrin road, about 180 kilometres, or by the Abuja-Keffi-Kwoi road, about 170 kilometres.",
+    "Office hours are given as Monday to Friday, 8:00 am to 5:00 pm in one place on the site and 9:00 am to 6:00 pm in another. The general inquiries number in the site header is +234 0705-703-0775 and the e-mail address is registrar@fuask.edu.ng. We found no sourced transport timetable or fares, so ask the Admissions Office before travelling for screening, which was held at the university's auditorium."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Applied Sciences, Kachia: About Us page",
+     "url": "https://fuask.edu.ng/about-us.php"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: home page and footer (retrieved December 2026)",
+     "url": "https://fuask.edu.ng/"
+    },
+    {
+     "title": "Federal University of Applied Sciences, Kachia: How to Apply page, 2026/2027 undergraduate admission exercise",
+     "url": "https://fuask.edu.ng/how-to-apply.php"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the Federal University of Applied Sciences, Kachia?",
+   "a": "A federal university in Kachia, southern Kaduna State, established by an Act of Parliament of 2025. It inherited the infrastructure of NOK University, which the Federal Government took over in 2024, according to its About page."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor William Barnabas Qurix, named on the Leadership page and in a university disclaimer of 7 October 2026. Wikipedia says President Tinubu appointed him pioneer Vice-Chancellor in March 2025."
+  },
+  {
+   "q": "What is the UTME score needed for 2026/2027?",
+   "a": "The How to Apply page says candidates must have taken the 2026 UTME and scored at least 170, with five relevant O'Level credits including Mathematics and English in not more than two sittings."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "The faculty page lists degrees including Medicine and Surgery, Doctor of Pharmacy, Nursing Science, Radiography, Software Engineering, Computer Science, Architecture, Quantity Surveying, Microbiology and Crop Science."
+  },
+  {
+   "q": "How many programmes did the NUC approve?",
+   "a": "A report on the Accreditation page says the NUC approved 18 full-time programmes for the 2025/2026 session, including Medicine and Surgery, Doctor of Pharmacy and Software Engineering."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "For 100 level in 2026/2027, totals including accommodation run from ₦240,000 for agriculture programmes to ₦370,000 for MBBS. Foreign students pay $1,250 for the programmes we read. Confirm with the Bursary."
+  },
+  {
+   "q": "Does the university have hostels?",
+   "a": "Yes. The Accommodation page says hostels for male and female students are available on campus, and the fee schedule charges ₦100,000 for accommodation. We found no published capacity."
+  },
+  {
+   "q": "How far is Kachia from Abuja?",
+   "a": "The university's About page gives about 180 kilometres via Bwari-Jere and Kurmin Jibrin road, or about 170 kilometres via Abuja-Keffi-Kwoi. These are the university's figures and we have not measured them."
+  },
+  {
+   "q": "Where will the College of Medicine train students?",
+   "a": "The About page says the Federal Medical Centre, Kafanchan has been adopted as the teaching hospital. It describes this as part of the development plan, and we found no dated report that it is operating."
+  },
+  {
+   "q": "Is there a clinic on campus?",
+   "a": "The Health Services page says clinic facilities are available to staff and students, with qualified medical personnel on the ground even for emergencies. We found no further detail."
+  },
+  {
+   "q": "Is there any warning about fraud?",
+   "a": "Yes. A notice of 7 October 2026 says a Facebook account in the Vice-Chancellor's name is fake, and tells the public to rely only on the university's official channels."
+  },
+  {
+   "q": "When did the 2026/2027 session start for returning students?",
+   "a": "A notice of 7 September 2026 says the session started on Saturday 5 September 2026, and asked students to pay fees and register courses on their dashboards."
+  }
+ ]
+}

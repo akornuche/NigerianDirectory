@@ -1,0 +1,378 @@
+{
+ "id": 374,
+ "kind": "university",
+ "name": "Federal University of Education, Zaria",
+ "updated": "2026-12-03",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University of Education, Zaria at a glance",
+   "paragraphs": [
+    "The Federal University of Education, Zaria (FUEZ) is a federal university in the Gyellesu area of Zaria, Kaduna State, in northern Nigeria. Its home page says it was formerly the Federal College of Education, Zaria. Wikipedia dates the college to November 1962, when the Northern Region Government set it up as the Northern Secondary Teachers College. The directory records 2023 for the university, and a Leadership News report describes it as one of four former federal colleges of education upgraded to universities between 2022 and 2023.",
+    "As a university of education it trains teachers. The home page lists undergraduate degrees in education and related fields, and says that admission into NCE programmes has been discontinued and that current NCE students will complete their courses. The Vice-Chancellor said in October 2026 that the university runs seven faculties, naming six of them, and has 31 functional departments. The home page separately says 35 undergraduate programmes and six schools.",
+    "The Vice-Chancellor is Professor Yahaya Isa Bunkure, who described himself in an interview published on 12 October 2026 as the pioneer Vice-Chancellor, appointed by President Bola Ahmed Tinubu on 3 September 2025. The same interview says the first set of students admitted numbered about 5,000, and a December 2026 report says the National Universities Commission (NUC) has raised the approved intake for 2026/2027 to 9,800.",
+    "The university's own Key Institutional Data page gives its 2024/2025 student numbers by programme: 14,579 on NCE programmes, 3,422 on the programme run with Ahmadu Bello University (ABU) and 799 on the programme run with Usmanu Danfodiyo University (UDUS). Its home page shows a round figure of more than 20,000 students, which we treat as an approximate promotional total."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal College of Education, Zaria",
+     "url": "https://en.wikipedia.org/wiki/Federal_College_of_Education,_Zaria"
+    },
+    {
+     "title": "Leadership: Tinubu Names Prof. Bunkure As New FUEZ Vice Chancellor",
+     "url": "https://leadership.ng/tinubu-names-prof-bunkure-as-new-fuez-vice-chancellor/"
+    },
+    {
+     "title": "Daily Trust via allAfrica: 5,000 Students a Good Start for Zaria Education Varsity - Prof Bunkure (12 October 2026)",
+     "url": "https://allafrica.com/stories/202610120105.html"
+    },
+    {
+     "title": "MySchoolGist: NUC raises FUE Zaria admission quota to 9,800 (December 2026)",
+     "url": "https://myschoolgist.com/news/fue-zaria-approved-quota-196248/"
+    },
+    {
+     "title": "Federal University of Education, Zaria: Key Institutional Data page (2025 budget, TETFund allocation and 2024/2025 student numbers)",
+     "url": "https://fcezaria.edu.ng/institutional-data.php"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the Northern Region Government established the institution in November 1962 as the Northern Secondary Teachers College. It later became the Advanced Teachers' College, Zaria, under the administrative and policy control of Ahmadu Bello University until 1991, and was first located at the present site of the Nuhu Bamalli Polytechnic annex before moving to Gyallesu, opposite ABU's Kongo campus, in 1973. It was later separated from ABU and renamed the Federal College of Education, Zaria.",
+    "The conversion to a university has had a stop-start history, according to the same article. In May 2015 the then government converted the college into a university along with several others, but in August 2015 the next government reversed the conversion. In May 2023 the process of formalising the upgrade started, and the article says it was not completed until September 2024 under a new government. The Leadership report, and the directory's record, put the upgrade between 2022 and 2023, so we cannot give one reliable date. The university's own pages do not state it.",
+    "During the college years the institution ran degree programmes in affiliation with other universities. Wikipedia says it was affiliated to Ahmadu Bello University and Usmanu Danfodiyo University, Sokoto, and the Vice-Chancellor said in the 2026 interview that he met the presence of both universities when he arrived. He said accreditation visits relied on professors from other institutions on sabbatical, which the NUC accepts.",
+    "The Vice-Chancellor was appointed on 3 September 2025 and reported on 17 September 2025 after induction by the Ministry of Education. Before that he was Vice-Chancellor of Sa'adatu Rimi University of Education in Kano State, according to the Leadership report. In the interview he says he found two main challenges at Zaria: lecturers who were chief lecturers and expected automatic conversion to professors, and a shortage of professors.",
+    "He says a committee set up by the Governing Council had considered about 117 chief lecturers, and that a new committee using templates borrowed from ABU, Bayero University and the University of Jos found 43 of 118 or 119 qualified to be placed as professors. The university now has 43 professors, he says, which he describes as more than any other newly converted college of education. These are his statements in an interview, not independent figures.",
+    "A report on a community meeting of 3 December 2026 says the NUC approved an additional 4,800 admission places after a resource verification visit on 23 November, raising the 2026/2027 quota from 5,000 to 9,800, and that the quota had earlier risen from 1,500 to 2,500 and then to 5,000. It also says the Governing Council approved a School of Continuing Education to run distance learning and online programmes, and that new undergraduate programmes in Creative Arts, Theatre Arts and Applied Arts were announced."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal College of Education, Zaria",
+     "url": "https://en.wikipedia.org/wiki/Federal_College_of_Education,_Zaria"
+    },
+    {
+     "title": "Leadership: Tinubu Names Prof. Bunkure As New FUEZ Vice Chancellor",
+     "url": "https://leadership.ng/tinubu-names-prof-bunkure-as-new-fuez-vice-chancellor/"
+    },
+    {
+     "title": "Daily Trust via allAfrica: 5,000 Students a Good Start for Zaria Education Varsity - Prof Bunkure (12 October 2026)",
+     "url": "https://allafrica.com/stories/202610120105.html"
+    },
+    {
+     "title": "MySchoolGist: NUC raises FUE Zaria admission quota to 9,800 (December 2026)",
+     "url": "https://myschoolgist.com/news/fue-zaria-approved-quota-196248/"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Vice-Chancellor named six of the university's seven faculties in October 2026: General Education, Allied Education, Science Education, Technical and Vocational Education, Languages and Social Sciences. He said the Faculty of Sciences has about seven departments and the Faculty of Languages about six, and that there are 31 functional departments in all. The home page's counts of 35 undergraduate programmes and six schools do not line up exactly with that, so we give both.",
+    "The home page lists the undergraduate degrees in four groups. Education programmes include Educational Management, Educational Technology, Early Childhood Education, Special Needs Education, Adult and Continuing Education, Primary Education, Guidance and Counselling, Environmental Education and Entrepreneurship. Arts and humanities education includes English Education and Literature in English, French, Language Arts and Communication, Arabic, Christian Religious Studies, Islamic Studies, Hausa, Yoruba, Igbo and Creative Arts Education.",
+    "Science and technology education includes Physics, Chemistry, Biology, Integrated Science, Mathematics, Computer Science, Geography, Health Education and Human Kinetics. Social sciences and professional education includes Political Science, Business Education, Home Economics, Agricultural Education, Economics Education, Social Studies and Civic Education, and a Bachelor of Library and Information Science.",
+    "The home page also lists a Centre of Excellence for Technology Enhanced Learning (TeCETEL). The December 2026 meeting report adds new Creative Arts, Theatre Arts and Applied Arts programmes. The university's key institutional data page notes that NCE student numbers for 2024/2025 stand at 14,579, which is why the phasing out of NCE admission matters for its funding, as the Vice-Chancellor explained in the interview."
+   ],
+   "items": [
+    {
+     "name": "Education programmes",
+     "detail": "Educational Management, Educational Technology, Early Childhood, Special Needs, Adult and Continuing, Primary, Guidance and Counselling, Environmental Education and Entrepreneurship, per the home page."
+    },
+    {
+     "name": "Arts and humanities education",
+     "detail": "English, French, Language Arts, Arabic, Christian Religious Studies, Islamic Studies, Hausa, Yoruba, Igbo and Creative Arts Education."
+    },
+    {
+     "name": "Science and technology education",
+     "detail": "Physics, Chemistry, Biology, Integrated Science, Mathematics, Computer Science, Geography, Health Education and Human Kinetics."
+    },
+    {
+     "name": "Social sciences and professional education",
+     "detail": "Political Science, Business, Home Economics, Agricultural, Economics, Social Studies and Civic Education, and Library and Information Science."
+    },
+    {
+     "name": "New programmes announced December 2026",
+     "detail": "Creative Arts, Theatre Arts and Applied Arts, per the report of the university community meeting."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    },
+    {
+     "title": "Daily Trust via allAfrica: 5,000 Students a Good Start for Zaria Education Varsity - Prof Bunkure (12 October 2026)",
+     "url": "https://allafrica.com/stories/202610120105.html"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    },
+    {
+     "title": "Federal University of Education, Zaria: Key Institutional Data page (2025 budget, TETFund allocation and 2024/2025 student numbers)",
+     "url": "https://fcezaria.edu.ng/institutional-data.php"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The home page's admission banner still reads 2024/2025 admissions, with UTME and Direct Entry applications open, so it is out of date. We did not find a 2026/2027 admission notice on the university's site. The December 2026 reports say the NUC approved a quota of 9,800 for 2026/2027, up from 5,000, and that thousands of candidates are still indicating interest.",
+    "The Vice-Chancellor said in October 2026 that more than 6,000 people applied for the first set of admissions and about 5,000 met the requirements. He said all those admitted were qualified. The university says NCE admission is discontinued, so the entry routes are now the degree programmes via UTME and Direct Entry and the postgraduate programmes the home page mentions.",
+    "The home page links to admission-requirements, UTME and Direct Entry pages, but those pages returned an error when we requested them, so we cannot state cut-off marks, O'Level requirements or application fees. Check the university's official channels before paying for any form.",
+    "A MySchoolGist report adds that candidates can gain 200-level admission through JUPEB or IJMB, but that is an advertisement banner on that site and not a university statement, so we do not rely on it."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    },
+    {
+     "title": "Daily Trust via allAfrica: 5,000 Students a Good Start for Zaria Education Varsity - Prof Bunkure (12 October 2026)",
+     "url": "https://allafrica.com/stories/202610120105.html"
+    },
+    {
+     "title": "MySchoolGist: NUC raises FUE Zaria admission quota to 9,800 (December 2026)",
+     "url": "https://myschoolgist.com/news/fue-zaria-approved-quota-196248/"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We could not find a published fee schedule for FUE Zaria, and the pages linked from the home page for fees and admission returned errors, so we give no tuition or acceptance fee amounts.",
+    "The only money figures we found come from the Key Institutional Data page. It gives a detailed annual budget for 2025 of ₦12,801,640,253, made up of ₦9,687,739,068 for personnel, ₦306,454,429 for overhead and ₦2,807,446,756 for capital expenditure. It also lists a 2025 Tertiary Education Trust Fund intervention allocation totalling ₦2,560,562,362.66, including ₦1,300,000,000 for physical infrastructure and programme upgrade, ₦240,000,000 for academic staff training and ₦185,000,000 for library development.",
+    "These are institutional budget lines, not student charges. For student fees, ask the Bursary. A report of the December 2026 community meeting says the university was up to date in paying CONTA and CATA allowances and had paid outstanding promotion arrears for 2018 and 2019, which concerns staff rather than students."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: Key Institutional Data page (2025 budget, TETFund allocation and 2024/2025 student numbers)",
+     "url": "https://fcezaria.edu.ng/institutional-data.php"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    },
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The home page places the university in Gyellesu, Zaria, and Wikipedia describes the campus as opposite ABU's Kongo campus. The home page lists a student portal, an e-library, a career services page and course registration run by the MIS Unit in the ICT Building. An event notice there says 2024/2025 course registration and exam card printing began on 13 January 2025, and a new-student orientation was due on 20 January in the University Auditorium. Those notices are old, so treat them as examples of how the university runs registration.",
+    "The Wikipedia article says the college library holds journals and books and has internet access for staff and students. The Key Institutional Data page shows the 2025 intervention funds included ₦185,000,000 for library development, ₦85,562,362.66 for entrepreneurship centres and ₦100,000,000 for career centres and units. These are allocations, and we have not seen the completed facilities.",
+    "The 2025 budget page lists capital projects for the construction and furnishing of a Cultural and Creative Arts department, a Political Science department and the extension and furnishing of a College Clinic. The page lists them as new projects with amounts, but it does not say whether they are finished.",
+    "At the community meeting of 3 December 2026, the Vice-Chancellor said an additional 48 security staff had been recruited and urged the community to maintain discipline. We found no dated information on hostels, sports or student clubs, so we do not describe them."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal College of Education, Zaria",
+     "url": "https://en.wikipedia.org/wiki/Federal_College_of_Education,_Zaria"
+    },
+    {
+     "title": "Federal University of Education, Zaria: Key Institutional Data page (2025 budget, TETFund allocation and 2024/2025 student numbers)",
+     "url": "https://fcezaria.edu.ng/institutional-data.php"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "We could not find an alumni association page: the home page links one, but the page returned an error. The sources we could read name no graduates.",
+    "The people the sources name are current office holders. Wikipedia lists Dr. Abdullahi Ango Ladan's tenure as ending in February 2021 and says Dr. Suleiman Balarabe then became vice chancellor and provost of the college, and the December 2026 report names Professor Suleiman Balarabe as Deputy Vice-Chancellor (Academic).",
+    "The Vice-Chancellor says the university has 43 professors by placement and about 5,000 students from the first admissions. The home page quotes two staff members, an aide to the Acting Vice-Chancellor and a research officer in the TeCETEL centre, but those testimonials are old and promotional."
+   ],
+   "items": [
+    {
+     "name": "Prof. Yahaya Isa Bunkure",
+     "detail": "Vice-Chancellor, appointed 3 September 2025; formerly Vice-Chancellor of Sa'adatu Rimi University of Education, Kano."
+    },
+    {
+     "name": "Prof. Suleiman Balarabe",
+     "detail": "Named by Wikipedia as vice chancellor and provost of the college from 2021, and as Deputy Vice-Chancellor (Academic) in December 2026."
+    },
+    {
+     "name": "Pioneer admission",
+     "detail": "About 5,000 students admitted in the first set, according to the Vice-Chancellor's interview."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Federal College of Education, Zaria",
+     "url": "https://en.wikipedia.org/wiki/Federal_College_of_Education,_Zaria"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    },
+    {
+     "title": "Daily Trust via allAfrica: 5,000 Students a Good Start for Zaria Education Varsity - Prof Bunkure (12 October 2026)",
+     "url": "https://allafrica.com/stories/202610120105.html"
+    },
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor and principal officers",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Yahaya Isa Bunkure. A Daily Trust interview published on 12 October 2026 calls him the pioneer Vice-Chancellor and quotes him saying that he was appointed by President Tinubu on 3 September 2025 and reported on 17 September 2025. The 3 December 2026 meeting report also names him. The Leadership report says the Vice-Chancellor serves a five-year term. This matches the directory, and the sources are dated within the last twelve months.",
+    "The December 2026 meeting report lists the management members present: Professor Suleiman Balarabe, Deputy Vice-Chancellor (Academic); Professor Kabir Haruna Danja, Deputy Vice-Chancellor (Management Services); Alhaji Shehu Iya Sa'idu, Registrar; Alhaji Muhammad Kabiru Aliyu, Bursar; Malam Tijjani Ahmed, Acting Librarian; and Malam Garba Dahiru, Director of Internal Audit.",
+    "The home page still shows Professor Bunkure's profile as Vice-Chancellor, but its testimonials refer to an Acting Vice-Chancellor, which shows parts of the page pre-date his appointment."
+   ],
+   "sources": [
+    {
+     "title": "Daily Trust via allAfrica: 5,000 Students a Good Start for Zaria Education Varsity - Prof Bunkure (12 October 2026)",
+     "url": "https://allafrica.com/stories/202610120105.html"
+    },
+    {
+     "title": "Allschool.ng: FUE Zaria sets to commence DLC and online programmes (report of the 3 December 2026 community meeting)",
+     "url": "https://allschool.ng/fue-zaria-sets-to-commence-dlc-online-programmes-calls-on-faculties-for-regular-intellectual-engagement/"
+    },
+    {
+     "title": "Leadership: Tinubu Names Prof. Bunkure As New FUEZ Vice Chancellor",
+     "url": "https://leadership.ng/tinubu-names-prof-bunkure-as-new-fuez-vice-chancellor/"
+    },
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Zaria and Kaduna State",
+   "paragraphs": [
+    "The university is in the Gyellesu area of Zaria in Kaduna State. Wikipedia describes Zaria, formerly Zazzau, as a metropolitan city spread across four local government areas, Zaria, Sabon Gari, Giwa and Soba, which serves as the capital of the Zazzau Emirate and is one of the original seven Hausa city-states. It gave a 2006 population estimate of 736,000 and says Zaria is the home of the Emir of Zazzau.",
+    "The article says Zazzau is thought to have been founded in or about 1536 and was renamed Zaria in the late sixteenth century after Queen Amina's sister. It describes Zaria as the most southern of the Hausa city-states, a trading destination for Saharan caravans and a prominent city in the Hausa slave trade. It says Islam arrived in the late 1450s by way of Kano and Katsina, and that the city-state's power peaked under Queen Amina, whose campaigns established a tributary region that included Kano and Katsina.",
+    "After Amina's death, the article says, Zaria came under the influence of the Jukun Kingdom and became tributary to the Songhai Empire, was captured by the Fulani during the jihad in 1805, and was taken by British forces led by Frederick Lugard in 1901. The old city, Birnin Zazzau, was once surrounded by walls, which have mostly been removed, and the Emir's palace stands there. The article says the old city and the Tudun Wada neighbourhood are mostly Hausa and are built of adobe compounds.",
+    "On the economy, the article says Zaria's economy is primarily agricultural, with guinea corn and millet as staples and cotton, groundnuts and tobacco as cash crops, and that the city is a market town and home to artisans from leather workers and dyers to cap makers. It says Zaria has been the centre of a textile industry that for over 200 years has made hand-embroidered robes worn across Nigeria and West Africa. It adds that the Bauchi Light Railway to the tin mines at Jos used Zaria as its break-of-gauge junction from 1914 to 1927.",
+    "Education is a defining feature. The article says Zaria contains Ahmadu Bello University, which it calls the largest university in Nigeria, and lists the Federal College of Education, the Nigerian College of Aviation Technology, the Nigerian Institute of Transport Technology, the Nigeria Institute of Leather and Science Technology and Nuhu Bamalli Polytechnic among the city's institutions. Secondary schools it names include Barewa College and Alhudahuda College. This is the context in which a college that began as a teachers' college under ABU control now operates as a university in its own right.",
+    "Kaduna State, according to Wikipedia, was created in 1967 as North-Central State, which also included the modern Katsina State, and reached its current borders in 1987 when Katsina State was created. The state capital is Kaduna city, which the article says the colonial government made the capital of Northern Nigeria when Lord Frederick Lugard moved it from Zungeru in 1916. It says the state's economy depends on agriculture, especially cotton and groundnuts, and notes the Nok civilisation, which it dates from about 1500 BC to about 500 AD, among the oldest in the region.",
+    "The article says the state covers 46,053 square kilometres and that Zaria, Kafanchan and Nok are among its ancient cities. It gives the most widespread etymology of Kaduna as a corruption of the Hausa plural for crocodile, kadduna, after the many crocodiles once in the Kaduna River, and notes a second version linked to the Gbagyi name Odna for the river. Wikipedia's Zaria article adds that, because Zaria is north of the rail junction at Kaduna, it has rail access to Lagos and Kano, but that only the line between Lagos and Kano is functional."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal College of Education, Zaria",
+     "url": "https://en.wikipedia.org/wiki/Federal_College_of_Education,_Zaria"
+    },
+    {
+     "title": "Wikipedia: Zaria",
+     "url": "https://en.wikipedia.org/wiki/Zaria"
+    },
+    {
+     "title": "Wikipedia: Kaduna State",
+     "url": "https://en.wikipedia.org/wiki/Kaduna_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's home page gives its address as Gyellesu, Zaria, Kaduna State, and Wikipedia places it opposite ABU's Kongo campus, at about 11.08 degrees north and 7.73 degrees east. The home page lists a general e-mail address, info@fuez.edu.ng. The Zaria article describes the city as having rail access to Kano and Lagos, which is the only transport detail in the sources we read.",
+    "We found no sourced road distances, bus routes or fares, and the contact page linked from the home page returned an error when we requested it. Because the university's own pages are partly out of date, confirm the venue and date directly before travelling for admission screening or registration."
+   ],
+   "sources": [
+    {
+     "title": "Federal University of Education, Zaria: home page (retrieved December 2026)",
+     "url": "https://fcezaria.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Federal College of Education, Zaria",
+     "url": "https://en.wikipedia.org/wiki/Federal_College_of_Education,_Zaria"
+    },
+    {
+     "title": "Wikipedia: Zaria",
+     "url": "https://en.wikipedia.org/wiki/Zaria"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is the Federal University of Education, Zaria?",
+   "a": "In the Gyellesu area of Zaria, Kaduna State. Wikipedia places it opposite Ahmadu Bello University's Kongo campus. The home page calls it the former Federal College of Education, Zaria."
+  },
+  {
+   "q": "When did the college become a university?",
+   "a": "Sources differ. The directory and a Leadership report put the upgrade between 2022 and 2023, while Wikipedia says the process was completed in September 2024. The university's own pages give no date."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Yahaya Isa Bunkure, appointed by President Tinubu on 3 September 2025 according to a Daily Trust interview of 12 October 2026. He previously led Sa'adatu Rimi University of Education in Kano."
+  },
+  {
+   "q": "Is NCE still offered at FUE Zaria?",
+   "a": "No new admissions. The home page says admission into NCE programmes has been discontinued and current NCE students will complete their courses. The 2024/2025 NCE population was 14,579."
+  },
+  {
+   "q": "How many students does the university admit?",
+   "a": "The Vice-Chancellor said the first admissions were about 5,000. In December 2026 the NUC approved a 2026/2027 quota of 9,800, after an earlier rise from 1,500 to 2,500 and then 5,000."
+  },
+  {
+   "q": "How many faculties and departments are there?",
+   "a": "The Vice-Chancellor said seven faculties and 31 functional departments in October 2026. The home page separately says six schools and 35 undergraduate programmes, so the university's counts differ."
+  },
+  {
+   "q": "What programmes can I study?",
+   "a": "The home page lists degrees such as Educational Management, Guidance and Counselling, Physics Education, English Education, Hausa, Computer Science Education, Home Economics and Library and Information Science."
+  },
+  {
+   "q": "Are new programmes planned?",
+   "a": "A report of the 3 December 2026 community meeting says new undergraduate programmes in Creative Arts, Theatre Arts and Applied Arts were announced, and a School of Continuing Education will run distance learning."
+  },
+  {
+   "q": "How many professors does it have?",
+   "a": "The Vice-Chancellor said in October 2026 that 43 former chief lecturers were placed as professors after a review that used templates from ABU, Bayero University and the University of Jos."
+  },
+  {
+   "q": "What are the school fees?",
+   "a": "We could not find a published fee schedule and the linked fee pages returned errors, so we give no amount. Confirm with the Bursary and use only official channels."
+  },
+  {
+   "q": "What was the university's 2025 budget?",
+   "a": "The Key Institutional Data page gives ₦12,801,640,253 for 2025, of which ₦9,687,739,068 is personnel, ₦306,454,429 overhead and ₦2,807,446,756 capital expenditure."
+  },
+  {
+   "q": "Who are the Registrar and Bursar?",
+   "a": "The December 2026 meeting report lists Alhaji Shehu Iya Sa'idu as Registrar and Alhaji Muhammad Kabiru Aliyu as Bursar, with Professor Suleiman Balarabe as Deputy Vice-Chancellor (Academic)."
+  }
+ ]
+}
