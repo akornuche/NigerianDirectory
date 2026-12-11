@@ -1,0 +1,345 @@
+{
+ "id": 358,
+ "kind": "university",
+ "name": "Nigerian Army University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Nigerian Army University Biu at a glance",
+   "paragraphs": [
+    "The Nigerian Army University Biu (NAUB) is a federal public university in Biu, Borno State, run under the auspices of the Nigerian Army. Wikipedia gives its address as No 1, Gombe Road, PMB 1500, Biu, and says the act establishing it was passed in 2018. The university's own FAQ calls it a research-intensive, innovative institution meant to help turn the Nigerian defence system into a technology-driven force, and says its admission structure is 75 per cent civilian and 25 per cent military and paramilitary.",
+    "The Vice-Chancellor is Professor Lawan Bala Buratai, who is named as Vice-Chancellor on the university's own pages and in its report on the 2025/2026 matriculation. Wikipedia says he was appointed on 16 April 2025. This agrees with the directory's record, which gives only his initials.",
+    "The page draws on the university's official website, ThisDay, MySchoolGist and Wikipedia. The university publishes an undergraduate fees schedule, which we summarise, but the page we read is undated and does not label its two fee columns clearly, so confirm the current figures with the Bursary."
+   ],
+   "sources": [
+    {
+     "title": "NAUB: About us (official FAQ)",
+     "url": "https://naub.edu.ng/about-us/"
+    },
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "NAUB: Vice-Chancellor (official page)",
+     "url": "https://naub.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "NAUB: NAUB matriculates 1,166 students for 2025/2026 session",
+     "url": "https://naub.edu.ng/?p=16902"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, the federal government established the university to be a centre of innovation and technological development for the Nigerian defence sector and the nation, and the act to establish it was passed in 2018. The university's own FAQ describes it as expected to become the first green university in Africa, through the planting of 10 to 15 million trees, with every student, lecturer and worker expected to plant at least ten trees a year. These are stated aims and we have not seen a count of trees planted.",
+    "Wikipedia lists the Vice-Chancellors it knows of: Professor David Iliya Malgwi, whose appointment the Chief of Army Staff, Lieutenant General Tukur Yusuf Buratai, approved on 28 May 2019; Professor Kyari Mohammed, a professor of history, whose appointment the Governing Council approved on 23 March 2020, after he had completed his tenure as Vice-Chancellor of Modibbo Adama University of Technology, Yola; and Professor Lawan Bala Buratai, appointed on 16 April 2025. The 2020 appointment is confirmed by a notice that MySchoolGist reproduced.",
+    "ThisDay reported in July 2026 that the Minister of Defence, General Christopher Gwabin Musa (retired), received the university's Governing Council in Abuja and pledged support. The article names the pioneer Pro-Chancellor, Lieutenant General Tukur Yusuf Buratai (retired), as the leader of the delegation. The Minister said that the Ministry would work with the Armed Forces to use the 30 per cent admission quota reserved for military personnel, and the article describes plans for a Centre for Military Performance Management, which it says would be the first of its kind in Africa. The 30 per cent figure differs from the 25 per cent in the university's own FAQ, and we cannot say which is current.",
+    "The university's website also reports that in November 2026 the National Universities Commission (NUC) approved 31 postgraduate programmes and that the university inaugurated a committee to establish a College of Medical Sciences and a University Teaching Hospital, and that its 2026/2027 postgraduate application portal is open. We have not read the full reports, so these items are taken from headlines on the university's home page."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "NAUB: About us (official FAQ)",
+     "url": "https://naub.edu.ng/about-us/"
+    },
+    {
+     "title": "MySchoolGist: NAUB gets new VC (26 March 2020)",
+     "url": "https://myschoolgist.com/news/naub-gets-new-vice-chancellor/"
+    },
+    {
+     "title": "ThisDay: FG moves to transform Nigerian Army University Biu into premier military, tech hub (27 July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/27/fg-moves-to-transform-nigerian-army-university-biu-into-premier-military-tech-hub/"
+    },
+    {
+     "title": "NAUB: official website (latest news)",
+     "url": "https://naub.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's programmes page lists degrees in several faculties. In the Faculty of Arts, Management and Social Sciences, it names B.Sc. Transport and Logistics Management, Criminology and Security Studies, International Relations, and Peace Studies and Conflict Resolution. In the Faculty of Computing it names Information Technology and Software Engineering, and in the Faculty of Engineering it names Civil, Electrical and Electronic, and Mechanical Engineering, all awarded as B.Tech.",
+    "The Faculty of Environmental Sciences offers B.Tech. degrees in Environmental Management, Estate Management, Survey and Geo-Informatics, and Urban and Regional Planning, according to the same page. The page's list for the Faculty of Natural and Applied Sciences did not display when we read it. Wikipedia lists Mathematics, Physics, Biology, English Language, Computer Science and Cyber Security among the university's courses, though it does not date the list.",
+    "The matriculation report of the 2025/2026B session names the faculties by their intake: Social Sciences, Engineering and Technology, Natural and Applied Sciences, Management Sciences, and Environmental Sciences, and says there were six faculties. The university's website also lists a Tukur Buratai Institute for War and Peace, a School of Postgraduate Studies and directorates including pre-degree, general studies and entrepreneurship.",
+    "Whether each programme is fully accredited is a separate question we could not answer from these pages. Check with the university or the NUC."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Arts, Management and Social Sciences",
+     "detail": "Transport and Logistics Management, Criminology and Security Studies, International Relations, and Peace Studies and Conflict Resolution."
+    },
+    {
+     "name": "Faculty of Computing",
+     "detail": "Information Technology and Software Engineering."
+    },
+    {
+     "name": "Faculty of Engineering",
+     "detail": "Civil, Electrical and Electronic, and Mechanical Engineering."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Environmental Management, Estate Management, Survey and Geo-Informatics, and Urban and Regional Planning."
+    },
+    {
+     "name": "Faculty of Natural and Applied Sciences",
+     "detail": "Programmes not displayed on the official page we read; Wikipedia names Mathematics, Physics and Biology among the courses."
+    }
+   ],
+   "sources": [
+    {
+     "title": "NAUB: Programs (official)",
+     "url": "https://naub.edu.ng/programs/"
+    },
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "NAUB: NAUB matriculates 1,166 students for 2025/2026 session",
+     "url": "https://naub.edu.ng/?p=16902"
+    },
+    {
+     "title": "NAUB: official website (latest news)",
+     "url": "https://naub.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's notice of Post-UTME and Direct Entry screening for its 2026/2027 session says that candidates who chose NAUB as first choice and scored 160 or above in the UTME were to register online between Monday 4 August and Sunday 31 August, paying ₦2,000 for screening. The notice, as published, refers to the 2025 UTME and the dates of August 2025, which fit the cycle before the 2026/2027 session, so read it as the process used for that intake and not as a notice for a later one.",
+    "Candidates are told to scan and upload their O'Level results, original JAMB result slip and birth certificate or declaration of age, and Direct Entry candidates upload A-level results. Anyone who does not register for screening is not eligible for admission, and candidates who were awaiting results must upload them to the Joint Admissions and Matriculation Board's CAPS portal, with no abbreviations or inconsistent names allowed.",
+    "The university's matriculation report says 1,166 new students were welcomed for the 2025/2026B session. By intake, it names 381 in Social Sciences, 157 in Engineering and Technology, 100 in Natural and Applied Sciences, 78 in Management Sciences and 39 in Environmental Sciences. These add up to fewer than 1,166 because the report lists only five of the six faculties it mentions.",
+    "The Vice-Chancellor also said at that ceremony that plans were under way for a School of Postgraduate Studies and a School of Basic Studies offering IJMB, diplomas and certificates. For the current intake and any military-quota rules, ask the Admissions Office."
+   ],
+   "sources": [
+    {
+     "title": "NAUB: Notice of Post-UTME/DE screening for admission 2026/2027",
+     "url": "https://naub.edu.ng/?p=16270"
+    },
+    {
+     "title": "NAUB: NAUB matriculates 1,166 students for 2025/2026 session",
+     "url": "https://naub.edu.ng/?p=16902"
+    },
+    {
+     "title": "NAUB: About us (official FAQ)",
+     "url": "https://naub.edu.ng/about-us/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The university's website publishes an undergraduate fees schedule. It lists the following items, in naira, for new students: acceptance 5,000, library 2,500, ICT 5,000, municipal services 5,000, examination 5,000, faculty charges 2,000, verification of entry qualifications 3,000, registration 5,000, caution deposit 2,000, orientation 2,000, laboratory 20,000, field trip 5,000, benevolent 1,000, sports 2,000, medical services 10,000, student handbook 2,500 and endowment fund 5,000.",
+    "The schedule gives total university fees in two pairs of columns. The first pair totals ₦84,500 for a new student and ₦68,200 for a returning student, and includes the ₦20,000 laboratory fee. The second pair totals ₦64,500 for a new student and ₦48,500 for a returning student, and carries no laboratory fee. The page does not label which programmes each pair applies to or give a date, and it does not list hostel charges, so treat the table as a guide and confirm the current amounts with the Bursary.",
+    "For other charges, the MySchoolGist related headlines mention a 14 December fee deadline for transfer and repeat students and a late-registration penalty of ₦10,000, but we saw only those headlines. Pay only through the channels the university announces."
+   ],
+   "sources": [
+    {
+     "title": "NAUB: Fees/Charges (official undergraduate fees schedule)",
+     "url": "https://naub.edu.ng/fees-charges/"
+    },
+    {
+     "title": "MySchoolGist: NAUB gets new VC (26 March 2020)",
+     "url": "https://myschoolgist.com/news/naub-gets-new-vice-chancellor/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The Vice-Chancellor told new students in the matriculation report that the university keeps a policy of zero tolerance on cultism, indecent dressing, examination malpractice, sexual misconduct and fraud, and that grievances should go through the Level Coordinators. He said a new female hostel would soon be ready for allocation to returning and fresh students, in response to accommodation challenges. We found no hostel capacity figure.",
+    "He also named the Zur Waterfall, which the report places within the university's grounds, as off-limits, and said that this followed a student drowning there the year before. The university lists a Directorate of Student Affairs, a Health and Medical Service and a Career Service Centre, and the home page shows a Federal Ministry of Education link.",
+    "The university's home page announces events such as a West African Social Activities day in February 2026 and a SIWES orientation, and news about military promotions of its registry officers, which reflects the university's connection to the Army. The university's FAQ says that security is assured with two military units and other agencies in Biu, and states a goal to use 'smart concept' security. We cannot assess these claims, and the wider context of insecurity in Borno State is covered in the location section."
+   ],
+   "sources": [
+    {
+     "title": "NAUB: NAUB matriculates 1,166 students for 2025/2026 session",
+     "url": "https://naub.edu.ng/?p=16902"
+    },
+    {
+     "title": "NAUB: official website (latest news)",
+     "url": "https://naub.edu.ng"
+    },
+    {
+     "title": "NAUB: About us (official FAQ)",
+     "url": "https://naub.edu.ng/about-us/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The sources we read do not name graduates, so we name no alumni. The people below are named in them as the university's leaders."
+   ],
+   "items": [
+    {
+     "name": "Prof. Lawan Bala Buratai",
+     "detail": "Vice-Chancellor, appointed 16 April 2025; a professor of biochemistry from Buratai village in Biu Local Government Area."
+    },
+    {
+     "name": "Lt Gen. Tukur Yusuf Buratai (retd)",
+     "detail": "Pioneer Pro-Chancellor, who approved the first Vice-Chancellor's appointment in 2019 while Chief of Army Staff."
+    },
+    {
+     "name": "Prof. David Iliya Malgwi",
+     "detail": "First Vice-Chancellor, appointed in May 2019, according to Wikipedia."
+    },
+    {
+     "name": "Prof. Kyari Mohammed",
+     "detail": "Vice-Chancellor appointed in March 2020, a professor of history and former head of Modibbo Adama University of Technology, Yola."
+    }
+   ],
+   "sources": [
+    {
+     "title": "NAUB: Vice-Chancellor (official page)",
+     "url": "https://naub.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "ThisDay: FG moves to transform Nigerian Army University Biu into premier military, tech hub (27 July 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/27/fg-moves-to-transform-nigerian-army-university-biu-into-premier-military-tech-hub/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Lawan Bala Buratai. The university's website describes him as born in Buratai village in Biu Local Government Area, Borno State, with a primary education that began in 1968 at Buratai Primary School and a WAEC result in 1980 from Government Secondary School, Biu. It says he took a B.Sc. in 1986 and an M.Sc. in 1991 at the University of Maiduguri and a PhD in biochemistry at Ahmadu Bello University, Zaria, in 2001.",
+    "The page says he began as a graduate assistant at the University of Maiduguri in 1987, became a senior lecturer in 2002, a reader in 2007 and a professor in 2011, and has up to fifty published articles. It lists posts as head of biochemistry at Maiduguri, Kaduna State University and Federal University Dutse, acting dean at Bauchi State University, Gadau, deputy provost of a college of medical sciences, and, at NAUB, Director of International Partnership and Linkages and Deputy Vice-Chancellor for administration. Wikipedia says he was appointed Vice-Chancellor on 16 April 2025.",
+    "The university's own news items from 2026 show him addressing the matriculation ceremony as Vice-Chancellor, so we treat him as in office. His address emphasised discipline, which the university's report summarises as 'duty, dedication and punctuality'. We found no source on his term length."
+   ],
+   "sources": [
+    {
+     "title": "NAUB: Vice-Chancellor (official page)",
+     "url": "https://naub.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "NAUB: NAUB matriculates 1,166 students for 2025/2026 session",
+     "url": "https://naub.edu.ng/?p=16902"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Biu, the Biu Emirate and Borno State",
+   "paragraphs": [
+    "The university is in Biu, in the south of Borno State in north-eastern Nigeria. Wikipedia gives the university's coordinates as about 10°37′N, 12°10′E. Biu is the seat of the Biu Emirate, which Wikipedia describes as a traditional state that was known as the Biu Kingdom before 1920. The Emirate includes the Biu, Hawul, Kwaya Kusar and Bayo local government areas, and by convention it has always produced the Deputy Governor of Borno State, representing the south of the state.",
+    "According to the article, the rulers of Biu are numbered from Abdullahi, later known as Yamta-ra-Wala or Yamta the Great, who established his rule about 1535, and around 1670, in the reign of Mari Watila Tampta, it became known as a kingdom. The main ethnic group is the Babur/Bura people, related to the Kanuri. The founder was said to have come from elsewhere, captured the main town in the area and founded a new capital at Dlimbur, now an archaeological site, and his descendants formed two rival dynasties, at Kogu and Mandaragirau.",
+    "The article says King Mari Watirwa, who reigned from 1793 to 1838 at Kogu, defeated Fulani invaders from the Gombe Emirate to the west, and that in 1878 Mari Biya became the first Bura king to rule from Biu, where the emir's palace now stands. Under British rule the Biu division was created in 1918, Mai Ari Dogo was acknowledged as first emir of Biu in 1920, and the area became the Biu federation after 1957, when the districts of Shani and Askira were added.",
+    "Borno State was created on 3 February 1976, with Maiduguri as capital, according to Wikipedia's article on the state. The article says the state is the second largest in area after Niger State, at 70,898 square kilometres, and the eleventh most populous, with an estimated 5.86 million people in 2016. It says the territory was part of the Kanem Empire from the 700s, which later became the Bornu Empire, that the Kanemi dynasty gained control of the Borno Emirate in the early 19th century after the Fulani jihad, and that Rabih conquered Borno in 1893 before the British, French and Germans invaded at the start of the twentieth century.",
+    "The article says that the British officially incorporated Borno into the Northern Nigeria Protectorate in 1902, and that the German-controlled area along the modern border with Cameroon formed part of German Kamerun until allied forces invaded it. After independence in 1960 the state stayed fairly autonomous until the number of states rose to twelve in 1967, and a local government reform in 1976 reduced the power of the emirs.",
+    "On the economy, the article says the rural economy relied heavily on livestock and crops before the Boko Haram insurgency and that Maiduguri is a major regional trade and service centre. It says the insurgency began in 2009, that Borno was the worst-affected area, and that a state of emergency was declared in the north-east on 14 May 2013. It also says that after the Chibok schoolgirls kidnapping in April 2014, most schools in Borno State were closed, and quotes the governor saying in July 2014 that 176 teachers had been killed and 900 schools destroyed since 2011.",
+    "These facts are the background to the university's FAQ, which says it is secured by two military units and other agencies in Biu. They do not tell you the present security situation, and the sources we read about the university say nothing more on it. If you are considering the university, ask it directly and check current official travel guidance.",
+    "For climate, the article describes a state with a semi-arid north and a savanna in the south, with the rainy season beginning around June or July, later than in the south-east of Nigeria. We found no figures specific to Biu, so we give none."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Biu Emirate",
+     "url": "https://en.wikipedia.org/wiki/Biu_Emirate"
+    },
+    {
+     "title": "Wikipedia: Borno State",
+     "url": "https://en.wikipedia.org/wiki/Borno_State"
+    },
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "NAUB: About us (official FAQ)",
+     "url": "https://naub.edu.ng/about-us/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there and contact",
+   "paragraphs": [
+    "The address given by Wikipedia is No 1, Gombe Road, PMB 1500, Biu, Borno State. The name of the road suggests the link toward Gombe, but we found no published route description or travel times, so we give none.",
+    "The university's website is naub.edu.ng, with its postgraduate applications on spgs.naub.edu.ng. Use these for admission information rather than agents."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nigerian Army University Biu",
+     "url": "https://en.wikipedia.org/wiki/Nigerian_Army_University_Biu"
+    },
+    {
+     "title": "NAUB: official website (latest news)",
+     "url": "https://naub.edu.ng"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is the Nigerian Army University Biu?",
+   "a": "It is in Biu, Borno State. Wikipedia gives the address as No 1, Gombe Road, PMB 1500, Biu."
+  },
+  {
+   "q": "Who runs the university?",
+   "a": "It is a federal public university run under the auspices of the Nigerian Army, according to its own FAQ. Admission is 75 per cent civilian and 25 per cent military and paramilitary there."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Lawan Bala Buratai, appointed on 16 April 2025 according to Wikipedia. The university's 2025/2026 matriculation report names him as Vice-Chancellor."
+  },
+  {
+   "q": "When was NAUB established?",
+   "a": "Wikipedia says 2018, when the act establishing it was passed."
+  },
+  {
+   "q": "How many students matriculated in 2025/2026B?",
+   "a": "The university reports 1,166 new students, with the largest intake of 381 in Social Sciences."
+  },
+  {
+   "q": "What is the Post-UTME process?",
+   "a": "The university's notice requires first-choice candidates with 160 or above to register online and pay ₦2,000 for screening. Its dates refer to August 2025."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "The official page lists Transport and Logistics Management, Criminology and Security Studies, International Relations, Peace Studies, Information Technology, Software Engineering, and several engineering and environmental degrees."
+  },
+  {
+   "q": "Is there a published fee schedule?",
+   "a": "Yes. The official page lists totals of ₦84,500 and ₦68,200 for new and returning students in one pair of columns and ₦64,500 and ₦48,500 in another. It is undated, so confirm with the Bursary."
+  },
+  {
+   "q": "Does it have postgraduate programmes?",
+   "a": "The university's website says the NUC approved 31 postgraduate programmes and links 2026/2027 postgraduate applications."
+  },
+  {
+   "q": "Is the Zur Waterfall safe?",
+   "a": "The Vice-Chancellor named it off-limits to students after a student drowned there the year before, according to the matriculation report."
+  },
+  {
+   "q": "Are there hostels?",
+   "a": "The Vice-Chancellor said a new female hostel would soon be ready. We found no capacity figure, so ask the university."
+  },
+  {
+   "q": "What is the situation on security?",
+   "a": "The university's FAQ says two military units and other agencies are in Biu. Borno State has been the area worst affected by insurgency, so check current guidance."
+  }
+ ]
+}
