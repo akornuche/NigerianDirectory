@@ -1,0 +1,312 @@
+{
+ "id": 417,
+ "kind": "university",
+ "name": "Al-Istiqama University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Al-Istiqama University at a glance",
+   "paragraphs": [
+    "Al-Istiqama University, Sumaila (AUSU) is a private university in Sumaila, a town and local government area in the south-east of Kano State, northern Nigeria. Its own history page says it was established in 2020 and began academic activities in September 2021, after receiving accreditation from the National Universities Commission (NUC) to operate as a private university. The founder named on the site is Senator Sulaiman Abdurrahman Kawu Sumaila, PhD, OFR.",
+    "A Prime Time News feature on the university's fifth year says the NUC granted a licence in April 2021, that teaching started in September 2021 with 15 programmes in three faculties, and that the NUC gave the university full operational status in October 2024 after three years under a provisional licence. The feature is undated, but it refers to events of December 2025 and to \"October last year\", so we read it as written in 2026.",
+    "The university has been expanding quickly according to its own and press reports: new programme approvals in 2023 and 2025, an NUC approval for 105 postgraduate courses in October 2025, full accreditation of 11 programmes after a visit in November and December 2025, a new Vice-Chancellor in September 2025, and a first convocation in February 2025. The sections below separate what the official site says from what press reports say, and note where the reports disagree."
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: History",
+     "url": "https://mis.ausumaila.edu.ng/history.php"
+    },
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University secures full NUC accreditation for 11 academic programmes",
+     "url": "https://myschoolnews.ng/al-istiqama-university-secures-full-nuc-accreditation-for-11-academic-programmes"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The official history page gives three milestones in reverse order: the pioneer graduation, the first intake of students across three faculties, and the university's establishment with NUC accreditation. It states 2020 as the year of establishment and September 2021 as the start of academic activities. The Prime Time feature gives the more precise licence month, April 2021, and says the first session was the 2020/2021 academic session, started in September 2021.",
+    "According to the same feature, the university started with 15 programmes. In the Faculty of Arts and Social Management Science these were Accounting, Islamic Studies, Economics, Entrepreneurial Studies, Political Science and Taxation, and the health and science programmes included Medical Laboratory Science, Nursing Science and Public Health, with Biology, Chemistry, Computer Science, Mathematics, Software Engineering and Physics with Electronics under Science and Computing. The article's text is not fully clear about which programme sits under which faculty, so we do not map them. In 2023, it says, the NUC approved ten more: Arabic, English, Shari'ah, Criminology and Security Studies, International Relations, Peace Studies and Conflict Resolution, Sociology, Community Health, Environmental Health and Biotechnology.",
+    "The feature says the NUC granted full operational status in October 2024, after three years under a provisional licence, and affirmed compliance on facilities, staff, governance and academic programmes. A Myschoolnews report says the university held its maiden convocation and the investiture of its Chancellor on Saturday 22 February 2025. The Prime Time feature says that convocation honoured 246 first graduates, while another passage of the same article says 244 students graduated at the end of the 2023/2024 session. The official graduation list for the first convocation, dated 7 January 2025 on the page, shows 236 graduates in the view we read. We cannot reconcile the three figures and report all of them. The same feature says 90 students of Medical Laboratory Science and Nursing graduated and were inducted into their professional councils on 9 December 2025.",
+    "The expansion since 2025 is reported with some differences. Prime Time says that in October 2025 the university obtained approval for 25 new undergraduate programmes, taking it from three faculties to seven, and names Clinical Sciences, Engineering, Law and Basic Medical Science as the additional faculties. A Myschoolnews report of the Vice-Chancellor's visit to JAMB on 11 November 2025 says the university had introduced 22 new undergraduate programmes. Prime Time also reports an NUC approval in October 2025 for 105 postgraduate courses, with preparations at an advanced stage. We could not read an NUC notice that settles the figures."
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: History",
+     "url": "https://mis.ausumaila.edu.ng/history.php"
+    },
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University holds maiden convocation and investiture ceremony",
+     "url": "https://myschoolnews.ng/al-istiqama-university-holds-maiden-convocation-and-investiture-ceremony"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University strengthens ties with JAMB (visit of 11 Nov 2025)",
+     "url": "https://myschoolnews.ng/al-istiqama-university-strengthens-ties-with-jamb"
+    },
+    {
+     "title": "Al-Istiqama University official site: Graduation list, 1st convocation",
+     "url": "https://mis.ausumaila.edu.ng/graduation_list.php"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official site arranges its programmes in three faculties: Science and Computing; Arts, Social and Management Sciences; and Health Sciences. Its leadership page also lists deans for these three faculties. The Prime Time feature says that, after the 2025 approvals, the university has a further set of faculties, and it names Clinical Sciences, Engineering, Law and Basic Medical Science. Because the official programme pages we could read still show three faculties, we list those three and treat the others as reported but unconfirmed.",
+    "On accreditation, Myschoolnews reports that the NUC granted full accreditation to 11 programmes after an evaluation exercise between November and December 2025, valid for five years under the Core Curriculum and Minimum Academic Standards, in a statement signed by the Vice-Chancellor. The report does not list the 11 programmes in the text we read. A separate Myschoolnews report says the Medical Laboratory Science programme received full accreditation from the Medical Laboratory Science Council of Nigeria."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Science and Computing",
+     "detail": "Prime Time lists Biology, Chemistry, Computer Science, Mathematics, Software Engineering and Physics with Electronics among its programmes."
+    },
+    {
+     "name": "Faculty of Arts, Social and Management Sciences",
+     "detail": "Prime Time lists Accounting, Islamic Studies, Economics, Entrepreneurial Studies, Political Science and Taxation among the launch programmes. The sources do not say which faculty took the 2023 additions such as Arabic, Sociology and International Relations."
+    },
+    {
+     "name": "Faculty of Health Sciences",
+     "detail": "Prime Time lists Medical Laboratory Science, Nursing Science and Public Health among the launch programmes. Myschoolnews reports full MLSCN accreditation of Medical Laboratory Science."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: Leadership",
+     "url": "https://mis.ausumaila.edu.ng/leadership.php"
+    },
+    {
+     "title": "Al-Istiqama University official site: History",
+     "url": "https://mis.ausumaila.edu.ng/history.php"
+    },
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University secures full NUC accreditation for 11 academic programmes",
+     "url": "https://myschoolnews.ng/al-istiqama-university-secures-full-nuc-accreditation-for-11-academic-programmes"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University holds maiden convocation and investiture ceremony",
+     "url": "https://myschoolnews.ng/al-istiqama-university-holds-maiden-convocation-and-investiture-ceremony"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The official online application page announced that applications for the 2025/2026 session were open until Friday 29 August 2025 and that the minimum UTME score for that exercise was 150. It describes a step-by-step online procedure: an applicant creates an account with a phone number or JAMB number, pays through an online payment method, fills in the application form with O-level results from not more than two sittings, and uploads a passport photograph. Direct-entry applicants add their diploma or A-level details.",
+    "The page says an applicant must attend screening in person before the application is processed, and must bring the original O-level results and JAMB result or acknowledgment slip, with photocopies, a photocopy of an indigene letter, a birth certificate or declaration of age and a copy of the printed post-UTME form. The university informs applicants by text message of the date, time and venue. This is the 2025/2026 cycle. We found no notice for 2026/2027 that we could read, so check the official application page and the JAMB portal for current dates and scores."
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: Online application",
+     "url": "https://mis.ausumaila.edu.ng/online_form.php"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published fee schedule for the university on the pages we could read, and the Prime Time feature refers to \"affordable fees\" without giving any amount. Fees are therefore unverified and we give no figure. Ask the university for a written schedule for your programme and pay only through channels shown on its official site."
+   ],
+   "sources": [
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    },
+    {
+     "title": "Al-Istiqama University official site: Online application",
+     "url": "https://mis.ausumaila.edu.ng/online_form.php"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The official history page describes a campus with modern facilities, but its list is not readable in the text we fetched, and its campus-life page returned a verification screen, which we did not bypass. The details below therefore come from the Prime Time feature, which reads partly as promotional, and we attribute them to it.",
+    "Prime Time reports roads, solar-powered street lights, a clinic, lecture halls, classrooms, lecture theatres and laboratories on the campuses, revamped hostels, and a new hostel complex with two students to a room that was started in 2024 and completed. It also says a 250-bed teaching hospital, begun in 2024, has been completed and equipped, and that solar power has been supplied to key faculties and departments. It says the university has a zero-tolerance policy on drug abuse and describes the institution as one of the safest tertiary institutions in Kano State; both are the article's own statements and we have no independent source.",
+    "The February 2025 convocation was the occasion for naming buildings. Prime Time says two new female hostels were named after the mothers of the 14th Emir of Kano, Muhammadu Sanusi, and the Emir of Dutse, Alhaji Hameem Nuhu Sanusi, a third female hostel after the mother of the businessman Alhaji Auwalu Rano, the library after the former Vice-Chancellor Professor Salisu Shehu and the new Faculty of Law after Senator Aminu Waziri Tambuwal. We found no independent description of student societies or sports."
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: History",
+     "url": "https://mis.ausumaila.edu.ng/history.php"
+    },
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The first graduating class finished in 2024 or 2025, depending on which report is used, so alumni are few. The official site has a graduation-list page for the first convocation, which shows its pioneer graduates by faculty and class of degree. We found no report singling out notable graduates, and we name none."
+   ],
+   "items": [
+    {
+     "name": "Pioneer graduates",
+     "detail": "Prime Time reports 246 first graduates (and, elsewhere in the article, 244 for 2023/2024), plus 90 Medical Laboratory Science and Nursing graduates inducted on 9 December 2025; the official graduation list shows 236. No individual is singled out as notable in the sources we read."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: History",
+     "url": "https://mis.ausumaila.edu.ng/history.php"
+    },
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    },
+    {
+     "title": "Al-Istiqama University official site: Graduation list, 1st convocation",
+     "url": "https://mis.ausumaila.edu.ng/graduation_list.php"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The official leadership page lists Professor Abdulhadi Sale Kumurya as Vice-Chancellor, describing him as an academic with a career in microbiology, and Dr Kabir Musa Alhaji as the sole Deputy Vice-Chancellor. The Prime Time feature says Kumurya was appointed substantive Vice-Chancellor in September 2025, after Professor Salisu Shehu was appointed Executive Secretary of the Nigerian Educational Research and Development Council (NERDC). A Myschoolnews report says Kumurya visited the JAMB zonal office in Kano on 11 November 2025 to introduce the university's new leadership, and another Myschoolnews report quotes a statement he signed after the NUC accreditation.",
+    "The same leadership page names Senator Sulaiman Abdurrahman Kawu Sumaila as founder and Alhaji (Dr) Hameem Nuhu Sanusi, Emir, as Chancellor, and lists a Pro-Chancellor. One Myschoolnews report on the February 2025 convocation names Professor Muhammad Ibrahim Yakasai as Vice-Chancellor at that time, which does not match the Prime Time account that Salisu Shehu was Vice-Chancellor until his NERDC appointment, so we give no name for the early-2025 head. Because the official site, still current in 2026, names Kumurya, we treat him as the present Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: Leadership",
+     "url": "https://mis.ausumaila.edu.ng/leadership.php"
+    },
+    {
+     "title": "Prime Time News: Al-Istiqama University at 5, so far so good",
+     "url": "https://primetimenews.ng/?p=36497"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University strengthens ties with JAMB (visit of 11 Nov 2025)",
+     "url": "https://myschoolnews.ng/al-istiqama-university-strengthens-ties-with-jamb"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University secures full NUC accreditation for 11 academic programmes",
+     "url": "https://myschoolnews.ng/al-istiqama-university-secures-full-nuc-accreditation-for-11-academic-programmes"
+    },
+    {
+     "title": "Myschoolnews: Al-Istiqama University holds maiden convocation and investiture ceremony",
+     "url": "https://myschoolnews.ng/al-istiqama-university-holds-maiden-convocation-and-investiture-ceremony"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Sumaila and Kano State: the local setting",
+   "paragraphs": [
+    "Wikipedia describes Sumaila as a historic town and the headquarters of a local government area in Kano State, lying within the fertile plains of south-eastern Kano. It gives the area of the local government as about 1,250 square kilometres, with 253,661 people at the 2006 census, and a postal code prefix of 712. The article names the sub-divisions of the area, among them Gala, Gani, Garfa, Gediya, Kanawa, Magami, Masu, Rimi, Rumo and Sitti.",
+    "On the town's origins, Wikipedia says Sumaila was established as a Jobawa (Jobe-Fulani) settlement in the 1740s. It was originally called Garun Sam'ila after one of its first settlers, and the rising influence of the Jobe clan in eastern Kano in the late eighteenth century led to a stockade and partial fort around the town in the 1750s. The article says the town gave the clan an easy route to the grazing grounds of the savannah of eastern Hausaland.",
+    "The article ties the town to several larger events. It says Sumaila became prominent in the time of the Sokoto Caliphate as the site of a battle that halted the advance of the Bornoan cavalry under El-Kanemi, that a ribat was built around it during the reign of Emir Abdullahi Maje-Karofi after the Ningi rebellion, with a permanent Fulani force stationed there to protect the southern borders of the emirate, and that during the Kano civil war, or Basasa, it was a hub for pan-Yusuf forces because of its closeness to Takai, the Yusufawa capital.",
+    "For the colonial period, Wikipedia says the British pacification campaigns greatly affected the frontier fortress. In 1903 the town's Fulani military contingent was lost in the Kano-Sokoto expedition, and the last Caliph of Sokoto, Sultan Attahiru, passed through the outskirts of the town on his way to Burmi. The fall of the emirate brought a decline in commerce in eastern Kano, and administration was moved to Wudil in the 1910s. In 1923, the article says, a British mining expedition found gold reserves, which restored district status, though, the article says, political crisis and fears about the government then run from Lagos by non-northerners scuttled the mining effort. Sumaila's administrative independence ended again in 1967, and was restored under the Second Republic, when a Sumailan, Abubakar Rimi, was elected governor of Kano under the People's Redemption Party.",
+    "The article records that the main religion is Islam, with small Christian and traditional minorities, and names the prominent clans as the Jobawa, Muallimawa and Madinawa. It lists the district head council, in which one title, Turaki, is held by Senator Suleiman Abdurrahman Kawu Sumaila, the name the university's own site gives its founder in a similar form. It also lists notable Sumailans, among them Muhammadu Abubakar Rimi, the first executive governor of Kano State.",
+    "Wikipedia's article on Kano State supplies the wider setting. It says Kano State, created in 1967, was the most populous state at the 2006 census, borders Katsina, Jigawa, Bauchi and Kaduna states, and has Kano city as its capital, which it calls Nigeria's largest city after Lagos. The Kingdom of Kano centred on Dalla Hill from about 1000 CE, the Sultanate of Kano was established in 1349, and Kurmi Market, opened in 1463, helped the city become a centre of commerce, which is reflected in the state's nickname, Centre of Commerce. After the 1804 to 1808 Fulani jihad the sultanate was replaced by an emirate, and the British conquered it in 1903.",
+    "On the economy, the article describes Kano as the second-largest industrial centre in Nigeria after Lagos and the largest in the north, with textile, tanning, footwear, plastics and food industries and a growing Islamic banking sector. Farming concentrates on millet, cowpeas, sorghum, maize and rice for local use, and groundnuts and cotton for industry and export. Large markets include Kurmi, Kantin Kwari, Sabon Gari and Dawanau. Hausa is the dominant language and the Hausa and Fulani are the main ethnic groups. For climate, the article gives average rainfall of 897.7 millimetres, as reported by the Nigerian Meteorological Agency (NiMet), and says 25 local government districts experienced flooding in 2022, according to the state emergency agency. It also notes that the state has faced Boko Haram attacks and inter-religious violence, so visitors should read current official travel advice."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Sumaila",
+     "url": "https://en.wikipedia.org/wiki/Sumaila"
+    },
+    {
+     "title": "Wikipedia: Kano State",
+     "url": "https://en.wikipedia.org/wiki/Kano_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The footer of the official graduation-list page gives the address as along Kano-Gaya Road, Sumaila, Kano State. We found no map link or directions. Wikipedia places Sumaila in south-eastern Kano State, with coordinates of about 11.50 degrees north and 8.96 degrees east, and lists the A2 highway running north through Kano city as one of the state's federal highways, but it gives no road distance from Kano to Sumaila. Confirm the campus address, the route and any transport the university provides with its admissions office before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Al-Istiqama University official site: Graduation list, 1st convocation",
+     "url": "https://mis.ausumaila.edu.ng/graduation_list.php"
+    },
+    {
+     "title": "Wikipedia: Sumaila",
+     "url": "https://en.wikipedia.org/wiki/Sumaila"
+    },
+    {
+     "title": "Wikipedia: Kano State",
+     "url": "https://en.wikipedia.org/wiki/Kano_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Al-Istiqama University?",
+   "a": "A private university in Sumaila, Kano State. Its official site says it was established in 2020 and began teaching in September 2021."
+  },
+  {
+   "q": "Who founded the university?",
+   "a": "The official site names Senator Sulaiman Abdurrahman Kawu Sumaila, PhD, OFR, as the founder."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The official leadership page lists Professor Abdulhadi Sale Kumurya. Prime Time News says he was appointed substantive Vice-Chancellor in September 2025."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "The official leadership page lists Alhaji (Dr) Hameem Nuhu Sanusi, Emir, as Chancellor."
+  },
+  {
+   "q": "When did the NUC give it full operational status?",
+   "a": "Prime Time News says October 2024, after three years under a provisional licence."
+  },
+  {
+   "q": "How many programmes has the NUC accredited?",
+   "a": "Myschoolnews reports full accreditation of 11 programmes after a visit between November and December 2025, valid for five years."
+  },
+  {
+   "q": "Which faculties does the official site show?",
+   "a": "Science and Computing; Arts, Social and Management Sciences; and Health Sciences. Press reports say more faculties were approved in 2025."
+  },
+  {
+   "q": "What was the minimum UTME score for 2025/2026?",
+   "a": "The official application page gave a minimum UTME score of 150 for the 2025/2026 exercise, which closed on 29 August 2025."
+  },
+  {
+   "q": "Do applicants have to attend screening?",
+   "a": "The official page says applicants must attend screening in person and bring original credentials before their application is processed."
+  },
+  {
+   "q": "When was the first convocation?",
+   "a": "Myschoolnews reports a maiden convocation and investiture of the Chancellor on Saturday 22 February 2025."
+  },
+  {
+   "q": "What are the fees?",
+   "a": "We found no published fee schedule, so fees are unverified. Ask the university for a written schedule and pay only through its official channels."
+  },
+  {
+   "q": "Where is Sumaila?",
+   "a": "Sumaila is a historic town and local government area in south-eastern Kano State, with 253,661 people at the 2006 census, according to Wikipedia."
+  },
+  {
+   "q": "What is Kano State known for?",
+   "a": "Wikipedia calls Kano the Centre of Commerce and says Kurmi Market, opened in 1463, helped the city become a trading centre."
+  }
+ ]
+}
