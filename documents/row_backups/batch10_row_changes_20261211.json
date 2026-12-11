@@ -1,0 +1,114 @@
+{
+ "taken": "2026-12-11",
+ "note": "values before the batch 10 row changes (owner-approved)",
+ "rows": [
+  {
+   "id": 246,
+   "name": "Delta State University of Science and Technology",
+   "slug": "delta-state-university-of-science-and-technology",
+   "website": null,
+   "principal_name": "Prof. Jacob S. Oboreh",
+   "meta_title": "Delta State University of Science and Technology, Delta",
+   "meta_description": "Delta State University of Science and Technology: state university in Ozoro, Delta, founded in 2021. History, location and admission."
+  },
+  {
+   "id": 291,
+   "name": "Lagos State University of Education",
+   "slug": "lagos-state-university-of-education",
+   "website": "https://admission.lasued.edu.ng",
+   "principal_name": "Prof. Lafiagi-Okuneye Bidemi Bilkis (Ag)",
+   "meta_title": "Lagos State University of Education, Lagos",
+   "meta_description": "Lagos State University of Education: state university in Ijanikin, Lagos, founded in 2022. History, location and admission."
+  },
+  {
+   "id": 350,
+   "name": "Zamfara State University",
+   "slug": "zamfara-state-university",
+   "website": "https://zamsut.edu.ng",
+   "principal_name": "Prof Yahaya Zakari Abdullahi",
+   "meta_title": "Zamfara State University: State University in Zamfara",
+   "meta_description": "Zamfara State University is a state university in Talata Mafara, Zamfara, founded in 2018. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 360,
+   "name": "Federal University of Agriculture, Zuru",
+   "slug": "federal-university-of-agriculture-zuru",
+   "website": null,
+   "principal_name": "Prof. Ibrahim Rakson Muhammad",
+   "meta_title": "Federal University of Agriculture, Zuru, Kebbi",
+   "meta_description": "Federal University of Agriculture, Zuru: federal university in Zuru, Kebbi, founded in 2020. History, location and admission."
+  },
+  {
+   "id": 365,
+   "name": "David Nweze Umahi Federal University of Medical Sciences, Uburu",
+   "slug": "david-nweze-umahi-federal-university-of-medical-sciences-uburu",
+   "website": "https://kdums.edu.ng",
+   "principal_name": "Prof. Jesse Uneke",
+   "meta_title": "David Nweze Umahi Federal University of Medical Sciences, Ub",
+   "meta_description": "David Nweze Umahi Federal University of Medical Sciences, Uburu: federal university in Uburu, Ebonyi, founded in 2022. History, location and admission."
+  },
+  {
+   "id": 373,
+   "name": "Federal University of Agriculture, Mubi",
+   "slug": "federal-university-of-agriculture-mubi",
+   "website": null,
+   "principal_name": "Prof. Bitrus D. Tarfa",
+   "meta_title": "Federal University of Agriculture, Mubi, Adamawa",
+   "meta_description": "Federal University of Agriculture, Mubi: federal university in Mubi, Adamawa, founded in 2023. History, location and admission."
+  },
+  {
+   "id": 375,
+   "name": "Alvan Ikoku Federal University of Education",
+   "slug": "alvan-ikoku-federal-university-of-education",
+   "website": "https://www.alvanikoku.edu.ng",
+   "principal_name": "Prof. Stella N. Lenchi (Ag)",
+   "meta_title": "Alvan Ikoku Federal University of Education, Imo",
+   "meta_description": "Alvan Ikoku Federal University of Education: federal university in Owerri, Imo, founded in 2023. History, location and admission."
+  },
+  {
+   "id": 377,
+   "name": "Adeyemi Federal University of Education",
+   "slug": "adeyemi-federal-university-of-education",
+   "website": "https://afued.edu.ng",
+   "principal_name": "Dr. Samuel A. Akintunde",
+   "meta_title": "Adeyemi Federal University of Education, Ondo",
+   "meta_description": "Adeyemi Federal University of Education is a federal university in Ondo, founded in 2023. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 502,
+   "name": "Dennis Osadebay University",
+   "slug": "dennis-osadebay-university",
+   "website": "https://dou.edu.ng",
+   "principal_name": "Prof. Ben E.A. Oghojafor",
+   "meta_title": "Dennis Osadebay University: State University in Delta",
+   "meta_description": "Dennis Osadebay University is a state university in Asaba, Delta, founded in 2021. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 503,
+   "name": "Emanuel Alayande University of Education",
+   "slug": "emanuel-alayande-university-of-education",
+   "website": null,
+   "principal_name": "Prof. Olanrewaju Olaniyan",
+   "meta_title": "Emanuel Alayande University of Education, Oyo",
+   "meta_description": "Emanuel Alayande University of Education is a state university in Oyo, founded in 2022. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 509,
+   "name": "University of Delta",
+   "slug": "university-of-delta",
+   "website": "https://unidel.edu.ng",
+   "principal_name": "Prof. Stells C. Chiemeke",
+   "meta_title": "University of Delta: State University in Delta",
+   "meta_description": "University of Delta is a state university in Agbor, Delta, founded in 2021. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 515,
+   "name": "Bamidele Olumilua University of Education, Science and Technology",
+   "slug": "bamidele-olumilua-university-of-education-science-and-technology",
+   "website": "https://bouesti.edu.ng/",
+   "principal_name": null,
+   "meta_title": "Bamidele Olumilua University of Education, Science and Techn",
+   "meta_description": "Bamidele Olumilua University of Education, Science and Technology: state university in Ikere-Ekiti, Ekiti, founded in 2020. History, location and admission."
+  }
+ ]
+}
