@@ -1,0 +1,297 @@
+{
+ "id": 447,
+ "kind": "university",
+ "name": "Amadeus University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Amadeus University at a glance",
+   "paragraphs": [
+    "Amadeus University is a private university at Amizi, a community in Ikwuano Local Government Area of Abia State, south-eastern Nigeria. Wikipedia says it was one of 37 new private universities approved in 2023, and that its academic activities began on 28 October 2024. A Guardian report describes the university as just two years old and located in the rural Amizi community.",
+    "ThisDay reported on 28 February 2026 that the Vice-Chancellor, Professor Samuel Nzotta, said at a press conference before the second matriculation that the National Universities Commission (NUC) had authorised Medicine and Surgery, Pharmacy and Law, bringing the university to 22 courses in seven faculties. He added that the Nursing and Midwifery Council of Nigeria (NMCN) conducted an advisory visit in October 2025 and approved the start of a Nursing Science programme.",
+    "BusinessDay reports that the founders are linked to Grooming Centre, with Godwin Nwabunka, a development economist and chairman of the Grooming Centre's Board of Trustees, saying the university is focused on entrepreneurship education, innovation and social impact. We found no published fee schedule, so fees are unverified."
+   ],
+   "sources": [
+    {
+     "title": "ThisDay: NUC approves new programmes for Amadeus University (28 Feb 2026)",
+     "url": "https://www.thisdaylive.com/2026/02/28/nuc-approves-new-programmes-for-amadeus-university"
+    },
+    {
+     "title": "Guardian: AUA launches nursing science programme following regulatory approval",
+     "url": "https://guardian.ng/?p=2793757"
+    },
+    {
+     "title": "BusinessDay: Amadeus University to boost entrepreneurship education with fresh NUC licence",
+     "url": "https://businessday.ng/news/article/amadeus-university-to-boost-entrepreneurship-education-with-fresh-nuc-licence"
+    },
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the NUC licensed Amadeus University in 2023 as one of 37 new private universities, and that resource verification in June 2023 was cleared by the NUC. BusinessDay reports the founders' statement on the new licence, in which the chairman of the planning and implementation committee, Akaneren Essien, pledged to produce globally competitive graduates when the university is fully functional. We could not read the licence announcement itself and so do not give the day of the licence.",
+    "Academic activities started on 28 October 2024, according to Wikipedia, and the first matriculation took place on 8 February 2025, when the Senate President, Godswill Akpabio, declared the university open. The Guardian also says Akpabio opened the university in February 2025. At that ceremony, according to Wikipedia, the Vice-Chancellor called on the federal government to review the way TETFund operates so that private universities can receive research grants.",
+    "The second matriculation followed in February 2026. ThisDay says the university offered admission to 92 students and that 82 had completed the admission process and begun lectures, while the Guardian says the university matriculated 81 students, 61 female and 20 male. These figures come from the same event and we cannot reconcile them, so both are reported.",
+    "In November 2025 the Guardian reported that the NUC had approved Law, Medicine and Surgery, and Pharmacy from the 2025/2026 session, after a review of material and human resources, and that admissions into MBBS and Doctor of Pharmacy had begun. Wikipedia also says the Council for the Regulation of Engineering in Nigeria (COREN) approved the engineering courses. ThisDay quotes the Vice-Chancellor as saying the NUC authorisation marks the initial step towards full accreditation, so the new programmes are approved to start but have not been described as accredited.",
+    "Wikipedia says the university offered scholarships to some of its pioneer class of 2024/2025, with 50 fully funded and 15 partial awards covering tuition, service and accommodation fees, according to management. We could not read that statement at its source."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    },
+    {
+     "title": "ThisDay: NUC approves new programmes for Amadeus University (28 Feb 2026)",
+     "url": "https://www.thisdaylive.com/2026/02/28/nuc-approves-new-programmes-for-amadeus-university"
+    },
+    {
+     "title": "Guardian: NUC grants Amadeus varsity approval to mount programmes in law, medicine, others",
+     "url": "https://guardian.ng/?p=2721869"
+    },
+    {
+     "title": "Guardian: AUA launches nursing science programme following regulatory approval",
+     "url": "https://guardian.ng/?p=2793757"
+    },
+    {
+     "title": "BusinessDay: Amadeus University to boost entrepreneurship education with fresh NUC licence",
+     "url": "https://businessday.ng/news/article/amadeus-university-to-boost-entrepreneurship-education-with-fresh-nuc-licence"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "ThisDay says the university offers 22 courses in seven faculties, and the Guardian repeats the figures. Wikipedia says the NUC originally approved 19 undergraduate programmes and lists four faculties among the first approved: Allied Health Sciences, Engineering, Science and Computing, and Social and Management Sciences. We found no official list of the seven faculties or the 22 courses, so we name only the ones reported.",
+    "The Guardian reports that a Faculty of Law building complex is near completion, that the central law library has been upgraded, and that laboratories for Medicine, Nursing, Pharmacy and the sciences are equipped. Those descriptions come from the Vice-Chancellor and we could not check them."
+   ],
+   "items": [
+    {
+     "name": "Medicine and Surgery (MBBS)",
+     "detail": "Approved by the NUC to start in 2025/2026; the Guardian says the first set of students has been admitted. The NUC authorisation is the first step towards accreditation."
+    },
+    {
+     "name": "Pharmacy (Doctor of Pharmacy)",
+     "detail": "Approved by the NUC for 2025/2026, according to the Guardian."
+    },
+    {
+     "name": "Law",
+     "detail": "Approved by the NUC to start in 2025/2026, with the faculty building near completion, according to the Guardian."
+    },
+    {
+     "name": "Nursing Science",
+     "detail": "The NMCN approved the start of the programme after an advisory visit in October 2025, according to ThisDay and the Guardian."
+    },
+    {
+     "name": "Engineering",
+     "detail": "Wikipedia says COREN approved Engineering courses."
+    }
+   ],
+   "sources": [
+    {
+     "title": "ThisDay: NUC approves new programmes for Amadeus University (28 Feb 2026)",
+     "url": "https://www.thisdaylive.com/2026/02/28/nuc-approves-new-programmes-for-amadeus-university"
+    },
+    {
+     "title": "Guardian: AUA launches nursing science programme following regulatory approval",
+     "url": "https://guardian.ng/?p=2793757"
+    },
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The Guardian's November 2025 report gives the entry requirements the Vice-Chancellor announced for the two health programmes: a JAMB score of 200 or above for MBBS and 180 or above for Doctor of Pharmacy, plus relevant credit passes in SSCE or NECO subjects. Candidates were told to apply through the JAMB CAPS portal and to change their choice of university and course there, and that admissions would end on 30 November 2025. The report says admissions were continuing in 19 other courses.",
+    "That notice applies to the 2025/2026 session. We found no 2026/2027 notice, so check the JAMB portal and the university's official admission portal for current dates and scores."
+   ],
+   "sources": [
+    {
+     "title": "Guardian: NUC grants Amadeus varsity approval to mount programmes in law, medicine, others",
+     "url": "https://guardian.ng/?p=2721869"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published tuition or accommodation fee schedule, so fees are unverified and we give no figure. Wikipedia mentions scholarships for the pioneer class, with 50 fully funded and 15 partial awards. Ask the university for a written schedule and pay only through accounts confirmed on its official channels."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "Reports describe the campus through statements by university officials. ThisDay quotes the university Librarian, Professor Ukachi Blessing, as saying the university stands out for its peaceful environment, internet-enabled smart classrooms and digital learning tools. The Guardian quotes the Vice-Chancellor as saying a 106-bed female hostel has been completed and a second is under construction.",
+    "ThisDay says the university has set up a General Studies and Entrepreneurship Development Centre for training in skills and vocations, and quotes the Vice-Chancellor as saying the university has no place for cultism. The Guardian lists memoranda of understanding signed with several domestic and international institutions, including the Federal Medical Centre in Umuahia for clinical training of Medicine, Surgery and Nursing students. We found no independent description of student societies or sports."
+   ],
+   "sources": [
+    {
+     "title": "ThisDay: NUC approves new programmes for Amadeus University (28 Feb 2026)",
+     "url": "https://www.thisdaylive.com/2026/02/28/nuc-approves-new-programmes-for-amadeus-university"
+    },
+    {
+     "title": "Guardian: AUA launches nursing science programme following regulatory approval",
+     "url": "https://guardian.ng/?p=2793757"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "Academic activities began in October 2024, so no graduating class has been reported. We found no graduation report or list of notable alumni and name none."
+   ],
+   "items": [
+    {
+     "name": "No sourced alumni",
+     "detail": "No graduation report was found in the sources we read."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "Professor Samuel Nzotta is named as Vice-Chancellor in ThisDay's report of 28 February 2026 and in the Guardian's reports. The Sun's announcement of the university's appointments describes him as a Professor of Finance in the Department of Financial Management Technology at the Federal University of Technology, Owerri, and a Fellow of the Nigeria Institute of Management and the Chartered Institute of Administration.",
+    "The same Sun report names Professor Ihuoma Roseline Ndimele, Dean of the School of Postgraduate Studies at Abia State University, Uturu, as the maiden Pro-Chancellor and Chair of the Governing Council, Dr Ngozi Blessing Ukachi, formerly of the University of Lagos, as University Librarian, and Mr Augustine Ugorji as Bursar. Wikipedia names Mr Ernest O. Onuoha as Registrar and Dr Godwin Nwabunka as founder. The Guardian names Nwabunka as Founder and Chairman of the Board of Trustees."
+   ],
+   "sources": [
+    {
+     "title": "ThisDay: NUC approves new programmes for Amadeus University (28 Feb 2026)",
+     "url": "https://www.thisdaylive.com/2026/02/28/nuc-approves-new-programmes-for-amadeus-university"
+    },
+    {
+     "title": "Guardian: AUA launches nursing science programme following regulatory approval",
+     "url": "https://guardian.ng/?p=2793757"
+    },
+    {
+     "title": "The Sun: Amadeus University announces appointments of Pro-Chancellor, principal officers",
+     "url": "https://thesun.ng/amadeus-university-announces-appointments-of-pro-chancellor-principal-officers/"
+    },
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Amizi, Ikwuano and Abia State: the local setting",
+   "paragraphs": [
+    "Wikipedia says Amadeus University is at Amizi community in Ikwuano Local Government Area of Abia State. Its article on Ikwuano says the local government's headquarters is at Isiala Oboro and that the name reflects four ancient kingdoms that make up the community: Oboro, Ibere, Ariam/Usaka and Oloko. The area is one of five local government areas in the Abia Central Senatorial District, covers 281 square kilometres and borders Umuahia North and Bende to the north, Umuahia South and Isiala Ngwa North to the west, Ini to the east and Obot-Akara to the south.",
+    "The census of 2006 counted 137,993 people in Ikwuano, and the article says the figure rose to 175,078 by 2015. The area is inhabited mainly by the Igbo people, and the four clans speak distinct but mutually intelligible Igbo dialects. The article says Ikwuano was part of Bende Division under British rule, that Umuahia later replaced Bende as the administrative headquarters after the railway was extended from Port Harcourt to Enugu between 1915 and 1916, and that the local government was created on 27 August 1991, when Abia State was created from the old Imo State.",
+    "One historical event is tied to the area. The article says the Aba Women's Riot of 1929 began in Oloko, one of the four principal communities, when thousands of Igbo women from Bende, Umuahia, Owerri and other places travelled there out of concern at a new taxation plan that would require women, especially widows, to pay taxes they had not paid before.",
+    "On culture, the article says Ikwuano is known for Ekpe celebrations held in January on the market days of the different communities, the New Yam festival (Iri-Ji) and the Afo Amaghi Onuma festival. Cultural dances include Eketensi, Oro, Ikperikpeogu (the war dance) and Uko, and popular dishes include Ofe Achara, Ukazi soup and Ugwu soup. The article adds that Ikwuano brides are known to have some of the costliest bride prices in Igboland.",
+    "On climate and farming, Wikipedia says Ikwuano lies in the humid forest zone, with an average temperature of 28 degrees Celsius, average rainfall of 2,351 millimetres and relative humidity between 80 and 90 percent. The lowland rainforest suits yam, cassava, maize, cashew and ginger, which has made the area the food basket of Abia State, and Ikwuano sits in the palm belt of eastern Nigeria. Markets include Ahia Ndoro and the Ariam Market, and the people also practise hunting, craftsmanship and wood carving.",
+    "Wikipedia's article on Abia State places the area in the south-east. Umuahia is the capital and Aba the most populous city. Abia was created on 27 August 1991 from Imo State, is one of the smallest states, and is bordered by Imo, Cross River, Rivers, Anambra, Enugu and Ebonyi. The article records the Aro Confederacy and the Anglo-Aro War, describes the state's slogan as God's Own State, and says oil and gas contribute over 39 percent of the state's GDP, while agriculture, which employs 70 percent of the workforce, represents 27 percent.",
+    "The article explains the state's name as an abbreviation of four densely populated regions, Aba, Bende, Isuikwuato and Arochukwu, and says Abia has seventeen local government areas. It describes the Igbo people as making up the state's population and Igbo as the official language, and says there are over three million Christians, with the Catholic dioceses of Umuahia and Aba among the larger church structures. It adds that Abia is known for crude oil and natural gas, and that it ranks eighth in the Human Development Index since 2019.",
+    "On education, the article says the Ministry of Education recognised five universities in Abia at the time, one federal, one state and three privately owned. It names Michael Okpara University of Agriculture, Abia State University, Gregory University, Rhema University, Clifford University and Spiritan University among universities ranked by Unirank in 2025."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikwuano",
+     "url": "https://en.wikipedia.org/wiki/Ikwuano"
+    },
+    {
+     "title": "Wikipedia: Abia State",
+     "url": "https://en.wikipedia.org/wiki/Abia_State"
+    },
+    {
+     "title": "Wikipedia: Amadeus University, Amizi, Abia State",
+     "url": "https://en.wikipedia.org/wiki/Amadeus_University,_Amizi,_Abia_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "We found no street address or directions from the university. Wikipedia's Ikwuano article gives the area's coordinates as about 5.43 degrees north and 7.57 degrees east and says it borders Umuahia North and Umuahia South, and the Guardian names the Federal Medical Centre in Umuahia as a clinical partner. Neither source gives road distances from Umuahia or Aba to Amizi. Confirm the campus address, the route and any transport the university provides with the admissions office before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikwuano",
+     "url": "https://en.wikipedia.org/wiki/Ikwuano"
+    },
+    {
+     "title": "Guardian: AUA launches nursing science programme following regulatory approval",
+     "url": "https://guardian.ng/?p=2793757"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Amadeus University?",
+   "a": "A private university at Amizi, Ikwuano Local Government Area, Abia State. Wikipedia says it was one of 37 private universities approved in 2023."
+  },
+  {
+   "q": "When did teaching begin?",
+   "a": "Wikipedia gives 28 October 2024 as the start of academic activities, with the first matriculation on 8 February 2025."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Samuel Nzotta, named in ThisDay's report of 28 February 2026 and in the Guardian's reports."
+  },
+  {
+   "q": "Who chairs the Governing Council?",
+   "a": "The Sun names Professor Ihuoma Roseline Ndimele as the maiden Pro-Chancellor and Chair of the Governing Council."
+  },
+  {
+   "q": "Who founded the university?",
+   "a": "The Guardian names Dr Godwin Nwabunka as Founder and Chairman of the Board of Trustees. BusinessDay links the founders to Grooming Centre."
+  },
+  {
+   "q": "How many courses and faculties does it have?",
+   "a": "ThisDay reports 22 courses in seven faculties after the 2026 approvals. We found no official list."
+  },
+  {
+   "q": "Which programmes did the NUC add?",
+   "a": "The Guardian and ThisDay report approval of Medicine and Surgery, Pharmacy and Law from the 2025/2026 session."
+  },
+  {
+   "q": "Is Nursing approved?",
+   "a": "ThisDay and the Guardian report that the NMCN approved the start of Nursing Science after an advisory visit in October 2025."
+  },
+  {
+   "q": "What JAMB score did MBBS need?",
+   "a": "The Guardian's November 2025 report gave 200 or above for MBBS and 180 or above for Doctor of Pharmacy."
+  },
+  {
+   "q": "Where do medical students train?",
+   "a": "The Guardian lists the Federal Medical Centre in Umuahia as a partner for clinical training of Medicine, Surgery and Nursing students."
+  },
+  {
+   "q": "What are the fees?",
+   "a": "We found no published fee schedule, so fees are unverified. Ask the university for a written schedule and pay only through its official channels."
+  },
+  {
+   "q": "Where is Amizi?",
+   "a": "Amizi is a community in Ikwuano Local Government Area, Abia State, south-eastern Nigeria, according to Wikipedia."
+  }
+ ]
+}
