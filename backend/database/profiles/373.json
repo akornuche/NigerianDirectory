@@ -1,0 +1,333 @@
+{
+ "id": 373,
+ "kind": "university",
+ "name": "Federal University of Agriculture, Mubi",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Federal University of Agriculture, Mubi at a glance",
+   "paragraphs": [
+    "The Federal University of Agriculture, Mubi (FUAMB) is a federal public university in Mubi, Adamawa State, in north-eastern Nigeria. Its own website says the Federal Government approved it on 28 May 2023 and that it began full academic activity in 2024. Wikipedia says it grew out of the Federal College of Agriculture, Mubi, which was established in 1978, and that the Federal Government approved its upgrade to a university in 2021. Its own website gives 2023 as the approval date.",
+    "The Vice-Chancellor is Professor Bitrus Dawi Tarfa. Reports from March, May and October 2026 name him in the office. The Registrar is Mrs Fatima Saidu Bashir, the University Librarian is Dr Yahuza Aliyu and the Bursar is Dr Taofiq Ishaka, according to the March 2026 report. The university's website says it offers thirteen approved programmes in two faculties, Agriculture and Science.",
+    "A report on the second matriculation says 599 fresh students were admitted for 2025/2026, after a first intake of 176 for 2024/2025, according to the university's history page. The university's website is fuamb.edu.ng. We found no published fee schedule and no hostel figures, and the page says so where it applies."
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: History/Overview",
+     "url": "https://fuamb.edu.ng/history-overview/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Agriculture, Mubi",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Agriculture,_Mubi"
+    },
+    {
+     "title": "Myschoolnews: FUAMB Vice-Chancellor joins Adamawa heads on Sallah homage (30 May 2026)",
+     "url": "https://myschoolnews.ng/fuamb-vice-chancellor-joins-adamawa-institutional-heads-on-sallah-homage-to-governor-fintiri"
+    },
+    {
+     "title": "UNNmySCHOOL: Federal University of Agriculture Mubi matriculates 599 students (Apr 2026)",
+     "url": "https://unnmyschool.blogspot.com/2026/04/federal-university-of-agriculture-mubi.html"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's history page says that FUAMB was founded by the late President Muhammadu Buhari on 28 May 2023 and began full academic activities in 2024 under President Bola Ahmed Tinubu's administration. Its page on institutional recognition says it is a public, non-profit institution established by the Federal Government and approved by the President on 28 May 2023. A matriculation report gives the same founding date.",
+    "Wikipedia adds the earlier history: the university evolved from the Federal College of Agriculture, Mubi, established in 1978, and in 2021 the Federal Government approved its upgrade to a full university. The Wikipedia article is short, and its programme list differs from the one on the university's own website, so we use the university's list.",
+    "According to the history page, the university held the matriculation and orientation of 176 students from the 2024/2025 JAMB admissions as its first intake, with Miss Faith Ishaku as the first registered student, and held its first Senate meeting on 29 August 2025. A second matriculation, for the 2025/2026 session, took place at the Sali Isa Bello Event Centre in Mubi, where 599 fresh students were admitted, according to a blog report that reproduces a news item. At that ceremony the Pro-Chancellor and Chairman of the Governing Council, Dr Rukaiyatu Abdulkarim Gurin, thanked the Federal Government for supporting emerging universities, and the Adamawa State Commissioner for Agriculture, Professor David Finchiwa Jatau, called the university a strategic institution for agricultural transformation.",
+    "The history page describes a permanent campus of over 300 hectares at Mayo-bani in Mubi North. On 12 and 13 October 2026 the National Universities Commission (NUC) held a resource verification exercise on proposed new undergraduate programmes, and the Vice-Chancellor said construction was continuing at the permanent site in Mayubani, according to MySchoolGist. That report says the announcement did not state that the proposed programmes had received final approval."
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: History/Overview",
+     "url": "https://fuamb.edu.ng/history-overview/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Agriculture, Mubi",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Agriculture,_Mubi"
+    },
+    {
+     "title": "UNNmySCHOOL: Federal University of Agriculture Mubi matriculates 599 students (Apr 2026)",
+     "url": "https://unnmyschool.blogspot.com/2026/04/federal-university-of-agriculture-mubi.html"
+    },
+    {
+     "title": "MySchoolGist: FUAMB hosts NUC verification for proposed courses (15 Oct 2026)",
+     "url": "https://myschoolgist.com/news/fuamb-nuc-resource-verification-193475/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's website lists two faculties, the Faculty of Agriculture and the Faculty of Science, and thirteen B.Sc. programmes. The Faculty of Agriculture comprises the departments of Agriculture, Agricultural Economics and Extension, Crop Science, Forestry and Wildlife Management, Fisheries and Aquaculture, and Nutrition and Dietetics. The Faculty of Science comprises Biology, Food Science and Technology, Chemistry, Computer Science, Geography, Mathematics and Statistics, and Physics.",
+    "The faculties page gives a short description of each programme, with the focus and the career paths the university has in mind. For Agricultural Economics and Extension it names agricultural business, policy analysis and rural development, and for Forestry and Wildlife Management it names conservation, forest resources and wildlife ecology. For Fisheries and Aquaculture it names fish farming, aquatic ecosystems and fishery management, and for Nutrition and Dietetics it names human nutrition, food safety and dietary health. The page says the university also offers PGD, M.Sc. and Ph.D. programmes, but we did not read their details.",
+    "Wikipedia lists the programmes differently, with Faculties of Agriculture, Agricultural Economics and Agribusiness, and Science and Technology, and subjects such as Soil Science, Animal Science and Microbiology. That list does not match the university's website, so we do not use it. The website's text also includes placeholder wording and generic claims, such as 'NUC-accredited programs', that we could not tie to an NUC document, so check accreditation with the university and the NUC."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Departments of Agriculture, Agricultural Economics and Extension, Crop Science, Forestry and Wildlife Management, Fisheries and Aquaculture, and Nutrition and Dietetics."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Departments of Biology, Food Science and Technology, Chemistry, Computer Science, Geography, Mathematics and Statistics, and Physics."
+    }
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: Faculties and programmes",
+     "url": "https://fuamb.edu.ng/faculty/"
+    },
+    {
+     "title": "Wikipedia: Federal University of Agriculture, Mubi",
+     "url": "https://en.wikipedia.org/wiki/Federal_University_of_Agriculture,_Mubi"
+    },
+    {
+     "title": "FUAMB: official website (home page)",
+     "url": "https://fuamb.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's admission page says candidates must have sat the Unified Tertiary Matriculation Examination (UTME) with a minimum score as approved by the National Universities Commission and the Joint Admissions and Matriculation Board (JAMB), and must hold at least five credit passes at not more than two sittings in WAEC, NECO or NABTEB, including English Language, Mathematics and three other subjects relevant to the course. The page does not give a cut-off score, so we state none.",
+    "For postgraduate study the same page asks for at least a third-class degree from FUAMB or another recognised university in the proposed field, and says holders of a professional diploma such as an HND or equivalent are eligible to apply. To apply, candidates create an account on the official application portal, complete the online form, upload documents and pay the application fee through the portal; the page does not state an amount.",
+    "The home page announced an updated admission list for 2026. We did not open the list, so we give no figures from it. A MySchoolGist report of October 2026 shows that the university has proposed new undergraduate programmes. Only JAMB's CAPS portal and the university's admissions office can confirm your admission status."
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: Admission",
+     "url": "https://fuamb.edu.ng/admission/"
+    },
+    {
+     "title": "FUAMB: official website (home page)",
+     "url": "https://fuamb.edu.ng"
+    },
+    {
+     "title": "MySchoolGist: FUAMB hosts NUC verification for proposed courses (15 Oct 2026)",
+     "url": "https://myschoolgist.com/news/fuamb-nuc-resource-verification-193475/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published fee schedule for FUAMB, so we state no figure. The admission page says applicants pay an application fee through the portal but does not name an amount.",
+    "Ask the Bursary for the current charges and pay only through the portal or the channels the university announces. Do not pay anyone who claims to be able to secure a place."
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: Admission",
+     "url": "https://fuamb.edu.ng/admission/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's website lists a library, a Directorate of Works and Physical Planning, a Directorate of ICT, a Directorate of Entrepreneurship, a Directorate of Career Service, a Directorate of Technologists and a Student Affairs office. The home page says the university combines technology, artificial intelligence and data management with traditional farming knowledge. That is the university's own description.",
+    "The history page says the university's motto is 'agriculture the shield of life', and describes its flag colours: green for healthy nature, grasses, grains, trees and forests, blue for a calm ocean and sky, and brown for steadfastness. At the matriculation the Vice-Chancellor urged students to embrace the vision of smart agriculture, innovation and practical learning.",
+    "In March 2026 a news report described a courtesy visit to the university by a senior member of the Mubi Emirate Council. We found no figures for hostel capacity or the sports facilities, so we give none. Ask the Student Affairs office about accommodation and about where lectures are held while construction continues at the permanent site."
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: official website (home page)",
+     "url": "https://fuamb.edu.ng"
+    },
+    {
+     "title": "FUAMB: History/Overview",
+     "url": "https://fuamb.edu.ng/history-overview/"
+    },
+    {
+     "title": "UNNmySCHOOL: Federal University of Agriculture Mubi matriculates 599 students (Apr 2026)",
+     "url": "https://unnmyschool.blogspot.com/2026/04/federal-university-of-agriculture-mubi.html"
+    },
+    {
+     "title": "Myschoolnews: FUAMB Vice-Chancellor reaffirms partnership with Mubi Emirate (17 Mar 2026)",
+     "url": "https://myschoolnews.ng/fuamb-vice-chancellor-reaffirms-strategic-partnership-with-mubi-emirate-during-royal-visit"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "FUAMB's first students were admitted in the 2024/2025 session and we found no report of a graduating class, so we name no alumni. The people below are the university's officers and others named in 2026 reports."
+   ],
+   "items": [
+    {
+     "name": "Prof. Bitrus Dawi Tarfa",
+     "detail": "Vice-Chancellor."
+    },
+    {
+     "name": "Mrs Fatima Saidu Bashir",
+     "detail": "Registrar."
+    },
+    {
+     "name": "Dr Yahuza Aliyu",
+     "detail": "University Librarian."
+    },
+    {
+     "name": "Dr Taofiq Ishaka",
+     "detail": "Bursar."
+    },
+    {
+     "name": "Dr Rukaiyatu Abdulkarim Gurin",
+     "detail": "Pro-Chancellor and Chairman of the Governing Council, named at the matriculation."
+    },
+    {
+     "name": "Faith Ishaku",
+     "detail": "Named by the university as its first registered student."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: FUAMB Vice-Chancellor reaffirms partnership with Mubi Emirate (17 Mar 2026)",
+     "url": "https://myschoolnews.ng/fuamb-vice-chancellor-reaffirms-strategic-partnership-with-mubi-emirate-during-royal-visit"
+    },
+    {
+     "title": "UNNmySCHOOL: Federal University of Agriculture Mubi matriculates 599 students (Apr 2026)",
+     "url": "https://unnmyschool.blogspot.com/2026/04/federal-university-of-agriculture-mubi.html"
+    },
+    {
+     "title": "FUAMB: History/Overview",
+     "url": "https://fuamb.edu.ng/history-overview/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Bitrus Dawi Tarfa. The university's history page carries his name beside a welcome message. Myschoolnews reported on 17 March 2026 that he received the Madakin Mubi, Alhaji Abubakar Mahmud Wambai, who conveyed the Emirate's goodwill, and that he thanked the Emir of Mubi, Alhaji Dr Abubakar Isa Ahmadu, for his support. The report says the Madakin commended the pioneer management and staff of the university.",
+    "On 28 May 2026 he joined other heads of institutions in Adamawa State on a Sallah visit to Governor Ahmadu Umaru Fintiri, where he thanked the governor for his support for education and said the university would support policies that promote academic excellence, innovation and agricultural transformation. On 12 and 13 October 2026 he received the NUC delegation to the resource verification exercise. The most recent of these reports is from October 2026, so the identification is within twelve months.",
+    "The reports we read do not give his appointment date, so we state none. The principal-officers page carries a welcome note with the line 'we tackle agriculture's greatest challenges – to sustainably feed our nation and improve lives'; that is the university's own statement of aim."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: FUAMB Vice-Chancellor reaffirms partnership with Mubi Emirate (17 Mar 2026)",
+     "url": "https://myschoolnews.ng/fuamb-vice-chancellor-reaffirms-strategic-partnership-with-mubi-emirate-during-royal-visit"
+    },
+    {
+     "title": "Myschoolnews: FUAMB Vice-Chancellor joins Adamawa heads on Sallah homage (30 May 2026)",
+     "url": "https://myschoolnews.ng/fuamb-vice-chancellor-joins-adamawa-institutional-heads-on-sallah-homage-to-governor-fintiri"
+    },
+    {
+     "title": "MySchoolGist: FUAMB hosts NUC verification for proposed courses (15 Oct 2026)",
+     "url": "https://myschoolgist.com/news/fuamb-nuc-resource-verification-193475/"
+    },
+    {
+     "title": "FUAMB: History/Overview",
+     "url": "https://fuamb.edu.ng/history-overview/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Mubi and Adamawa State",
+   "paragraphs": [
+    "FUAMB is in Mubi, a town in the Northern Senatorial District of Adamawa State, in north-eastern Nigeria. Wikipedia says it is divided into two local government areas, Mubi North and Mubi South, and gives its coordinates as about 10°16′N 13°16′E, its nickname as 'Sabon Dale' and its motto as 'Home of Peace'. The Emir of Mubi is Abubakar Isa Ahmadu, and the 1991 population is given as 128,900. The article lists the major tribes of the town as the Fali, Gude, Mafa, Kamwe, Margi and Mundang. The university's permanent site is at Mayo-bani in Mubi North, according to its history page.",
+    "On education, Wikipedia says Mubi has four higher institutions: the Federal Polytechnic, Mubi; the College of Health Technology (Mubi campus); Adamawa State University, Mubi; and the Federal University of Agriculture, Mubi. The Mubi North article says the local government is the location of Adamawa State University and the Federal Polytechnic. Adamawa State University, Mubi is a separate institution from FUAMB. A 2023 survey of internally displaced people, which the Mubi North article cites, found that the most commonly reported home languages were Fulfulde (33.7 per cent) and Hausa (32.7 per cent), followed by Marghi, Kanuri, Kilba/South Marghi and Kamwe. The article notes that this survey was not a national census.",
+    "On the economy, the Mubi article says the town is home to the state's famous international cattle market, known as kasuwan shanu or kasuwan tike, at the centre of the town, where cattle and sheep are bought by customers from north-eastern Nigeria and distributed by trailers and trucks to southern Nigeria. The article names Iya Abubakar, a professor of mathematics, Alex Badeh, a former Chief of Defence Staff, and Ibrahim Lamorde, a former EFCC chairman, among notable residents.",
+    "The climate is classed as tropical wet and dry (Aw). The Mubi article gives a mean daily maximum of 36.7 degrees Celsius in April, the hottest month, and a mean daily minimum of 14.9 degrees in December. It gives annual rainfall of 935 millimetres, with most of it from May to September and the peak of 258 millimetres in August, and almost none from November to March, according to Climate-Data.org figures it cites. The Mubi North article describes the rainy season as oppressive and overcast and says the wetter season runs from 18 May to 4 October, with the dry season lasting 7.5 months.",
+    "The town has been through serious violence, which the sources record. Wikipedia says that on 2 October 2012 suspected Boko Haram members entered the town at about 10 pm and killed many people, most of them students from the three educational institutions in the town, with an initial toll of 25 that is said to be closer to 45. It reports a bombing on 1 June 2014, the capture of the town by Boko Haram in October 2014 and its recapture by the Nigerian Army in November 2014, a suicide bombing at a mosque on 21 November 2017 that killed an estimated 25 to 50 people, and suicide bombings at a mosque and market in 2018. The Adamawa State article calls Mubi the worst affected place in the state, with major attacks in 2012, 2014, 2017 and 2018. Check current security advice before you travel.",
+    "Adamawa State, according to Wikipedia, occupies about 36,917 square kilometres, is bordered by Borno, Gombe and Taraba states, and has Cameroon along its eastern border. It is mountainous, crossed by the Benue, Gongola and Yedsarem valleys, with the Mandara Mountains and the Adamawa Plateau in its landscape. The article says the name 'Adamawa' comes from Modibo Adama, a regional leader of the Fulani jihad organised by Usman dan Fodio of Sokoto in 1804, who founded Yola in 1841 and died there in 1848. The Adamawa Emirate was defeated about 90 years later by German and British forces, and the area was split between the British and German spheres.",
+    "On more recent history, the article says that the state was part of the Northern Region until 1967, then the North-Eastern State, and that Gongola State was formed on 3 February 1976. About fifteen years later, Gongola was split, with the south becoming Taraba State and the north becoming Adamawa State. On the economy, it says Adamawa has arable land and solid minerals such as limestone, tantalite and kaolin, and that its GDP is estimated at ₦2.66 trillion, the largest in the North-East region and the 18th largest among the 36 states, with 77.52 per cent of its 2021 revenue coming from federally distributed funds. It also says the Dangote group runs a sugar factory in Numan."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Mubi",
+     "url": "https://en.wikipedia.org/wiki/Mubi_(town)"
+    },
+    {
+     "title": "Wikipedia: Mubi North",
+     "url": "https://en.wikipedia.org/wiki/Mubi_North"
+    },
+    {
+     "title": "Wikipedia: Adamawa State",
+     "url": "https://en.wikipedia.org/wiki/Adamawa_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there and contact",
+   "paragraphs": [
+    "The university's permanent site is at Mayo-bani in Mubi North. We found no published route description, distance from Yola or travel times, so we give none. Confirm the venue for lectures and registration with the university before you travel, and check the security situation.",
+    "The university's website is fuamb.edu.ng. Its application portal and student portal are linked from the home page. Use the official site and JAMB portals for admission and payment information."
+   ],
+   "sources": [
+    {
+     "title": "FUAMB: History/Overview",
+     "url": "https://fuamb.edu.ng/history-overview/"
+    },
+    {
+     "title": "FUAMB: official website (home page)",
+     "url": "https://fuamb.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Mubi",
+     "url": "https://en.wikipedia.org/wiki/Mubi_(town)"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is the Federal University of Agriculture, Mubi?",
+   "a": "It is in Mubi, in the north of Adamawa State, in north-eastern Nigeria."
+  },
+  {
+   "q": "When was FUAMB established?",
+   "a": "The university says the Federal Government approved it on 28 May 2023 and that full academic activity began in 2024."
+  },
+  {
+   "q": "What was it before?",
+   "a": "Wikipedia says it evolved from the Federal College of Agriculture, Mubi, established in 1978, with the upgrade to a university approved in 2021."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Bitrus Dawi Tarfa, named in reports from March, May and October 2026."
+  },
+  {
+   "q": "How many programmes does it have?",
+   "a": "The university's website lists thirteen B.Sc. programmes in the Faculties of Agriculture and Science. It has proposed more, and the NUC held a resource verification in October 2026."
+  },
+  {
+   "q": "Does FUAMB offer Nutrition and Dietetics?",
+   "a": "Yes, in the Faculty of Agriculture according to its website."
+  },
+  {
+   "q": "How many students were admitted for 2025/2026?",
+   "a": "A report on the matriculation says 599. The first intake, for 2024/2025, was 176 according to the university's history page."
+  },
+  {
+   "q": "What O'Level result do I need?",
+   "a": "Five credits in not more than two sittings, including English Language, Mathematics and three relevant subjects."
+  },
+  {
+   "q": "What is the UTME cut-off?",
+   "a": "The admission page gives no figure. Check the current notice and JAMB's portal."
+  },
+  {
+   "q": "How much are the fees?",
+   "a": "We found no published fee schedule, so we state none. Ask the Bursary."
+  },
+  {
+   "q": "Where is the permanent campus?",
+   "a": "At Mayo-bani in Mubi North, which the history page says covers over 300 hectares, with construction ongoing in October 2026."
+  },
+  {
+   "q": "Is Adamawa State University, Mubi the same?",
+   "a": "No. It is a separate university in the same town."
+  }
+ ]
+}

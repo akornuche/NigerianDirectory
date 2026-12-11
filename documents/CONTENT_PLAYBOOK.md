@@ -89,6 +89,15 @@ Benchmarks from the first 20 (live, 30 Nov 2026):
 | An undated NASU/union page named a Vice-Chancellor but referred to an event in September 2025 | Head could not be confirmed as current | Say the name was reported in a stated period and recommend checking the university's website; do not call the person current |
 | A university's leadership was in the news (Tansian: expired tenure, an acting VC who died hours after being sworn in, a disputed registrar and chancellor) | Risk of taking sides or naming a head that no longer exists | State only dated facts, attribute university notices, give both versions of disputed titles, name no head and do not speculate on causes |
 | Wikipedia's Vice-Chancellor table for Gregory University listed 2023-present, contradicted by 2024 and 2026 reports | Wrong head | Use the dated news reports and call the Wikipedia list stale |
+| Search-result summaries (WebSearch) looked like facts but were not page text | Risk of citing a summary | Re-fetch the page and read it before citing; the summary only finds the URL |
+| Heads in the database were stale for 7 of 20 universities in batch 10 (246, 291, 350, 375, 377, 502, 509) | Wrong head beside a correct profile | Always compare the row's head with a dated 2026 source and propose the row change with a backup first |
+| The directory name differed from the official one (365 renamed, 503 spelled "Emanuel") | Loader refused the name; page text said "our directory" | Rename the row with owner approval, keep the slug, use "New Name (formerly Old Name)", and write profile text in neutral wording so it stays true after the row change |
+| A polytechnic-to-university upgrade with no official site (513 MAUSTECH) | Could not confirm operating status | Cite the law and NUC dates only, say the status and head are unconfirmed, and name the sources found |
+| "Mubi", "Ondo, Nigeria" and "Ika, Nigeria" resolved to the wrong or a disambiguation Wikipedia page | Wrong place nearly cited | Use "Mubi (town)" and "Ondo City"; "Ika, Nigeria" is the Akwa Ibom Ika, not the Delta one; read the first paragraph |
+| A postal code was read as a population figure | Absurd figure | Check units and labels in an infobox row before quoting a number |
+| Government pages (ekitistate.gov.ng) carried injected spam links | Risk of copying or linking spam | Use only the article text and never reproduce or link the injected links |
+| An official site was HTTP 522 or timed out (bouesti.edu.ng) | No official facts | Do not bypass; use dated news, and say the official site could not be read |
+| An official site was an AI template with placeholder phone numbers and counters (498 AKUM) | Placeholder facts nearly used | Ignore counters and contacts on template sites; use the dated press or NUC instead |
 
 ---
 
@@ -197,6 +206,13 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
   - Wikipedia population or area can disagree inside one article (Umunneochi 163,119 vs 163,928; Abia 6,320 vs 4,902 square kilometres; Anambra rank 14th vs 8th). Give both or leave the figure out.
   - Site faults seen: `statehouse.gov.ng` TLS failure; `kiu.edu.ng` intermittent HTTP 409; `edouniversity.edu.ng` about and programmes pages 503; `ojajauniversity.com.ng` 502; `www.ekounimed.edu.ng` 503 while the non-www host works; `spiritanuniversity.edu.ng/policies` 403; Vanguard 403. Christopher University's About page carries gambling spam. UNIMED's post-UTME page shows 2019 dates. Do not bypass any of these.
   - The validator blocks "citadel of learning" as puffery, so paraphrase vision and mission text; never copy "conducive", "world-class", "renowned", "prestigious" or "famous" even from a source.
+
+- **Batch 10 traps (stale heads, renamed rows, down or template sites):**
+  - Official sites that were down, template-only or JavaScript-rendered: `bouesti.edu.ng` (HTTP 522 or timeout), the AKUM site (placeholder phone, counters not used; an administration page names a different Vice-Chancellor), the 502 home-page counters (80+ departments, 12,000+ students, 8 faculties versus 9 listed). Say the site could not be read or was inconsistent.
+  - `ekitistate.gov.ng` pages carry injected spam links. Take only the article text.
+  - Heads: Awhefeada (246), Lafiaji-Okuneye (291), Tsafe (350), Lemchi (375), Popoola (377), Aghalino (502) and Eboh (509) replaced stale or "acting" entries; each was taken from a dated 2026 source.
+  - Wikipedia's 7-faculty list for 509 is stale; the official site says 13 faculties.
+  - The first live measurement after a load is stale because of the 300-second ISR cache; trust the second and third readings.
 
 Add to this list whenever a site blocks you.
 

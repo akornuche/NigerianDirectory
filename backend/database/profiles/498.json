@@ -1,0 +1,343 @@
+{
+ "id": 498,
+ "kind": "university",
+ "name": "Abdulkadir Kure University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Abdulkadir Kure University at a glance",
+   "paragraphs": [
+    "Abdulkadir Kure University (AKUM) is a state-owned public university in Minna, the capital of Niger State, in north-central Nigeria. Wikipedia says the Niger State Government owns it, that it was established in 2023 and that it is named after Engr. Abdulkadir Kure, who was governor of Niger State from 1999 to 2007. Its address on its own website is PMB 248, Minna, and Wikipedia places the campus opposite the Army Barracks on Paiko Road.",
+    "Wikipedia says the institution began as a university of education and has since been converted into a conventional university. The official website now lists faculties of Allied Health Sciences, Computing, Engineering and Innovation, Environmental Sciences, Management Sciences, and Sustainable Agriculture and Biotechnology, plus an education complex with seven departments. Wikipedia gives the motto as \"Knowledge and Innovation for Sustainable Development\".",
+    "Press reports quote Vice-Chancellor Professor Mohammed Aliyu Paiko saying that 1,426 students matriculated for the 2025/2026 session, up from 86 students when the university took off three years earlier. The reports we found are not dated, so we treat the head of the university as unconfirmed for the last twelve months. We found no published fee schedule on the university's website, so this page gives no fee figures."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    },
+    {
+     "title": "AKUM: About",
+     "url": "https://akum.edu.ng/about"
+    },
+    {
+     "title": "AKUM: Faculties",
+     "url": "https://akum.edu.ng/faculties"
+    },
+    {
+     "title": "Blueprint: 224 Abdulkadir Kure University students benefited from NELFUND loans - VC",
+     "url": "https://blueprint.ng/224-abdulkadir-kure-university-students-benefited-from-nelfund-loans-vc/"
+    },
+    {
+     "title": "Leadership: Niger varsity students to undergo substance abuse test",
+     "url": "https://leadership.ng/niger-varsity-students-to-undergo-substance-abuse-test/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia's entry, the main outside summary we found, says the university was established in 2023 and was at first mainly a university of education. It lists a Faculty of Education with departments of Technical and Vocational Education, Arts and Social Sciences Education, and Science Education, which matches the education complex now listed on the university's site. The same entry says the university has since been converted into a full conventional university, and the faculties now listed on the website are the visible result of that change.",
+    "The university's name honours Abdulkadir Kure, governor of Niger State from 1999 to 2007 according to Wikipedia. The state governor at the time of our research is Mohammed Umaru Bago, whom the university's administration page lists at the top. The Wikipedia article on Niger State notes that during Kure's term, in 2002, his administration started the creation of 17 additional local government areas, which were later reverted to Area Development Councils under a 2008 state law because they had not been gazetted by the National Assembly.",
+    "The Vice-Chancellor, Professor Paiko, told a matriculation audience that the university had 86 students when it began three years earlier and 1,426 matriculating for 2025/2026, as reported by Blueprint. We could not find a dated source for the founding ceremony, the first convocation or the date the state law took effect, so we do not state them. The university's home page also shows counters for students, faculties, departments, programmes and staff, but they look like template figures and do not match the press numbers, so we do not use them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    },
+    {
+     "title": "Wikipedia: Niger State",
+     "url": "https://en.wikipedia.org/wiki/Niger_State"
+    },
+    {
+     "title": "AKUM: Administration",
+     "url": "https://akum.edu.ng/administration"
+    },
+    {
+     "title": "Blueprint: 224 Abdulkadir Kure University students benefited from NELFUND loans - VC",
+     "url": "https://blueprint.ng/224-abdulkadir-kure-university-students-benefited-from-nelfund-loans-vc/"
+    },
+    {
+     "title": "Leadership: Niger varsity students to undergo substance abuse test",
+     "url": "https://leadership.ng/niger-varsity-students-to-undergo-substance-abuse-test/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The faculties page of the official website lists six faculties plus an education complex. The home page counters give 7 faculties and 61 programmes, but the page does not list the programmes, and we treat those counters with caution. The programme names below come from the Post-UTME programme list that MySchoolGist published in August 2026, which gives admission cut-off marks by programme.",
+    "The cut-off list shows programmes such as Medical Laboratory Science, Environmental Health Science, Complementary and Alternative Medicine, Food Science and Innovation, Software Engineering and several engineering degrees (Agricultural and Bio-system, Biomedical, Computer, Electrical/Electronics and Mechatronics). MySchoolGist is a third-party site, so confirm each programme against the university's own list before applying."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Allied Health Sciences",
+     "detail": "Listed on the official faculties page. The MySchoolGist cut-off list includes Medical Laboratory Science and Environmental Health Science."
+    },
+    {
+     "name": "Faculty of Computing",
+     "detail": "Listed on the official faculties page. Software Engineering appears on the cut-off list."
+    },
+    {
+     "name": "Faculty of Engineering and Innovation",
+     "detail": "Listed on the official faculties page. The cut-off list includes Agricultural and Bio-system, Biomedical, Computer, Electrical/Electronics and Mechatronics Engineering."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Listed on the official faculties page (spelled \"Enviromental\" on the site). Programmes not confirmed here."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Listed on the official faculties page. Programmes not confirmed here."
+    },
+    {
+     "name": "Faculty of Sustainable Agriculture and Biotechnology",
+     "detail": "Listed on the official faculties page, with one department shown. The cut-off list includes Food Science and Innovation."
+    },
+    {
+     "name": "Education complex",
+     "detail": "Seven departments listed on the official page. Wikipedia names departments of Technical and Vocational Education, Arts and Social Sciences Education, and Science Education."
+    }
+   ],
+   "sources": [
+    {
+     "title": "AKUM: Faculties",
+     "url": "https://akum.edu.ng/faculties"
+    },
+    {
+     "title": "AKUM: About",
+     "url": "https://akum.edu.ng/about"
+    },
+    {
+     "title": "MySchoolGist: Abdulkadir Kure University Post-UTME/DE screening (7 Aug 2026)",
+     "url": "https://myschoolgist.com/news/akum-post-utme-form/"
+    },
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and screening",
+   "paragraphs": [
+    "The official Admissions page describes an online application through a secure portal, uploads of required documents, a wait for a decision and acceptance of the offer. It gives admissions@akum.edu.ng as the contact address, but the phone number on that page is a placeholder (+234 (0)xx xxxx xxxx), so use the number in the site header, +234-737-729-006, and the address info@akum.edu.ng.",
+    "MySchoolGist reported on 7 August 2026 that Post-UTME and Direct Entry screening ran from 5 to 30 August 2026 with a screening fee of ₦2,000. It lists programme cut-off marks of 160 to 190. Medical Laboratory Science and Environmental Health Science were at 180, Complementary and Alternative Medicine and Food Science and Innovation at 170, Software Engineering at 180, and the engineering programmes named above at 190, with most others at 160. These are third-party figures for the 2026 cycle and can change.",
+    "Leadership reports that new students take compulsory medical, drug and substance abuse tests, in line with a federal Ministry of Education directive according to Vice-Chancellor Paiko. He said students who test positive for certain illnesses are quarantined for treatment and that those who test positive for substances are counselled and monitored, and that a similar exercise the year before affected fewer than one percent."
+   ],
+   "sources": [
+    {
+     "title": "AKUM: Admissions",
+     "url": "https://akum.edu.ng/admissions"
+    },
+    {
+     "title": "AKUM: About",
+     "url": "https://akum.edu.ng/about"
+    },
+    {
+     "title": "MySchoolGist: Abdulkadir Kure University Post-UTME/DE screening (7 Aug 2026)",
+     "url": "https://myschoolgist.com/news/akum-post-utme-form/"
+    },
+    {
+     "title": "Leadership: Niger varsity students to undergo substance abuse test",
+     "url": "https://leadership.ng/niger-varsity-students-to-undergo-substance-abuse-test/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees and student loans",
+   "paragraphs": [
+    "We could not find a tuition or accommodation fee schedule on the university's website, which lists a hostel payment portal but no fee amounts. Fees are therefore unverified here. A diploma form price and other fee figures appear on third-party sites, but we have not read them from the university and do not repeat them.",
+    "Blueprint quotes the Vice-Chancellor saying that about 224 students of the university were approved for loans from the Nigeria Education Loan Fund (NELFUND) and that the funds had been sent to the institution. Check the university's own portals before paying any fee."
+   ],
+   "sources": [
+    {
+     "title": "AKUM: About",
+     "url": "https://akum.edu.ng/about"
+    },
+    {
+     "title": "Blueprint: 224 Abdulkadir Kure University students benefited from NELFUND loans - VC",
+     "url": "https://blueprint.ng/224-abdulkadir-kure-university-students-benefited-from-nelfund-loans-vc/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The university's website links a student portal for fresh and returning students, a hostel payment portal, a GT-Hub portal, a CBPS portal, a library page, an \"AKUM JoGIS\" link and other portals. It lists directorates and units and a gallery. The site gives general claims about its infrastructure and no specifics, so we cannot report particular hostels, laboratories or sports facilities.",
+    "Vice-Chancellor Paiko told matriculating students that their welfare was paramount and that they were being trained to become self-reliant and employers of labour, according to Leadership. That is the university's own statement of intent, not an outside assessment."
+   ],
+   "sources": [
+    {
+     "title": "AKUM: About",
+     "url": "https://akum.edu.ng/about"
+    },
+    {
+     "title": "Leadership: Niger varsity students to undergo substance abuse test",
+     "url": "https://leadership.ng/niger-varsity-students-to-undergo-substance-abuse-test/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no list of notable alumni. The university took off about three years before the matriculation reports we read, so graduates are few and we do not name any. This section will be updated when a sourced list is available."
+   ],
+   "items": [
+    {
+     "name": "No sourced alumni",
+     "detail": "No published list of alumni was found, so none is named here."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    },
+    {
+     "title": "Blueprint: 224 Abdulkadir Kure University students benefited from NELFUND loans - VC",
+     "url": "https://blueprint.ng/224-abdulkadir-kure-university-students-benefited-from-nelfund-loans-vc/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Leadership",
+   "paragraphs": [
+    "The university's administration page lists Governor Umaru Mohammed Bago, Chancellor Professor Mohammed Kuta Yahaya, Vice-Chancellor Professor Mohammed Aliyu Paiko, Deputy Vice-Chancellor Professor Tsado Jacob, Registrar Dr Garba Abdullahi, Bursar Hajiya Hajara Abdullahi Kuso and University Librarian Dr Garba Mohammed Shambo. Wikipedia lists the same Chancellor and Vice-Chancellor.",
+    "The page describes Professor Paiko as a professor of Nutritional Biochemistry and Biotechnology at Ibrahim Badamasi Babangida University, Lapai. The same page also contains a biography of Dr Bala A. Shehu that calls him the Vice-Chancellor, which contradicts the other entries. We follow the office list, flag the inconsistency, and note that the press reports we found on Professor Paiko are undated. The university's current head is therefore not confirmed from a source dated within the past twelve months."
+   ],
+   "sources": [
+    {
+     "title": "AKUM: Administration",
+     "url": "https://akum.edu.ng/administration"
+    },
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    },
+    {
+     "title": "Blueprint: 224 Abdulkadir Kure University students benefited from NELFUND loans - VC",
+     "url": "https://blueprint.ng/224-abdulkadir-kure-university-students-benefited-from-nelfund-loans-vc/"
+    },
+    {
+     "title": "Leadership: Niger varsity students to undergo substance abuse test",
+     "url": "https://leadership.ng/niger-varsity-students-to-undergo-substance-abuse-test/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Minna, Niger State: the local setting",
+   "paragraphs": [
+    "Abdulkadir Kure University sits in Minna, the capital of Niger State. Wikipedia describes Minna as a city in north-central Nigeria whose original major ethnic groups are the Gbagyi, Nupe and Hausa peoples. The city lies across the Bosso and Chanchaga local government areas at an elevation of about 270 metres. Wikipedia's 2026 estimate for the city is 322,163 people, with an urban figure of 479,908 and a metropolitan figure of 552,000. It ranks Minna 79th in Nigeria by city population.",
+    "Wikipedia says archaeological evidence suggests settlement in the area dates back about 47,000 to 37,000 years. It adds that Muslim culture reached Minna much later along the Saharan trade routes, and that the city has many mosques, including the Minna Central Mosque, and a range of Muslim organisations. It notes that Sharia law is practised and that Christianity is the second most practised religion, with churches that include Anglican, Baptist, ECWA and Apostolic congregations. The photo gallery names St. Michael's Cathedral.",
+    "Minna is also described as the home of two of Nigeria's leaders: Wikipedia says the city is the home state of former military President General Ibrahim B. Babangida and of former Head of State General Abdulsalami Abubakar. It also records a literary and arts festival that started in Minna in May 1995, and says the trend of literary and book festivals in Nigeria over the last fifteen years could be traced to it.",
+    "On climate, Wikipedia classes Minna as a Middle Belt tropical savanna climate (Köppen Aw) with two seasons: a dry, dusty, harmattan-dominated season from November to April and a humid wet season from May to October. It says temperatures are hot all year, except at the height of the rains when they are merely very warm but humid. The Niger State article says the state's yearly average temperature is 34 degrees Celsius, that the rainiest days fall between May and October with September the wettest, and that the best time to travel is November to April.",
+    "The economy of the city is described in Wikipedia as based on cotton, guinea corn (sorghum), maize, ginger and yam, with cattle trading, brewing, shea nut processing and gold mining. It names consumer goods companies such as PZ Cussons and traditional leather work and metalworking. Wikipedia also reports land pollution in Minna from improper disposal of solid waste, which it links to diseases such as malaria, yellow fever and Lassa fever.",
+    "Niger State is the largest state in Nigeria by area, according to Wikipedia, and has 25 local government areas. Its major cities include Bida, Kontagora and Suleja. It is ethnically diverse, with Adara, Fulani, Gbagyi, Hausa, Hun-Saare, Kambari, Kamuku, Koro Gungawa and Nupe communities among others. The state's estimated population was about 6.7 million in 2020, making it the eleventh most populous.",
+    "Wikipedia says that parts of modern Niger State were centres of the Nupe Kingdom, Gbagyi states and parts of the Hausa Bakwai states, and that in the early nineteenth century some areas were incorporated into the Sokoto Caliphate after the Fulani jihad. They became part of the Northern Nigeria Protectorate under British colonisation in the early 1900s, were in the Northern Region until 1967, then part of the North-Western State, and Niger State was created as a distinct state in 1976. The Borgu region was added from Kwara in the 1990s.",
+    "The state is also home to the Kainji, Jebba and Shiroro dams, which supply hydroelectric power, and to Kainji National Park, the largest national park in Nigeria. Wikipedia describes the state's economy as driven largely by agriculture, livestock and herding, and by hydroelectricity. It notes that since the late 2010s Niger has been one of the states hit hardest by banditry and terrorism.",
+    "Wikipedia's list of universities and colleges for Minna names the Federal University of Technology Minna, the Niger State College of Education, the Niger State Polytechnic and the Federal Polytechnic Bida. It places this campus opposite the Army Barracks on Paiko Road."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Minna",
+     "url": "https://en.wikipedia.org/wiki/Minna"
+    },
+    {
+     "title": "Wikipedia: Niger State",
+     "url": "https://en.wikipedia.org/wiki/Niger_State"
+    },
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia says Minna is connected to neighbouring cities by road and that Abuja, the national capital, is only about 150 km away. It adds that Minna is connected by railway to Kano in the north and to Ibadan and Lagos in the south, and that the city is served by Minna Airport.",
+    "The campus is on Paiko Road, opposite the Army Barracks, according to Wikipedia. The university's postal address is PMB 248, Minna, and enquiries can go to info@akum.edu.ng or +234-737-729-006, both shown on the official site. We found no published campus directions, transport timetable or visitor guidance from the university, so confirm the route and any security advice locally before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Minna",
+     "url": "https://en.wikipedia.org/wiki/Minna"
+    },
+    {
+     "title": "Wikipedia: Abdulkadir Kure University",
+     "url": "https://en.wikipedia.org/wiki/Abdulkadir_Kure_University"
+    },
+    {
+     "title": "AKUM: About",
+     "url": "https://akum.edu.ng/about"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Abdulkadir Kure University?",
+   "a": "It is in Minna, the capital of Niger State. Wikipedia places the campus opposite the Army Barracks on Paiko Road, and the postal address is PMB 248, Minna."
+  },
+  {
+   "q": "Who owns Abdulkadir Kure University?",
+   "a": "Wikipedia says the Niger State Government owns it. It is named after Engr. Abdulkadir Kure, governor of Niger State from 1999 to 2007."
+  },
+  {
+   "q": "When was the university established?",
+   "a": "Wikipedia gives 2023. It says the institution began mainly as a university of education and has since become a conventional university."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "The official site lists Allied Health Sciences, Computing, Engineering and Innovation, Environmental Sciences, Management Sciences, and Sustainable Agriculture and Biotechnology, plus an education complex."
+  },
+  {
+   "q": "How many students matriculated in 2025/2026?",
+   "a": "Press reports quote the Vice-Chancellor saying 1,426 students matriculated for 2025/2026, compared with 86 students when the university started three years earlier."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The official administration page lists Professor Mohammed Aliyu Paiko. The press reports we found on him are undated, and one biography on the same page contradicts the list, so confirm with the university."
+  },
+  {
+   "q": "What was the Post-UTME fee in 2026?",
+   "a": "MySchoolGist reported a screening fee of ₦2,000, with screening from 5 to 30 August 2026. This is a third-party report, so check the university's portal."
+  },
+  {
+   "q": "What are the cut-off marks?",
+   "a": "MySchoolGist reported programme cut-offs of 160 to 190 for the 2026 cycle, with several engineering programmes at 190 and most others at 160. Confirm with the university."
+  },
+  {
+   "q": "How much are tuition and hostel fees?",
+   "a": "We could not find a published fee schedule on the university's site, so we give no figures. Ask the university before paying."
+  },
+  {
+   "q": "Do new students take medical tests?",
+   "a": "Leadership reports the Vice-Chancellor announcing compulsory medical, drug and substance abuse tests for new students, in line with a federal directive."
+  },
+  {
+   "q": "Has NELFUND paid for students here?",
+   "a": "Blueprint quotes the Vice-Chancellor saying about 224 students were approved for NELFUND loans and that the funds had been sent to the institution."
+  },
+  {
+   "q": "How far is Minna from Abuja?",
+   "a": "Wikipedia says Abuja is about 150 km from Minna. The city is also linked by rail and served by Minna Airport."
+  },
+  {
+   "q": "How do I contact the university?",
+   "a": "The official site gives PMB 248, Minna, the phone number +234-737-729-006 and the address info@akum.edu.ng."
+  }
+ ]
+}

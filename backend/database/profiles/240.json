@@ -1,0 +1,372 @@
+{
+ "id": 240,
+ "kind": "university",
+ "name": "Confluence University of Science and Technology",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Confluence University of Science and Technology at a glance",
+   "paragraphs": [
+    "Confluence University of Science and Technology (CUSTECH) is a state university owned by the Kogi State Government, with its campus at Osara on the Okene to Lokoja road. Its official address is No 19, Okene Lokoja Express Road, Osara, Kogi State. The university's home page says it lies in Okehi Local Government Area, not far from Okene and Lokoja, and Wikipedia gives its location as Okene.",
+    "According to the university's own history page, the Kogi State House of Assembly passed the establishing bill on 20 August 2020, Governor Yahaya Bello signed it on 21 August 2020, the National Universities Commission (NUC) recognised the university in November 2020 and the pioneer management team was inaugurated on 17 December 2020. Wikipedia gives the Assembly date as 19 August 2020 and the university's own Vice-Chancellor, in a talk in August 2026, spoke of its establishment in 2021, so the year depends on whether one counts the law or the start of lectures.",
+    "The Vice-Chancellor is Engineer Professor Abdulrahman Asipita Salawu, who the university's website calls its second substantive Vice-Chancellor, appointed in 2023. The page you are reading draws on the university's own pages, Wikipedia and the MySchoolGist coverage of the 2026/2027 admission exercise. We found no published fee schedule and no enrolment figure, so we state neither."
+   ],
+   "sources": [
+    {
+     "title": "CUSTECH: The birth of a vision (official history page)",
+     "url": "https://custech.edu.ng/the-birth-of-a-vision/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    },
+    {
+     "title": "CUSTECH: Vice-Chancellor (official page)",
+     "url": "https://custech.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "CUSTECH: Vice-Chancellor commends TETFund's transformational impact on tertiary education (29 August 2026)",
+     "url": "https://custech.edu.ng/custech-vice-chancellor-commends-tetfunds-transformational-impact-on-tertiary-education/"
+    },
+    {
+     "title": "Confluence University of Science and Technology: home page",
+     "url": "https://custech.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's history page, which is written in a promotional style that praises the governors who built it, gives the reasoning behind the project. It says Kogi State, formerly Kabba Province, had a long record of seeking education, and that as the population grew and competition for admission rose, qualified Kogi candidates found it harder to get places in the northern universities in whose catchment areas the state fell. It adds that the state's first university, established in 1999, was meant to be a multi-campus institution but struggled to meet demand for technology-driven courses.",
+    "On that basis, the page says, Governor Yahaya Bello conceived a second state university dedicated to science and technology, to widen access for secondary-school leavers, fill gaps in engineering, technology and health manpower, and strengthen research. The dates it gives are 20 August 2020 for the Assembly vote, 21 August 2020 for the governor's assent, November 2020 for the NUC's recognition and 17 December 2020 for the inauguration of the pioneer management. Wikipedia says the Assembly passed the bill on 19 August 2020; this is a one-day difference between two accounts, and we have not seen the Assembly's own record.",
+    "The history page says Governor Bello also secured early enlistment with the Tertiary Education Trust Fund (TETFund), which led to special intervention projects for the Faculty of Science, the Faculty of Environmental Sciences and the Faculty of Management and Social Sciences. It lists the Faculty of Engineering, Computing and Informatics, a College of Medical Sciences, a central library, a central administrative building and a dual-carriage ring road as projects of that administration. In August 2026 the Vice-Chancellor recalled that TETFund released support for three faculty buildings and a 500-seater lecture theatre before the university had started teaching.",
+    "The page credits Governor Ahmed Usman Ododo with continuing the work through new student hostels, a University Health Centre, extra perimeter fencing and surveillance, and partnerships with the World Bank's L-PRES livestock project and Barefoot College Nigeria, which it says has a national centre at CUSTECH focused on renewable energy and solar training for rural women. We have not seen independent reports of these projects, so read them as the university's own account.",
+    "Wikipedia adds that the University Library was established in March 2021 with a few staff and 600 volumes, and that in December 2024 the law converting the Reference Hospital, Okene into the CUSTECH Teaching Hospital was signed by Governor Ododo. Wikipedia also says the NUC approved Medicine, Law and other core courses in 2024."
+   ],
+   "sources": [
+    {
+     "title": "CUSTECH: The birth of a vision (official history page)",
+     "url": "https://custech.edu.ng/the-birth-of-a-vision/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    },
+    {
+     "title": "CUSTECH: Vice-Chancellor commends TETFund's transformational impact on tertiary education (29 August 2026)",
+     "url": "https://custech.edu.ng/custech-vice-chancellor-commends-tetfunds-transformational-impact-on-tertiary-education/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's page of 2026/2027 minimum UTME cut-off marks lists 56 programmes, grouped under Agriculture, Computing and Informatics, Engineering, Environmental Sciences, Management and Social Sciences, the College of Medical Sciences, Science, Science and Technology Education, and Law. The page's side menu also names Basic Medical and Health Sciences, Medical Laboratory Science, Petroleum and Gas Engineering, Materials and Metallurgical Engineering, Electrical and Electronics Engineering, Computing and Informatics, Survey and Geoinformatics, and Urban and Regional Planning among its menu entries.",
+    "The list below summarises the programmes in that official table. A programme's appearance there shows it is on offer for admission, but it does not show that the NUC has fully accredited it. Wikipedia says the NUC gave full approval for the university's courses in 2024, and the August 2026 TETFund report mentions a medical and dental accreditation exercise. Confirm the accreditation status of your chosen programme with the Admissions Office or the NUC."
+   ],
+   "items": [
+    {
+     "name": "Engineering",
+     "detail": "Chemical, Civil, Mining, Electrical and Electronics, Computer, Mechanical, Marine, Materials and Metallurgical, Petroleum and Gas, Mechatronics and Agricultural Engineering."
+    },
+    {
+     "name": "Computing and Informatics",
+     "detail": "Computer Science, Cyber Security, Information Technology, Software Engineering, and Library and Information Science."
+    },
+    {
+     "name": "Environmental Sciences",
+     "detail": "Architecture, Urban and Regional Planning, Geography, Building, and Surveying and Geoinformatics."
+    },
+    {
+     "name": "Management and Social Science",
+     "detail": "Accounting, Business Administration, Human Resource Management, Actuarial Science, Economics, and Transport and Logistics Management."
+    },
+    {
+     "name": "College of Medical Sciences",
+     "detail": "Medicine and Surgery, Physiology, Anatomy, Medical Laboratory Science, Nursing Science, Physiotherapy and Radiography."
+    },
+    {
+     "name": "Science",
+     "detail": "Biochemistry, Biology, Chemistry, Mathematics, Microbiology, Physics, Statistics, Geology and Applied Geophysics."
+    },
+    {
+     "name": "Science and Technology Education",
+     "detail": "Biology, Chemistry, Physics, Mathematics, Computer Science and Geography Education, and Building, Electrical and Electronics, Mechanical (Automobile), Metalworks and Woodwork Technology Education."
+    },
+    {
+     "name": "Agriculture",
+     "detail": "Agriculture."
+    },
+    {
+     "name": "Law",
+     "detail": "Law."
+    }
+   ],
+   "sources": [
+    {
+     "title": "CUSTECH: University releases minimum UTME cut-off marks for 2026/2027 admissions",
+     "url": "https://custech.edu.ng/university-releases-minimum-utme-cut-off-marks-for-2026-2027-admissions/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    },
+    {
+     "title": "CUSTECH: Vice-Chancellor commends TETFund's transformational impact on tertiary education (29 August 2026)",
+     "url": "https://custech.edu.ng/custech-vice-chancellor-commends-tetfunds-transformational-impact-on-tertiary-education/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's official cut-off notice for 2026/2027 gives each programme its own minimum UTME score, together with the UTME and O'Level subject combinations it requires. The scores run from 150 for most programmes up to 280 for Medicine and Surgery. Law is 240, Nursing Science 240, Anatomy, Medical Laboratory Science, Physiotherapy and Radiography 200, Physiology 180, and Architecture, Cyber Security, Civil Engineering and Petroleum and Gas Engineering 180 each. The notice warns that meeting the minimum score does not guarantee admission, because programme quota, carrying capacity and admission policies also apply.",
+    "MySchoolGist's report on the 2026/2027 Post-UTME and Direct Entry exercise says candidates must have scored at least 150 in the 2026 UTME, listed CUSTECH as first choice, and have at least five relevant O'Level credits including English Language and Mathematics, with the results uploaded to the Joint Admissions and Matriculation Board's CAPS portal. It gives the Post-UTME registration fee as ₦2,000. It also says a candidate whose O'Level result is not on CAPS will not be considered, and that a score of 150 qualifies an applicant only for courses with a cut-off of 150 or lower.",
+    "Wikipedia says the minimum JAMB score is 140 for 50 courses in eight faculties, which does not match the university's own 2026/2027 notice, so we treat that figure as out of date. The university's home page links an admission-status check on its e-portal for 2026/2027. Because the figures come from different pages, confirm the programme cut-off and the dates with the Admissions Office before you apply, and use only the university's own portal for payments."
+   ],
+   "sources": [
+    {
+     "title": "CUSTECH: University releases minimum UTME cut-off marks for 2026/2027 admissions",
+     "url": "https://custech.edu.ng/university-releases-minimum-utme-cut-off-marks-for-2026-2027-admissions/"
+    },
+    {
+     "title": "MySchoolGist: CUSTECH Post-UTME/DE form 2026/2027",
+     "url": "https://myschoolgist.com/news/custech-post-utme-form/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    },
+    {
+     "title": "Confluence University of Science and Technology: home page",
+     "url": "https://custech.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published tuition schedule for CUSTECH, so we state none. The only university-announced charge we found is in the adjusted academic calendar circular dated 25 September 2026, which says late registration, from 14 to 23 November 2026, attracts a statutory late registration fee of ₦10,000. The same circular gave 13 November 2026 as the extended deadline for regular registration.",
+    "The Post-UTME registration fee of ₦2,000 comes from MySchoolGist rather than the university. For tuition, hostel charges and other levies, ask the Bursary and pay only through the portal or accounts the university announces."
+   ],
+   "sources": [
+    {
+     "title": "CUSTECH: Adjusted 2026/2027 academic calendar",
+     "url": "https://custech.edu.ng/adjusted-2026-2027-academic-calendar/"
+    },
+    {
+     "title": "MySchoolGist: CUSTECH Post-UTME/DE form 2026/2027",
+     "url": "https://myschoolgist.com/news/custech-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university says it is in the Okehi area, close to Okene and Lokoja, and states on its home page that the safety of lives and property has top priority, with trained and experienced security personnel. Its official history page says the governor's administration added modern student hostels, a University Health Centre, perimeter fencing and surveillance. We found no figure for hostel capacity, no list of student clubs or sports and no report on how many students live on campus.",
+    "Wikipedia records that on 13 May 2024 students preparing for a first-semester examination were abducted from the campus after gunmen fired shots in a classroom, that some students were later rescued by the state government, and that the management declared a three-day break to mourn students killed in the attack. We did not find a statement from the university on the incident, so we give it only as Wikipedia reports it, and we cannot say what has changed on campus since. Parents and applicants should ask the university directly about its present security arrangements.",
+    "On academic life, the university's home page links ProQuest Ebook Central, a library e-journal service and a law e-library, and the Directorate of Research, Innovation and Development. The home page also lists a student programme switch portal and an artificial intelligence hub. In September 2026 the university reported that its students had won a combined ₦4 million at the inaugural Kogi Innovation Hackathon in Lokoja, held on 26 September 2026 and organised by KINHUB; one prize of ₦2 million went to a smart farm and storage anti-theft system by students of Mechatronics and Computer Engineering.",
+    "The calendar circular of 25 September 2026 moved the resumption of fresh 100 Level and Direct Entry students to Monday 12 October 2026, instead of 28 September, and of returning students to Monday 19 October 2026. The Registrar gave 'technical glitches and logistical challenges' as the reason."
+   ],
+   "sources": [
+    {
+     "title": "Confluence University of Science and Technology: home page",
+     "url": "https://custech.edu.ng/"
+    },
+    {
+     "title": "CUSTECH: The birth of a vision (official history page)",
+     "url": "https://custech.edu.ng/the-birth-of-a-vision/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    },
+    {
+     "title": "CUSTECH: students sweep top prizes at the inaugural 2026 Kogi Innovation Hackathon",
+     "url": "https://custech.edu.ng/custech-osara-students-sweep-top-prizes-at-inaugural-2026-kogi-innovation-hackathon-win-%e2%82%a64m/"
+    },
+    {
+     "title": "CUSTECH: Adjusted 2026/2027 academic calendar",
+     "url": "https://custech.edu.ng/adjusted-2026-2027-academic-calendar/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The university's home page says it has a growing alumni network and describes an alumni platform for mentorship and career guidance, but it names no graduate, so we name none.",
+    "The people below are named in the university's own pages and Wikipedia as its leaders and as figures linked to its founding."
+   ],
+   "items": [
+    {
+     "name": "Engr. Prof. Abdulrahman Asipita Salawu",
+     "detail": "Second substantive Vice-Chancellor, appointed in 2023."
+    },
+    {
+     "name": "Salawu Sadiku",
+     "detail": "First Vice-Chancellor, 2020 to 2023, according to Wikipedia, which lists his profession as structural engineer."
+    },
+    {
+     "name": "Yahaya Bello",
+     "detail": "Governor of Kogi State when the university was established in 2020."
+    },
+    {
+     "name": "Ahmed Usman Ododo",
+     "detail": "Governor of Kogi State, who signed the 2024 law that created the CUSTECH Teaching Hospital."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Confluence University of Science and Technology: home page",
+     "url": "https://custech.edu.ng/"
+    },
+    {
+     "title": "CUSTECH: Vice-Chancellor (official page)",
+     "url": "https://custech.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "CUSTECH: The birth of a vision (official history page)",
+     "url": "https://custech.edu.ng/the-birth-of-a-vision/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Engineer Professor Abdulrahman Asipita Salawu, FNSE. The university's website calls him the second substantive Vice-Chancellor, gives his date of birth as 29 January 1969 and says he was appointed in 2023. Wikipedia's table of Vice-Chancellors lists him with a term of 2023 to 2028 and the first holder, Salawu Sadiku, for 2020 to 2023; it also says the usual tenure is four non-renewable years, so the 2028 end date is Wikipedia's expectation rather than an announcement. The university's own pages from August to September 2026, which name him as Vice-Chancellor, show he is in office now.",
+    "According to the university's page, he comes from Adavi in Adavi Local Government Area of Kogi State and trained at Ahmadu Bello University, Zaria, Abubakar Tafawa Balewa University, Bauchi, and Universiti Teknologi Malaysia. It says he rose to Professor of Materials and Metallurgical Engineering at the Federal University of Technology, Minna, where he was head of department, external examiner and accreditation panel member, and that he is National Chairman of the Nigerian Institution of Materials, Mining and Metallurgical Engineers. It adds that he holds the traditional title Odovidi Oyiye of Ihima Kingdom.",
+    "On 29 August 2026, the university reports, he received a member of the TETFund Board of Trustees for the North-Central zone, thanked the Fund for early support and asked for full solar power for the College of Basic Medical Sciences and completion of the Central Engineering Workshop. These are the university's own accounts of requests, and we have not seen the Fund's response."
+   ],
+   "sources": [
+    {
+     "title": "CUSTECH: Vice-Chancellor (official page)",
+     "url": "https://custech.edu.ng/vice-chancellor/"
+    },
+    {
+     "title": "Wikipedia: Confluence University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Confluence_University_of_Science_and_Technology"
+    },
+    {
+     "title": "CUSTECH: Vice-Chancellor commends TETFund's transformational impact on tertiary education (29 August 2026)",
+     "url": "https://custech.edu.ng/custech-vice-chancellor-commends-tetfunds-transformational-impact-on-tertiary-education/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Osara, Okene and the Ebira country of Kogi State",
+   "paragraphs": [
+    "CUSTECH's campus is at Osara on the Okene to Lokoja Express Road in Kogi State, and the university describes its home as the Okehi area, not far from Okene and Lokoja. Wikipedia's article on Okene calls it a town and Local Government Area (LGA) on the A2 highway, with an area of 328 square kilometres and a population of 320,260 at the 2006 census, and says the predominant people are the Ebira, whose language is spoken there. The article gives Okene's coordinates as 7°33′43″N, 6°14′28″E.",
+    "Wikipedia's article on the Ebira people says that Okene, near the Niger-Benue confluence, was long seen as the administrative centre of the Ebira-speaking people in Kogi State, and that the Ebira Tao are found in five local governments of the state: Adavi, Ajaokuta, Okehi, Okene and Ogori/Magongo. It estimates the Ebira at about two million people, predominantly Muslim, and says the people secured an official spelling of the name 'Ebira' in the Federal Republic of Nigeria Official Gazette of 14 July 2022, replacing names such as Igbira and Egbira.",
+    "On origins, the article says that the movement of the Ebira into their present land is known mostly from oral history, and that most versions trace the migration from the Jukun of the Kwararafa state, north of the Benue in present-day Taraba State. It names the Opete stool as a relic of that journey, now the title instrument of the Ozumi of Okene, and says the Ebira left Idah after the Idah-Benin war of around 1519 to 1521. We present this as tradition and scholarship summarised by Wikipedia rather than as settled fact.",
+    "For the nineteenth century, the article says the Ebira came into conflict with Fulani warlords during Uthman dan Fodio's conquest of Hausaland and that between 1865 and 1880, under the warlord Achigidi Okino, they fought jihadists from Bida and Ilorin without being conquered. British interest began with a Royal Niger Company post at Lokoja. After the British annexed Ilorin and Nupeland in 1898 and set up a military post at Kabba, Ebira territory fell under British control in 1903, after resistance, according to the article. The British appointed a central figure to represent the Ebira.",
+    "The article on Okene adds that Okene LGA was created in 1976 from the old Ebira Division during the local government reform of General Olusegun Obasanjo's administration, and that Ajaokuta and Ogori-Magongo were later carved out of it in 1991 and 1996. It describes the LGA as made up of the Okene and Okengwe districts, with eleven wards, and says its population is predominantly Muslim with a sizeable Christian minority. A well-known landmark, according to the article, is the Azad Palace, the personal property of the late Ohinoyi of Ebiraland, Dr Ado Ibrahim Atta. Wikipedia names the Federal College of Education, Okene along the Okene-Lokoja road as another tertiary institution in the town, and says Okene is the birthplace of Governors Yahaya Bello and Ahmed Usman Ododo, so the town is closely tied to the university's founding.",
+    "The Ebira article describes farming as the chief occupation, with maize, yams, cassava and vegetables, and says some nineteenth-century communities traded benne seed. It mentions weaving, hair-making and a local dish, ọve, made from water yam. It says traditional Ebira belief centred on a rainmaker god, Ohomorihi, before Christianity and Islam arrived, and that contemporary Ebira social life has changed, with farming remaining dominant and many people in urban settlements.",
+    "Kogi State, the university's owner, was formed on 27 August 1991 from parts of Benue, Niger and Kwara states, with Lokoja as capital, according to Wikipedia. It is called the Confluence State because the Niger and the Benue meet beside Lokoja, and it is the only state that borders ten other states. The article gives its area as 29,833 square kilometres and its population as about 4.5 million as of 2016, and says that the Ebira, Igala and Okun are the three main ethnic groups. It adds that the name Nigeria was coined in Lokoja, on Mount Patti, by Flora Shaw. Its economy is largely agricultural, with coffee, cashew, groundnut, cocoa, oil palm and yam, plus transport and logistics.",
+    "For climate, Wikipedia's Okene article gives temperatures that range from 18°C to 33°C through the year, with the hottest season from late January to mid-April and March the hottest month, at an average high of 33°C. The wet season is described as warm and overcast and the dry season as hot."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Okene",
+     "url": "https://en.wikipedia.org/wiki/Okene"
+    },
+    {
+     "title": "Wikipedia: Ebira people",
+     "url": "https://en.wikipedia.org/wiki/Ebira_people"
+    },
+    {
+     "title": "Wikipedia: Kogi State",
+     "url": "https://en.wikipedia.org/wiki/Kogi_State"
+    },
+    {
+     "title": "Confluence University of Science and Technology: home page",
+     "url": "https://custech.edu.ng/"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there and contact",
+   "paragraphs": [
+    "The campus is at No 19, Okene Lokoja Express Road, Osara. Wikipedia places Okene on the A2 highway, and the university says it is not far from Okene and Lokoja, the state capital. We found no published distance, bus route or travel time, so we give none; ask the university or a local driver before travelling, particularly for screening or resumption dates, which the university has revised more than once in 2026.",
+    "The official email address on the university's home page is info@custech.edu.ng, and its admission-status checks and registration run through its e-portal. The university's website is custech.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Confluence University of Science and Technology: home page",
+     "url": "https://custech.edu.ng/"
+    },
+    {
+     "title": "Wikipedia: Okene",
+     "url": "https://en.wikipedia.org/wiki/Okene"
+    },
+    {
+     "title": "CUSTECH: Adjusted 2026/2027 academic calendar",
+     "url": "https://custech.edu.ng/adjusted-2026-2027-academic-calendar/"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Confluence University of Science and Technology?",
+   "a": "Its campus is at No 19, Okene Lokoja Express Road, Osara, Kogi State. The university says it lies in the Okehi area, near Okene and Lokoja."
+  },
+  {
+   "q": "Who owns CUSTECH?",
+   "a": "It is a state university owned by the Kogi State Government. Its official history page says the Assembly passed the establishing bill on 20 August 2020."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Engr. Prof. Abdulrahman Asipita Salawu, FNSE, appointed in 2023. The university calls him its second substantive Vice-Chancellor."
+  },
+  {
+   "q": "When was CUSTECH established?",
+   "a": "The university gives 20 August 2020 for the Assembly vote and 21 August 2020 for the governor's assent. Wikipedia gives 19 August 2020, and a 2026 university report mentions 2021."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "The 2026/2027 cut-off notice lists 56 programmes, including Engineering, Computing, Law, Medicine and Surgery, Nursing Science, Architecture and Science and Technology Education."
+  },
+  {
+   "q": "What is the cut-off for Medicine and Surgery?",
+   "a": "The university's 2026/2027 notice gives 280. Law and Nursing Science are 240. The notice says the minimum score does not guarantee admission."
+  },
+  {
+   "q": "What UTME score do I need?",
+   "a": "Most programmes list 150, but the score varies by course. A 150 score qualifies only for courses with a cut-off of 150 or lower, according to MySchoolGist."
+  },
+  {
+   "q": "How much is the Post-UTME form?",
+   "a": "MySchoolGist gives the Post-UTME registration fee as ₦2,000 for 2026/2027. Confirm it on the university's portal before paying."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We could not find a published fee schedule. The only charge we found is a ₦10,000 late registration fee in a September 2026 circular, so ask the Bursary."
+  },
+  {
+   "q": "When did students resume for 2026/2027?",
+   "a": "A circular of 25 September 2026 moved fresh students to 12 October 2026 and returning students to 19 October 2026, from 28 September and earlier dates."
+  },
+  {
+   "q": "Are there hostels?",
+   "a": "The university's history page says new student hostels were built under Governor Ododo. We found no capacity figure, so ask the university about accommodation."
+  },
+  {
+   "q": "How can I contact the university?",
+   "a": "The home page gives info@custech.edu.ng and the website custech.edu.ng. Use only the university's own portal for payments."
+  }
+ ]
+}

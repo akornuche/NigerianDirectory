@@ -1,0 +1,358 @@
+{
+ "id": 458,
+ "kind": "university",
+ "name": "Wigwe University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Wigwe University at a glance",
+   "paragraphs": [
+    "Wigwe University is a private university at Isiokpo, in Ikwerre Local Government Area, Rivers State, in the south of Nigeria. THISDAY reported in July 2026 that it was licensed in 2023, admitted its pioneer class in October 2024 and had about 300 students in 21 degree programmes across four colleges: Engineering; Science and Computing; Management and Social Sciences; and Arts. The university was founded by Herbert Wigwe, the co-founder and Group Chief Executive of Access Holdings, who is described as the late founder in the 2024 and 2026 reports.",
+    "The Vice-Chancellor is Professor Marwan Al-Akaidi. The university's own November 2026 report on the NUC accreditation visit names him as Vice-Chancellor, and the Acting Registrar is Mr Moses Itauma, according to the university's October 2026 report. The directory record already lists the head correctly.",
+    "Unlike many Nigerian universities, Wigwe publishes tuition and accommodation figures on its website, and this page reproduces the 2026/2027 figures. The university also offers scholarship discounts tied to JAMB scores, as described in the fees section."
+   ],
+   "sources": [
+    {
+     "title": "THISDAY: Wigwe University denies reports of mass sack (27 Jul 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/27/wigwe-university-denies-reports-of-mass-sack/"
+    },
+    {
+     "title": "The Guardian: Wigwe varsity VC charges new students to build foundations for future generations",
+     "url": "https://guardian.ng/news/wigwe-varsity-vc-charges-new-students-to-build-foundations-for-future-generations/"
+    },
+    {
+     "title": "Wigwe University: NUC begins accreditation review of four programmes (17 Nov 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/nuc-begins-accreditation-review-of-four-wigwe-university-programmes/"
+    },
+    {
+     "title": "Wigwe University: Welcomes 2026 freshmen as academic session begins (23 Oct 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/wigwe-university-welcomes-2026-freshmen-as-academic-session-begins/"
+    },
+    {
+     "title": "Wigwe University: Tuition fees for the 2026/2027 academic session",
+     "url": "https://www.wigweuniversity.edu.ng/tuition-fees-payable-in-the-colleges-for-the-2026-2027-academic-session/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "THISDAY says Wigwe University was licensed in 2023 and admitted its pioneer class in October 2024. The university's website describes it as the culmination of Herbert Wigwe's ambition to build an innovative university rooted in Africa, and presents him as the co-founder and Group Chief Executive Officer of Access Holdings PLC. In July 2026 the Vice-Chancellor said the founder had passed away over two years earlier and that the Governing Council, the Board of Trustees and management remained committed to his vision.",
+    "The maiden matriculation was scheduled for 14 November 2024, according to MySchoolGist. The Guardian reported that 120 pioneering students were spread across the College of Arts, Engineering, Management and Social Sciences, and the College of Science and Computing, at the campus in Isiokpo. At that ceremony Mr Julius Okojie was Pro-Chancellor and Chairman of the Governing Council, the Emir of Kano, Mohammed Sanusi, delivered the keynote address, and the Rivers State Governor, Siminalayi Fubara, was represented by the Commissioner for Education. The Vice-Chancellor honoured the founder with a moment of silence.",
+    "New Telegraph reported that the Board of Trustees ratified Justice Amina Adamu Augie (retired), a former Justice of the Supreme Court, as Pro-Chancellor and Chairman of the Governing Council, succeeding Prof. Julius Okojie, and named Prof. Marwan Al-Akaidi as substantive Vice-Chancellor. The statement was signed by the Chairman of the Board of Trustees, Prof. Fabian Ajogwu. The text we read gives no date for those appointments.",
+    "In July 2026 the Vice-Chancellor denied reports of a mass sack of staff, telling THISDAY that only two or three staff left the previous year after due process and that no employee had been terminated that year. That is the Vice-Chancellor's account, which we have not been able to verify independently. On 19 October 2026 the 2026 freshmen arrived on campus, with full academic activities scheduled to start on 26 October 2026. On 17 November 2026 a National Universities Commission team began accrediting four programmes in the College of Science and Computing: Computer Science, Cybersecurity, Robotics AI and Software Engineering. We found no report of the result."
+   ],
+   "sources": [
+    {
+     "title": "THISDAY: Wigwe University denies reports of mass sack (27 Jul 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/27/wigwe-university-denies-reports-of-mass-sack/"
+    },
+    {
+     "title": "Wigwe University: About",
+     "url": "https://www.wigweuniversity.edu.ng/about"
+    },
+    {
+     "title": "MySchoolGist: Wigwe University matriculation ceremony 2024",
+     "url": "https://myschoolgist.com/news/wigwe-university-matriculation-ceremony/"
+    },
+    {
+     "title": "The Guardian: Wigwe varsity VC charges new students to build foundations for future generations",
+     "url": "https://guardian.ng/news/wigwe-varsity-vc-charges-new-students-to-build-foundations-for-future-generations/"
+    },
+    {
+     "title": "New Telegraph: Wigwe varsity gets Pro-Chancellor, substantive Vice-Chancellor",
+     "url": "https://newtelegraphng.com/wigwe-varsity-gets-pro-chancellor-substantive-vice-chancellor/"
+    },
+    {
+     "title": "Wigwe University: Welcomes 2026 freshmen as academic session begins (23 Oct 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/wigwe-university-welcomes-2026-freshmen-as-academic-session-begins/"
+    },
+    {
+     "title": "Wigwe University: NUC begins accreditation review of four programmes (17 Nov 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/nuc-begins-accreditation-review-of-four-wigwe-university-programmes/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wigwe University has four colleges, according to THISDAY: Engineering; Science and Computing; Management and Social Sciences; and Arts. Its tuition page for 2026/2027 prices all four. The university's website names programmes and departments including Computer Engineering, Mechatronics Engineering, Communication and Digital Media Studies, Computer Science, Information and Communications Technology, and Mathematics and Data Science. A news item of November 2026 names Cybersecurity, Robotics AI and Software Engineering in the College of Science and Computing, and the Guardian's report names a Theatre Arts Department. We could not read a complete programme list, so we give no total beyond the 21 that THISDAY reported.",
+    "The university's website describes an entrepreneurship-focused approach in which, it says, entrepreneurship principles run through every discipline, and a curriculum that includes real-world projects. It says that over 35 per cent of its faculty come from other continents and that it has exchange partnerships with universities in Europe, Asia and North America. Those are the university's own statements; we found no independent check of the figures. Check the accreditation status of your programme with the university and the NUC."
+   ],
+   "items": [
+    {
+     "name": "College of Arts",
+     "detail": "Includes Communication and Digital Media Studies and a Theatre Arts department, named in the sources."
+    },
+    {
+     "name": "College of Engineering",
+     "detail": "Includes Computer Engineering and Mechatronics Engineering."
+    },
+    {
+     "name": "College of Management and Social Sciences",
+     "detail": "Listed on the university's website; we could not read its programme list."
+    },
+    {
+     "name": "College of Science and Computing",
+     "detail": "Includes Computer Science, Cybersecurity, Robotics AI, Software Engineering, Information and Communications Technology, and Mathematics and Data Science."
+    }
+   ],
+   "sources": [
+    {
+     "title": "THISDAY: Wigwe University denies reports of mass sack (27 Jul 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/27/wigwe-university-denies-reports-of-mass-sack/"
+    },
+    {
+     "title": "Wigwe University: official website (home page)",
+     "url": "https://www.wigweuniversity.edu.ng"
+    },
+    {
+     "title": "Wigwe University: NUC begins accreditation review of four programmes (17 Nov 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/nuc-begins-accreditation-review-of-four-wigwe-university-programmes/"
+    },
+    {
+     "title": "The Guardian: Wigwe varsity VC charges new students to build foundations for future generations",
+     "url": "https://guardian.ng/news/wigwe-varsity-vc-charges-new-students-to-build-foundations-for-future-generations/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The university's admissions page invites applicants and links an application form, but the text we read did not give a cut-off mark or a list of entry requirements. We therefore state none. The fee page ties scholarship discounts to JAMB UTME scores of 300 and above, 250 to 299, 220 to 249 and 180 to 219, but the sources do not say what the minimum score is.",
+    "The 2026 freshmen resumed on 19 October 2026 and went through documentation and clearance with the Admissions Unit, the Colleges, the Medical Unit and Student Affairs, according to the university's own report. Only the university and JAMB can confirm the requirements and your status."
+   ],
+   "sources": [
+    {
+     "title": "Wigwe University: official website (home page)",
+     "url": "https://www.wigweuniversity.edu.ng"
+    },
+    {
+     "title": "Wigwe University: Tuition fees for the 2026/2027 academic session",
+     "url": "https://www.wigweuniversity.edu.ng/tuition-fees-payable-in-the-colleges-for-the-2026-2027-academic-session/"
+    },
+    {
+     "title": "Wigwe University: Welcomes 2026 freshmen as academic session begins (23 Oct 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/wigwe-university-welcomes-2026-freshmen-as-academic-session-begins/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The university's page of tuition fees for the 2026/2027 session lists full tuition of ₦9,600,000 for the College of Arts, and ₦11,998,800 for each of the Colleges of Engineering, Management and Social Sciences, and Science and Computing. It lists four scholarship tiers by JAMB score. The Founder's Scholarship, for scores of 300 and above, is shown at a 60 per cent discount, so the Arts fee is ₦3,840,000 and the others ₦4,799,520. The Board of Trustees Chairman's Scholarship, for 250 to 299, is a 50 per cent discount (₦4,800,000 and ₦5,999,400). The Pro-Chancellor's Scholarship, for 220 to 249, is a 40 per cent discount (₦5,760,000 and ₦7,199,280), and the Vice-Chancellor's Scholarship, for 180 to 219, is a 30 per cent discount (₦6,720,000 and ₦8,399,160).",
+    "The same page lists accommodation per session: ₦3,000,000 for a Premium en-suite room for two (₦1,500,000 a semester), ₦2,000,000 for a Classic 1 double room and ₦1,600,000 for a Classic 2 room for four. The 2024/2025 fees page, which is an older version, says accommodation must be paid in full and describes payment options of student loans from Access Bank and two instalments per session. It says fees are valid as at the date of publication and subject to change.",
+    "These figures are what the university publishes for 2026/2027, and we have not been able to check them against a receipt. Confirm the current schedule and the conditions for the scholarship tiers with the Bursary before you pay, and pay only through the channels the university announces."
+   ],
+   "sources": [
+    {
+     "title": "Wigwe University: Tuition fees for the 2026/2027 academic session",
+     "url": "https://www.wigweuniversity.edu.ng/tuition-fees-payable-in-the-colleges-for-the-2026-2027-academic-session/"
+    },
+    {
+     "title": "Wigwe University: Fees (2024/2025 page with payment plans)",
+     "url": "https://www.wigweuniversity.edu.ng/fees"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university's website describes a campus in Isiokpo designed around Port Harcourt's heritage as the 'garden city', with sustainable design, reintroduced rainforest species, stormwater attenuation, and pedestrian, cycle and electric people-mover routes with forest trails. It says it aligns with the United Nations Sustainable Development Goals and lists eight sustainability pillars. These are the university's own descriptions of its plans and design, and we have not visited the campus.",
+    "The university offers student accommodation in en-suite and shared rooms. According to the fee page there are 11 Premium rooms, 45 Classic 1 rooms and 34 Classic 2 rooms. The university's 2026 news list includes headlines about its library, a clinic, a security partnership with a police mobile force unit, an entrepreneurship challenge and a students' creative arts club that won a documentary award. We read only the headlines for most of those.",
+    "A drama presented at the 2024 matriculation, as the Guardian reported, depicted a student on scholarship receiving 'luxury accommodation' and fulfilling meals; this is a dramatisation, not a description of every student's experience."
+   ],
+   "sources": [
+    {
+     "title": "Wigwe University: official website (home page)",
+     "url": "https://www.wigweuniversity.edu.ng"
+    },
+    {
+     "title": "Wigwe University: Tuition fees for the 2026/2027 academic session",
+     "url": "https://www.wigweuniversity.edu.ng/tuition-fees-payable-in-the-colleges-for-the-2026-2027-academic-session/"
+    },
+    {
+     "title": "The Guardian: Wigwe varsity VC charges new students to build foundations for future generations",
+     "url": "https://guardian.ng/news/wigwe-varsity-vc-charges-new-students-to-build-foundations-for-future-generations/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The first students were admitted in October 2024, and we found no report of a graduating class, so we name no alumni. The people below are the founder and officers named in the sources."
+   ],
+   "items": [
+    {
+     "name": "Herbert Wigwe",
+     "detail": "Founder; co-founder and Group Chief Executive of Access Holdings, according to the university's website."
+    },
+    {
+     "name": "Prof. Marwan Al-Akaidi",
+     "detail": "Vice-Chancellor."
+    },
+    {
+     "name": "Justice Amina Adamu Augie (rtd)",
+     "detail": "Pro-Chancellor and Chairman of the Governing Council, a former Justice of the Supreme Court."
+    },
+    {
+     "name": "Prof. Fabian Ajogwu",
+     "detail": "Chairman of the Board of Trustees."
+    },
+    {
+     "name": "Mr Moses Itauma",
+     "detail": "Acting Registrar, October 2026."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wigwe University: About",
+     "url": "https://www.wigweuniversity.edu.ng/about"
+    },
+    {
+     "title": "The Guardian: Wigwe varsity VC charges new students to build foundations for future generations",
+     "url": "https://guardian.ng/news/wigwe-varsity-vc-charges-new-students-to-build-foundations-for-future-generations/"
+    },
+    {
+     "title": "New Telegraph: Wigwe varsity gets Pro-Chancellor, substantive Vice-Chancellor",
+     "url": "https://newtelegraphng.com/wigwe-varsity-gets-pro-chancellor-substantive-vice-chancellor/"
+    },
+    {
+     "title": "Wigwe University: Welcomes 2026 freshmen as academic session begins (23 Oct 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/wigwe-university-welcomes-2026-freshmen-as-academic-session-begins/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Marwan Al-Akaidi. The university's page about him says he has held senior academic and executive positions in the United Kingdom, the Middle East and Africa, is a computer science and engineering academic, has co-authored more than 300 papers, has supervised 45 PhD and MPhil researchers and more than 100 MSc students, and holds BSc, MSc and PhD degrees from Loughborough University. New Telegraph says he was formerly Acting Dean of the College of Science and Computing and Deputy Vice-Chancellor responsible for Research and Innovation, and was confirmed as substantive Vice-Chancellor.",
+    "In July 2026 THISDAY quoted him on staff changes, and on 17 November 2026 the university reported that he welcomed the NUC team and said he was pleased with the opportunity to have the programmes assessed. The most recent source is therefore from November 2026, within the last twelve months. The date of his confirmation is not given in the text we read."
+   ],
+   "sources": [
+    {
+     "title": "Wigwe University: The Vice-Chancellor",
+     "url": "https://www.wigweuniversity.edu.ng/the-vice-chancellor-ceo/"
+    },
+    {
+     "title": "New Telegraph: Wigwe varsity gets Pro-Chancellor, substantive Vice-Chancellor",
+     "url": "https://newtelegraphng.com/wigwe-varsity-gets-pro-chancellor-substantive-vice-chancellor/"
+    },
+    {
+     "title": "THISDAY: Wigwe University denies reports of mass sack (27 Jul 2026)",
+     "url": "https://www.thisdaylive.com/2026/07/27/wigwe-university-denies-reports-of-mass-sack/"
+    },
+    {
+     "title": "Wigwe University: NUC begins accreditation review of four programmes (17 Nov 2026)",
+     "url": "https://www.wigweuniversity.edu.ng/nuc-begins-accreditation-review-of-four-wigwe-university-programmes/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Isiokpo, Ikwerreland and Rivers State",
+   "paragraphs": [
+    "The university is at Isiokpo, which Wikipedia calls an ancient town in Ikwerre Local Government Area of Rivers State, and the capital of the local government area. The article says the town is bordered by Omagwa to the south and Uvuawhu to the north, that its people are mainly farmers who grow cassava and yam, and that one of their festivals is the Bicycle festival, in which people ride bicycles in ankara and cultural dress. The article says bicycles have been one of the main means of carrying farm produce. The article describes the climate as warm and overcast in the wet season, hot and mostly cloudy in the dry season, and oppressive year round.",
+    "The Ikwerre people, whose name for themselves is Iwhuruọhna, speak the Ikwerre language and live in four local government areas: Port Harcourt, Obio-Akpor, Ikwerre and Emohua, according to Wikipedia. Traditional history groups them into seven divisions called 'Ikwerre Essa', one of which is Isiokpo, and the colonial administration set up seven customary courts in Ikwerre land, including one at Isiokpo. The article says the Ikwerre inhabit the upland part of Rivers State and that their cultural area is bordered by the Ogba to the north-west, the Ekpeye and Abua to the west, the Kalabari and Okrika to the south, the Eleme and Oyigbo to the south-east and the Etche to the east.",
+    "It names four main Ikwerre groupings: the Elele group, called Ishimbam, in the north; the Igwuruta-Aluu group, called Ishiali, which covers the remaining parts of Ikwerre Local Government Area; the Rumuji-Emohua-Ogbakiri group in the riverine south of Emohua; and the OPA group in Obio-Akpor and Port Harcourt. It lists Isiokpo among the clans of the Ishiali group, along with Ipo, Igwuruta-Ali, Aluu, Omuanwa, Omademe, Omagwa, Ozuoha and Ubima.",
+    "Rivers State, according to Wikipedia, is the fourth most populous state in Nigeria and the 25th largest by area, with a geography dominated by the numerous rivers that flow through it, including the Bonny River. It is home to the Igbo, Ijaw, Ogoni and Ikwerre, among other groups, with about 30 indigenous languages and dialects said to be spoken. The article says the economy is dominated by the petroleum industry and that mismanagement and corruption have prevented rapid development and meaningful action on poverty. It also says Rivers is considered one of the fastest-growing states in infrastructure and urbanisation, and that about ten flyovers were commissioned in recent times.",
+    "On the history, the article says Rivers State was named for the many rivers that border its territory and was part of the Oil Rivers Protectorate from 1885 until 1893, when it became part of the Niger Coast Protectorate, and that in 1900 the region was merged with the chartered territories of the Royal Niger Company to form the colony of Southern Nigeria. Between 1941 and 1952 agitation for a Rivers Province began with the Ijo Rivers People's League. In February 1966 Isaac Boro, Sam Owonaro and Nottingham Dick proclaimed a 'Delta People's Republic', a rebellion that the article says lasted twelve days. Decree No. 14, issued on 27 May 1967 under General Yakubu Gowon, created Rivers State, and Bayelsa State was carved out of it on 1 October 1996 under General Sani Abacha.",
+    "The article notes that complaints about political marginalisation, environmental degradation and economic hardship have persisted among Ijaw groups. We found no source on travel distances from Port Harcourt to the campus, so we give none. The university's website describes the campus as being in Isiokpo, Port Harcourt, Rivers State, while Wikipedia places Isiokpo in Ikwerre Local Government Area and lists Port Harcourt as a separate local government area."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Isiokpo",
+     "url": "https://en.wikipedia.org/wiki/Isiokpo"
+    },
+    {
+     "title": "Wikipedia: Ikwerre people",
+     "url": "https://en.wikipedia.org/wiki/Ikwerre_people"
+    },
+    {
+     "title": "Wikipedia: Rivers State",
+     "url": "https://en.wikipedia.org/wiki/Rivers_State"
+    },
+    {
+     "title": "Wigwe University: About",
+     "url": "https://www.wigweuniversity.edu.ng/about"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there and contact",
+   "paragraphs": [
+    "The university's website says it is located in Isiokpo, Port Harcourt, Rivers State. We found no published route description, distance or travel times, so we give none. Ask the university for directions and confirm the campus address before you travel.",
+    "The university's website is wigweuniversity.edu.ng, which has an application page, a contact page, a bursary unit page and a registry page. Use it and the JAMB portals for official information and payments."
+   ],
+   "sources": [
+    {
+     "title": "Wigwe University: About",
+     "url": "https://www.wigweuniversity.edu.ng/about"
+    },
+    {
+     "title": "Wigwe University: official website (home page)",
+     "url": "https://www.wigweuniversity.edu.ng"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is Wigwe University?",
+   "a": "At Isiokpo, in Ikwerre Local Government Area of Rivers State."
+  },
+  {
+   "q": "Is Wigwe University private?",
+   "a": "Yes. It was founded by the late Herbert Wigwe, the co-founder and Group Chief Executive of Access Holdings, according to the university."
+  },
+  {
+   "q": "When was it licensed?",
+   "a": "THISDAY reports that it was licensed in 2023 and admitted its pioneer class in October 2024."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Marwan Al-Akaidi, named in the university's own report of 17 November 2026."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "About 300 in July 2026, in 21 degree programmes across four colleges, according to THISDAY quoting the university."
+  },
+  {
+   "q": "What colleges does it have?",
+   "a": "Engineering; Science and Computing; Management and Social Sciences; and Arts."
+  },
+  {
+   "q": "How much is tuition for 2026/2027?",
+   "a": "Full tuition is ₦9,600,000 for Arts and ₦11,998,800 for each of the other three colleges, according to the university's page. Scholarship discounts of 30 to 60 per cent depend on JAMB score."
+  },
+  {
+   "q": "Who gets the Founder's Scholarship?",
+   "a": "The page ties it to a JAMB UTME score of 300 and above, with a 60 per cent discount."
+  },
+  {
+   "q": "How much is accommodation?",
+   "a": "₦3,000,000 a session for a Premium en-suite room, ₦2,000,000 for Classic 1 and ₦1,600,000 for Classic 2, per the 2026/2027 page."
+  },
+  {
+   "q": "When did the 2026/2027 session start?",
+   "a": "Freshmen arrived on 19 October 2026 and full academic activities started on 26 October 2026, according to the university."
+  },
+  {
+   "q": "Has the NUC accredited its programmes?",
+   "a": "An NUC team began accrediting four College of Science and Computing programmes on 17 November 2026. We found no result."
+  },
+  {
+   "q": "Who is the Pro-Chancellor?",
+   "a": "New Telegraph reports Justice Amina Adamu Augie (rtd) as Pro-Chancellor, succeeding Prof. Julius Okojie."
+  }
+ ]
+}

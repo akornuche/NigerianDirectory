@@ -1,0 +1,387 @@
+{
+ "id": 246,
+ "kind": "university",
+ "name": "Delta State University of Science and Technology",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Southern Delta University, Ozoro at a glance",
+   "paragraphs": [
+    "Southern Delta University (SDU) is a state-owned university in Ozoro, the headquarters of Isoko North Local Government Area, Delta State. It was established as the Delta State University of Science and Technology, Ozoro, and MySchoolGist's 2026/2027 admission report now describes it as Southern Delta University, Ozoro, formerly Delta State University of Science and Technology, Ozoro. This page uses the current name and keeps the earlier one in brackets in the title, because search results and older sources still use it.",
+    "The university grew out of the Delta State Polytechnic, Ozoro. Wikipedia says the polytechnic began as a college of agriculture and was made a polytechnic by law on 1 January 2002, during the administration of Governor James Ibori. Delta State's Governor Ifeanyi Okowa announced in January 2021 that the polytechnic and two other institutions would be converted to universities, and the bills were passed in February 2021. Wikipedia gives the university's motto as 'Innovation and Creativity'.",
+    "Blank News says in a May 2026 report that Governor Sheriff Oborevwori later converted the university from a university of science and technology into a conventional university, renamed it Southern Delta University, and set up a campus at Orerokpe that began in 2025. Both Blank News and Myschoolnews say Professor Sunny Awhefeada took over as Vice-Chancellor on 4 May 2026 from the founding Vice-Chancellor, Professor Jacob Snapps Oboreh. Older directories, including Wikipedia, still list Professor Oboreh as head.",
+    "This page draws on Wikipedia, the university's own website, two May 2026 news reports and MySchoolGist's coverage of the 2026/2027 admission and fee notices. We found no published enrolment figure and no fee schedule we could confirm, so this page gives neither. Where a fact comes from a news site rather than the university, we say so."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Southern Delta University (formerly Delta State University of Science and Technology)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Delta_University"
+    },
+    {
+     "title": "Southern Delta University: Professor Sunny Awhefeada (FANA, MNAL)",
+     "url": "https://sdu.edu.ng/teams/professor-sunny-awhedeada/"
+    },
+    {
+     "title": "Blank News Online: Awhefeada takes over as SDU VC (6 May 2026)",
+     "url": "https://www.blanknewsonline.com/awhefeada-takes-over-as-sdu-vc-3/"
+    },
+    {
+     "title": "Myschoolnews: Prof. Awhefeada takes reins at Southern Delta University as Oboreh exits (6 May 2026)",
+     "url": "https://myschoolnews.ng/prof-awhefeada-takes-reins-at-southern-delta-university-as-oboreh-exits-with-161-billion-asset-legacy"
+    },
+    {
+     "title": "MySchoolGist: SDU Ozoro Post UTME/DE form for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/delta-university-ozoro-post-utme-form-114734/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "According to Wikipedia, the institution that became the university was first set up as a college of agriculture, and a state law of 1 January 2002 turned it into the Delta State Polytechnic, Ozoro. That law was made during Governor James Ibori's administration. We found no source that dates the college of agriculture itself, so we give no earlier date.",
+    "In January 2021, Wikipedia reports, Governor Ifeanyi Okowa announced plans to convert Delta State Polytechnic, Ozoro and two other schools into full universities. The bills had their first reading at the Delta State House of Assembly on 28 January 2021 and were passed into law in February 2021 after going through the House committee on education. Wikipedia quotes the governor as saying, when he signed the bill, that students of technical education who progress from technical colleges to polytechnics should also have a chance of going further to a university of science and technology. In May 2026 Blank News quoted the new Vice-Chancellor thanking Senator Okowa for establishing three universities at once.",
+    "The founding Vice-Chancellor was Professor Jacob Snapps Oboreh. Myschoolnews reports that at the handover on 4 May 2026 he said the university had grown from a take-off grant of ₦100 million to what the report calls a ₦161 billion university in assets and capital base, that it was debt-free and paid staff salaries consistently, and that it had expanded its programmes from 45 to 89, with 59 fully accredited and the rest scheduled for accreditation in October 2026. The report also says most infrastructure had been funded from internally generated revenue. These figures are the outgoing Vice-Chancellor's own account as relayed by the press, and we have not seen audited figures or the National Universities Commission's (NUC's) accreditation records, so read them as claims.",
+    "Blank News says that Governor Oborevwori converted the university from one of science and technology to a conventional university and changed its name to Southern Delta University, with a campus at Orerokpe that began in 2025, and that the Faculty of Arts was created as part of this. The report does not give the date of the law that made the change. Orerokpe is the headquarters of Okpe Local Government Area, according to the list of local government areas in Wikipedia's article on Delta State.",
+    "Myschoolnews also says that Professor Oboreh thanked Governor Oborevwori for infrastructural support, including the approval of the Orerokpe campus, which the report spells 'Orereokpe'. On 4 May 2026, according to both Blank News and Myschoolnews, the leadership passed to Professor Sunny Awhefeada, who is described as the second substantive Vice-Chancellor."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Southern Delta University (formerly Delta State University of Science and Technology)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Delta_University"
+    },
+    {
+     "title": "Blank News Online: Awhefeada takes over as SDU VC (6 May 2026)",
+     "url": "https://www.blanknewsonline.com/awhefeada-takes-over-as-sdu-vc-3/"
+    },
+    {
+     "title": "Myschoolnews: Prof. Awhefeada takes reins at Southern Delta University as Oboreh exits (6 May 2026)",
+     "url": "https://myschoolnews.ng/prof-awhefeada-takes-reins-at-southern-delta-university-as-oboreh-exits-with-161-billion-asset-legacy"
+    },
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Wikipedia says the university offers undergraduate and postgraduate courses in eleven faculties: Administration and Management, Agriculture, Arts, Basic Medical Sciences, Communication and Media Studies, Computing, Engineering, Environmental Science, Law, Science and Social Sciences. MySchoolGist's programme list for 2026/2027 matches these eleven faculties.",
+    "MySchoolGist, reporting the university's admission exercise, separates the programmes by campus. The Ozoro main campus is listed with Agriculture, Engineering, Computing, Science, Communication and Media Studies, Environmental Sciences and Basic Medical Sciences. The Orerokpe campus is listed with Arts, Law, Social Sciences, and Administration and Management. The report advises candidates to confirm which campus a programme is attached to before they complete the form.",
+    "The lists below are the programmes named in that report, summarised by faculty. Whether each programme is fully accredited by the NUC is a separate question. The only accreditation figure we found is the outgoing Vice-Chancellor's statement that 59 of 89 programmes were fully accredited, so check a programme's status with the university or the NUC before you apply."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Engineering (Ozoro)",
+     "detail": "Agricultural, Chemical, Computer, Civil and Water Resources, Electrical, Electronics and Telecommunication, Industrial and Production, Marine, Material and Metallurgical, Mechanical, Mechatronics and Robotics, Natural Gas, Petroleum and Systems Engineering."
+    },
+    {
+     "name": "Faculty of Science (Ozoro)",
+     "detail": "Animal and Environmental Biology, Biochemistry, Biology, Chemistry, Environmental Management and Toxicology, Food Science and Technology, Geology, Industrial Chemistry, Marine Science, Mathematics, Microbiology, Petroleum Chemistry, Physics, Plant Science and Biotechnology, Science Laboratory Technology and Statistics."
+    },
+    {
+     "name": "Faculty of Computing (Ozoro)",
+     "detail": "Computer Science, Cyber Security, Data Science and Analytics, Information and Communication Technology, Information Systems, Library and Information Science and Software Engineering."
+    },
+    {
+     "name": "Faculty of Agriculture (Ozoro)",
+     "detail": "Agricultural Economics, Animal Production, Crop Science and Soil Science."
+    },
+    {
+     "name": "Faculty of Environmental Sciences (Ozoro)",
+     "detail": "Architecture, Building Technology, Environmental Management, Estate Management, Fine Arts and Industrial Design, Quantity Surveying, Surveying and Geo-informatics, and Urban and Regional Planning."
+    },
+    {
+     "name": "Faculty of Basic Medical Sciences (Ozoro)",
+     "detail": "Human Anatomy, Human Physiology, Medical Laboratory Science, Nursing Science, Pharmacology and Public Health."
+    },
+    {
+     "name": "Faculty of Communication and Media Studies (Ozoro)",
+     "detail": "Advertising, Broadcasting, Development Communication, Film and Multimedia Studies, Information and Media Studies, Journalism, Mass Communication and Public Relations."
+    },
+    {
+     "name": "Faculty of Arts (Orerokpe)",
+     "detail": "English and Literary Studies, Theatre Arts, History and International Relations, Philosophy and Religious Studies."
+    },
+    {
+     "name": "Faculty of Law (Orerokpe)",
+     "detail": "Law (LL.B)."
+    },
+    {
+     "name": "Faculty of Social Sciences (Orerokpe)",
+     "detail": "Economics, Sociology and Political Science."
+    },
+    {
+     "name": "Faculty of Administration and Management (Orerokpe)",
+     "detail": "Accounting, Actuarial Science, Banking and Finance, Business Administration, Hospitality and Tourism Management, Logistics and Supply Chain Management, Marketing, Public Administration, Taxation and related management programmes."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Southern Delta University (formerly Delta State University of Science and Technology)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Delta_University"
+    },
+    {
+     "title": "MySchoolGist: SDU Ozoro Post UTME/DE form for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/delta-university-ozoro-post-utme-form-114734/"
+    },
+    {
+     "title": "Myschoolnews: Prof. Awhefeada takes reins at Southern Delta University as Oboreh exits (6 May 2026)",
+     "url": "https://myschoolnews.ng/prof-awhefeada-takes-reins-at-southern-delta-university-as-oboreh-exits-with-161-billion-asset-legacy"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The details here come from MySchoolGist's reports on the 2026/2027 undergraduate admission exercise, not from the university's own notice, which we could not read. For 100 Level, candidates must have sat the 2026 Unified Tertiary Matriculation Examination (UTME), scored 150 or above, and chosen Southern Delta University as first choice. A candidate who did not choose SDU when registering with the Joint Admissions and Matriculation Board (JAMB) is told to apply for a change of institution on the JAMB portal before admission is processed.",
+    "The report says applicants need at least five O'Level credit passes in relevant subjects, including English Language and Mathematics, in WAEC, NECO, NABTEB or an equivalent examination, obtained in no more than two sittings. Candidates still awaiting results may apply if the results are uploaded on JAMB's CAPS portal before admission is considered.",
+    "Direct Entry candidates need a relevant qualification such as a National Diploma from a recognised institution, at Upper Credit level or its equivalent, and must also meet the O'Level requirement, according to the same report. The Post UTME application fee is given as ₦2,000, paid online through the platform on the application portal.",
+    "A separate MySchoolGist report says the application period was due to close on Friday 10 July 2026 and was extended to Friday 31 July 2026, for candidates who had not finished as well as those who had not started. That window has closed, so use the university's website for the 2027/2028 exercise when it opens.",
+    "Treat the cut-off score and the dates as reported by a news site and confirm them with the Admissions Office. The university's own website warns that money must never be paid into an individual's account and gives hello@sdu.edu.ng and +234 703 557 0073 as contact points for checking information."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: SDU Ozoro Post UTME/DE form for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/delta-university-ozoro-post-utme-form-114734/"
+    },
+    {
+     "title": "MySchoolGist: SDU Post UTME and Direct Entry deadline 2026/2027 extended to 31 July",
+     "url": "https://myschoolgist.com/news/sdu-post-utme-deadline-188944/"
+    },
+    {
+     "title": "Southern Delta University: Professor Sunny Awhefeada (FANA, MNAL)",
+     "url": "https://sdu.edu.ng/teams/professor-sunny-awhedeada/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We cannot give a fee figure for Southern Delta University. On 8 October 2026, MySchoolGist reports, the Information and Public Relations Unit of the Vice-Chancellor's Office said that fees had not been increased for 2026/2027 and that charges remained the same as those of the previous session. In the same notice the university described a schedule circulating on social media as false and misleading, and said its authors had forged the Registry's stamp and used a misleading date.",
+    "Because of that notice, we do not repeat any fee table found online. A table we saw on a third-party site could not be matched to a document issued by the university. MySchoolGist's related-article headlines also mention that students were told to pay at least half their fees before the Christmas break and that sessions for the student loan agency NELFUND were set for 7 to 10 December, but we saw only those headlines and not the stories.",
+    "Ask the Bursary for the current schedule and pay only through the channels the university announces, never into a personal account."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: SDU school fees remain unchanged for 2026/2027 (8 October 2026 notice)",
+     "url": "https://myschoolgist.com/news/sdu-school-fees-unchanged-192917/"
+    },
+    {
+     "title": "Southern Delta University: Professor Sunny Awhefeada (FANA, MNAL)",
+     "url": "https://sdu.edu.ng/teams/professor-sunny-awhedeada/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university has two campuses. The main campus is at Ozoro, and Blank News says a second campus at Orerokpe began in 2025, together with the Faculty of Arts. Wikipedia lists the campuses as 'Campus 1 and Campus 2', and MySchoolGist's programme list for 2026/2027 says which faculties sit on each.",
+    "Myschoolnews describes how the 4 May 2026 handover began with a tour of the facilities, including the Vice-Chancellor's Lodge, principal officers' quarters, administrative complexes and 'fully furnished student hostels'. In his handover remarks the outgoing Vice-Chancellor advised his successor to put expansion of student accommodation, staff housing and academic facilities such as laboratories and workshops first. We found no hostel capacity figure, no fee for accommodation and no list of student societies, sports or clubs.",
+    "Wikipedia's article on Ozoro says the town is home to the Delta State Government University of Science and Technology with 'ultra-modern' stadium facilities, and that the town has a large concentration of lawyers, doctors, engineers, accountants and bankers. We have not verified the stadium description. MySchoolGist's related-article headlines say the university approved sanctions on dress and campus conduct and warned students against damaging campus property, but again we saw only the headlines.",
+    "Student life also depends on the town. Wikipedia says Ozoro's markets run every four days and sell cassava products, yams, spices, vegetables, rice, plantains, fish and local clothing, which is the daily supply a student on the Ozoro campus is likely to use. The article says Christianity is the main religion in the town, with some people still practising traditional religion."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: Prof. Awhefeada takes reins at Southern Delta University as Oboreh exits (6 May 2026)",
+     "url": "https://myschoolnews.ng/prof-awhefeada-takes-reins-at-southern-delta-university-as-oboreh-exits-with-161-billion-asset-legacy"
+    },
+    {
+     "title": "Blank News Online: Awhefeada takes over as SDU VC (6 May 2026)",
+     "url": "https://www.blanknewsonline.com/awhefeada-takes-over-as-sdu-vc-3/"
+    },
+    {
+     "title": "Wikipedia: Southern Delta University (formerly Delta State University of Science and Technology)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Delta_University"
+    },
+    {
+     "title": "Wikipedia: Ozoro",
+     "url": "https://en.wikipedia.org/wiki/Ozoro"
+    },
+    {
+     "title": "MySchoolGist: SDU Ozoro Post UTME/DE form for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/delta-university-ozoro-post-utme-form-114734/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The university has existed as a degree-awarding institution only since 2021, and we found no sourced list of notable alumni, so we name none. The polytechnic that preceded it had a longer record, but we did not find a list for it either.",
+    "The people below are named in the sources we read as leaders of the university and of the state that created it."
+   ],
+   "items": [
+    {
+     "name": "Prof. Sunny Awhefeada",
+     "detail": "Vice-Chancellor since 4 May 2026; a professor of African literature formerly of Delta State University, Abraka."
+    },
+    {
+     "name": "Prof. Jacob Snapps Oboreh",
+     "detail": "Founding Vice-Chancellor, who handed over on 4 May 2026."
+    },
+    {
+     "name": "Sen. Ifeanyi Okowa",
+     "detail": "Former Governor of Delta State, who announced the conversion of the polytechnic to a university in January 2021."
+    },
+    {
+     "name": "Sheriff Oborevwori",
+     "detail": "Governor of Delta State and Visitor to the university, who is credited in May 2026 reports with the Orerokpe campus and the university's renaming."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: Prof. Awhefeada takes reins at Southern Delta University as Oboreh exits (6 May 2026)",
+     "url": "https://myschoolnews.ng/prof-awhefeada-takes-reins-at-southern-delta-university-as-oboreh-exits-with-161-billion-asset-legacy"
+    },
+    {
+     "title": "Blank News Online: Awhefeada takes over as SDU VC (6 May 2026)",
+     "url": "https://www.blanknewsonline.com/awhefeada-takes-over-as-sdu-vc-3/"
+    },
+    {
+     "title": "Wikipedia: Southern Delta University (formerly Delta State University of Science and Technology)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Delta_University"
+    },
+    {
+     "title": "Wikipedia: Isoko people",
+     "url": "https://en.wikipedia.org/wiki/Isoko_people"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Sunny Ijirhevwe Awhefeada. Blank News and Myschoolnews, both dated 6 May 2026, report that he took over on Monday 4 May 2026 as the university's second substantive Vice-Chancellor, and the university's own website lists him as Vice-Chancellor. His predecessor, Professor Jacob Snapps Oboreh, was the founding Vice-Chancellor.",
+    "The university's website says he holds a Bachelor of Arts degree in English Language from the University of Benin and the Master of Arts and Doctor of Philosophy degrees in English from the University of Ibadan. It describes him as a scholar of African and postcolonial literature with over two decades of experience in teaching, research, postgraduate education and administration, with interests that include oral literature and literary theory.",
+    "According to the same page and to Blank News, he joined the Delta State University, Abraka, in 2001 and became a professor of African literature in 2017. He served there as Head of the Department of English, Dean of the Faculty of Arts, University Orator and Dean of the School of Postgraduate Studies. Blank News adds that he was a visiting lecturer at the Ozoro university while on sabbatical in 2023, and that the creation of the Faculty of Arts at the new Orerokpe campus paved the way for him to apply for the Vice-Chancellor's post.",
+    "The report says he came top at the interview and was appointed by the Governor, who is the university's Visitor. In his acceptance speech he thanked his predecessor and promised, in Myschoolnews' words, to build a modern, globally competitive university. We have no source on his term length, so we state none."
+   ],
+   "sources": [
+    {
+     "title": "Southern Delta University: Professor Sunny Awhefeada (FANA, MNAL)",
+     "url": "https://sdu.edu.ng/teams/professor-sunny-awhedeada/"
+    },
+    {
+     "title": "Blank News Online: Awhefeada takes over as SDU VC (6 May 2026)",
+     "url": "https://www.blanknewsonline.com/awhefeada-takes-over-as-sdu-vc-3/"
+    },
+    {
+     "title": "Myschoolnews: Prof. Awhefeada takes reins at Southern Delta University as Oboreh exits (6 May 2026)",
+     "url": "https://myschoolnews.ng/prof-awhefeada-takes-reins-at-southern-delta-university-as-oboreh-exits-with-161-billion-asset-legacy"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ozoro, the Isoko people and Delta State",
+   "paragraphs": [
+    "The university's main campus is in Ozoro, which Wikipedia describes as a city and the headquarters of Isoko North Local Government Area in Delta State, in the south of Nigeria. The article notes that Ozoro was incorrectly spelt Usoro on some older maps and gives the population as approximately 186,000. The article does not give a source or a date for that figure, so treat it as an estimate. Ozoro is one of the two administrative units of the Isoko region.",
+    "On the town's origins, Wikipedia records an oral tradition that Ozoro descends from the ancient Benin Kingdom, called 'Aka or Edo n'Ubini' by its people. By that account the town was founded by a man named Opute, who migrated with his wife, Ozoro, in the seventh century from Igodomigodo, the ancient Benin kingdom, during the reign of Ogiso Orrorro, the seventh Ogiso, who ruled from 600 to 618 AD. This is a tradition retold in the article rather than a documented event, and we present it as such.",
+    "The tradition says Opute left after a quarrel between the mothers of Opute and his half-brother Ogwaran, in which an arrow shot by Opute's younger brother Okpe mistakenly blinded Ogwaran's mother, and Opute, afraid of Ogwaran's anger, fled with his wife. It says he tested possible settlement sites by thrusting his 'Usu' into the ground and pulling it out, and that he finally settled at the place where the Eri-Okpe community deity is housed. He had five sons, who settled at Uruto, Erovie, Etevie, Urude and Uruamudhu, spreading out from a central point called Ala 'in star-fashion', which the article compares with the ring road in Benin City today.",
+    "Those five names are the five communities that make up Ozoro today, according to the article. The traditional ruler is the Ovie, who is custodian of the people's customs and traditions, a member of the state council of traditional rulers, and influential in Isokoland in matters concerning Ozoro.",
+    "The Isoko people belong to the larger Niger Delta peoples. Wikipedia describes the Isokos as an ethnolinguistic group in the Isoko region of Delta State and Bayelsa State who speak the Isoko language, a Kwa language of the Niger-Congo family, with a population estimated at around 1,000,000 in 2019. The article states that Isoko culture is related to the Urhobo, Ijaw and Anioma, and that the Urhobo are closely related in language and culture, which led outsiders to label the two groups 'Sobo', a name both groups strongly rejected. It lists nineteen Isoko clans, among them Uzere, Ozoro, Erowha, Owhe, Iyede, Okpe, Emede, Igbide, Emevor, Ofagbe, Ellu, Oyede, Umeh, Irri, Aviara, Olomoro, Enwhe, Okpolo and Oleh. Notable Isoko people named in the article include the historian Obaro Ikime and the footballers Jonathan Akpoborie and Victor Ikpeba.",
+    "Delta State, of which Ozoro is a part, was formed from the former Bendel State on 27 August 1991, with Asaba as its capital, according to Wikipedia. It covers about 18,050 square kilometres and has an estimated population of over 7.8 million as of 2024. The article says the area was home to monarchies such as the Kingdom of Warri, Aboh and Agbon before it became part of the British Oil Rivers Protectorate in 1884, and that colonial forces did not gain permanent control until the 1910s because of the Ekumeku uprisings. After independence the area was part of the Western Region, then the Mid-Western Region from 1963, then Bendel State from 1976, until the split in 1991.",
+    "On Ozoro's economy, the article says the area has crude oil and natural gas deposits not yet fully developed, with Shell Petroleum Development Company and the Nigerian National Petroleum Company as the main developers of wells and platforms around Ozoro and Isoko. It also lists rubber, silica-rich white sands, large-scale farming of cassava, yams, palm oil, mangoes, oranges, plantains, bananas and guavas, and fishing, with produce sent to Ughelli, Warri, Sapele, Benin City, Asaba, Port Harcourt, Lagos and Abuja.",
+    "For climate, the article says the tropical climate is warm with heavy rainfall especially from March to October, peak highs of up to 39°C in February and the heaviest rains in June and July. The town's secondary schools include Notre Dame College, St Joseph's College, Anglican Grammar School and Alaka Grammar School, according to the article, which also lists post-secondary institutions in the town beyond the university."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ozoro",
+     "url": "https://en.wikipedia.org/wiki/Ozoro"
+    },
+    {
+     "title": "Wikipedia: Isoko people",
+     "url": "https://en.wikipedia.org/wiki/Isoko_people"
+    },
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there and contact",
+   "paragraphs": [
+    "The main campus is in Ozoro, in Isoko North Local Government Area, and the Orerokpe campus is in Okpe Local Government Area, whose headquarters is Orerokpe according to Wikipedia's list of local government areas in Delta State. We found no published route description, distance or transport timetable for either campus, so we give none.",
+    "Wikipedia says Ozoro trades with Ughelli, Warri, Sapele, Benin City, Asaba and Port Harcourt, and the state capital, Asaba, is where the state government sits. Before travelling for admission, screening or registration, check which campus your programme is attached to, because the Ozoro and Orerokpe campuses host different faculties.",
+    "The university's website gives hello@sdu.edu.ng and +234 703 557 0073 as contact points for confirming information, and warns the public against fraudsters posing as university officials. The website address is sdu.edu.ng."
+   ],
+   "sources": [
+    {
+     "title": "Southern Delta University: Professor Sunny Awhefeada (FANA, MNAL)",
+     "url": "https://sdu.edu.ng/teams/professor-sunny-awhedeada/"
+    },
+    {
+     "title": "Wikipedia: Ozoro",
+     "url": "https://en.wikipedia.org/wiki/Ozoro"
+    },
+    {
+     "title": "MySchoolGist: SDU Ozoro Post UTME/DE form for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/delta-university-ozoro-post-utme-form-114734/"
+    },
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the Delta State University of Science and Technology, Ozoro called now?",
+   "a": "It is now called Southern Delta University (SDU), Ozoro. MySchoolGist's admission report describes it as 'formerly Delta State University of Science and Technology, Ozoro'."
+  },
+  {
+   "q": "When did the university start?",
+   "a": "Wikipedia gives 2021, after Delta State passed the conversion laws in February 2021. It grew from the Delta State Polytechnic, Ozoro, which became a polytechnic by law on 1 January 2002."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Sunny Awhefeada, who took over on 4 May 2026 as second substantive Vice-Chancellor, according to Blank News and Myschoolnews. He succeeded Professor Jacob Snapps Oboreh."
+  },
+  {
+   "q": "Where is Southern Delta University?",
+   "a": "The main campus is in Ozoro, the headquarters of Isoko North Local Government Area, Delta State. A second campus at Orerokpe, in Okpe Local Government Area, began in 2025."
+  },
+  {
+   "q": "Which faculties does it have?",
+   "a": "Wikipedia lists eleven: Administration and Management, Agriculture, Arts, Basic Medical Sciences, Communication and Media Studies, Computing, Engineering, Environmental Science, Law, Science and Social Sciences."
+  },
+  {
+   "q": "Which faculties are at the Orerokpe campus?",
+   "a": "MySchoolGist's 2026/2027 programme list puts Arts, Law, Social Sciences, and Administration and Management at Orerokpe. The other faculties are listed at the Ozoro main campus."
+  },
+  {
+   "q": "What UTME score is needed?",
+   "a": "MySchoolGist reports that candidates who sat the 2026 UTME and scored 150 or above, with SDU as first choice, could apply in 2026/2027. Confirm this with the university."
+  },
+  {
+   "q": "What O'Level result do I need?",
+   "a": "Five credit passes, including English Language and Mathematics, in no more than two sittings, according to MySchoolGist's report on the 2026/2027 exercise."
+  },
+  {
+   "q": "How much was the Post UTME form?",
+   "a": "MySchoolGist gives the application fee as ₦2,000, paid online. The application period was extended from 10 July to 31 July 2026."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We cannot state them. The university said on 8 October 2026 that fees were unchanged for 2026/2027 and that a circulating schedule was false and forged, so ask the Bursary."
+  },
+  {
+   "q": "Is the university accredited?",
+   "a": "The outgoing Vice-Chancellor said 59 of 89 programmes were fully accredited, with others due in October 2026. Check a specific programme with the NUC."
+  },
+  {
+   "q": "How do I contact the university?",
+   "a": "The university's website gives hello@sdu.edu.ng and +234 703 557 0073, and warns against paying money into any individual's account."
+  }
+ ]
+}

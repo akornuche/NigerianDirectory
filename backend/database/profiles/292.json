@@ -1,0 +1,334 @@
+{
+ "id": 292,
+ "kind": "university",
+ "name": "Lagos State University of Science and Technology",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Lagos State University of Science and Technology at a glance",
+   "paragraphs": [
+    "The Lagos State University of Science and Technology (LASUSTECH) is a state university in Ikorodu, Lagos State, with its address given on its website as Km 4, Itokin Road, Ikorodu. It was formerly the Lagos State Polytechnic (LASPOTECH). The Guardian reports that it was converted into a university in February 2022, after Governor Babajide Sanwo-Olu signed the bill and the National Universities Commission (NUC) approved it, and the university's press club gives the NUC approval date as 2 February 2022.",
+    "At the university's fourth Founder's Day on 2 February 2026 the Vice-Chancellor, Professor Olumuyiwa Omotola Odusanya, said enrolment had grown to over 12,600. The Guardian says the university had five colleges: Agriculture, Engineering Technology, Environmental Design and Technology, Basic Sciences and Applied Social Sciences, and over 30 accredited programmes. Wikipedia's infobox gives 6,000 students, which looks out of date next to the Vice-Chancellor's 2026 figure.",
+    "This page draws on The Guardian, the university's own website and press club, MySchoolGist, Myschool News and Wikipedia. We found no published tuition schedule and no hostel capacity figure, so the page gives neither."
+   ],
+   "sources": [
+    {
+     "title": "The Guardian (Nigeria): LASUSTECH marks fourth Founder's Day, outlines growth and future plans (2 February 2026)",
+     "url": "https://guardian.ng/?p=2778187"
+    },
+    {
+     "title": "LASUSTECH Press Club: LASUSTECH celebrates fourth Founder's Day, sets agenda to map the future",
+     "url": "https://lasustechpressclub.blogspot.com/2026/02/lasustech-celebrates-fourth-founders.html"
+    },
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Lagos State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the institution opened in January 1978 at a temporary site, now the Isolo campus, with five departments: Accountancy, Business Administration, Banking and Finance, Marketing and Insurance. On 1 August 1978 the School of Agriculture at Ikorodu was merged with it and became the nucleus of the permanent site. In 1986 the Lagos State Government changed the name from Lagos State College of Science and Technology (LACOSTECH) to Lagos State Polytechnic (LASPOTECH). The infobox gives 1977 as the year of establishment, so the founding year differs by one year in the same article.",
+    "When the polytechnic was converted, MySchoolGist reports, Governor Sanwo-Olu accepted Dr Nurudeen Olaleye, then the substantive rector of the polytechnic, as acting Vice-Chancellor until a substantive head could be appointed. On 6 October 2022 the same report says the Governor approved Professor Olumuyiwa Odusanya, a professor of public and community health and former Provost of the Lagos State University College of Medicine, Ikeja, as the first substantive and pioneer Vice-Chancellor, with effect from 29 September 2022.",
+    "At the fourth Founder's Day on 2 February 2026, themed 'Mapping the Future', the Vice-Chancellor said, according to The Guardian, that the university had presented 39 of its 41 programmes for NUC accreditation and had completed three academic sessions, and that its pioneer four-year students were expected to finish in August 2026 ahead of a convocation scheduled for 2 February 2027. The university's press club quotes him instead as saying that 42 programmes, old and new, were presented in 2024 and 2025. The two reports differ in the programme counts, so we give both.",
+    "The university's website describes the strategy of the pioneer Vice-Chancellor in six initiatives under the acronym IMPACT: infrastructural development; manpower training and development; productivity and prosperity of staff and students; a strong centre of academic excellence; catalyst for the Lagos State agenda; and town, gown and industry partnership. The Guardian adds that the university cooperated with the Lagos State Government under its THEMES Plus agenda."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "MySchoolGist: LASUSTECH Vice-Chancellor, Prof. Olumuyiwa Odusanya (6 October 2022)",
+     "url": "https://myschoolgist.com/news/lasustech-vc/"
+    },
+    {
+     "title": "The Guardian (Nigeria): LASUSTECH marks fourth Founder's Day, outlines growth and future plans (2 February 2026)",
+     "url": "https://guardian.ng/?p=2778187"
+    },
+    {
+     "title": "LASUSTECH Press Club: LASUSTECH celebrates fourth Founder's Day, sets agenda to map the future",
+     "url": "https://lasustechpressclub.blogspot.com/2026/02/lasustech-celebrates-fourth-founders.html"
+    },
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The Guardian lists five colleges (the items below group the sample of programmes by subject rather than by college): Agriculture, Engineering Technology, Environmental Design and Technology, Basic Sciences, and Applied Social Sciences. The university's website menu shows the last four of these, with deputy vice-chancellors for academic and administration matters, and lists journals for agriculture, applied social sciences, basic sciences, engineering and technology, and environmental design and technology.",
+    "MySchoolGist's 2026/2027 cut-off report lists among the university's courses Accounting, Computer Science, Agricultural Engineering, Biotechnology and Food Technology, Agricultural Economics and Farm Management, Agricultural Extension and Rural Development, Aquaculture and Fisheries Management, Horticulture and Landscape Management, Mass Communication Science and Technology, Estate Management and Evaluation, Urban and Regional Planning, and Office and Information Technology. That is a sample, not the full list.",
+    "The Guardian says the university had completed new laboratories for zoology, botany and microbiology, a digital innovation laboratory donated by Huawei and a central research laboratory, with a 1,500-capacity central auditorium, student hostels and an innovation hub under construction in February 2026. For the accreditation status of an individual programme, check with the university or the NUC."
+   ],
+   "items": [
+    {
+     "name": "Agriculture and fisheries",
+     "detail": "Animal Science, Agricultural Economics and Farm Management, Agricultural Extension and Rural Development, Aquaculture and Fisheries Management, and Horticulture and Landscape Management."
+    },
+    {
+     "name": "Engineering and computing",
+     "detail": "Agricultural Engineering and Computer Science."
+    },
+    {
+     "name": "Environmental design",
+     "detail": "Estate Management and Evaluation, and Urban and Regional Planning."
+    },
+    {
+     "name": "Science",
+     "detail": "Biotechnology and Food Technology."
+    },
+    {
+     "name": "Social sciences, media and office technology",
+     "detail": "Accounting, Mass Communication Science and Technology, and Office and Information Technology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Guardian (Nigeria): LASUSTECH marks fourth Founder's Day, outlines growth and future plans (2 February 2026)",
+     "url": "https://guardian.ng/?p=2778187"
+    },
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    },
+    {
+     "title": "MySchoolGist: LASUSTECH cut-off mark for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/lasustech-cut-off-mark/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The notice for the 2026/2027 Post-UTME and Direct Entry screening, reproduced by Myschool News, says that only candidates who chose LASUSTECH as first choice in the 2026 UTME, scored at least 195 and hold the required O'Level credits in not more than two sittings are eligible. Direct Entry candidates must have the JAMB Direct Entry form and have chosen the university first. Candidates for 100 Level and Direct Entry must also be of Lagos State origin and have proved this before the university's State of Origin Verification Committee.",
+    "The notice gives the fees as ₦2,000 for Post-UTME screening and ₦8,000 as an administrative fee, payable only through the university's admission portal, admission.lasustech.edu.ng. The screening portal opened at 12:00 a.m. on 1 July 2026 and closed at 11:59 p.m. on 31 July 2026, and candidates had to upload O'Level results to the Joint Admissions and Matriculation Board's CAPS portal. MySchoolGist also reports 195 as the cut-off. Other websites give different scores, so use the university's own notice.",
+    "The university's website announced that the 2026/2027 matriculation ceremony would hold on 10 December 2026, in a post of 24 November 2026, and MySchoolGist's related headline says the Vice-Chancellor told 3,272 matriculating students about discipline; we saw only that headline. The site also links an undergraduate Post-UTME portal."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: LASUSTECH Post-UTME/DE 2026 cut-off mark, eligibility and registration",
+     "url": "https://myschool.ng/index.php/news/lasustech-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    },
+    {
+     "title": "MySchoolGist: LASUSTECH cut-off mark for 2026/2027 admission",
+     "url": "https://myschoolgist.com/news/lasustech-cut-off-mark/"
+    },
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published tuition schedule for LASUSTECH. The only fees we found are the admission-stage charges in the 2026/2027 screening notice: ₦2,000 for Post-UTME screening and ₦8,000 as an administrative fee.",
+    "For tuition and other charges, ask the Bursary and pay only through the portal the university announces."
+   ],
+   "sources": [
+    {
+     "title": "Myschool News: LASUSTECH Post-UTME/DE 2026 cut-off mark, eligibility and registration",
+     "url": "https://myschool.ng/index.php/news/lasustech-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life",
+   "paragraphs": [
+    "The university says it is 'the University of Excellence', and its Founder's Day report describes a campus with a College of Agriculture auditorium that seats 500, according to the press club. The Guardian lists completed laboratories and a Huawei-donated digital innovation lab, and says a 1,500-capacity central auditorium, student hostels and an innovation hub were under construction. We found no figure for how many students the hostels will take.",
+    "The press club reports that the best graduating student for 2024/2025, Ruth Ayomide Ajayi of the College of Agriculture, finished with a cumulative grade point average of 4.97 and received a scholarship and ₦75,000. The Guardian says the Vice-Chancellor funded an annual ₦100,000 prize for the best graduating student with a ₦500,000 donation.",
+    "The university also hosts a research and innovation fair; the Guardian refers to one held in December 2025, and the Vice-Chancellor said student groups had won prizes in national competitions. We found no list of clubs or sports facilities."
+   ],
+   "sources": [
+    {
+     "title": "The Guardian (Nigeria): LASUSTECH marks fourth Founder's Day, outlines growth and future plans (2 February 2026)",
+     "url": "https://guardian.ng/?p=2778187"
+    },
+    {
+     "title": "LASUSTECH Press Club: LASUSTECH celebrates fourth Founder's Day, sets agenda to map the future",
+     "url": "https://lasustechpressclub.blogspot.com/2026/02/lasustech-celebrates-fourth-founders.html"
+    },
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The university's pioneer four-year students were due to finish in August 2026 and attend the first convocation, so there are no degree alumni to name. Wikipedia lists the musician Adekunle Gold, the actress Iyabo Ojo and Seun Bamiro under notable alumni of the institution, which refers to the polytechnic era, and we cannot verify the claim from the sources we read.",
+    "The people below are named in the sources as the university's leaders."
+   ],
+   "items": [
+    {
+     "name": "Prof. Olumuyiwa Omotola Odusanya",
+     "detail": "Pioneer Vice-Chancellor since 29 September 2022."
+    },
+    {
+     "name": "Dr Nurudeen Olaleye",
+     "detail": "Rector of the polytechnic and acting Vice-Chancellor at the conversion in 2022."
+    },
+    {
+     "name": "Prof. Adenike Temidayo Oladiji",
+     "detail": "Vice-Chancellor of the Federal University of Technology, Akure, and guest speaker at the 2026 Founder's Day."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Lagos State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University_of_Science_and_Technology"
+    },
+    {
+     "title": "MySchoolGist: LASUSTECH Vice-Chancellor, Prof. Olumuyiwa Odusanya (6 October 2022)",
+     "url": "https://myschoolgist.com/news/lasustech-vc/"
+    },
+    {
+     "title": "The Guardian (Nigeria): LASUSTECH marks fourth Founder's Day, outlines growth and future plans (2 February 2026)",
+     "url": "https://guardian.ng/?p=2778187"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "The Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Olumuyiwa Omotola Odusanya. The university's website lists him as Vice-Chancellor and gives his 'Vice-Chancellor's Message', and The Guardian reported on his speech at the Founder's Day on 2 February 2026, so we treat him as in office. MySchoolGist reports that Governor Sanwo-Olu approved his appointment as the first substantive and pioneer Vice-Chancellor, effective 29 September 2022.",
+    "The same report describes him as a professor of public and community health, a professor of community and primary health in the Department of Community Health and Primary Health Care of the College of Medicine at Lagos State University, and former Provost of the Lagos State University College of Medicine, Ikeja. We have no source on his term length, so we state none.",
+    "In his Founder's Day speech, The Guardian says, he donated ₦500,000 to fund the Professor Olumuyiwa and Mrs Morenike Odusanya Pioneer Vice-Chancellor's Prize. He also presented what the press club calls an audio-visual documentary on the university and said that 'the academic ascent of LASUSTECH has been swift and sure'. These are his own statements."
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: LASUSTECH Vice-Chancellor, Prof. Olumuyiwa Odusanya (6 October 2022)",
+     "url": "https://myschoolgist.com/news/lasustech-vc/"
+    },
+    {
+     "title": "The Guardian (Nigeria): LASUSTECH marks fourth Founder's Day, outlines growth and future plans (2 February 2026)",
+     "url": "https://guardian.ng/?p=2778187"
+    },
+    {
+     "title": "LASUSTECH Press Club: LASUSTECH celebrates fourth Founder's Day, sets agenda to map the future",
+     "url": "https://lasustechpressclub.blogspot.com/2026/02/lasustech-celebrates-fourth-founders.html"
+    },
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where the university is: Ikorodu and Lagos State",
+   "paragraphs": [
+    "LASUSTECH is in Ikorodu, which Wikipedia describes as a city and Local Government Area in the north-east of Lagos State, along the Lagos Lagoon, sharing a boundary with Ogun State. The article gives the land area as 345 square kilometres and the population as 536,619 in 2006, says Ikorodu is about 37 kilometres north of Lagos, and states that with over a million inhabitants it is the twelfth largest city in Nigeria. Wikipedia's Lagos State article calls Ikorodu the third largest city in the south-west after Ibadan and Lagos and puts its 2022 population above one million. The Ikorodu article says the city is growing at 5.26 per cent a year, is projected to reach 1.7 million people by 2035, and is the second largest local government area in Lagos State; these are projections, not counts.",
+    "The Ikorodu article says the indigenous settlers emigrated from Sagamu and parts of Ijebu in Ogun State, that the Ijebu dialect is widely spoken, and that the town is divided into sixteen or seventeen 'Ituns', or minor areas. It lists neighbouring major towns, among them Imota, Isiu, Liadi, Egbin, Ijede, Ibeshe, Igbogbo and Bayeku, each with its own traditional ruler and local council development area, which together make up the Ikorodu Division. In 2003, the article says, the Ikorodu Local Government Area was split into local council development areas: Imota, Igbogbo/Bayeku, Ijede, Ikorodu North, Ikorodu West and the Ikorodu LGA itself.",
+    "On the economy, the article says the main industries are trading, farming and manufacturing, that the division has a large industrial area with several factories, and that the town hosts branches of several established Nigerian banks. It describes Ikorodu as the fastest growing part-exurb of the Lagos metropolis, drawing people from surrounding towns because of its closeness to Lagos. It also says that the Imota rice mill, built in 2021, was planned for a capacity of 2.8 million 50-kilogram bags of rice a year, and that the state government planned an industrial park beside it. We have not checked how far these projects have progressed.",
+    "The article names tourist places in and around the town, including the Cradoo Lake Waterfront, the Odoro stream and beach at Ijede, the sacred grove where Ikorodu kings are installed, the palace of the Ayangburen of Ikorodu, and cultural groups such as Oro, Obaluaye and Alagemo. It says the town has 69 public primary schools and 12 secondary schools, three tertiary institutions and Caleb University, the first private university in Lagos. Among its libraries it lists the LASUSTECH library.",
+    "For the wider state, Wikipedia says Lagos State was created on 27 May 1967 and became a fully recognised semi-autonomous division on 11 April 1968. Before the 1967 decree the towns of Ikeja, Agege, Mushin, Ikorodu, Epe, Surulere and Badagry were administered by the then Western Region government, and they were joined with the city of Lagos to form the state. Lagos served as both state and federal capital until 1976, when the state capital moved to Ikeja.",
+    "The article describes earlier history this way: the area was mainly fishing villages and ports that the Benin and Oyo empires controlled at times until the early 1800s. The British Navy attacked Lagos in 1851, and in 1861 Oba Docemo signed the treaty making Lagos a British colony, which in 1906 became part of the Southern Nigeria Protectorate. The state is the smallest by area at 3,577 square kilometres, with nearly a quarter of its area covered by lagoons, creeks and rivers.",
+    "On climate, the Ikorodu article says the area is classified as Aw on the Köppen scale, with 93 rainy days and about 1,840 millimetres of rain a year. Local transport, rents and the commuting pattern between Ikorodu and the rest of Lagos are not covered in the sources we read, so we say nothing about them."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ikorodu",
+     "url": "https://en.wikipedia.org/wiki/Ikorodu"
+    },
+    {
+     "title": "Wikipedia: Lagos State",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State"
+    },
+    {
+     "title": "Wikipedia: Lagos State University of Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Lagos_State_University_of_Science_and_Technology"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there and contact",
+   "paragraphs": [
+    "The university's website gives its address as Km 4, Itokin Road, Ikorodu, Lagos. Wikipedia puts Ikorodu about 37 kilometres north of Lagos, with the Lagos Lagoon to the south, but we found no published route, bus information or travel times, so we give none.",
+    "For admission and payments, the screening notice points to admission.lasustech.edu.ng, and the university's website is lasustech.edu.ng. Use these rather than agents."
+   ],
+   "sources": [
+    {
+     "title": "LASUSTECH: official website",
+     "url": "https://www.lasustech.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Ikorodu",
+     "url": "https://en.wikipedia.org/wiki/Ikorodu"
+    },
+    {
+     "title": "Myschool News: LASUSTECH Post-UTME/DE 2026 cut-off mark, eligibility and registration",
+     "url": "https://myschool.ng/index.php/news/lasustech-post-utme-de-2026-cut-off-mark-eligibility-and-registration-details"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Where is the Lagos State University of Science and Technology?",
+   "a": "It is at Km 4, Itokin Road, Ikorodu, Lagos State, according to the university's website. Ikorodu lies north-east of Lagos along the Lagos Lagoon."
+  },
+  {
+   "q": "What was LASUSTECH before it became a university?",
+   "a": "It was the Lagos State Polytechnic (LASPOTECH), formerly the Lagos State College of Science and Technology. The Guardian says it was converted into a university in February 2022."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Olumuyiwa Omotola Odusanya, appointed as pioneer Vice-Chancellor effective 29 September 2022. He addressed the Founder's Day on 2 February 2026."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The Vice-Chancellor said on 2 February 2026 that enrolment had grown to over 12,600, according to The Guardian."
+  },
+  {
+   "q": "How many colleges does it have?",
+   "a": "The Guardian lists five: Agriculture, Engineering Technology, Environmental Design and Technology, Basic Sciences, and Applied Social Sciences."
+  },
+  {
+   "q": "What UTME score is required?",
+   "a": "The university's 2026/2027 screening notice, as reproduced by Myschool News, requires a minimum UTME score of 195 and the university as first choice."
+  },
+  {
+   "q": "How much was the Post-UTME screening?",
+   "a": "The notice gives ₦2,000 for screening and ₦8,000 as an administrative fee, payable only on the university's admission portal."
+  },
+  {
+   "q": "Do I need to be from Lagos State?",
+   "a": "The 2026/2027 notice says 100 Level and Direct Entry candidates must be of Lagos State origin and be verified by the State of Origin Verification Committee."
+  },
+  {
+   "q": "When did screening open and close?",
+   "a": "The portal opened on 1 July 2026 and closed on 31 July 2026, so that exercise is over. Check the portal for the next one."
+  },
+  {
+   "q": "When is the first convocation?",
+   "a": "The Guardian says the pioneer students were due to finish in August 2026, with a convocation scheduled for 2 February 2027."
+  },
+  {
+   "q": "When was the 2026/2027 matriculation?",
+   "a": "The university's website said the ceremony would hold on 10 December 2026, in a post dated 24 November 2026."
+  },
+  {
+   "q": "How much are the school fees?",
+   "a": "We found no published schedule, so we state none. Ask the Bursary and pay only through the portal the university announces."
+  }
+ ]
+}

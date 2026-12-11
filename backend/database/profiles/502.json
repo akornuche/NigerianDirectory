@@ -1,0 +1,359 @@
+{
+ "id": 502,
+ "kind": "university",
+ "name": "Dennis Osadebay University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Dennis Osadebay University at a glance",
+   "paragraphs": [
+    "Dennis Osadebay University (DOU) is a state-owned public university in Asaba, the capital of Delta State, in southern Nigeria. Its website says it is one of three new universities established by the Delta State Government and approved by the National Universities Commission (NUC) in 2021, and that it is located on the site of the former Delta State University, Anwai campus. The university is named after Chief Dennis Osadebay, whom the University of Ilorin describes as a nationalist and premier of the former Mid-Western Region.",
+    "The current Vice-Chancellor is Professor Samuel Ovuete Aghalino, a historian from the University of Ilorin who is described as the second Vice-Chancellor. He is named in the role in a notice dated 20 November 2026. The first was Professor Ben Oghojafor, according to Wikipedia. The Registrar is Mrs Florence Ngozi Nweke and the Bursar is Mr Okolo Emmanuel Okolo, according to the university's website.",
+    "The university's home page lists faculties of Agriculture, Allied Medical Sciences, Arts, Computing, Environmental Sciences, Law, Management Sciences, Science and Social Science. It also shows counters claiming over 80 approved departments and 12,000+ students on campus, but it does not source them and the undergraduate page speaks of 8 faculties and 73+ accredited courses, so we treat all of those figures as unverified marketing claims."
+   ],
+   "sources": [
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Dennis Osadebay University",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Osadebay_University"
+    },
+    {
+     "title": "University of Ilorin: Aghalino appointed DOU Vice Chancellor",
+     "url": "https://www.unilorin.edu.ng/aghalino-appointed-dou-vice-chancellor/"
+    },
+    {
+     "title": "MySchoolGist: DOU 6th Orientation and Commencement Lecture 2026 (20 Nov 2026)",
+     "url": "https://myschoolgist.com/news/dou-orientation-commencement-lecture-195595/"
+    },
+    {
+     "title": "DOU: Registrar",
+     "url": "https://dou.edu.ng/registrar.aspx"
+    },
+    {
+     "title": "DOU: Bursar",
+     "url": "https://dou.edu.ng/bursar.aspx"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The university's own history text says Delta State Governor Ifeanyi Okowa signed three bills establishing new universities in the state on Thursday, 25 February 2021, and that DOU was one of them. Wikipedia says the plan to convert the Delta State University Anwai campus in Asaba, the Delta State Polytechnic at Ozoro and the College of Education at Agbor into full universities was announced by Governor Okowa in January 2021, that the bills had their first reading at the State House of Assembly on 28 January 2021, and that they passed into law in February 2021.",
+    "Wikipedia reports that the Governor said, when signing, that students of technical education who move from technical colleges to polytechnics should also have the chance to progress to a university of science and technology. DOU grew from what its website calls the former Delta State University Anwai campus, and the Bursar's profile says he was appointed Bursar in September 2021.",
+    "A notice from the University of Ilorin reports that Delta State Governor Sheriff Oborevwori approved the appointment of Professor Samuel Aghalino as Vice-Chancellor, announced by the State Commissioner for Higher Education, Professor Nyerhovwo Tonukari. The notice describes him as the second Vice-Chancellor of the young university. It is undated on the page, and a search listing associated it with March 2026, so we do not state the exact date.",
+    "In 2026 the NUC began a resource verification exercise at DOU ahead of the proposed start of postgraduate programmes, Tribune reported. The programmes assessed included Chemistry, Economics, Agricultural Economics and Extension, Geology and International Relations. The university's home page now carries a postgraduate advert and an application link for 2026/2027."
+   ],
+   "sources": [
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Dennis Osadebay University",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Osadebay_University"
+    },
+    {
+     "title": "University of Ilorin: Aghalino appointed DOU Vice Chancellor",
+     "url": "https://www.unilorin.edu.ng/aghalino-appointed-dou-vice-chancellor/"
+    },
+    {
+     "title": "Tribune: NUC verifies DOU's readiness for postgraduate programmes",
+     "url": "https://tribuneonlineng.com/nuc-verifies-dous-readiness-for-postgraduate-programmes/"
+    },
+    {
+     "title": "DOU: Bursar",
+     "url": "https://dou.edu.ng/bursar.aspx"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The staff directory on the university's website lists nine faculties, while the undergraduate page speaks of 8 faculties and 73+ accredited courses, so the website is inconsistent. The home page shows the Agriculture department list (Agricultural Extension and Rural Development, Agricultural Economics and Agribusiness, Animal Science and Production, Crop Science and Management, Soil and Land Resource Management, Fisheries and Aquaculture) and Arts departments including History, Strategic and International Studies, English and Literary Studies, and Religion, Practical Theology and Human Relations.",
+    "The home page also offers diploma, JUPEB and pre-degree programmes, and the undergraduate page says full-time admission is by UTME and Direct Entry only. MySchoolGist lists a Faculty of Behavioural Sciences in its July 2026 admission article, which the university's own menu does not show."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Agriculture",
+     "detail": "Departments shown on the home page include Agricultural Extension and Rural Development, Agricultural Economics and Agribusiness, Animal Science and Production, Crop Science and Management, Soil and Land Resource Management, and Fisheries and Aquaculture."
+    },
+    {
+     "name": "Faculty of Allied Medical Sciences",
+     "detail": "Listed in the faculty menu. MySchoolGist says its candidates sat the Post UTME CBT on 3 September 2026."
+    },
+    {
+     "name": "Faculty of Arts",
+     "detail": "Includes History, Strategic and International Studies, English and Literary Studies, and Religion, Practical Theology and Human Relations, per the home page."
+    },
+    {
+     "name": "Faculty of Computing",
+     "detail": "Listed in the faculty menu. MySchoolGist says its candidates sat the Post UTME CBT on 2 September 2026."
+    },
+    {
+     "name": "Faculty of Environmental Sciences",
+     "detail": "Listed in the faculty menu."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "Listed in the faculty menu. MySchoolGist says its candidates sat the Post UTME CBT on 2 September 2026."
+    },
+    {
+     "name": "Faculty of Management Sciences",
+     "detail": "Listed in the faculty menu."
+    },
+    {
+     "name": "Faculty of Science",
+     "detail": "Listed in the faculty menu."
+    },
+    {
+     "name": "Faculty of Social Science",
+     "detail": "Listed in the faculty menu."
+    }
+   ],
+   "sources": [
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    },
+    {
+     "title": "DOU: Undergraduate programmes",
+     "url": "https://dou.edu.ng/programmes/about-ug.html"
+    },
+    {
+     "title": "MySchoolGist: DOU Post UTME form for 2026/2027 (2 Jul 2026)",
+     "url": "https://myschoolgist.com/news/dou-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission and screening",
+   "paragraphs": [
+    "The undergraduate page says full-time admission is only through UTME and Direct Entry. Candidates need five O'Level credits as required by the department, a minimum of 150 in UTME with their details forwarded to DOU by JAMB, and must be 16 years old by 30 September of the admission year. Applications are made through the portal at myportal.dou.edu.ng, where applicants create an account, fill the form, upload documents and pay the application fee. The admissions office email on the page is Admissions@dou.edu.ng.",
+    "MySchoolGist reported on 2 July 2026 that the 2026/2027 Post UTME and Direct Entry form opened on 25 May 2026 with an application fee of ₦2,000 and a closing date of 21 July 2026, for candidates who chose DOU first and scored 150 or more. It later reported that CBT screening for Computing and Law candidates was set for Wednesday 2 September 2026, and for Allied Medical Sciences candidates for Thursday 3 September 2026, at the CBT Centre in the university library.",
+    "These are third-party reports of the 2026/2027 cycle; applicants should check the adverts on the university's home page."
+   ],
+   "sources": [
+    {
+     "title": "DOU: Undergraduate programmes",
+     "url": "https://dou.edu.ng/programmes/about-ug.html"
+    },
+    {
+     "title": "MySchoolGist: DOU Post UTME form for 2026/2027 (2 Jul 2026)",
+     "url": "https://myschoolgist.com/news/dou-post-utme-form/"
+    },
+    {
+     "title": "MySchoolGist: DOU Post UTME CBT screening 2026/2027 (updated 30 Aug 2026)",
+     "url": "https://myschoolgist.com/news/dou-post-utme-cbt-189954/"
+    },
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The home page links documents titled \"Admission Eligibility Breakdown 2023\" and \"Total Cost Breakdown 2023\", which we could not read in full, and we found no current fee schedule on the site. Fees are therefore unverified here. The only fee we found is the ₦2,000 Post UTME application fee reported by MySchoolGist. Check the university's portal for current charges before paying."
+   ],
+   "sources": [
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    },
+    {
+     "title": "MySchoolGist: DOU Post UTME form for 2026/2027 (2 Jul 2026)",
+     "url": "https://myschoolgist.com/news/dou-post-utme-form/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The university library's page describes print and electronic resources, e-journals and e-books, and offers information literacy training and reference help. Its text includes quoted student feedback, which is the university's own selection and not independent evidence. The page gives no figures for seating or holdings.",
+    "Vice-Chancellor Aghalino told the NUC team, as reported by Tribune, that the university had invested substantially in electronic library resources but needed to strengthen its collection of physical books, and that construction of additional lecture halls had begun. The NUC team praised the academic staff office accommodation and identified areas needing improvement, including infrastructure, manpower, library resources, research facilities and documentation.",
+    "The university's sixth orientation and commencement lecture for the 2026/2027 session was set for Monday 23 November 2026 in the 500-capacity hall, with the lecture given by Dr Ojudare Ayodele Akande, according to MySchoolGist."
+   ],
+   "sources": [
+    {
+     "title": "DOU: University Library",
+     "url": "https://dou.edu.ng/library/index.html"
+    },
+    {
+     "title": "Tribune: NUC verifies DOU's readiness for postgraduate programmes",
+     "url": "https://tribuneonlineng.com/nuc-verifies-dous-readiness-for-postgraduate-programmes/"
+    },
+    {
+     "title": "MySchoolGist: DOU 6th Orientation and Commencement Lecture 2026 (20 Nov 2026)",
+     "url": "https://myschoolgist.com/news/dou-orientation-commencement-lecture-195595/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "We found no list of notable alumni. DOU is a young institution that began as a campus of Delta State University, and its pages did not name graduates, so we name none."
+   ],
+   "items": [
+    {
+     "name": "No sourced alumni",
+     "detail": "No published list of graduates or notable alumni was found, so none is named here."
+    }
+   ],
+   "sources": [
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Dennis Osadebay University",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Osadebay_University"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor",
+   "paragraphs": [
+    "The Vice-Chancellor is Professor Samuel Ovuete Aghalino. The university's website says he had his first degree in History and Education from the then Bendel State University, Ekpoma, and his MA and PhD in History from the University of Ilorin, where he had been Head of the Department of History and International Studies and Director of the Archives and Documentation Centre. His research covers the economic and social history of the Niger Delta, including oil and environmental change.",
+    "A MySchoolGist notice dated 20 November 2026 names him as the host of the sixth orientation ceremony, and Tribune quotes him receiving the NUC delegation. The University of Ilorin describes him as the second Vice-Chancellor. Professor Ben Oghojafor was the first Vice-Chancellor according to Wikipedia."
+   ],
+   "sources": [
+    {
+     "title": "DOU: Vice-Chancellor",
+     "url": "https://dou.edu.ng/vc.aspx"
+    },
+    {
+     "title": "University of Ilorin: Aghalino appointed DOU Vice Chancellor",
+     "url": "https://www.unilorin.edu.ng/aghalino-appointed-dou-vice-chancellor/"
+    },
+    {
+     "title": "MySchoolGist: DOU 6th Orientation and Commencement Lecture 2026 (20 Nov 2026)",
+     "url": "https://myschoolgist.com/news/dou-orientation-commencement-lecture-195595/"
+    },
+    {
+     "title": "Tribune: NUC verifies DOU's readiness for postgraduate programmes",
+     "url": "https://tribuneonlineng.com/nuc-verifies-dous-readiness-for-postgraduate-programmes/"
+    },
+    {
+     "title": "Wikipedia: Dennis Osadebay University",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Osadebay_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Asaba, Delta State: the local setting",
+   "paragraphs": [
+    "The university is in Asaba, which Wikipedia describes as the capital of Delta State and the seat of Oshimili South Local Government Area. The city stands on the western bank of the River Niger. Wikipedia gives a population of 149,603 at the 2006 census and says the metropolitan population today is well over half a million. It adds that Asaba and Onitsha, across the river in Anambra State, form a continuous metropolitan region joined by the First and Second Niger bridges, and that in October 2023 Asaba joined the UNESCO Creative Cities Network as a City of Film.",
+    "Wikipedia says Asaba originally consisted of nine quarters, which internal strife, wars with other communities and the slave trade that followed reduced to five: Umuezei, Ugbomanta, Umuaji, Umuagu and Umuonaje. It says the city was once the colonial capital of the Southern Nigeria Protectorate, was founded in 1884, and between 1886 and 1900 hosted the Royal Niger Company. The name comes from the exclamation \"Ahabam\", meaning \"I have chosen well\", a quote from Nnebisi, the founding father of Asaba.",
+    "The Anioma people are the native population, with most speaking an Enuani dialect of Igbo, and the city also has residents from other groups in Delta State. Culture is led by the Asagba of Asaba, to whom the Diokpa of each of the five quarters report, assisted by the Iyasele of Asaba and a council of chiefs and elders. Wikipedia says the clamour for an Anioma State has gone on for decades.",
+    "On geography, Wikipedia says Asaba lies on a terrace of the lower Niger, just northeast of its confluence with the Anambra River, with hilly ground rising up to 200 metres on both sides and a marshy floodplain to the south. The neighbouring towns of Ibusa and Okpanam sit on an escarpment to the west, and greater Asaba takes in Igbuzor, Okpanam, Anwai, Iyiba, Oko, Okwe and Ugbolu. Anwai, where DOU's main campus is, is named among them.",
+    "The climate is tropical savanna (Aw). Wikipedia gives a mean annual temperature of 26.8 degrees Celsius and about 1,331 millimetres of rain, with a wet season from March to late October and a dry season from November to late February, and notes that harmattan dust cuts visibility from mid-December to February. Another passage of the same article gives different, larger rainfall figures, so treat the numbers as approximate.",
+    "As the administrative capital, Asaba's economy is led by the civil service, Wikipedia says. It names the Asaba Textile Mills, a power substation, pharmaceutical firms, a steel mill, tourism and hospitality, and a Film Village opened in 2023 to support Nollywood. The main markets include Ogbe-Ogonogo, Cable Point, Infant Jesus, Iyanga, Midwifery and Wazobia Commodity. The Stephen Keshi Stadium is the home of Delta Force FC. Wikipedia adds that the city is linked to Onitsha, its sister city and largest trading partner, by the Second Niger Bridge, and to Benin City by the A232, and that before the First Niger Bridge was commissioned the main way across the river was a ferry service from Cable Point to Onitsha.",
+    "Delta State itself, according to Wikipedia, was created from the former Bendel State on 27 August 1991, and Asaba was chosen as the capital by then military President Ibrahim Babangida. Delta was part of the Mid-Western State from 1963 to 1976 and of Bendel State from 1976 to 1991. The state covers about 18,050 square kilometres and its economy rests on crude oil and gas, with oil palm, yam, cassava and fishing as minor industries.",
+    "The Wikipedia list of notable people from Asaba includes Chief Dennis Osadebay, the namesake of the university, along with Phillip Asiodu, Epiphany Azinge, Maryam Babangida and Joseph Chike Edozien. The same article links to the Asaba massacre and the Ekumeku Movement in its See also section, which readers interested in the city's history can consult directly."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Asaba",
+     "url": "https://en.wikipedia.org/wiki/Asaba"
+    },
+    {
+     "title": "Wikipedia: Delta State",
+     "url": "https://en.wikipedia.org/wiki/Delta_State"
+    },
+    {
+     "title": "Wikipedia: Dennis Osadebay University",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Osadebay_University"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia says Asaba is served by Asaba International Airport, commissioned by the Delta State Government in 2011, just outside the main city on the A232. The A232, known as the Asaba-Benin Expressway, links eastern and western Nigeria, and the Ogwashi-Uku-Ughelli highway connects Asaba with Ndokwa and the southern parts of the state. The Second Niger Bridge links Asaba to Onitsha and was built to ease traffic on the First Niger Bridge.",
+    "The university's website gives the location as Asaba and the main campus at Anwai, per Wikipedia, and an info@dou.edu.ng address. We found no published campus directions, shuttle service or visitor guidance, so ask the university before travelling."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Asaba",
+     "url": "https://en.wikipedia.org/wiki/Asaba"
+    },
+    {
+     "title": "DOU: official website (home page)",
+     "url": "https://dou.edu.ng"
+    },
+    {
+     "title": "Wikipedia: Dennis Osadebay University",
+     "url": "https://en.wikipedia.org/wiki/Dennis_Osadebay_University"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Who owns Dennis Osadebay University?",
+   "a": "It is a state-owned university established by the Delta State Government. Its website says three bills creating new universities were signed on 25 February 2021."
+  },
+  {
+   "q": "Where is it located?",
+   "a": "In Asaba, the capital of Delta State. Wikipedia and the university's website say it is on the site of the former Delta State University, Anwai campus."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Samuel Ovuete Aghalino, the second Vice-Chancellor. A MySchoolGist notice dated 20 November 2026 names him as hosting the orientation ceremony."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Wikipedia says Professor Ben Oghojafor was the pioneer Vice-Chancellor."
+  },
+  {
+   "q": "Who is the Registrar?",
+   "a": "The university's website lists Mrs Florence Ngozi Nweke as the Registrar."
+  },
+  {
+   "q": "What is the UTME cut-off?",
+   "a": "The undergraduate page asks for a minimum of 150 in UTME, with details forwarded to DOU by JAMB. Faculty requirements may be higher."
+  },
+  {
+   "q": "What was the Post UTME fee for 2026/2027?",
+   "a": "MySchoolGist reported an application fee of ₦2,000, with the form open from 25 May to 21 July 2026."
+  },
+  {
+   "q": "What age must applicants be?",
+   "a": "The undergraduate page says candidates must be 16 by 30 September of the year of admission."
+  },
+  {
+   "q": "What programmes does it offer besides degrees?",
+   "a": "The home page lists diploma, JUPEB and pre-degree programmes, and a postgraduate advert for 2026/2027."
+  },
+  {
+   "q": "Is the university approved for postgraduate courses?",
+   "a": "Tribune reported the NUC began a resource verification exercise for proposed postgraduate programmes. We did not find the outcome."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The home page claims 12,000+ students on campus, but we found no independent figure, so treat it as unverified."
+  },
+  {
+   "q": "How many people live in Asaba?",
+   "a": "Wikipedia gives 149,603 at the 2006 census and says the metropolitan area now has well over half a million."
+  },
+  {
+   "q": "How do I contact admissions?",
+   "a": "The undergraduate page gives Admissions@dou.edu.ng, and the home page gives info@dou.edu.ng."
+  }
+ ]
+}
