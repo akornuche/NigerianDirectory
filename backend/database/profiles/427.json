@@ -1,0 +1,420 @@
+{
+ "id": 427,
+ "kind": "university",
+ "name": "Anan University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "ANAN University at a glance",
+   "paragraphs": [
+    "ANAN University is a private, postgraduate-only university at Kwall, in Bassa Local Government Area of Plateau State. Its proprietor is the Association of National Accountants of Nigeria (ANAN), a professional accountancy body, and it teaches accountancy and related subjects. The official About page says the university offers programmes at postgraduate level only and that it builds on the Nigerian College of Accountancy (NCA), which ANAN also operates. Its short form is ANUK in some of its own admission text.",
+    "The Academics page organises the programmes into two colleges, the College of Private Sector Accounting and the College of Public Sector Accounting, and says an ANAN Business School accommodates the executive and part-time programmes. Programmes run to postgraduate diploma, master's and doctoral level and, according to the same page, are offered full-time and part-time. A 2024 MySchoolGist admission guide describes a dual-mode delivery system.",
+    "The About page states the vision as advancing the science of accountancy and the mission in terms of accountancy education, research and practice. These are statements of intent and we cannot test them. For readers choosing a programme, the checkable points are the licence, the programme approvals, the requirements on the Admissions page and the dated notices the university publishes.",
+    "Two things in the sources deserve a caution. First, the official site names a Vice-Chancellor, but its leadership pages carry no date, and we found no dated report in the last twelve months that names the person in office, so the current head is stated below as unverified. Second, a convocation notice dated 27 November 2026 says the university would hold its maiden convocation on 28 November 2026, and we found no report confirming that it took place."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: About",
+     "url": "https://ananuniversity.edu.ng/about"
+    },
+    {
+     "title": "ANAN University official site: Academics",
+     "url": "https://ananuniversity.edu.ng/academics"
+    },
+    {
+     "title": "ANAN University official site: Leadership",
+     "url": "https://ananuniversity.edu.ng/leadership"
+    },
+    {
+     "title": "MySchoolGist: ANAN University admission form 2024/2025",
+     "url": "https://myschoolgist.com/news/anan-university-postgraduate-form/"
+    },
+    {
+     "title": "MySchoolGist: ANAN University maiden convocation schedule (27 November 2026)",
+     "url": "https://myschoolgist.com/news/anan-university-maiden-convocation-196021/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The About page says the idea came from the Governing Council of ANAN, which wanted to build on the reputation of its Nigerian College of Accountancy and to place the future of the accounting profession in a specialised institution given only to teaching and research in accountancy and allied subjects. It says the proprietor appointed a Planning and Implementation Committee of academics and other professionals to prepare an Academic Brief that met the requirements of the National Universities Commission (NUC) for private universities.",
+    "Independent sources place the start in 2021. Allschool.ng and MySchoolGist both describe ANAN University as established in February 2021 and located beside the Nigerian College of Accountancy at Kwall. A Legit.ng report of 2021, citing the Nigerian Tribune, quotes an ANAN official, Mr Ibrahim Makuti, as saying the university would start full activities in September 2021 and would offer master's and doctoral programmes for its first five years before any undergraduate programmes begin. The report also says ANAN and Nnamdi Azikiwe University had signed a memorandum of understanding in 2018 on managing the Tony Nzom Accountancy Research Centre, one of seven such centres ANAN built in universities. The official site's own account is that the university offers postgraduate programmes only, so the undergraduate plan reported in 2021 does not appear on the Academics page.",
+    "The profile of the Board of Trustees chairman, Professor Muhammad Akaro Mainoma, says the university was licensed during his tenure as President of ANAN, and calls it the first private university sponsored by a professional body. That is the university's own claim, and we did not verify the \"first\" independently. We did not find the NUC's licence notice, so we give no licence date and no sequence of approvals.",
+    "The leadership profile of the Vice-Chancellor, Professor Musa Inuwa Fodio, says he was appointed acting Vice-Chancellor in March 2021. The official FAQ says the university is accredited by the NUC and operates under full recognition. We found no dated NUC document to confirm that wording and we could not read two Myschoolnews pages that search results listed on the licence and an accreditation certificate, because the connection to that site was reset. A reader who needs certainty should ask the university for the NUC letters, or check the NUC's published list of approved universities.",
+    "An undated Daybreak report, titled Accountancy University Graduates 6,386, describes the newly established ANAN University as having hosted the ninth combined convocation of the Nigerian College of Accountancy at its permanent site in Kwall. Those graduates were professional accountants of the College, who were admitted into the Association as Certified National Accountants, not graduates of the university. The report quotes the ANAN President as saying the Association used the College to establish the university, and quotes the College's Director-General as saying the College's programmes continue alongside the university's."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: About",
+     "url": "https://ananuniversity.edu.ng/about"
+    },
+    {
+     "title": "ANAN University official site: profile of the Board of Trustees chairman",
+     "url": "https://ananuniversity.edu.ng/viewprofile?profile=29"
+    },
+    {
+     "title": "ANAN University official site: profile of the Vice-Chancellor",
+     "url": "https://ananuniversity.edu.ng/viewprofile?profile=23"
+    },
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "Legit.ng: New ANAN Varsity to Kickoff Academic Activities in September 2021",
+     "url": "https://www.legit.ng/1429010-anan-varsity-to-kick-off-academic-activities-in-september.html"
+    },
+    {
+     "title": "MySchoolGist: ANAN University admission form 2024/2025",
+     "url": "https://myschoolgist.com/news/anan-university-postgraduate-form/"
+    },
+    {
+     "title": "Allschool.ng: ANAN University postgraduate admission form 2025/2026",
+     "url": "https://allschool.ng/anan-postgraduate-form/"
+    },
+    {
+     "title": "Daybreak: Accountancy University Graduates 6,386 (undated)",
+     "url": "https://daybreak.ng/accountancy-university-graduates-6386"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The Academics page says the university runs academic programmes at postgraduate level only, so that it meets and exceeds the Benchmark Minimum Academic Standards set by the NUC. It organises its structure by colleges, each made up of related departments that run one or more programmes, and it offers both full-time and part-time study. The list below follows the page. Programme names are as the university prints them and the page repeats or mis-numbers a few entries, so confirm the exact title of a programme with the admissions office before applying.",
+    "The college of private sector accounting is described as having four departments, and the college of public sector accounting as having three, which agrees with the seven departments that the 2024 and 2025 admission guides report. The Academics page also says the ANAN Business School accommodates all the executive and part-time programmes. The university's FAQ lists its fields as including oil, gas and energy accounting, taxation and fiscal policy, and treasury and risk management, together with postgraduate diploma and Ph.D. programmes.",
+    "We found no figure for the number of students and no published staff list. We also found no evidence in the sources we read of NUC accreditation visits to individual programmes, so we do not state any programme's accreditation status beyond the general statement on the FAQ page."
+   ],
+   "items": [
+    {
+     "name": "College of Private Sector Accounting: Auditing and Forensic Accounting",
+     "detail": "Programmes listed include an M.Sc. in Auditing and Assurance, an M.Sc. in Forensic Accounting, a Master of Accounting and Information Technology, a Master of Accounting and Statistics, a Master of Accounting Practice, postgraduate diplomas in Auditing and Assurance and in Forensic Accounting, and Ph.D. programmes in Auditing and Assurance and in Forensic Accounting."
+    },
+    {
+     "name": "College of Private Sector Accounting: Financial Management",
+     "detail": "Listed programmes are the M.Sc. and Master in Financial Management, the M.Sc. and Master in Capital Market and Investment, postgraduate diplomas in Capital Market and Investment and in Financial Management, and Ph.D. programmes in both fields."
+    },
+    {
+     "name": "College of Private Sector Accounting: Management Accounting",
+     "detail": "Listed programmes are the M.Sc. and Master in Management Accounting, a postgraduate diploma and a Ph.D. in Management Accounting."
+    },
+    {
+     "name": "College of Private Sector Accounting: Financial Reporting",
+     "detail": "Listed programmes are a postgraduate diploma, an M.Sc., a Master and a Ph.D. in Financial Reporting."
+    },
+    {
+     "name": "College of Public Sector Accounting: Environmental Accounting",
+     "detail": "The department is listed as offering the M.Sc., Master, postgraduate diploma and Ph.D. in Oil and Gas Accounting."
+    },
+    {
+     "name": "College of Public Sector Accounting: Public Sector Accounting",
+     "detail": "Listed programmes are the M.Sc., Master, postgraduate diploma and Ph.D. in Public Sector Accounting, and the postgraduate diploma, M.Sc., Master and Ph.D. in Treasury Management."
+    },
+    {
+     "name": "Taxation and Fiscal Policy",
+     "detail": "The Academics page lists an M.Sc., a postgraduate diploma, a Master and a Ph.D. in Taxation and Fiscal Policy after the public-sector entries, without a department heading we could read, so we state only that the programmes are listed."
+    }
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Academics",
+     "url": "https://ananuniversity.edu.ng/academics"
+    },
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "MySchoolGist: ANAN University admission form 2024/2025",
+     "url": "https://myschoolgist.com/news/anan-university-postgraduate-form/"
+    },
+    {
+     "title": "Allschool.ng: ANAN University postgraduate admission form 2025/2026",
+     "url": "https://allschool.ng/anan-postgraduate-form/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and how to apply",
+   "paragraphs": [
+    "The Admissions page sets requirements by programme level. For a postgraduate diploma, it asks for five credit passes at ordinary level including English Language and Mathematics, or a relevant bachelor's degree not lower than a third class from a recognised university, or a bachelor's degree with at least second class lower division in an area not related to administration (which may be considered), or a Higher National Diploma at credit level, or a relevant professional qualification. A full-time diploma runs for a minimum of two semesters and a maximum of four.",
+    "For a professional master's programme the page asks for five ordinary-level credits including English and Mathematics together with a bachelor's degree of at least second class honours lower division from an approved university, or a professional diploma certificate of the Nigerian College of Accountancy, or a postgraduate diploma at credit level (a score of 3.5). A full-time master's programme runs for a minimum of four semesters and a maximum of six, and an extension beyond the maximum needs the special permission of the Board of the College of Postgraduate Studies. The M.Sc. in accounting is shown with the same requirements.",
+    "For a Ph.D. in accounting, the page asks for a Master of Science in accounting with a CGPA of at least 3.5 on a 5.0 scale from an approved university, or an M.Sc. in an allied field with a professional accountancy qualification and the same CGPA, and adds that the candidate must show adequate intellectual capacity and maturity. A full-time doctoral programme runs for a minimum of six semesters and a maximum of ten.",
+    "The FAQ page says applicants can apply online through the official portal and should review the admission requirements, submit the documents and pay the application fee. It says admission typically opens once or twice a year and that some programmes may require work experience in a related field. The MySchoolGist guide of July 2024 lists the steps: open the student portal, download the referee form, complete the application, attach a scanned passport and academic credentials including the NYSC certificate, preview the form, accept the caveat, pay, and reprint the form with the application number.",
+    "Allschool.ng reported in 2025 that the postgraduate form for the first semester of the 2025/2026 session was on sale, for Ph.D., M.Phil/Ph.D., M.Sc., master's and postgraduate diploma programmes. The sources we read do not state the application fee. The 2024 guide lists the form cost only as \"contact ANAN University\". For any current intake, rely only on the notice on the official site and on the admissions email addresses it lists, and pay only through accounts confirmed there."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Admissions",
+     "url": "https://ananuniversity.edu.ng/admissions"
+    },
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "MySchoolGist: ANAN University admission form 2024/2025",
+     "url": "https://myschoolgist.com/news/anan-university-postgraduate-form/"
+    },
+    {
+     "title": "Allschool.ng: ANAN University postgraduate admission form 2025/2026",
+     "url": "https://allschool.ng/anan-postgraduate-form/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees and costs",
+   "paragraphs": [
+    "We found no published fee schedule for any programme. The 2024 MySchoolGist admission guide gives the form cost as \"contact ANAN University\", and the 2025/2026 Allschool.ng notice does not state tuition or the application fee in the text we read. The FAQ page says information about scholarships or tuition support may vary yearly and advises contacting the university for current opportunities.",
+    "The university teaches full-time and part-time at levels from diploma to doctorate, and we have no figures for any of them, so we do not estimate any. Before paying, ask for the schedule in writing for your programme, ask what the application, acceptance, registration and examination charges are and which of them are refundable, and pay only to accounts confirmed on the university's official channels. Never pay by transferring to a personal account on the strength of a social-media message."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "MySchoolGist: ANAN University admission form 2024/2025",
+     "url": "https://myschoolgist.com/news/anan-university-postgraduate-form/"
+    },
+    {
+     "title": "Allschool.ng: ANAN University postgraduate admission form 2025/2026",
+     "url": "https://allschool.ng/anan-postgraduate-form/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The official FAQ says the university provides limited on-campus accommodation, and that students can also look for housing near the university community in Kwall. It describes the campus as a quiet environment and lists its distinctive points as a sole focus on advanced financial and accounting education, founding by a professional accounting body, an industry-relevant curriculum, an emphasis on research, policy and professional standards, and a calm campus in Plateau State. These are the university's own descriptions of itself. The About page says the university draws on the experience of the Nigerian College of Accountancy, which operates in the same Kwall setting.",
+    "The site's menu lists a library, a careers page, an events and gallery page and a blog. We read the FAQ and Academics pages but did not find an inventory of laboratories, computer facilities, bed spaces or library holdings, so we state none. Ask the university how its part-time and full-time schedules work and what accommodation is open to each.",
+    "The MySchoolGist convocation notice describes a Convocation Arena at Kwall, where the maiden convocation was scheduled for the morning of 28 November 2026, with the procession starting at 10 a.m. and the investiture of the Chancellor, the conferment of postgraduate diplomas, master's and doctoral degrees and honorary degrees, and the induction of graduands into the university's alumni. The notice lists the Executive Secretary of the NUC and visiting heads of institutions among the expected guests. We did not find a report from the day itself, so we cannot say how many graduated."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "ANAN University official site: About",
+     "url": "https://ananuniversity.edu.ng/about"
+    },
+    {
+     "title": "MySchoolGist: ANAN University maiden convocation schedule (27 November 2026)",
+     "url": "https://myschoolgist.com/news/anan-university-maiden-convocation-196021/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "We found no verified list of alumni of ANAN University, which is consistent with its recent start and with a first convocation scheduled only for 28 November 2026. The sections below name the people the university itself presents as its leadership, and those names are not alumni.",
+    "The people named on the official leadership page and its profiles are included here because they hold or held roles in the university's governance."
+   ],
+   "items": [
+    {
+     "name": "Professor Muhammad Akaro Mainoma, Chairman of the Board of Trustees",
+     "detail": "The university's profile calls him a professor of accounting and finance, a former President of ANAN and the immediate past Vice-Chancellor of Nasarawa State University, Keffi. It says the university was licensed during his term as President of the Association."
+    },
+    {
+     "name": "His Royal Majesty Abubakar Ali Hina, Chancellor",
+     "detail": "The university's profile of the Chancellor says he is the Emir of Yamaltu in Gombe State, appointed on 14 October 2019 by the Governor of Gombe State, and a Fellow of ANAN (FCNA) since November 2013."
+    },
+    {
+     "name": "Professor Musa Inuwa Fodio, Vice-Chancellor (listed)",
+     "detail": "The official profile says he was acting Vice-Chancellor from March 2021 and earlier a professor of accounting and finance and Deputy Vice-Chancellor (Academic) at Nasarawa State University, Keffi."
+    },
+    {
+     "name": "Mr Faithful Dengiyefa Kpun, Registrar",
+     "detail": "Listed as Registrar on the official leadership page."
+    },
+    {
+     "name": "Sir (Dr) Patrick Mmaduka Omile, Bursar",
+     "detail": "Listed as Bursar on the official leadership page."
+    },
+    {
+     "name": "Dr Badamasi Babangida Muhammed, Librarian",
+     "detail": "Listed as Librarian on the official leadership page."
+    }
+   ],
+   "sources": [
+    {
+     "title": "MySchoolGist: ANAN University maiden convocation schedule (27 November 2026)",
+     "url": "https://myschoolgist.com/news/anan-university-maiden-convocation-196021/"
+    },
+    {
+     "title": "ANAN University official site: Leadership",
+     "url": "https://ananuniversity.edu.ng/leadership"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The official leadership page lists Professor Musa Inuwa Fodio, FCNA, as Vice-Chancellor. His profile says he was appointed acting Vice-Chancellor in March 2021 and describes him as the current Vice-Chancellor. Before that, it says, he was a professor of accounting and finance and Deputy Vice-Chancellor (Academic) at Nasarawa State University, Keffi; he began teaching at the University of Abuja in 1997 and headed its accounting department from 2006 to 2010; he holds a B.Sc. in accounting from the University of Jos and an M.Sc. and Ph.D. in accounting and finance from Ahmadu Bello University, Zaria; and he represented ANAN on the board of the Financial Reporting Council of Nigeria from 2013 to 2021.",
+    "These pages carry no date. The convocation notice of 27 November 2026 lists the Vice-Chancellor among those arriving at the procession ground but does not name him, and we found no dated news report from the last twelve months that names the person holding the office. For that reason we state the current head as unverified, and we record the name above only as the one on the university's own leadership page. Some earlier listings give the name as \"Inuwa Musa-Fodio\", which reverses the order used on the official page.",
+    "The governing structure listed on the leadership page runs from the proprietor, the Board of Trustees, the Chancellor and the Pro-Chancellor to the Governing Council, the Senate, the Vice-Chancellor, a Deputy Vice-Chancellor, the Congregation and the Convocation, with a Registrar, Librarian and Bursar as the other principal officers. The page names five members of the Governing Council: Professor Suleiman A. S. Aruwa, Arc. Shehu Ahmed Tukur, Hon. Leonard Wakkyai Dilkon, Dr Sarah Enoch Adi and Otunba Sir Augustine Rotimi Odukoya. It lists ten members of the Board of Trustees under Professor Mainoma as chairman and visitor, with Dr Nurudden Abba Abdullahi as secretary. We did not find a named Pro-Chancellor or Deputy Vice-Chancellor on that page.",
+    "A note on the proprietor's own presidency: Wikipedia lists the ANAN President as Chief Hajia Zuwaira Talatu Kishimi, while the Daybreak report quotes Professor Muhammad Akaro Mainoma as President at the time of the convocation it describes. The official university page lists Hajiya Zuwaira T. Kishimi among the trustees. Because these sources differ and neither is dated for this purpose, we do not state who currently holds the Association's presidency."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Leadership",
+     "url": "https://ananuniversity.edu.ng/leadership"
+    },
+    {
+     "title": "ANAN University official site: profile of the Vice-Chancellor",
+     "url": "https://ananuniversity.edu.ng/viewprofile?profile=23"
+    },
+    {
+     "title": "ANAN University official site: profile of the Chancellor",
+     "url": "https://ananuniversity.edu.ng/viewprofile?profile=38"
+    },
+    {
+     "title": "ANAN University official site: profile of the Board of Trustees chairman",
+     "url": "https://ananuniversity.edu.ng/viewprofile?profile=29"
+    },
+    {
+     "title": "MySchoolGist: ANAN University maiden convocation schedule (27 November 2026)",
+     "url": "https://myschoolgist.com/news/anan-university-maiden-convocation-196021/"
+    },
+    {
+     "title": "Wikipedia: Association of National Accountants of Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Association_of_National_Accountants_of_Nigeria"
+    },
+    {
+     "title": "Daybreak: Accountancy University Graduates 6,386 (undated)",
+     "url": "https://daybreak.ng/accountancy-university-graduates-6386"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Kwall, Bassa and the Jos Plateau: the local setting",
+   "paragraphs": [
+    "ANAN University is at Kwall, which its own FAQ places in Bassa Local Government Area of Plateau State, and which Allschool.ng describes as near Jos. Wikipedia's article on Bassa describes the area as a town and Local Government Area in the north of Plateau State bordering Kaduna and Bauchi States. It gives an area of 1,743 square kilometres and a population of 186,859 at the 2006 census, and lists towns and villages such as Miango, Jengre, Binchin, Zukku, Kwal, Saya and Gurum. The article spells the place Kwal, while the university and the Nigerian College of Accountancy use Kwall.",
+    "The same article says the Bassa area houses the Nigerian Army 3 Division, at the Maxwell Khobe Cantonment, as well as a police station and a branch of First Bank. It gives the postal code prefix 930 and lists the languages spoken in the area, among them Rigwe, Timap, Ce, Buji, Boze, Atsam, Zele and Baw. The state article lists languages by local government area and gives the Bassa list as Amo, Buji, Cara, Anaguta, Izora, Janji, Jere, Kuce, Panawa, Rigwe, Sanga and others. We found nothing more specific in the sources we read on Kwall itself, so the wider region supplies the context below.",
+    "Plateau State, Wikipedia says, lies between latitude 8°24' N and 10°30' N and takes its name from the Jos Plateau, a range of hills and rock formations where bare rock lies among grasslands. The state was created on 3 February 1976, with Jos as the capital, and has 14 local government areas. Its altitude ranges from about 1,200 metres to 1,829 metres in the Shere Hills near Jos, and the article says the altitude gives the state a near-temperate climate, with an average temperature between 13 and 22 degrees Celsius. It says the harmattan brings the coldest weather between December and February, that March and April are usually the warmest months and that rainfall peaks in July and August, at between 1,317 millimetres in the south and 1,460 millimetres on the plateau.",
+    "Wikipedia's account of the state's history says the British exerted colonial control in the early twentieth century, when much of the area was part of Bauchi Province, that Plateau Province was carved out in 1926, and that the state was created from Benue-Plateau State in 1976. It says tin mining began in 1902 under the British and continues to the present day, and that years of tin and columbite mining left deep gorges and lakes. It lists natural resources including tin, columbite, granite, kaolin and bauxite. The same article says the state has over forty ethno-linguistic groups, that the indigenous groups are predominantly farmers, and that Hausa is a common medium of communication and commerce alongside English.",
+    "The Jos article gives the city's story. It says the Nok people, skilled artisans of about 1000 BC, lived around the Jos area, and that the Berom, Anaguta and Afizere peoples are regarded as the earliest settlers. It says the British discovery of tin brought Hausa, Igbo and Yoruba migrants, who it says made Jos one of Nigeria's most cosmopolitan cities, and that the city is still called Tin City. It says there is no scholarly consensus on the origin of the name Jos. The Berom article calls the Berom one of the largest indigenous groups in Plateau State and says they hold a one-week cultural festival, Nzem Berom, around March or April, first celebrated in 1980 or 1981.",
+    "For anyone considering study here, the climate is milder than most of Nigeria. Jos stands at 1,217 metres, with average monthly temperatures of 21 to 25 degrees Celsius according to Wikipedia, and night-time lows of about 7 degrees Celsius from mid-November to late January. It receives about 1,400 millimetres of rain a year, and the article says the cooler temperatures have made the city a favourite holiday location for tourists and expatriates since colonial times. The state article lists tourist sites near Jos including the Wildlife Safari Park, the National Museum, Assop Falls and Kurra Falls, and notes the state's nickname, the Home of Peace and Tourism.",
+    "The state article is also frank about security. It says Plateau State has experienced significant violence in the twenty-first century, including riots, bombings and clashes between communities, that 86 people died in ethnic violence in Jos in June 2018, and that at least 200 people died in attacks in December 2023. It adds that analysts name land competition, climate change and political instability among the causes. It also says tourism is not thriving, citing perennial security issues. We cannot assess the situation around Kwall today from these general accounts. A prospective student, particularly one travelling from another state, should check current official travel advice and speak to the university about arrangements before committing."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "Allschool.ng: ANAN University postgraduate admission form 2025/2026",
+     "url": "https://allschool.ng/anan-postgraduate-form/"
+    },
+    {
+     "title": "Wikipedia: Bassa, Plateau State",
+     "url": "https://en.wikipedia.org/wiki/Bassa,_Plateau_State"
+    },
+    {
+     "title": "Wikipedia: Plateau State",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State"
+    },
+    {
+     "title": "Wikipedia: Jos",
+     "url": "https://en.wikipedia.org/wiki/Jos"
+    },
+    {
+     "title": "Wikipedia: Berom people",
+     "url": "https://en.wikipedia.org/wiki/Berom_people"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "Wikipedia's Jos article says Jos is almost at the geographical centre of Nigeria, about 179 kilometres from Abuja, and is linked by road, rail and air to the rest of the country. It says Jos is served by Yakubu Gowon Airport, and the state article says that airport has flights to Abuja and Lagos. The Jos article adds that the city's rail connections no longer operate, because the only currently operational section of the national rail network is the line from Lagos to Kano.",
+    "The state article lists the A3 federal highway, which runs from Kaduna State through Makera, Bukuru and Jos to Bauchi State, and the A236 highway, which runs northwest from Jos towards Kaduna State at Jengre. Wikipedia places Jengre in Bassa, so travellers coming from the Kaduna side may meet that road. The Bassa article describes the local government area as bordering Kaduna and Bauchi States.",
+    "We found no street address for the campus and no published directions. The official FAQ lists the location as Kwall, Bassa Local Government Area, Plateau State, and Allschool.ng says the university shares its setting with the Nigerian College of Accountancy. Before you travel, confirm the address, the route from Jos, local transport and the arrangements for visitors and new students with the university, and check the current travel advice for the route."
+   ],
+   "sources": [
+    {
+     "title": "ANAN University official site: Help and FAQs",
+     "url": "https://ananuniversity.edu.ng/faq"
+    },
+    {
+     "title": "Wikipedia: Bassa, Plateau State",
+     "url": "https://en.wikipedia.org/wiki/Bassa,_Plateau_State"
+    },
+    {
+     "title": "Wikipedia: Plateau State",
+     "url": "https://en.wikipedia.org/wiki/Plateau_State"
+    },
+    {
+     "title": "Wikipedia: Jos",
+     "url": "https://en.wikipedia.org/wiki/Jos"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is ANAN University?",
+   "a": "A private university at Kwall, Plateau State, owned by the Association of National Accountants of Nigeria. Its official site says it offers postgraduate programmes only, in accountancy and related fields."
+  },
+  {
+   "q": "Does ANAN University offer undergraduate courses?",
+   "a": "No. The official Academics page says the university runs programmes at postgraduate level only: postgraduate diplomas, master's degrees and Ph.D. programmes."
+  },
+  {
+   "q": "Where is ANAN University?",
+   "a": "At Kwall in Bassa Local Government Area of Plateau State, according to its FAQ page. Allschool.ng describes it as near Jos."
+  },
+  {
+   "q": "Who owns ANAN University?",
+   "a": "The Association of National Accountants of Nigeria, which also operates the Nigerian College of Accountancy, according to the official About page."
+  },
+  {
+   "q": "What colleges does it have?",
+   "a": "Two: the College of Private Sector Accounting and the College of Public Sector Accounting, with an ANAN Business School for executive and part-time programmes."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "The official leadership page lists Professor Musa Inuwa Fodio, but the page is undated and we found no recent dated report, so the current head is unverified."
+  },
+  {
+   "q": "Is ANAN University accredited?",
+   "a": "The official FAQ says it is accredited by the NUC. We could not read a dated NUC document, so ask the university for the letters."
+  },
+  {
+   "q": "What do I need for a master's programme?",
+   "a": "The Admissions page asks for five ordinary-level credits including English and Mathematics, plus a second class lower bachelor's degree or an NCA professional diploma or a postgraduate diploma."
+  },
+  {
+   "q": "What do I need for a Ph.D. programme?",
+   "a": "An accounting M.Sc. with a CGPA of at least 3.5 on a 5.0 scale from an approved university, or an allied-field M.Sc. with a professional accountancy qualification and the same CGPA."
+  },
+  {
+   "q": "How long are the programmes?",
+   "a": "The Admissions page gives full-time diplomas as two to four semesters, master's as four to six semesters and doctorates as six to ten semesters."
+  },
+  {
+   "q": "What are the fees?",
+   "a": "We found no published fee schedule, so fees are unverified. Ask for a written schedule and pay only to accounts confirmed on the official channels."
+  },
+  {
+   "q": "Is on-campus accommodation available?",
+   "a": "The official FAQ says limited on-campus accommodation is available and that students can also find housing near the university in Kwall."
+  },
+  {
+   "q": "When was its maiden convocation?",
+   "a": "A notice dated 27 November 2026 scheduled it for 28 November 2026 at Kwall. We found no report confirming it took place."
+  }
+ ]
+}
