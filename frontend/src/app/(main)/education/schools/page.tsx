@@ -283,7 +283,7 @@ export default async function SchoolsPage() {
             </p>
             <p>
               Our comprehensive school directory covers all 36 states and the FCT,
-              featuring detailed profiles of thousands of schools. Each listing includes
+              with profiles of verified schools. Each listing includes
               essential information such as curriculum offered, facilities available,
               fee structures, and contact details to help parents make informed decisions.
             </p>

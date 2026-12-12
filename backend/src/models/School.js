@@ -253,6 +253,7 @@ class School {
             FROM schools 
             WHERE (LOWER(state) = LOWER($1) OR ${urlSegmentSql('state')} = LOWER($1))
               AND ${PUBLISHED}
+              AND COALESCE(institution_category, 'school') <> 'university'
             ORDER BY area, name`,
             [state]
         );
@@ -361,6 +362,7 @@ class School {
                 template_summary
             FROM schools 
             WHERE (verified = true OR claimed = true) AND ${PUBLISHED}
+              AND COALESCE(institution_category, 'school') <> 'university'
             ORDER BY verified DESC, claimed DESC, created_at DESC
             LIMIT $1`,
             [limit]
