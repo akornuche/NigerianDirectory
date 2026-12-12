@@ -147,9 +147,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
     const uniUrl = `${siteUrl}/education/universities/${resolvedParams.state}/${resolvedParams.city}/${resolvedParams.slug}/`;
     const contentQuality = assessContentQuality(uni);
+    const title = pageTitle(uni.meta_title, `${uni.name}, ${uni.city || uni.state}`);
 
     return {
-        title: pageTitle(uni.meta_title, `${uni.name}, ${uni.city || uni.state}`),
+        title,
         description: metaDescription,
         alternates: {
             canonical: uniUrl,
@@ -158,7 +159,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             ? { index: true, follow: true }
             : { index: false, follow: true },
         openGraph: {
-            title: uni.meta_title || `${uni.name} - Complete University Profile`,
+            title,
             description: metaDescription,
             type: 'website',
             url: uniUrl,

@@ -3,6 +3,7 @@ import { neon } from '@neondatabase/serverless';
 import { getContent } from '@/lib/content';
 import { assessContentQuality } from '@/lib/content-quality';
 import { toSlugSegment } from '@/lib/slug';
+import { stateSlugsFromIndexableListings } from '@/lib/sitemap-utils';
 
 // ISR: generate once, cache for 24 hours
 // Googlebot never triggers a cold DB query
@@ -10,15 +11,6 @@ export const revalidate = 3600;
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
 const SITE_UPDATED = new Date('2026-10-19');
-
-const STATES = [
-  'abia', 'adamawa', 'akwa-ibom', 'anambra', 'bauchi', 'bayelsa',
-  'benue', 'borno', 'cross-river', 'delta', 'ebonyi', 'edo',
-  'ekiti', 'enugu', 'fct', 'gombe', 'imo', 'jigawa',
-  'kaduna', 'kano', 'katsina', 'kebbi', 'kogi', 'kwara',
-  'lagos', 'nasarawa', 'niger', 'ogun', 'ondo', 'osun',
-  'oyo', 'plateau', 'rivers', 'sokoto', 'taraba', 'yobe', 'zamfara',
-];
 
 // Must match the segments the pages link to and the API resolves.
 const toSlug = (s: string) => toSlugSegment(s);
@@ -42,12 +34,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/privacy/`,                lastModified: SITE_UPDATED, changeFrequency: 'yearly',  priority: 0.3 },
   ];
 
-  const schoolStatePages = STATES.map((s) => ({
+  const schoolStates = stateSlugsFromIndexableListings(schools);
+  const universityStates = stateSlugsFromIndexableListings(universities);
+
+  const schoolStatePages = schoolStates.map((s) => ({
     url: `${BASE_URL}/education/schools/${s}/`,
     lastModified: SITE_UPDATED, changeFrequency: 'weekly' as const, priority: 0.8,
   }));
 
-  const uniStatePages = STATES.map((s) => ({
+  const uniStatePages = universityStates.map((s) => ({
     url: `${BASE_URL}/education/universities/${s}/`,
     lastModified: SITE_UPDATED, changeFrequency: 'weekly' as const, priority: 0.8,
   }));

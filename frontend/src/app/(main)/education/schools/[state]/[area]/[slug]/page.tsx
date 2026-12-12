@@ -182,9 +182,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
   const schoolUrl = `${siteUrl}/education/schools/${resolvedParams.state}/${resolvedParams.area}/${school.slug}/`;
   const contentQuality = assessContentQuality(school);
+  const title = pageTitle(school.meta_title, `${school.name}, ${school.area || school.state}`);
 
   return {
-    title: pageTitle(school.meta_title, `${school.name}, ${school.area || school.state}`),
+    title,
     description: metaDescription,
     alternates: {
       canonical: schoolUrl,
@@ -193,7 +194,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ? { index: true, follow: true }
       : { index: false, follow: true },
     openGraph: {
-      title: school.meta_title || `${school.name} - Complete School Profile`,
+      title,
       description: metaDescription,
       type: 'website',
       url: schoolUrl,

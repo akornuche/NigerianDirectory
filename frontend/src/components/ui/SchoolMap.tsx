@@ -4,12 +4,10 @@
 declare global {
     interface Window {
         google: any;
-        __initGoogleMap: () => void;
     }
 }
-const google = (typeof window !== 'undefined' ? (window as any).google : undefined) as any;
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 interface SchoolMapProps {
     latitude?: number;
@@ -34,51 +32,18 @@ export default function SchoolMap({
 }: SchoolMapProps) {
     const mapRef = useRef<HTMLDivElement>(null);
     const [error, setError] = useState(false);
+    const [mapRequested, setMapRequested] = useState(false);
 
     const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
-    const hasCoordinates = latitude && longitude;
+    const hasCoordinates = latitude !== undefined && longitude !== undefined;
 
-    useEffect(() => {
-        if (!hasCoordinates || !apiKey || !mapRef.current) {
-            return;
-        }
-
-        // Check if Google Maps script is already loaded
-        if (window.google?.maps) {
-            initMap();
-            return;
-        }
-
-        // Load Google Maps script
-        const script = document.createElement('script');
-        script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&callback=__initGoogleMap`;
-        script.async = true;
-        script.defer = true;
-
-        // Global callback
-        (window as any).__initGoogleMap = () => {
-            initMap();
-            delete (window as any).__initGoogleMap;
-        };
-
-        script.onerror = () => {
-            setError(true);
-        };
-
-        document.head.appendChild(script);
-
-        return () => {
-            delete (window as any).__initGoogleMap;
-        };
-    }, [hasCoordinates, apiKey]);
-
-    function initMap() {
-        if (!mapRef.current || !latitude || !longitude) return;
+    const initMap = useCallback(() => {
+        if (!mapRef.current || !hasCoordinates || !window.google?.maps) return;
 
         try {
             const position = { lat: latitude, lng: longitude };
 
-            const map = new google.maps.Map(mapRef.current, {
+            const map = new window.google.maps.Map(mapRef.current, {
                 center: position,
                 zoom: 15,
                 mapTypeControl: false,
@@ -94,29 +59,68 @@ export default function SchoolMap({
                 ],
             });
 
-            new google.maps.Marker({
+            new window.google.maps.Marker({
                 position,
                 map,
                 title: schoolName,
-                animation: google.maps.Animation.DROP,
+                animation: window.google.maps.Animation.DROP,
             });
 
-            // Info window
-            const infoWindow = new google.maps.InfoWindow({
-                content: `
-          <div style="padding: 8px; max-width: 200px;">
-            <strong style="font-size: 14px; color: #1D4ED8;">${schoolName}</strong>
-            ${address ? `<p style="margin: 4px 0 0; font-size: 12px; color: #6B7280;">${address}</p>` : ''}
-          </div>
-        `,
-            });
+            const infoContent = document.createElement('div');
+            infoContent.style.padding = '8px';
+            infoContent.style.maxWidth = '200px';
+            const name = document.createElement('strong');
+            name.style.fontSize = '14px';
+            name.style.color = '#1D4ED8';
+            name.textContent = schoolName;
+            infoContent.appendChild(name);
+            if (address) {
+                const addressText = document.createElement('p');
+                addressText.style.margin = '4px 0 0';
+                addressText.style.fontSize = '12px';
+                addressText.style.color = '#6B7280';
+                addressText.textContent = address;
+                infoContent.appendChild(addressText);
+            }
+            const infoWindow = new window.google.maps.InfoWindow({ content: infoContent });
 
-            // Show on click
             map.addListener('click', () => infoWindow.close());
         } catch {
             setError(true);
         }
-    }
+    }, [address, hasCoordinates, latitude, longitude, schoolName]);
+
+    useEffect(() => {
+        if (!mapRequested || !hasCoordinates || !apiKey || !mapRef.current) return;
+
+        if (window.google?.maps) {
+            initMap();
+            return;
+        }
+
+        const existingScript = document.querySelector<HTMLScriptElement>('script[data-google-maps-api]');
+        const script = existingScript || document.createElement('script');
+        const onLoad = () => {
+            if (window.google?.maps) initMap();
+            else setError(true);
+        };
+        const onError = () => setError(true);
+
+        script.addEventListener('load', onLoad);
+        script.addEventListener('error', onError);
+        if (!existingScript) {
+            script.dataset.googleMapsApi = 'true';
+            script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}`;
+            script.async = true;
+            script.defer = true;
+            document.head.appendChild(script);
+        }
+
+        return () => {
+            script.removeEventListener('load', onLoad);
+            script.removeEventListener('error', onError);
+        };
+    }, [apiKey, hasCoordinates, initMap, mapRequested]);
 
     // No coordinates — show placeholder
     if (!hasCoordinates) {
@@ -178,6 +182,22 @@ export default function SchoolMap({
                     </a>
                 </div>
             </div>
+        );
+    }
+
+    if (!mapRequested) {
+        return (
+            <button
+                type="button"
+                onClick={() => setMapRequested(true)}
+                className={`block rounded-lg overflow-hidden bg-blue-50 hover:bg-blue-100 transition-colors flex items-center justify-center ${className}`}
+                style={{ height }}
+            >
+                <span className="text-center text-blue-600 px-4">
+                    <span className="block text-sm font-medium">Load interactive map</span>
+                    {address && <span className="mt-1 block text-xs text-blue-500">{address}</span>}
+                </span>
+            </button>
         );
     }
 
