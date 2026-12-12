@@ -1,0 +1,385 @@
+{
+ "id": 495,
+ "kind": "university",
+ "name": "Azione Verde University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Azione Verde University at a glance",
+   "paragraphs": [
+    "Azione Verde University is a private university at Amaju, Amaigbo, in Nwangele Local Government Area of Imo State, south-east Nigeria. The Federal Government approved it on 13 August 2025 as one of nine new private universities, according to the National Universities Commission (NUC) and national press reports. The university's own site gives 14 August 2025 as the date of approval. It describes itself as an initiative of Opera Don Bonifacio Azione Verde, a humanitarian organisation founded in 2002, and names Rev. Fr. Ifeanyi Boniface Duru as its founder.",
+    "It is a new institution. Its events page records an inauguration on 24 September 2025 and a matriculation ceremony for 2026/2027 on 2 September 2026. The NUC approved resource verification for its proposed undergraduate programmes, which are to begin with the 2026/2027 session, according to a post on the university's news page dated 25 June 2026. The university lists ten undergraduate programmes in two faculties, Science and Computing and Arts, Management and Social Sciences.",
+    "One caution about the university's own site: the About page describes it in its opening line as a federal university, while the footer, the programmes page, the news pages and national reports all describe a privately owned institution. We treat it as private, as the NUC and the press do. The sections below state which facts come from the site and which from independent reports, and what we could not verify."
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: About",
+     "url": "https://azioneverdeuniversity.edu.ng/about"
+    },
+    {
+     "title": "NUC: FG approves nine new varsities, stops creation of new ones for seven years",
+     "url": "https://www.nuc.edu.ng/fg-approves-nine-new-varsitiesstops-creation-of-new-ones-for-seven-years/"
+    },
+    {
+     "title": "ThisDay: FG approves establishment of 9 new universities (14 August 2025)",
+     "url": "https://www.thisdaylive.com/2025/08/14/fg-approves-establishment-of-9-new-universities"
+    },
+    {
+     "title": "Azione Verde University official site: Events",
+     "url": "https://azioneverdeuniversity.edu.ng/events"
+    },
+    {
+     "title": "Azione Verde University: NUC approval for resource verification of undergraduate programmes (25 June 2026)",
+     "url": "https://azioneverdeuniversity.edu.ng/news/nuc-approval-for-resource-verification-of-undergraduate-programmes"
+    },
+    {
+     "title": "Azione Verde University official site: Programmes",
+     "url": "https://azioneverdeuniversity.edu.ng/programmes"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The About page says the university grew out of Opera Don Bonifacio Azione Verde, a humanitarian organisation founded in 2002 to address the needs of children and families, including children on the streets and those facing exploitation, malnutrition and neglect. It says the university was founded in response to the Federal Government's call for private participation in higher education under the Education (National Minimum Standards and Establishment of Institutions) Act. The FAQ page says the name means green action university.",
+    "The Federal Government's approval was announced by the Minister of Education, Dr Tunji Alausa, after a Federal Executive Council meeting on Wednesday 13 August 2025. The NUC's own report, ThisDay and Legit.ng list Azione Verde University, Amaigbo, Imo State, among nine new private universities approved from 79 active applications, and say a seven-year moratorium was placed on new federal institutions. The university's own news post and site footer give the date of the approval as 14 August 2025, one day later than the press; the news listing, however, shows the post as dated 24 August 2023, which conflicts with the 2025 date in the post's text and the national reports, so we use 2025.",
+    "A Legit.ng review of 2025 and a BusinessDay report on the same subject, citing the NUC, list the university among the private universities the Commission approved that year, and say the NUC granted operating licences to 20 new private universities in 2025. Neither report names a licence date for Azione Verde specifically, and we did not find a separate NUC licence notice for it. The university's footer says Licensed by the NUC. A reader who needs the licence date or status should ask the university for the NUC letter.",
+    "The events page records the Inauguration of Azione Verde University on Wednesday 24 September 2025, the 2026/2027 Matriculation Ceremony on Wednesday 2 September 2026, an inaugural lecture titled The Future of African Higher Education on Thursday 17 September 2026 and an inter-faculty football championship on Friday 2 October 2026. The news page records a meeting with Professor Pietro Picuno of the University of Basilicata, Italy, on a proposed partnership on agroecology and agricultural education, dated 1 October 2026; the post says the university would forward documents for review and that accreditation would matter to the partnership, so we treat it as a proposal, not an agreement."
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: About",
+     "url": "https://azioneverdeuniversity.edu.ng/about"
+    },
+    {
+     "title": "Azione Verde University official site: FAQs",
+     "url": "https://azioneverdeuniversity.edu.ng/faq"
+    },
+    {
+     "title": "NUC: FG approves nine new varsities, stops creation of new ones for seven years",
+     "url": "https://www.nuc.edu.ng/fg-approves-nine-new-varsitiesstops-creation-of-new-ones-for-seven-years/"
+    },
+    {
+     "title": "ThisDay: FG approves establishment of 9 new universities (14 August 2025)",
+     "url": "https://www.thisdaylive.com/2025/08/14/fg-approves-establishment-of-9-new-universities"
+    },
+    {
+     "title": "Legit.ng: FG approves 9 new private varsities",
+     "url": "https://www.legit.ng/education/1669272-tinubus-govt-approves-9-private-universities-names-location-emerge"
+    },
+    {
+     "title": "Legit.ng: Full list, NUC approves 33 new universities in 2025",
+     "url": "https://www.legit.ng/education/1697393-full-list-nuc-approves-33-universities-2025/"
+    },
+    {
+     "title": "BusinessDay: NUC expands university list with 33 approvals",
+     "url": "https://businessday.ng/news/article/nuc-expands-university-list-with-33-approvals/"
+    },
+    {
+     "title": "Azione Verde University: Federal Government approved the university as one of nine new private universities",
+     "url": "https://azioneverdeuniversity.edu.ng/news/federal-government-approved-azione-verde-university-amaigbo-imo-state-as-one-of-nine-new-private-universities-in-nigeria"
+    },
+    {
+     "title": "Azione Verde University official site: Events",
+     "url": "https://azioneverdeuniversity.edu.ng/events"
+    },
+    {
+     "title": "Azione Verde University: Seeks academic partnership with the University of Basilicata (1 October 2026)",
+     "url": "https://azioneverdeuniversity.edu.ng/news/avu-partnership-with-university-of-basilicata"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The Programmes page lists ten undergraduate B.Sc. programmes, each of four years, in two faculties. The FAQ page describes the faculties as Science and Computing and Arts, Management and Social Sciences. The university's news post on the NUC's resource-verification approval, dated 25 June 2026, groups the same programmes under the Faculty of Science and Computing and a Faculty of Humanities and Management, and lists the departments as Computer Science, Chemical Sciences, Physics, Accounting and Economics. The two pages use different names for the second faculty, so confirm the current name with the university.",
+    "The NUC approval post says the Executive Secretary approved the establishment of the proposed undergraduate programmes in full-time mode at the university's main campus, to commence with the 2026/2027 session, and that the university is expected to offer them strictly under the approved titles and nomenclature. It does not describe an accreditation visit. Because the post describes only resource verification, we state no accreditation result for any programme. The FAQ page nonetheless says the university is licensed and accredited by the Federal Government through the NUC, and we could not verify that wording against a NUC document.",
+    "The Programmes page says it covers undergraduate and postgraduate programmes, but it lists only undergraduate degrees, and we found no postgraduate programme or approval."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Science and Computing: Computer Science",
+     "detail": "B.Sc. Computer Science, B.Sc. Cyber Security, B.Sc. Information Technology and B.Sc. Software Engineering."
+    },
+    {
+     "name": "Faculty of Science and Computing: Chemical Sciences and Physics",
+     "detail": "B.Sc. Industrial Chemistry, B.Sc. Petroleum Chemistry and B.Sc. Physics with Electronics."
+    },
+    {
+     "name": "Arts, Management and Social Sciences: Accounting",
+     "detail": "B.Sc. Accounting and B.Sc. Taxation."
+    },
+    {
+     "name": "Arts, Management and Social Sciences: Economics",
+     "detail": "B.Sc. Economics."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: Programmes",
+     "url": "https://azioneverdeuniversity.edu.ng/programmes"
+    },
+    {
+     "title": "Azione Verde University official site: FAQs",
+     "url": "https://azioneverdeuniversity.edu.ng/faq"
+    },
+    {
+     "title": "Azione Verde University: NUC approval for resource verification of undergraduate programmes (25 June 2026)",
+     "url": "https://azioneverdeuniversity.edu.ng/news/nuc-approval-for-resource-verification-of-undergraduate-programmes"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and how to apply",
+   "paragraphs": [
+    "The Admission Requirements page sets the entry standard for 100 level through UTME. Candidates must hold five credit passes at not more than two sittings in WAEC, NECO or equivalent examinations, including English Language and four other subjects, must meet the UTME subject combination for the chosen programme, and must have sat for the UTME and obtained a minimum score of not less than 150.",
+    "The page lists subject requirements. For Accounting and Taxation it asks for English, Mathematics, Economics and another social science subject. For Economics it asks for English, Mathematics, Economics and one of Government, History or Geography. For Computer Science, Cyber Security, Information Technology, Software Engineering and Physics with Electronics it asks for English, Mathematics, Physics and one of Biology or Chemistry. For Industrial Chemistry and Petroleum Chemistry it asks for English, Mathematics, Chemistry and one of Biology or Physics.",
+    "General requirements for all applicants are a birth certificate or sworn affidavit of age, recent passport photographs, a completed application form and proof of payment of the application and acceptance fees. The page links a downloadable admission requirements booklet that it says gives cut-offs by programme, but the link returned a not-found error when we tried it, so we cannot report programme-specific cut-offs. The programmes page says applications for the 2026/2027 session were open, and the FAQ says applicants can follow the admission guidelines on the site or visit the admission unit on campus. We found no Direct Entry route described."
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: Admission Requirements",
+     "url": "https://azioneverdeuniversity.edu.ng/admission-requirements"
+    },
+    {
+     "title": "Azione Verde University official site: Programmes",
+     "url": "https://azioneverdeuniversity.edu.ng/programmes"
+    },
+    {
+     "title": "Azione Verde University official site: FAQs",
+     "url": "https://azioneverdeuniversity.edu.ng/faq"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees and costs",
+   "paragraphs": [
+    "We found no published fee schedule. The Admission Requirements page mentions application and acceptance fees without giving amounts, the FAQ page does not state tuition, and the page of downloads lists only the admission requirements booklet, which did not open. Tuition, accommodation and other charges are therefore unverified.",
+    "The Scholarships and Bursaries page describes five channels of support: merit-based scholarships for strong UTME, post-UTME and end-of-session results; need-based bursaries; sponsored scholarships funded by outside donors and organisations; grants for categories such as orphans, persons with disabilities and displaced persons; and emergency support. It sets a minimum CGPA of 3.0 out of 5.0 for merit awards, requires applicants to have been offered admission, and asks for documents such as a birth certificate, UTME result and evidence of household income for need-based applications. It gives no amounts or numbers of awards.",
+    "Before paying any fee, ask the admissions office for a written schedule for your programme and session, ask which charges are refundable, and pay only to accounts confirmed on the university's official channels. The university lists its contact details on its site."
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: Admission Requirements",
+     "url": "https://azioneverdeuniversity.edu.ng/admission-requirements"
+    },
+    {
+     "title": "Azione Verde University official site: FAQs",
+     "url": "https://azioneverdeuniversity.edu.ng/faq"
+    },
+    {
+     "title": "Azione Verde University official site: Scholarships and Bursaries",
+     "url": "https://azioneverdeuniversity.edu.ng/scholarships"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The FAQ page says the university stands on a spacious site at Amaju, Amaigbo, and that it provides on-campus accommodation subject to availability. The Gallery page lists a main gate, senate chamber, central library, cafeteria, academic buildings, a lecture room, physics and chemistry laboratories, a male and a female hostel with two-bed and four-bed options, a sports facility, a clinic and the Vice-Chancellor's office. These are the university's own captions, and we found no figures for bed spaces, library holdings or laboratory equipment.",
+    "The FAQ page says the university offers clubs, sports, leadership programmes, community service and cultural events, 24-hour security, health services and a career development centre that supports internships, placements, entrepreneurship training and mentorship, and says guided tours are available for families and prospective students. The Contact page lists office hours of 8 a.m. to 5 p.m. on weekdays and 9 a.m. to 1 p.m. on Saturday. The university's values, as printed on the site, are integrity, excellence, diligence, dignity of labour and spirituality, and it says it grounds scholarship in moral and spiritual values."
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: FAQs",
+     "url": "https://azioneverdeuniversity.edu.ng/faq"
+    },
+    {
+     "title": "Azione Verde University official site: Gallery",
+     "url": "https://azioneverdeuniversity.edu.ng/gallery"
+    },
+    {
+     "title": "Azione Verde University official site: Vision, Mission and Core Values",
+     "url": "https://azioneverdeuniversity.edu.ng/page/vision-mission"
+    },
+    {
+     "title": "Azione Verde University official site: About",
+     "url": "https://azioneverdeuniversity.edu.ng/about"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The university has no graduates yet in the sources we read. Its undergraduate programmes were approved to begin with the 2026/2027 session and its matriculation ceremony for that session was held on 2 September 2026, and the programmes are four years long. Any claim of alumni now should be treated with caution.",
+    "The people below are named by the university in its news and staff pages. They are not alumni."
+   ],
+   "items": [
+    {
+     "name": "Rev. Fr. Ifeanyi Boniface Duru, Founder",
+     "detail": "Named as founder of the university and of Opera Don Bonifacio Azione Verde. The university's Founder post says his work through the organisation has offered education, healthcare and solidarity to communities in Nigeria and abroad."
+    },
+    {
+     "name": "Prof. Isidore Diala, Vice-Chancellor",
+     "detail": "Named in the caption to the 1 October 2026 meeting with the University of Basilicata."
+    },
+    {
+     "name": "Rev. Fr. Emmanuel Edeh, Deputy Vice-Chancellor",
+     "detail": "Named in the same caption."
+    },
+    {
+     "name": "Dr Chris Obialor, Registrar",
+     "detail": "Named in the same caption."
+    },
+    {
+     "name": "Dr Ikechukwu Ndukwe, Deputy Registrar",
+     "detail": "Named in the same caption."
+    },
+    {
+     "name": "Prof. Udo Nwokocha, University Librarian",
+     "detail": "Named in the same caption."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University official site: Events",
+     "url": "https://azioneverdeuniversity.edu.ng/events"
+    },
+    {
+     "title": "Azione Verde University: NUC approval for resource verification of undergraduate programmes (25 June 2026)",
+     "url": "https://azioneverdeuniversity.edu.ng/news/nuc-approval-for-resource-verification-of-undergraduate-programmes"
+    },
+    {
+     "title": "Azione Verde University: Seeks academic partnership with the University of Basilicata (1 October 2026)",
+     "url": "https://azioneverdeuniversity.edu.ng/news/avu-partnership-with-university-of-basilicata"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The university's news post on the proposed partnership with the University of Basilicata, dated 1 October 2026, names Prof. Isidore Diala as Vice-Chancellor in the caption to a group photograph. That is a source within the last twelve months, so we give him as the Vice-Chancellor. The staff directory lists the offices of Vice-Chancellor, Registrar, Bursar, University Librarian and the two deans, but the entries we read show initials and role descriptions and no names, so the caption is our only source for the names.",
+    "The same caption names the Deputy Vice-Chancellor as Rev. Fr. Emmanuel Edeh, the Registrar as Dr Chris Obialor, the Deputy Registrar as Dr Ikechukwu Ndukwe, the University Librarian as Prof. Udo Nwokocha, and the founder as Rev. Fr. Duru Boniface. It also names an Executive Secretary and a Director of Publicity and ICT. We found no biography for the Vice-Chancellor, so we give no qualifications. The directory describes the Vice-Chancellor's role as chief executive and academic officer, chairing the Senate and representing the university externally,.",
+    "We did not find the composition of the governing council or the board of trustees, or the names of the Chancellor and Pro-Chancellor. A reader who needs them should ask the registrar's office."
+   ],
+   "sources": [
+    {
+     "title": "Azione Verde University: Seeks academic partnership with the University of Basilicata (1 October 2026)",
+     "url": "https://azioneverdeuniversity.edu.ng/news/avu-partnership-with-university-of-basilicata"
+    },
+    {
+     "title": "Azione Verde University official site: Staff Directory",
+     "url": "https://azioneverdeuniversity.edu.ng/staff-directory"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Amaigbo and Imo State: the local setting",
+   "paragraphs": [
+    "Azione Verde University is at Amaju, Amaigbo. Wikipedia describes Amaigbo as a large town in Imo State and the headquarters of Nwangele Local Government Area, and says many historians regard it as the cradle of Igbo civilisation, which is a historians' view the article attributes and does not prove. The Nwangele article says the area takes its name from the Nwangele River, which marks the boundary between Amaigbo and Umuozu Isu, rises near Isiekenesi and ends in the Oramiriukwa, a tributary of the Imo River.",
+    "The Nwangele article gives a population of 127,691 at the 2006 census and says the area has ten autonomous communities, including Isu Ancient Kingdom, Abajah, Amaigbo, Umunakara and Umuozu, with the postal code 471. It says the people at home are mainly farmers and traders in products such as cassava, fufu, garri, palm oil and palm kernel and skilled in crafts including brooms and baskets, while many natives live elsewhere in Nigeria and abroad as businesspeople, sportspeople and professionals. It places the area on the Ihiala-Orlu-Anara road, and says it shares boundaries with Nkwerre to the north, Isiala Mbano to the south, Ideato South and Onuimo to the east and Isu to the west.",
+    "Imo State, Wikipedia says, is in the South-East geopolitical zone, bordered by Anambra State to the north, Rivers State to the west and south, and Abia State to the east. It is named after the Imo River and has its capital at Owerri. It is the third smallest state by area and the fourteenth most populous, with an estimated population of more than 5.4 million in 2022. The state is divided between Niger Delta swamp forests in the far east and drier Cross-Niger transition forests elsewhere, with the Awbana, Imo, Orashi and Otamiri rivers and Oguta Lake. The article describes the economy as highly dependent on agriculture, especially palm oil, with oil and gas extraction a minor industry in the north and west.",
+    "The article gives the state's history in outline. It says the British incorporated the area into the Southern Nigeria Protectorate, which merged into British Nigeria in 1914, that the area was a centre of resistance in the Women's War and that Imo formed part of Biafra during the civil war, with Owerri becoming the last Biafran capital in late 1969. It says Imo State was formed in 1976, and that in 1991 the eastern part was separated to form Abia State. It says Igbo is the lingua franca across the state alongside English, and that the state ranks among the top performers in literacy and educational attainment.",
+    "The Owerri article describes the state capital as the largest city in Imo State, consisting of Owerri Municipal, Owerri North and Owerri West, with an estimated population of 1,401,873 in 2016. It says Owerri is bordered by the Otamiri River to the east and the Nworie River to the south, that it sits in the rain forest and produces yams, cassava, taro, corn, rubber and palm products, and that it has a tropical wet climate. It names Port Harcourt Road, Aba Road, Onitsha Road and Okigwe Road among its major roads and names Relief Market as the main market after the demolition of Eke Ukwu Owere.",
+    "For a prospective student, the local setting is an Igbo-speaking local-government headquarters town in a state whose capital, Owerri, is its largest city. We did not find reliable local figures for rents, food costs or transport fares around Amaju, so we give none, and we found no source describing the campus surroundings beyond the university's own captions. Students from outside the state should visit before committing, ask the university about the route and the arrangements for new students, and check current travel advice for the route."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Amaigbo",
+     "url": "https://en.wikipedia.org/wiki/Amaigbo"
+    },
+    {
+     "title": "Wikipedia: Nwangele",
+     "url": "https://en.wikipedia.org/wiki/Nwangele"
+    },
+    {
+     "title": "Wikipedia: Imo State",
+     "url": "https://en.wikipedia.org/wiki/Imo_State"
+    },
+    {
+     "title": "Wikipedia: Owerri",
+     "url": "https://en.wikipedia.org/wiki/Owerri"
+    },
+    {
+     "title": "Azione Verde University official site: FAQs",
+     "url": "https://azioneverdeuniversity.edu.ng/faq"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's address is 1 Fr. Boniface Road, Amaju, Amaigbo, Nwangele Local Government, Imo State. Wikipedia places Nwangele on the Ihiala-Orlu-Anara road. The Owerri article says Sam Mbakwe Airport, 23 kilometres south-east of Owerri at Obiangwu in Ngor Okpala, provides flights to Abuja, Lagos, Port Harcourt and Enugu, and adds that, as of 2025, it mostly serves as a cargo airport, so check current flights before planning to arrive by air.",
+    "We found no published distance or route from Owerri to Amaigbo and no bus or taxi fares, so we give none. Confirm the route, transport and arrival arrangements with the university before you travel, and use the contact details on its official site."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Nwangele",
+     "url": "https://en.wikipedia.org/wiki/Nwangele"
+    },
+    {
+     "title": "Wikipedia: Owerri",
+     "url": "https://en.wikipedia.org/wiki/Owerri"
+    },
+    {
+     "title": "Azione Verde University official site: About",
+     "url": "https://azioneverdeuniversity.edu.ng/about"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Azione Verde University?",
+   "a": "A private university at Amaju, Amaigbo, Imo State, approved by the Federal Government in August 2025 as one of nine new private universities."
+  },
+  {
+   "q": "Is it a federal university?",
+   "a": "No. The NUC and press reports list it among nine new private universities, though one line on the About page calls it federal."
+  },
+  {
+   "q": "Who founded it?",
+   "a": "Rev. Fr. Ifeanyi Boniface Duru, founder of the humanitarian organisation Opera Don Bonifacio Azione Verde, which the university describes as its origin."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Prof. Isidore Diala is named as Vice-Chancellor in the university's news post of 1 October 2026."
+  },
+  {
+   "q": "What does the name mean?",
+   "a": "The FAQ page says it comes from Opera Don Bonifacio Azione Verde and means green action university."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "Ten four-year B.Sc. programmes, including Computer Science, Cyber Security, Accounting, Taxation and Economics, in two faculties."
+  },
+  {
+   "q": "Are the programmes accredited?",
+   "a": "The NUC approved resource verification on 25 June 2026 for programmes starting in 2026/2027. We found no accreditation result."
+  },
+  {
+   "q": "What JAMB score is required?",
+   "a": "The Admission Requirements page asks for a UTME score of not less than 150 and five credit passes including English Language."
+  },
+  {
+   "q": "What are the fees?",
+   "a": "We found no published fee schedule, so fees are unverified. Ask for a written schedule."
+  },
+  {
+   "q": "Are scholarships available?",
+   "a": "The site describes merit, need-based, sponsored and emergency support, with a minimum CGPA of 3.0 for merit awards, but gives no amounts."
+  },
+  {
+   "q": "Is there hostel accommodation?",
+   "a": "The FAQ page says on-campus accommodation is available subject to availability, and the gallery shows two-bed and four-bed hostel options."
+  },
+  {
+   "q": "Where is Amaigbo?",
+   "a": "Amaigbo is the headquarters of Nwangele Local Government Area in Imo State, on the Ihiala-Orlu-Anara road, according to Wikipedia."
+  },
+  {
+   "q": "When was the matriculation ceremony?",
+   "a": "The events page lists the 2026/2027 matriculation ceremony on Wednesday 2 September 2026."
+  }
+ ]
+}

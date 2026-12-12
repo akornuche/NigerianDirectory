@@ -1,0 +1,303 @@
+{
+ "id": 368,
+ "kind": "university",
+ "name": "African Aviation and Aerospace University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "African Aviation and Aerospace University at a glance",
+   "paragraphs": [
+    "The African Aviation and Aerospace University (AAAU) is a federal specialised university in Abuja, Nigeria's capital. Wikipedia lists the Federal Ministry of Aviation and Aerospace Development as its parent body and gives its address as Bill Clinton Drive, on Airport Road, Abuja; its infobox lists accreditation by the National Universities Commission (NUC), the International Civil Aviation Organization and the World Meteorological Organization. The Minister of Aviation and Aerospace Development, Festus Keyamo, described it in July 2026 as a strategic national investment to bridge the manpower gap in the global aviation industry, according to the News Agency of Nigeria (NAN).",
+    "It is a small institution. The acting Vice-Chancellor, Dr Mustapha Abdullahi, said at the July 2026 matriculation that the university began academic activities in 2023 with 29 undergraduate students and had grown to 311 students within three years, and that over 50 postgraduate students had defended their master's dissertations. Those figures are the university's own, as reported by NAN, and we have not checked them against NUC data.",
+    "The university has deliberately kept a narrow range of programmes: NAN reports that it has operated largely with two undergraduate programmes over three academic sessions. Keyamo, through the ministry's Permanent Secretary, told the university not to drift into becoming a conventional university. We found no official website we could read and no published fee schedule, so fees and hostels are unverified here."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: African Aviation and Aerospace University",
+     "url": "https://en.wikipedia.org/wiki/African_Aviation_and_Aerospace_University"
+    },
+    {
+     "title": "NAN: Do not abandon your specialised programmes, Keyamo urges aviation university (2 Jul 2026)",
+     "url": "https://nannews.ng/do-not-abandon-your-specialised-programmes-keyamo-urges-aviation-university/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Nairametrics reported on 21 December 2023 that the university had recently been established and that Keyamo had inspected its facilities in Abuja, saying its purpose was to bridge gaps in research, development and manpower in Africa's aviation industry. It said the minister announced the admission of 28 pioneer undergraduate students in Aviation Business and Meteorology, that the NUC had approved postgraduate programmes after a resource verification, and that the postgraduate school would open its master's application portal on 22 December 2023. The report also said ten short professional training programmes had been introduced.",
+    "At that stage the university had no substantive head. Nairametrics says a committee chaired by the ministry's Permanent Secretary, Dr Emmanuel Meribole, would search for a Vice-Chancellor, and that the university was on a temporary campus owned by the Nigerian Safety Investigation Bureau (NSIB), with plans for a permanent site. The minister directed the NSIB's new Director-General to allocate more space within the NSIB Training School so that the incoming Vice-Chancellor and principal officers could be accommodated. Wikipedia's infobox gives 2022 as the year of establishment, while the first students arrived in 2023.",
+    "In 2026 the university reported partnerships and growth. Voice of Nigeria quotes the acting Vice-Chancellor saying it had admitted students from Chad and Tanzania, had signed partnerships with aviation institutions in Australia, France and China, was in talks to formalise collaboration with Embry-Riddle Aeronautical University in the United States, and had joined the Global Aviation Universities Association. The same report records his admission of challenges: inadequate infrastructure, limited funding and a shortage of specialised manpower, and his remark that aviation education requires small class sizes.",
+    "NAN's report of the July 2026 matriculation says the university intended to hold its maiden convocation in 2027 to graduate its pioneer undergraduates. It also says the Governing Council approved scholarships for four more students under its corporate social responsibility scheme, after an earlier scheme sponsored six students, four of them from host communities."
+   ],
+   "sources": [
+    {
+     "title": "Nairametrics: Aviation university to focus on R&D, manpower shortages in Africa (21 Dec 2023)",
+     "url": "https://nairametrics.com/2023/12/21/aviation-university-to-focus-on-rd-manpower-shortages-in-africa-festus-keyamo"
+    },
+    {
+     "title": "Voice of Nigeria: AAAU attracts foreign students, expands international partnerships",
+     "url": "https://von.gov.ng/aaau-attracts-foreign-students-expands-international-partnerships/"
+    },
+    {
+     "title": "NAN: Do not abandon your specialised programmes, Keyamo urges aviation university (2 Jul 2026)",
+     "url": "https://nannews.ng/do-not-abandon-your-specialised-programmes-keyamo-urges-aviation-university/"
+    },
+    {
+     "title": "Wikipedia: African Aviation and Aerospace University",
+     "url": "https://en.wikipedia.org/wiki/African_Aviation_and_Aerospace_University"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "Voice of Nigeria says the university offers undergraduate programmes in Aviation Business and Meteorology, and postgraduate programmes in Air Transport Management, Air Safety Management, and Meteorology and Climate Change Science. Nairametrics, in 2023, listed the master's programmes as Air Transport Management, Air Safety Management and Applied Meteorology, so the third title appears in two forms, and we give both.",
+    "The university also runs a Directorate of Professional Training, which Voice of Nigeria says has trained aviation professionals through executive and specialised short courses. NAN says the number of professionals trained rose from 162 in 2023 to more than 500, according to the acting Vice-Chancellor.",
+    "The expansion plans are public. The acting Vice-Chancellor told Voice of Nigeria the university planned a Faculty of Aeronautics and Space Engineering with support from the Tertiary Education Trust Fund (TETFund). At the July 2026 matriculation the minister listed priority areas for new programmes: aircraft engineering, aviation management, airport operations, air transport economics, aviation safety management, aerospace engineering, air navigation services, aviation cybersecurity, aviation law, aviation finance, aviation medicine, logistics and supply chain management, meteorology and airport security. These are priorities, not approved programmes."
+   ],
+   "items": [
+    {
+     "name": "B.Sc. Aviation Business",
+     "detail": "Undergraduate programme named by Voice of Nigeria and Nairametrics."
+    },
+    {
+     "name": "B.Sc. Meteorology",
+     "detail": "Undergraduate programme named by Voice of Nigeria and Nairametrics."
+    },
+    {
+     "name": "M.Sc. Air Transport Management",
+     "detail": "Postgraduate programme named by Voice of Nigeria and Nairametrics."
+    },
+    {
+     "name": "M.Sc. Air Safety Management",
+     "detail": "Postgraduate programme named by Voice of Nigeria and Nairametrics."
+    },
+    {
+     "name": "M.Sc. Meteorology and Climate Change Science",
+     "detail": "Named by Voice of Nigeria; Nairametrics wrote Applied Meteorology in 2023."
+    },
+    {
+     "name": "Faculty of Aeronautics and Space Engineering",
+     "detail": "Planned with TETFund support, according to the acting Vice-Chancellor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Voice of Nigeria: AAAU attracts foreign students, expands international partnerships",
+     "url": "https://von.gov.ng/aaau-attracts-foreign-students-expands-international-partnerships/"
+    },
+    {
+     "title": "Nairametrics: Aviation university to focus on R&D, manpower shortages in Africa (21 Dec 2023)",
+     "url": "https://nairametrics.com/2023/12/21/aviation-university-to-focus-on-rd-manpower-shortages-in-africa-festus-keyamo"
+    },
+    {
+     "title": "NAN: Do not abandon your specialised programmes, Keyamo urges aviation university (2 Jul 2026)",
+     "url": "https://nannews.ng/do-not-abandon-your-specialised-programmes-keyamo-urges-aviation-university/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We found no admission notice or cut-off list. Tribune reports that the university matriculated 50 undergraduates and 75 postgraduates at one ceremony in Abuja, in a report undated in the copy we read, and NAN reports a matriculation on Thursday 2 July 2026. Candidates for a Nigerian federal university would normally apply through the Joint Admissions and Matriculation Board (JAMB), but we found no JAMB programme list for AAAU in the sources we read, so we give no requirements. Ask the university and JAMB which programmes are open."
+   ],
+   "sources": [
+    {
+     "title": "Tribune: AAAU targets skilled workforce development to boost aviation sector growth",
+     "url": "https://tribuneonlineng.com/aaau-targets-skilled-workforce-development-to-boost-aviation-sector-growth/"
+    },
+    {
+     "title": "NAN: Do not abandon your specialised programmes, Keyamo urges aviation university (2 Jul 2026)",
+     "url": "https://nannews.ng/do-not-abandon-your-specialised-programmes-keyamo-urges-aviation-university/"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published tuition or accommodation fee schedule, so fees are unverified and we give no figure. The acting Vice-Chancellor said aviation education requires specialised training and relatively small classes, according to Voice of Nigeria, but no source we read ties that to a price. Ask the university for a written schedule."
+   ],
+   "sources": [
+    {
+     "title": "Voice of Nigeria: AAAU attracts foreign students, expands international partnerships",
+     "url": "https://von.gov.ng/aaau-attracts-foreign-students-expands-international-partnerships/"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "In December 2023 the university was on a temporary campus owned by the NSIB, with a permanent site still to be developed, according to Nairametrics. Wikipedia names a Festus Keyamo Building and gives the address on Bill Clinton Drive, Airport Road. We found no later description of the campus, hostels or laboratories.",
+    "The acting Vice-Chancellor acknowledged inadequate infrastructure and limited funding, according to Voice of Nigeria, and told the 2026 matriculation that aviation is an industry in which safety comes first, according to Tribune. NAN says Keyamo's ministry intends the university to remain within aviation and aerospace and to expand into areas such as aircraft engineering and air navigation services."
+   ],
+   "sources": [
+    {
+     "title": "Nairametrics: Aviation university to focus on R&D, manpower shortages in Africa (21 Dec 2023)",
+     "url": "https://nairametrics.com/2023/12/21/aviation-university-to-focus-on-rd-manpower-shortages-in-africa-festus-keyamo"
+    },
+    {
+     "title": "Wikipedia: African Aviation and Aerospace University",
+     "url": "https://en.wikipedia.org/wiki/African_Aviation_and_Aerospace_University"
+    },
+    {
+     "title": "Voice of Nigeria: AAAU attracts foreign students, expands international partnerships",
+     "url": "https://von.gov.ng/aaau-attracts-foreign-students-expands-international-partnerships/"
+    },
+    {
+     "title": "Tribune: AAAU targets skilled workforce development to boost aviation sector growth",
+     "url": "https://tribuneonlineng.com/aaau-targets-skilled-workforce-development-to-boost-aviation-sector-growth/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The university's first undergraduates began in 2023, and NAN says the maiden convocation is planned for 2027, so it has no undergraduate alumni yet. Over 50 postgraduate students have defended dissertations, according to the acting Vice-Chancellor. We found no list of alumni and name none."
+   ],
+   "items": [
+    {
+     "name": "No undergraduate graduates yet",
+     "detail": "A maiden convocation was planned for 2027, according to the acting Vice-Chancellor."
+    }
+   ],
+   "sources": [
+    {
+     "title": "NAN: Do not abandon your specialised programmes, Keyamo urges aviation university (2 Jul 2026)",
+     "url": "https://nannews.ng/do-not-abandon-your-specialised-programmes-keyamo-urges-aviation-university/"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "NAN, in a report dated 2 July 2026, names the Acting Vice-Chancellor as Dr Mustapha Abdullahi, and Tribune and Voice of Nigeria call him Dr Mustapha Sheikh Abdullahi. Wikipedia's infobox lists him as Vice-Chancellor, but the news reports call him acting, so we follow the news. The Chairman of the Governing Council and Pro-Chancellor is Alhaji Bukar Aji, called Alhaji Bukar Goni Aji by Tribune.",
+    "Some earlier listings named Professor Tilmann Gabriel as acting head. The 2026 reports do not mention him. We did not find a report of a substantive Vice-Chancellor's appointment."
+   ],
+   "sources": [
+    {
+     "title": "NAN: Do not abandon your specialised programmes, Keyamo urges aviation university (2 Jul 2026)",
+     "url": "https://nannews.ng/do-not-abandon-your-specialised-programmes-keyamo-urges-aviation-university/"
+    },
+    {
+     "title": "Tribune: AAAU targets skilled workforce development to boost aviation sector growth",
+     "url": "https://tribuneonlineng.com/aaau-targets-skilled-workforce-development-to-boost-aviation-sector-growth/"
+    },
+    {
+     "title": "Voice of Nigeria: AAAU attracts foreign students, expands international partnerships",
+     "url": "https://von.gov.ng/aaau-attracts-foreign-students-expands-international-partnerships/"
+    },
+    {
+     "title": "Wikipedia: African Aviation and Aerospace University",
+     "url": "https://en.wikipedia.org/wiki/African_Aviation_and_Aerospace_University"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Airport Road, Abuja: the local setting",
+   "paragraphs": [
+    "The university's address, according to Wikipedia, is Bill Clinton Drive on Airport Road in Abuja. Wikipedia's article on Abuja says that Airport Road is now named the Umaru Musa Yar'Adua Express Way and that along it lie clusters of satellite settlements, namely Lugbe, Chika, Kuchigworo and Pyakassa. It describes Phase 5 of the city plan, the newly created Kyami District, as covering the vicinity of the airport and the permanent campus of the University of Abuja, over 40 kilometres west of Aso Rock.",
+    "Abuja, the article says, is the capital of Nigeria, situated at the geographic midpoint of the country within the Federal Capital Territory (FCT), and it replaced Lagos as capital on 12 December 1991. It describes Aso Rock, a 400-metre monolith, as defining the geography, with the Presidential Complex, the National Assembly and the Supreme Court extending south of it, and Zuma Rock, a 725-metre monolith, just north of the city on the road to Kaduna. The article says the Federal Military Government promulgated Decree No. 6 on 4 February 1976 to start the removal of the capital from Lagos, that construction began in 1979 under Shehu Shagari's administration and that the first stages were not complete until the late 1980s.",
+    "The city is planned. Wikipedia says it was built mainly in the 1980s on a master plan by International Planning Associates, commissioned in June 1977 by the Federal Capital Development Authority, with the final report handed to the authority's first Executive Secretary, Alhaji Abubakar Koko, on 15 February 1979. The planners divided the city into phases, with Phase 1 at the core around the foot of Aso Rock, made up of the Central Area, Maitama, Asokoro, Wuse, Garki and Guzape, and each phase separated from the next by an expressway. The article says the city is enclosed by the Murtala Muhammed expressway.",
+    "The article says the indigenous inhabitants include the Abawa, Basa, Gwandara and Gbagyi, with the Gbagyi having the majority population in the region, and other groups including the Egburra, Nupe and Koro. At the 2006 census the city had a population of 776,298, and the article says the United Nations reported growth of 139.7 per cent between 2000 and 2010. Suburban districts include Nyanya, Karu, Gwagwalada, Kubwa and Jikwoyi, and it names Idu as the main industrial zone and Dei-Dei as the site of an international livestock market and a building materials market.",
+    "Most countries relocated their embassies to Abuja, according to the article, and the city is the headquarters of the Economic Community of West African States (ECOWAS) and the regional headquarters of OPEC. It also records that tens of thousands of people were evicted after a demolition campaign begun in 2003, and that squatter settlements and towns spread quickly in and outside the city limits.",
+    "On climate, the article says Abuja has a tropical wet and dry climate. The rainy season runs from April to October, with daytime temperatures of 28 to 30 degrees Celsius and night-time lows around 22 to 23 degrees, and in the dry season daytime temperatures can reach 40 degrees. A short harmattan between the two seasons brings dust haze and cloudless skies, and the article says the inland location makes the day-to-night temperature swing larger than in coastal Lagos.",
+    "On the aviation side, Nairametrics reports that in December 2023 the minister said the university had collaborations with the Qatar Government, Swinburne University in Australia, Coventry University in the United Kingdom, the University of New South Wales in Sydney and Emirates Aviation University in Dubai, and partnerships with the Nigerian Meteorological Agency (NiMet) and the Nigeria College of Aviation Technology. Those are the minister's statements, not facts we have checked."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: African Aviation and Aerospace University",
+     "url": "https://en.wikipedia.org/wiki/African_Aviation_and_Aerospace_University"
+    },
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    },
+    {
+     "title": "Nairametrics: Aviation university to focus on R&D, manpower shortages in Africa (21 Dec 2023)",
+     "url": "https://nairametrics.com/2023/12/21/aviation-university-to-focus-on-rd-manpower-shortages-in-africa-festus-keyamo"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The address is Bill Clinton Drive, Airport Road, Abuja, according to Wikipedia. Wikipedia says the city is served by Nnamdi Azikiwe International Airport and that the airport road corridor, now the Umaru Musa Yar'Adua Express Way, passes settlements including Lugbe, Chika, Kuchigworo and Pyakassa. We found no university shuttle or visitor guidance. The university began on a temporary campus owned by the NSIB in 2023, so confirm the current campus address and visiting arrangements with the university before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: African Aviation and Aerospace University",
+     "url": "https://en.wikipedia.org/wiki/African_Aviation_and_Aerospace_University"
+    },
+    {
+     "title": "Wikipedia: Abuja",
+     "url": "https://en.wikipedia.org/wiki/Abuja"
+    },
+    {
+     "title": "Nairametrics: Aviation university to focus on R&D, manpower shortages in Africa (21 Dec 2023)",
+     "url": "https://nairametrics.com/2023/12/21/aviation-university-to-focus-on-rd-manpower-shortages-in-africa-festus-keyamo"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the African Aviation and Aerospace University?",
+   "a": "A federal specialised university in Abuja owned by the Federal Ministry of Aviation and Aerospace Development, with undergraduate and postgraduate programmes in aviation and meteorology."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "NAN, on 2 July 2026, names the Acting Vice-Chancellor as Dr Mustapha Abdullahi. Other reports call him Dr Mustapha Sheikh Abdullahi. We found no report of a substantive appointment."
+  },
+  {
+   "q": "What does it teach?",
+   "a": "Voice of Nigeria says undergraduate Aviation Business and Meteorology, and postgraduate Air Transport Management, Air Safety Management, and Meteorology and Climate Change Science."
+  },
+  {
+   "q": "How many students does it have?",
+   "a": "The acting Vice-Chancellor said enrolment grew from 29 undergraduates in 2023 to 311 students within three years, according to NAN. These are the university's figures."
+  },
+  {
+   "q": "When did it start teaching?",
+   "a": "Academic activities began in 2023, according to the acting Vice-Chancellor, and Nairametrics reported 28 pioneer undergraduates in December 2023."
+  },
+  {
+   "q": "Where is the campus?",
+   "a": "Wikipedia gives Bill Clinton Drive, Airport Road, Abuja. In 2023 it was on a temporary campus owned by the Nigerian Safety Investigation Bureau."
+  },
+  {
+   "q": "Will it add engineering programmes?",
+   "a": "It plans a Faculty of Aeronautics and Space Engineering with TETFund support. The minister listed aircraft engineering and aerospace engineering as priorities, not approved programmes."
+  },
+  {
+   "q": "Did the minister restrict its programmes?",
+   "a": "Yes. In July 2026 he said the ministry would not support the university drifting into a conventional university and that new programmes must support aviation and aerospace."
+  },
+  {
+   "q": "How much are the fees?",
+   "a": "We found no published fee schedule, so we give no figure."
+  },
+  {
+   "q": "Does it take international students?",
+   "a": "Voice of Nigeria quotes the acting Vice-Chancellor saying it had admitted students from Chad and Tanzania."
+  },
+  {
+   "q": "When will the first graduates finish?",
+   "a": "The acting Vice-Chancellor said the maiden convocation for pioneer undergraduates was planned for 2027, according to NAN."
+  },
+  {
+   "q": "Where is Airport Road in Abuja?",
+   "a": "Wikipedia says Airport Road, now the Umaru Musa Yar'Adua Express Way, serves settlements such as Lugbe, Chika, Kuchigworo and Pyakassa, towards Nnamdi Azikiwe International Airport."
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "id": 429,
+ "kind": "university",
+ "name": "Al-Ansar University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Al-Ansar University at a glance",
+   "paragraphs": [
+    "Al-Ansar University, Maiduguri (AUM) is a private university in Maiduguri, the capital of Borno State in north-eastern Nigeria. Wikipedia says it was established in 2020 by the Al-Ansar Foundation, that it is the first private university in Borno State and that the National Universities Commission (NUC) approved it in December 2020. Wikipedia lists April 6, 2020 as the establishment date and gives the website as www.aum.edu.ng.",
+    "A Myschoolnews report on a courtesy visit to the University of Maiduguri Teaching Hospital (UMTH) names the founder as Dr M. K. Dikwa, who had served as Permanent Secretary, Special Duties, at the Federal Ministry of Finance. The hospital's Chief Medical Director is quoted there as praising the founder's contributions to UMTH, first in that post and later through the Al-Ansar Foundation, especially during flood-disaster interventions. We give those details as the report states them and have not checked them against a second source.",
+    "The university teaches in three colleges according to Wikipedia: Arts, Management and Social Science; Science, Information and Communication Technology; and Medicine and Health Sciences. The medical college has been the most reported part of the university: a North East Star report describes an NUC accreditation visit for the MBBS programme, with clinical training arranged at UMTH.",
+    "We tried the university's website and received only an empty page shell with no readable text, so this page rests on Wikipedia and on three news reports. None of them is dated 2026, and we found no published fee schedule or admission notice, so those items are stated as unverified below."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    },
+    {
+     "title": "Myschoolnews: Al-Ansar University Maiduguri Vice Chancellor pays courtesy visit to UMTH CMD",
+     "url": "https://myschoolnews.ng/al-ansar-university-maiduguri-vice-chancellor-pays-courtesy-visit-to-umth-cmd-sets-stage-for-collaboration-in-medicine-and-health-sciences"
+    },
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "Wikipedia says the university was established in 2020 by the Al-Ansar Foundation and approved by the NUC in December 2020, which makes it the first private university in Borno State. It gives April 6, 2020 as the establishment date and says the university offers undergraduate programmes in sciences, social and management sciences, and arts and humanities, with plans to expand into postgraduate studies and professional programmes. Wikipedia dates the pioneer Vice-Chancellor from 2022, and we found no source on when the first students were admitted, so we cannot say when teaching began.",
+    "On leadership, Wikipedia lists Professor Abubakar Musa Kundiri as the pioneer Vice-Chancellor from 2022 to 2025, followed by Professor Fanna Inna Abdulrahman as acting Vice-Chancellor from 2025. Myschoolnews reported on 9 September 2025 that the Board of Trustees had approved Professor Abdulrahman's appointment as Acting Vice-Chancellor with effect from 8 September 2025, and on 10 September 2025 that she formally took office at a ceremony in the Senate Chamber, with principal officers, academic heads and staff present.",
+    "The clinical side developed through a partnership with UMTH. Myschoolnews reports that Professor Abdulrahman paid a courtesy visit to the UMTH Chief Medical Director, Professor Ahmed Ahidjo, opening discussion of a memorandum of understanding on medicine, health sciences, training and research. The article is undated. North East Star's report describes UMTH as the university's primary clinical training partner under an existing MoU, so an agreement appears to have been concluded.",
+    "North East Star's report of the NUC visit is also undated. It says an NUC delegation was received on a Monday as part of the accreditation exercise for the Bachelor of Medicine, Bachelor of Surgery (MBBS) programme, and that the panel inspected laboratories and lecture facilities at the take-off campus on Baga Road, the permanent site on Gubio Road and the teaching hospital. We found no report of the accreditation result, so we do not say whether the programme has been accredited."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    },
+    {
+     "title": "Myschoolnews: Al-Ansar University appoints Professor Fanna Inna Abdulrahman as Acting Vice-Chancellor (9 Sep 2025)",
+     "url": "https://myschoolnews.ng/al-ansar-university-appoints-professor-fanna-inna-abdulrahman-as-acting-vice-chancellor"
+    },
+    {
+     "title": "Myschoolnews: Professor Fanna Inna Abdulrahman assumes office as Substantive Acting Vice-Chancellor (10 Sep 2025)",
+     "url": "https://myschoolnews.ng/professor-fanna-inna-abdulrahman-assumes-office-as-substantive-acting-vice-chancellor-of-al-ansar-university-maiduguri"
+    },
+    {
+     "title": "Myschoolnews: Al-Ansar University Maiduguri Vice Chancellor pays courtesy visit to UMTH CMD",
+     "url": "https://myschoolnews.ng/al-ansar-university-maiduguri-vice-chancellor-pays-courtesy-visit-to-umth-cmd-sets-stage-for-collaboration-in-medicine-and-health-sciences"
+    },
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "Wikipedia lists the university's programmes under three colleges. We could not read the university's own pages, so we cannot confirm which programmes are running in the 2026/2027 session. Treat the list as the offer reported by Wikipedia, and check each course against the university's current admission notice and the NUC's list of accredited programmes.",
+    "The medical college has the most detailed reporting. North East Star names basic medical sciences laboratories, an anatomy dissection hall, physiology and biochemistry laboratories, lecture theatres, a library, an ICT centre and basic clinical laboratories for pharmacology and therapeutics, chemical pathology, medical microbiology and haematology among the facilities the NUC panel inspected."
+   ],
+   "items": [
+    {
+     "name": "College of Arts, Management and Social Science",
+     "detail": "Wikipedia lists B.A. Arabic, B.A. Islamic Studies, B.Sc. Accounting, B.Sc. Economics, B.A. English Language and Literary Studies, B.Sc. Entrepreneurship, B.Sc. Human Resource Management, B.Sc. Procurement Management, B.Sc. Mass Communication, B.Sc. Peace Studies and Conflict Resolution, and B.Sc. Criminology and Security Studies."
+    },
+    {
+     "name": "College of Science, Information and Communication Technology",
+     "detail": "Wikipedia lists B.Sc. Computer Science, Cyber Security, Software Engineering, Information Technology, Data Science, Biotechnology, Biochemistry, Petroleum Chemistry, Microbiology, Industrial Mathematics and Physics with Electronics."
+    },
+    {
+     "name": "College of Medicine and Health Sciences",
+     "detail": "Wikipedia lists MBBS, B.NSc. Nursing Science, B.Sc. Public Health, B.MLS. Medical Laboratory Science, Human Anatomy and Human Physiology."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    },
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "We found no 2026/2027 admission notice, no published cut-off mark and no screening dates for the university, and its website returned no readable text. Undergraduates in Nigeria normally apply through the Joint Admissions and Matriculation Board (JAMB), so check the current JAMB brochure for the university's listed courses and requirements. For medical and health courses, confirm the NUC accreditation status of the programme before paying any fee, because North East Star describes the MBBS accreditation visit but we found no result.",
+    "Use only channels shown on the university's official website or confirmed by its admissions office, and never pay admission money to a private individual or to an account you could not verify."
+   ],
+   "sources": [
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    },
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "We found no published tuition, accommodation or other fee schedule, so fees are unverified and we give no figure. Ask the university for a written schedule for your course, check whether it covers one session or the full programme, and pay only through an account confirmed on the university's official channels."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "North East Star's report describes two sites. The AUM take-off campus lies along Baga Road in Maiduguri, and a permanent site along Gubio Road, where the NUC panel inspected ongoing infrastructure projects for the College of Medicine and Health Sciences. The same report says the campus has a Senate Chamber, basic medical sciences laboratories, an anatomy dissection hall, lecture theatres, staff offices, a library and an ICT centre.",
+    "We found no source on hostels, student societies, sports or the daily life of students, and the university's website returned nothing readable, so we describe none of these. Wikipedia's article on Maiduguri lists the football team El-Kanemi Warriors and says the city has an active local football league, which gives context for the city but says nothing about the university."
+   ],
+   "sources": [
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    },
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The university received NUC approval in December 2020, so any graduates would be recent. We found no graduation or convocation report and no list of notable alumni, and we name none."
+   ],
+   "items": [
+    {
+     "name": "No sourced alumni",
+     "detail": "No list of graduates was found in the sources we read."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "Myschoolnews reported that the Board of Trustees approved Professor Fanna Inna Abdulrahman as Acting Vice-Chancellor, effective 8 September 2025. The report says she has served as Head of the Department of Chemistry and as Deputy Vice-Chancellor at Kashim Ibrahim University, is a Professor of Medicinal Chemistry and has more than 150 scholarly articles. A second report, dated 10 September 2025, uses the title Substantive Acting Vice-Chancellor and adds the post-nominals FCSN and FICCON after her name.",
+    "North East Star's undated NUC-visit report and the undated UMTH report also name her as Acting Vice-Chancellor. Wikipedia lists her from 2025 as acting Vice-Chancellor, after Professor Abubakar Musa Kundiri, whom it names as pioneer Vice-Chancellor from 2022 to 2025.",
+    "The latest dated source we found is from September 2025, more than twelve months before this page, and we found nothing from 2026 confirming that she is still in post. We therefore treat the current head as unverified.",
+    "The founder is named in a Myschoolnews report as Dr M. K. Dikwa, and Wikipedia says the Al-Ansar Foundation established the university. The Board of Trustees approved the acting appointment, according to Myschoolnews, but we found no governance document that sets out the university's structure."
+   ],
+   "sources": [
+    {
+     "title": "Myschoolnews: Al-Ansar University appoints Professor Fanna Inna Abdulrahman as Acting Vice-Chancellor (9 Sep 2025)",
+     "url": "https://myschoolnews.ng/al-ansar-university-appoints-professor-fanna-inna-abdulrahman-as-acting-vice-chancellor"
+    },
+    {
+     "title": "Myschoolnews: Professor Fanna Inna Abdulrahman assumes office as Substantive Acting Vice-Chancellor (10 Sep 2025)",
+     "url": "https://myschoolnews.ng/professor-fanna-inna-abdulrahman-assumes-office-as-substantive-acting-vice-chancellor-of-al-ansar-university-maiduguri"
+    },
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    },
+    {
+     "title": "Myschoolnews: Al-Ansar University Maiduguri Vice Chancellor pays courtesy visit to UMTH CMD",
+     "url": "https://myschoolnews.ng/al-ansar-university-maiduguri-vice-chancellor-pays-courtesy-visit-to-umth-cmd-sets-stage-for-collaboration-in-medicine-and-health-sciences"
+    },
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Maiduguri and Borno State: the local setting",
+   "paragraphs": [
+    "Wikipedia describes Maiduguri as the capital and largest city of Borno State in north-eastern Nigeria. The city sits along the seasonal Ngadda River, which disappears into the Firki swamps in the areas around Lake Chad. Wikipedia gives the population as about two million in the metropolitan area as of 2022, and its infobox shows a 2022 projection of 791,200 for the city; the figures come from different definitions and we cannot reconcile them.",
+    "The article says Maiduguri was founded in 1907 as a military outpost by the British, and that it actually consists of two cities: Yerwa to the west and Old Maiduguri to the east. Yerwa was founded in 1907 by Abubakar Garbai of Borno as the capital of the Bornu Kingdom, on the site of a small village known as Kalwa, and involved moving the capital of the Kanuri people from Kukawa. Old Maiduguri was chosen by the British as their military headquarters in 1908, replacing Mafoni, and became the seat of the Resident Commissioner over British Bornu in the same year. In 1964 the railway was extended to the city, which Wikipedia says led to its rise as a major commercial centre. The article also cites a description of Maiduguri as a hub of Islamic scholarship in West Africa.",
+    "Wikipedia's article on Borno State adds the wider history. It says the land was part of the Kanem Empire from the 700s, that the empire moved in the late 1300s and became the Bornu Empire, and that the Fulani jihad of the early 1800s weakened it. Rabih az-Zubayr, a Sudanese warlord, conquered the area in 1893, the British officially incorporated Borno into the Northern Nigeria Protectorate in 1902, and in 1907 they established a new capital at Maiduguri. The state was formed on 3 February 1976 from the former North-Eastern State.",
+    "Borno is the second largest of the 36 states by area, has 27 local government areas and borders Cameroon, Chad and Niger, which Wikipedia says makes it the only Nigerian state bordering three countries. It records a 2022 population of 6,111,500 and the nickname Home of Peace. Residents of Maiduguri are mostly Muslim and include Kanuri, Hausa, Shuwa, Bura, Marghi and Fulani people, with a considerable Christian population and people from southern states such as the Igbo, Ijaw and Yoruba.",
+    "On climate, Wikipedia classes Maiduguri as hot semi-arid. It gives the hot season as 13 March to 26 May, with typical daily highs above 38.9 degrees Celsius, and May as the hottest month, with a typical high of 39.4 and low of 26.1. The cool season runs from 20 July to 23 September with highs below 33.3, and January is the coldest month, with a typical low of 15. The highest recorded temperature is 47 degrees on 28 May 1983. The state article says the rainy season starts around June or July, with the harmattan between December and February. It also mentions particulate dust as an air-pollution problem in the city.",
+    "The economy is described as service and trade based. Wikipedia calls Maiduguri the principal trading hub for north-eastern Nigeria, with three markets including a modern one known as the Monday Market, and says electricity comes from the grid, solar power and generators. It describes wide streets with flood-management ditches, and notes that a 2009 survey ranked the city third for property prices after Abuja and Lagos. That figure is more than fifteen years old, so we do not use it as a guide to current rents.",
+    "Maiduguri has been the centre of the Boko Haram insurgency, and Wikipedia says the group was founded there in 2002 by the cleric Mohammed Yusuf. It records attacks on the city between 2009 and 2017, a state of emergency declared on 14 May 2013 covering Borno, Adamawa and Yobe, and a 65 km earthen berm built around the city for protection. It also records a bomb explosion at the Al-Adum Jumaat mosque near Gamboru market on 24 December 2025, during prayers, which killed five people and injured 35. The state article says the insurgency has slightly abated since 2016 and that development has renewed, but it also reports that schools were closed in much of the state after the April 2014 Chibok abduction. We do not assess present-day security. Prospective students and parents should read the current official travel and security advice before planning a visit, and should ask the university about arrangements for safe arrival.",
+    "Wikipedia counts the university among Borno's higher institutions beside the University of Maiduguri, founded in 1975, Borno State University, Ramat Polytechnic and the Mohammed Goni College of Legal and Islamic Studies. For leisure, it names Kyarimi Park, which it calls the oldest and largest zoo in Nigeria, and says the city is within a short drive of picnic areas at Alo Lake and the Zambiza game reserve. The city has mosques and a range of churches, among them Anglican, Catholic, Baptist and Presbyterian congregations."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Borno State",
+     "url": "https://en.wikipedia.org/wiki/Borno_State"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "North East Star places the take-off campus along Baga Road and the permanent site along Gubio Road in Maiduguri, and Wikipedia's infobox gives the university's coordinates as 11.8679 degrees north, 13.1263 degrees east. We found no street address, no map link and no transport guidance from the university, so confirm the address before you travel.",
+    "Wikipedia says Maiduguri is served by Maiduguri International Airport and lies at the end of a railway line that connects Port Harcourt, Enugu, Kafanchan, Kuru and Bauchi. It does not say whether a passenger service runs now, so check that before relying on it. Because the University of Maiduguri Teaching Hospital is the clinical partner for medical students, it is worth asking the university how clinical placements are organised and how students travel between sites."
+   ],
+   "sources": [
+    {
+     "title": "North East Star: NUC team commends Al-Ansar University as accreditation visit boosts MBBS programme",
+     "url": "https://northeaststarlive.com/nuc-team-commends-al-ansar-university-as-accreditation-visit-boosts-mbbs-programme"
+    },
+    {
+     "title": "Wikipedia: Al-Ansar University Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Al-Ansar_University_Maiduguri"
+    },
+    {
+     "title": "Wikipedia: Maiduguri",
+     "url": "https://en.wikipedia.org/wiki/Maiduguri"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Al-Ansar University?",
+   "a": "A private university in Maiduguri, Borno State. Wikipedia says the Al-Ansar Foundation established it in 2020 and that it is the first private university in the state."
+  },
+  {
+   "q": "When did the NUC approve Al-Ansar University?",
+   "a": "Wikipedia says the National Universities Commission approved the university in December 2020."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Myschoolnews reported Professor Fanna Inna Abdulrahman as Acting Vice-Chancellor from 8 September 2025. We found no 2026 source, so the current head is unverified."
+  },
+  {
+   "q": "Who was the first Vice-Chancellor?",
+   "a": "Wikipedia names Professor Abubakar Musa Kundiri as the pioneer Vice-Chancellor, listed for 2022 to 2025."
+  },
+  {
+   "q": "Which colleges does the university have?",
+   "a": "Wikipedia lists three: Arts, Management and Social Science; Science, Information and Communication Technology; and Medicine and Health Sciences."
+  },
+  {
+   "q": "Does it offer medicine?",
+   "a": "Wikipedia lists MBBS in the College of Medicine and Health Sciences. North East Star describes an NUC accreditation visit, but we found no result."
+  },
+  {
+   "q": "Where is the clinical training done?",
+   "a": "North East Star describes the University of Maiduguri Teaching Hospital as the primary clinical training partner under an existing memorandum of understanding."
+  },
+  {
+   "q": "Where are the campuses?",
+   "a": "North East Star names a take-off campus along Baga Road and a permanent site along Gubio Road, both in Maiduguri."
+  },
+  {
+   "q": "Who founded the university?",
+   "a": "Wikipedia credits the Al-Ansar Foundation. A Myschoolnews report names the founder as Dr M. K. Dikwa."
+  },
+  {
+   "q": "What are the fees?",
+   "a": "We found no published fee schedule, so fees are unverified. Ask the university for a written schedule and pay only through accounts confirmed on its official channels."
+  },
+  {
+   "q": "How do I apply?",
+   "a": "We found no admission notice. Undergraduates normally apply through JAMB, so check the university's official channels for requirements and dates."
+  },
+  {
+   "q": "Is the website working?",
+   "a": "We tried www.aum.edu.ng and received only an empty page shell with no readable text, so we could not use it as a source."
+  },
+  {
+   "q": "Where is Maiduguri?",
+   "a": "Maiduguri is the capital and largest city of Borno State in north-eastern Nigeria, on the seasonal Ngadda River, according to Wikipedia."
+  },
+  {
+   "q": "What is the climate in Maiduguri?",
+   "a": "Wikipedia classes it as hot semi-arid, with the hottest weather from March to May and May the hottest month, at a typical high of 39.4 degrees Celsius."
+  }
+ ]
+}

@@ -214,6 +214,21 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
   - Wikipedia's 7-faculty list for 509 is stale; the official site says 13 faculties.
   - The first live measurement after a load is stale because of the 300-second ISR cache; trust the second and third readings.
 
+- **Batch 11 traps (name spellings, template sites, dated pages, row mismatches):**
+  - Regulator and directory spell names differently: NUC "Abdulfatai" vs database "Abdulfattah", "Abdulsalami" vs "Abdulsalam", and a head written "Musa Inuwa Fodio" on the official page vs "Inuwa Musa-Fodio" in the row. Quote the official spelling and list the mismatch as a proposed row change.
+  - Some official sites are unfinished templates that contain false-looking claims. Azman University's pages say "since 1884", "12 faculties", "over 120 countries", "over 200 student organisations", a "Fall term" and "letters of recommendation", none of which fit a university founded in 2023. Use only dated news, the programme pages, the governance pages and the official bulletin PDF, and say in the profile that the template pages were not used. The validator blocks "world-class" and "state-of-the-art" even inside a quoted claim, so describe such claims without quoting them.
+  - Official bulletins and regulations are strong primary sources: Azman's June to August 2026 bulletin and Baba-Ahmed's 69-page Academic and Examinations Regulations (Senate approval 9 September 2026) gave dated office-holders, refund rules and programme lists. Download with `curl -L` (some hosts redirect to `www`), convert with `pdftotext -layout`, and keep PDFs in the research directory.
+  - Scanned PDFs can be read with the Read tool (Atiba's NUC letter of 7 April 2026), and the address line of such a letter can differ from the university's real location. Report it and do not rely on it.
+  - A fee page can show a figure with no period ("Tuition Fee" with no semester or session) and no date. Report the figure, say the period is not stated and send the reader to the Bursary. A line-length filter can hide fee numbers, so print short lines when a fee page looks empty.
+  - Post dates and body dates can conflict: Azman's NUC review post is dated 3 April 2026 but describes a visit on 16 to 17 April 2026; Azione Verde's approval post shows 2023 while the approval was announced in August 2025; an Integral University post names a Thursday for a date that was a Friday. Report the conflict and do not choose silently. Check the weekday with a calendar before repeating a "day, date" pair.
+  - Search-result and article pages show today's date in their chrome (ThisDay, Daily Trust, VON, Daybreak). Date an article from its URL path or its own text.
+  - A Wikipedia title can hit a disambiguation page ("Kano" needs "Kano (city)"; "Ganmo" redirects to Ganmodoki), and some pages are missing ("Nasir Ado Bayero", "Sharada, Kano", "Kwall").
+  - A university can contradict itself: Azione Verde's About page calls it a federal university while its other pages and the NUC say private. Report the conflict, use the NUC wording and propose no row change.
+  - An inspection is not a licence (532), and an undated Guardian article cannot support a "current" claim.
+  - Database city or state can differ from the official site (American Open University: row says Abeokuta, Ogun; its Global Campus is in Ibadan, Oyo). Changing a row's city or state changes the URL, so only the owner decides.
+  - Do not reproduce phone numbers from notices, bank details from fee schedules, or names of students from admission or results lists.
+  - Search-engine summaries gave wrong or partial facts again (Azione Verde, the 443 marquee). Use them only to find pages.
+
 Add to this list whenever a site blocks you.
 
 ### 5.4 Research checklist per institution (tick every line)

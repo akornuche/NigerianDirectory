@@ -1,0 +1,434 @@
+{
+ "id": 409,
+ "kind": "university",
+ "name": "Atiba University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Atiba University at a glance",
+   "paragraphs": [
+    "Atiba University is a private university at Oyo, in Oyo State, south-west Nigeria. Its official About page says it was established in December 2017, was registered by the National Universities Commission (NUC) on 6 December 2017 and received a provisional licence dated 19 December 2017. A letter dated 8 April 2021, reported by InsideOyo, gave it a full operational licence. Its founder and president is Dr James Adesokan Ojebode, and the Vice-Chancellor named in its news posts is Professor Sunday Olawale Okeniyi.",
+    "The university's own site lists six faculties or schools on its menu: Allied Health Sciences, Arts, Social and Management Sciences, Agricultural Science, Natural and Applied Sciences, Education and Law. It also runs a JUPEB programme, a diploma programme and an open and distance learning portal, and its postgraduate portal is linked from the home page. Its motto, as printed on the site, is Education for Knowledge, Character and Self-Reliance.",
+    "For readers comparing options, the points that can be checked are these. The NUC's accreditation letter of 7 April 2026, which the university publishes, gives full accreditation to six programmes and interim accreditation to three. The university's fee schedules for 2026/2027 are published as PDFs. Its Nursing students' results in the Nursing and Midwifery Council of Nigeria (NMCN) examinations are reported by the university itself, and we could not check them against the Council's own lists. The sections below say where each figure comes from."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University official site: About",
+     "url": "https://atibauniversity.edu.ng/about/"
+    },
+    {
+     "title": "InsideOyo: Atiba University gets NUC's full operational licence",
+     "url": "https://insideoyo.com/atiba-university-gets-nucs-full-operational-license"
+    },
+    {
+     "title": "Atiba University official site: The Vice Chancellor",
+     "url": "https://atibauniversity.edu.ng/the-vice-chancellor/"
+    },
+    {
+     "title": "Atiba University: NUC letter of 7 April 2026 on the October/November 2025 accreditation results (PDF)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/10/RESULTS-OF-THE-OCTOBER-NOVEMBER-2025-ACCREDITATION-OF-ACADEMIC-PROGRAMMES-IN-NIGERIAN-UNIVERSITIES.pdf"
+    },
+    {
+     "title": "Atiba University: 94.12% success in the November 2026 RN examination",
+     "url": "https://atibauniversity.edu.ng/atiba-university-oyo-records-94-12-success-in-november-2026-rn-nursing-council-examination/"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The About page describes the university as established in December 2017 and says it was formally registered by the NUC on 6 December 2017, with a provisional licence to operate as a private university issued and dated 19 December 2017. It describes the institution's role as both a creator and a disseminator of knowledge and gives its guiding statement as Education for Knowledge, Character and Self-Reliance. A Tribune report says the university had mentoring from Obafemi Awolowo University during its take-off in 2017. An InsideOyo headline reads \"Atiba Matriculates 36 Pioneering Students in 4 Faculties\"; we read the headline but not the article body, so we do not give further detail on that first intake.",
+    "InsideOyo reports that the NUC granted the university a full operational licence in a letter dated 8 April 2021, signed by Mrs Lydia T. Imoroa, Director of Inspection and Monitoring, for the Executive Secretary. The letter, as quoted, says the university had met the requirements of the Education (National Minimum Standards and Establishment of Institutions) Act and had completed the mandatory probationary period, and that it was fully licensed to operate as a private university in Nigeria.",
+    "MySchoolGist reported on 15 February 2021 that the NUC had approved Law and 13 further programmes after a resource verification exercise held from 6 to 13 December 2020 by 19 panels of 48 NUC members. The 13 others were Public Health, Transport Management, Physics with Electronics, Physiology, Entrepreneurship, Hotel Management and Tourism, International Relations, Marketing, Public Administration, Agricultural Extension and Rural Development, Library and Information Science, Theatre Arts and Educational Management. The report says the university already ran 18 programmes, bringing its approved total to 32.",
+    "On the first graduates, MySchoolGist announced a maiden combined convocation for 21 to 26 November 2023, honouring three graduating sets from departments including Nursing, English, Political Science and Accounting. A Tribune report, whose copy we read carries no date, says the university had graduated 197 students from different faculties in six years, including five with First Class honours, and had inducted 23 graduates into the nursing profession. The same report describes the maiden convocation as covering the 2020/2021, 2021/2022 and 2022/2023 sets and the investiture of a new Chancellor and Pro-Chancellor.",
+    "The most recent regulatory document we could read is the NUC's letter of 7 April 2026 on the October and November 2025 accreditation exercise. It is addressed to the Vice-Chancellor of Atiba University and gives the address line as Ibadan, Oyo State, and the text refers to Atiba University, Ibadan, which does not match the Oyo campus on the university's contact page; we report the letter as published and do not treat the address as a second campus."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University official site: About",
+     "url": "https://atibauniversity.edu.ng/about/"
+    },
+    {
+     "title": "InsideOyo: Atiba University gets NUC's full operational licence",
+     "url": "https://insideoyo.com/atiba-university-gets-nucs-full-operational-license"
+    },
+    {
+     "title": "MySchoolGist: NUC approves Law and 13 additional programmes for Atiba University (15 February 2021)",
+     "url": "https://myschoolgist.com/news/nuc-approves-atiba-new-programmes/"
+    },
+    {
+     "title": "MySchoolGist: Atiba University maiden combined convocation ceremony (21 November 2023)",
+     "url": "https://myschoolgist.com/news/atiba-university-convocation-ceremony"
+    },
+    {
+     "title": "Tribune: Atiba University graduates 197 students in six years (report, undated copy)",
+     "url": "https://tribuneonlineng.com/atiba-university-graduates-197-students-in-six-years-report"
+    },
+    {
+     "title": "Atiba University: NUC letter of 7 April 2026 on the October/November 2025 accreditation results (PDF)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/10/RESULTS-OF-THE-OCTOBER-NOVEMBER-2025-ACCREDITATION-OF-ACADEMIC-PROGRAMMES-IN-NIGERIAN-UNIVERSITIES.pdf"
+    },
+    {
+     "title": "Atiba University official site: Contact",
+     "url": "https://atibauniversity.edu.ng/contact/"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The university's menu lists six faculties. The faculty pages on the official site give department lists but, in the pages we read, no programme-by-programme degree titles or student numbers. The lists below are the departments named on those pages. A department on the website is not the same as an NUC-accredited programme, so the accreditation status of the nine programmes covered by the NUC's letter of 7 April 2026 is given separately below.",
+    "The fee schedules label the health faculty as the Faculty of Health Sciences, while the website menu calls it Allied Health Sciences; they appear to be the same faculty, but confirm the name with the university. The website lists Nursing Science as a department of Allied Health Sciences, and the university's own news posts describe a Department of Nursing Science whose head is named as Dr Adenike Koseganlola Kadri.",
+    "The NUC accreditation letter of 7 April 2026 lists the following results for the October and November 2025 exercise: full accreditation for Hotel Management and Tourism, Public Administration, Agricultural Extension and Rural Development, Theatre Arts, Physiology and Educational Management; interim accreditation for Public Health, Law and International Relations. The letter's note says full accreditation for undergraduate programmes is valid for five years, while interim accreditation is valid for two years, after which the programme is revisited, and that a programme with interim status after two consecutive visits reverts to denied status. Programmes not named in the letter, such as Nursing Science, are not covered by it, and we could not read a separate document for them."
+   ],
+   "items": [
+    {
+     "name": "Allied Health Sciences",
+     "detail": "The faculty page lists the departments of Medical Laboratory Science, Nursing Science, Physiology and Public Health."
+    },
+    {
+     "name": "Arts, Social and Management Sciences",
+     "detail": "The page lists departments of Arts (English Language and Theatre Arts) and of Social and Management Sciences (Accounting, Banking and Finance, Business Administration, Criminology and Security Studies, Entrepreneurship, Hospitality and Tourism Management, International Relations, Marketing, Political Science, Public Administration, Psychology, Sociology and Transport Management)."
+    },
+    {
+     "name": "Agricultural Science",
+     "detail": "The page lists the Department of Agricultural Extension and Rural Development."
+    },
+    {
+     "name": "Natural and Applied Sciences",
+     "detail": "The page lists a Department of Biological and Chemical Science (Biochemistry, Chemistry and Microbiology) and a Department of Physical and Computer Science (Computer Science, Mathematics, Physics and Physics with Electronics)."
+    },
+    {
+     "name": "Education",
+     "detail": "The page lists the departments of Educational Management and Library and Information Science."
+    },
+    {
+     "name": "Law",
+     "detail": "The page lists a single department, Law."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Atiba University official site: Allied Health Sciences",
+     "url": "https://atibauniversity.edu.ng/allied-health-sciences/"
+    },
+    {
+     "title": "Atiba University official site: Arts, Social and Management Sciences",
+     "url": "https://atibauniversity.edu.ng/arts-social-and-management-sciences/"
+    },
+    {
+     "title": "Atiba University official site: Agricultural Science",
+     "url": "https://atibauniversity.edu.ng/agricultural-science/"
+    },
+    {
+     "title": "Atiba University official site: Natural and Applied Sciences",
+     "url": "https://atibauniversity.edu.ng/natural-and-applied-sciences/"
+    },
+    {
+     "title": "Atiba University official site: Education",
+     "url": "https://atibauniversity.edu.ng/education/"
+    },
+    {
+     "title": "Atiba University official site: Law",
+     "url": "https://atibauniversity.edu.ng/law/"
+    },
+    {
+     "title": "Atiba University: NUC letter of 7 April 2026 on the October/November 2025 accreditation results (PDF)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/10/RESULTS-OF-THE-OCTOBER-NOVEMBER-2025-ACCREDITATION-OF-ACADEMIC-PROGRAMMES-IN-NIGERIAN-UNIVERSITIES.pdf"
+    },
+    {
+     "title": "Atiba University: 2026/2027 school fee schedule (PDF, upper levels)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/09/ATIBA_University_2026_2027_Updated_School_Fee_Schedule_TIDY-1.pdf"
+    },
+    {
+     "title": "Atiba University: 94.12% success in the November 2026 RN examination",
+     "url": "https://atibauniversity.edu.ng/atiba-university-oyo-records-94-12-success-in-november-2026-rn-nursing-council-examination/"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and how to apply",
+   "paragraphs": [
+    "The Admission page sets several entry routes. UTME candidates need a JAMB score of 140 or above and must have chosen Atiba University as first or second choice, or be seeking a change of institution. Direct Entry candidates may hold a degree certificate, an NCE or an equivalent qualification. Diploma candidates can apply with or without O'Level results. Candidates who scored below 140, or who have not yet written the UTME, are directed to the one-year JUPEB programme.",
+    "For 100 level, the page asks for the JAMB requirements for the programme together with five credit passes in WAEC, NECO, GCE or NABTEB that include English Language and other relevant subjects as advertised in the JAMB brochure. Candidates awaiting results may apply if the result will be available on resumption. Direct Entry requirements listed include two passes at Advanced level with credit passes in three other subjects, or three passes at Advanced level including a JUPEB diploma, or two recognised NCE subjects with O'Level credits, together with other qualifications such as an International Baccalaureate and a National Diploma.",
+    "The Diploma programme is described as a four-semester programme designed to prepare students for direct admission into 200 level, and the JUPEB programme as preparation for the examination conducted by the Joint Universities Preliminary Examinations Board (JUPEB), whose certificate holders are later admitted through JAMB Direct Entry into 200 level. Both require credits in at least five O'Level subjects including English Language and Mathematics in not more than two sittings. The JUPEB page says the university is one of the partnering universities and that candidates register for three subjects out of 16.",
+    "The application steps on the page are: register on the application link as a UTME or Direct Entry candidate, pay the application fee by card, log in with your JAMB registration number and surname, fill the form, check admission within 48 hours of applying and pay the acceptance fee within two weeks, upload your result, follow the clearance prompts and then move to the student portal to pay school and accommodation fees. The page warns applicants to save their documents because the applicant portal is valid for about three months and reprints attract additional fees. The page does not state the application fee."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University official site: Eligibility and Admission Process",
+     "url": "https://atibauniversity.edu.ng/admission/"
+    },
+    {
+     "title": "Atiba University official site: JUPEB",
+     "url": "https://atibauniversity.edu.ng/jupeb/"
+    },
+    {
+     "title": "Atiba University: NUC letter of 7 April 2026 on the October/November 2025 accreditation results (PDF)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/10/RESULTS-OF-THE-OCTOBER-NOVEMBER-2025-ACCREDITATION-OF-ACADEMIC-PROGRAMMES-IN-NIGERIAN-UNIVERSITIES.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees and costs",
+   "paragraphs": [
+    "The university publishes two fee documents for 2026/2027. Its notice to freshers says the approved school fees were reviewed upward for the session, and advises students to pay only through the official student portal or an official university bank account, not to a personal account. The same notice says a medical clearance fee of ₦32,500 is payable by all applicable students and that resumption for freshers was scheduled for 25 September 2026 and for returning students for 29 September 2026.",
+    "In the 100-level schedule, each programme group shows a non-scholarship and a scholarship column. Totals, including accommodation of ₦180,000, are: Agricultural Science ₦737,000 (₦537,000 with scholarship); Education ₦699,000 (₦499,000); Arts, Social and Management Sciences ₦799,000 (₦679,000); Natural and Applied Sciences ₦1,007,000 (₦807,000); Public Health and Physiology ₦1,167,000 (₦927,000); Medical Laboratory Science ₦1,567,000 at 100 level and ₦1,717,000 for Direct Entry candidates at 200 level; Nursing Science ₦2,097,000 at 100 level and ₦2,247,000 for Direct Entry; and Law ₦1,989,000 with no scholarship column. Tuition on its own is ₦200,000 for Agriculture and Education, ₦300,000 for Arts, Social and Management Sciences, ₦500,000 for Natural and Applied Sciences, ₦600,000 for Public Health and Physiology, ₦1,000,000 for Medical Laboratory Science, ₦1,500,000 for Nursing Science and ₦1,500,000 for Law.",
+    "The upper-level schedule lists grand totals of ₦645,000 (₦545,000 with scholarship) for Education at 300 and 400 level and for Agricultural Science, ₦745,000 (₦625,000) for Arts, Social and Management Sciences at 200 to 400 level, ₦945,000 (₦745,000) for Natural and Applied Sciences at 200 to 400 level, and ₦975,000 (₦775,000) for the health faculty group the schedule labels PHE and PIO, abbreviations that it does not expand. The Nursing Science schedule for 200 level shows ₦1,695,000, and Medical Laboratory Science and Nursing Science at 400 level are listed at ₦1,425,000 (₦1,105,000 with scholarship). Final-year schedules add graduating fees, shown for Education at 400 level as ₦275,000 made up of a project fee of ₦50,000, an alumni fee of ₦75,000 and a convocation fee of ₦150,000.",
+    "These figures come from PDFs published on the university's own site. The text we read does not say how a student qualifies for the scholarship column or whether the scholarship is renewed each year, and a 2022 scholarship notice on the site refers to a Jolayemi Education Foundation scheme with a different payment structure, so confirm the current rules with the university. Fees can change by session, as the freshers' notice itself says. Check the schedule for your own programme and level, and pay only through the official portal."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University: Notice to all 2026/2027 freshers",
+     "url": "https://atibauniversity.edu.ng/notice-to-all-2026-2027-freshers/"
+    },
+    {
+     "title": "Atiba University: 2026/2027 session fees payment schedule (PDF, 100 level)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/09/ATIBA_UNI_2026_2027_UPDATED_FEES_JUPEB_ACCOMMODATION.pdf"
+    },
+    {
+     "title": "Atiba University: 2026/2027 school fee schedule (PDF, upper levels)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/09/ATIBA_University_2026_2027_Updated_School_Fee_Schedule_TIDY-1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The fee schedules include an accommodation fee of ₦180,000 for each programme shown, so on-campus accommodation is offered, although we found no figure for bed spaces and no description of the hostels. The freshers' notice mentions meal tickets, to be explained later, and a physical clearance on resumption, after which JAMB admission letters are processed within the first two weeks. It also lists other charges that appear in the schedules, such as sports facilities, clinic and health care, library, entrepreneurship and a campus operation charge.",
+    "The Tribune report says the university established a Centre for Yoruba Language and Culture on the campus, with the Vice-Chancellor describing it as a hub for research, seminars and cultural events. It also reports partnerships with New Horizon Systems Solutions Limited, aimed at information and communication technology skills, and a mentorship arrangement with the ADking Foundation. The official site links to an ODL (open and distance learning) portal, a learning management system, a student portal, a postgraduate portal and a downloadable dress code.",
+    "The university's own news page reports that its Nursing students recorded a 94.12 per cent success rate in the November 2026 Registered Nurse examination of the NMCN, and 100 per cent success in the September 2026 Professional Midwifery Examination, and that a lecturer in Microbiology and Public Health was selected for the MAHARISHI Research Fellowship 2026 in India. These are the university's own reports. We did not find the Council's published results, and the posts do not give the number of candidates."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University: Notice to all 2026/2027 freshers",
+     "url": "https://atibauniversity.edu.ng/notice-to-all-2026-2027-freshers/"
+    },
+    {
+     "title": "Atiba University: 2026/2027 session fees payment schedule (PDF, 100 level)",
+     "url": "https://atibauniversity.edu.ng/wp-content/uploads/2026/09/ATIBA_UNI_2026_2027_UPDATED_FEES_JUPEB_ACCOMMODATION.pdf"
+    },
+    {
+     "title": "Tribune: Atiba University graduates 197 students in six years (report, undated copy)",
+     "url": "https://tribuneonlineng.com/atiba-university-graduates-197-students-in-six-years-report"
+    },
+    {
+     "title": "Atiba University: 94.12% success in the November 2026 RN examination",
+     "url": "https://atibauniversity.edu.ng/atiba-university-oyo-records-94-12-success-in-november-2026-rn-nursing-council-examination/"
+    },
+    {
+     "title": "Atiba University: 100% success in the NMCN midwifery examination",
+     "url": "https://atibauniversity.edu.ng/atiba-university-oyo-nursing-students-record-100-success-in-nmcn-midwifery-examination/"
+    },
+    {
+     "title": "Atiba University official site: Contact",
+     "url": "https://atibauniversity.edu.ng/contact/"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "We found no verified list of named alumni. The Tribune report we read says the university had graduated 197 students from its faculties in six years, with five First Class graduates, and had inducted 23 graduates into the nursing profession, and that the maiden combined convocation covered the 2020/2021 to 2022/2023 sets. The copy of the report carries no date, so these totals are not current figures.",
+    "The people below are named by the university as its governing and management leaders. They are not alumni."
+   ],
+   "items": [
+    {
+     "name": "Dr James Adesokan Ojebode, Founder and President",
+     "detail": "The university's profile says he was born on 14 April 1957, hails from Oyo, and worked in the Federal Ministry of Education and then the National Examinations Council (NECO), where he served as Director of Finance and Accounts. It describes his business interests as spanning farming, hospitality, education and technology."
+    },
+    {
+     "name": "HRH Alhaji (Dr) Shehu Usman Chindo Yamusa III, Chancellor",
+     "detail": "The profile says he became the Emir of Keffi in Nasarawa State on 14 December 2015, trained in law, and holds a doctorate in energy law."
+    },
+    {
+     "name": "HRM Oba (Prof.) Adekunle Adeogun-Okunoye, Pro-Chancellor",
+     "detail": "The profile gives his seat as Eburu-Iba, Osun State, and lists degrees in computer science, including a Ph.D. from the University of Turku in Finland."
+    },
+    {
+     "name": "Mrs Oyepeju Ayomide Ogunseye, Registrar",
+     "detail": "Named as Registrar in the university's news posts of November 2026."
+    },
+    {
+     "name": "Dr Adenike Koseganlola Kadri, Head of Nursing Science",
+     "detail": "Named as head of the Department of Nursing Science in the same posts."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Tribune: Atiba University graduates 197 students in six years (report, undated copy)",
+     "url": "https://tribuneonlineng.com/atiba-university-graduates-197-students-in-six-years-report"
+    },
+    {
+     "title": "MySchoolGist: Atiba University maiden combined convocation ceremony (21 November 2023)",
+     "url": "https://myschoolgist.com/news/atiba-university-convocation-ceremony"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The university's news posts on the November 2026 Registered Nurse examination and the September 2026 midwifery examination name Professor Sunday Olawale Okeniyi as Vice-Chancellor. That matches the name on the official Vice-Chancellor page, which calls him the new Vice-Chancellor, so the current head is Professor Okeniyi.",
+    "The profile says he was born on 14 January 1960 and holds a B.Sc. in Chemistry and an M.Sc. and Ph.D. in Pharmaceutical Chemistry from Ahmadu Bello University, Zaria. It says he is a professor of chemistry, served as Acting Academy Provost, the equivalent of Vice-Chancellor, at the Nigerian Defence Academy from 2012 to 2015, and has published over 80 refereed journal articles. The profile is undated, so statements in it about his current external roles, such as the presidency of the Chemical Society of Nigeria, may have changed.",
+    "The founder and president is Dr James Adesokan Ojebode. The Chancellor is the Emir of Keffi, HRH Alhaji (Dr) Shehu Usman Chindo Yamusa III. The Pro-Chancellor is HRM Oba (Prof.) Adekunle Adeogun-Okunoye of Eburu-Iba land in Osun State, whom the Tribune report also names as chairman of the governing council. The Registrar named in the university's recent news posts is Mrs Oyepeju Ayomide Ogunseye, and the Bursar page names Mr Olugboyega Adetiloye Oyeniyi as Acting Bursar, though that page is undated. The Stakeholders page lists a Board of Trustees with a member and secretary, Dr Tajudeen Bolanle Opoola, a Planning and Implementation Committee and a take-off committee."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University official site: The Vice Chancellor",
+     "url": "https://atibauniversity.edu.ng/the-vice-chancellor/"
+    },
+    {
+     "title": "Atiba University: 94.12% success in the November 2026 RN examination",
+     "url": "https://atibauniversity.edu.ng/atiba-university-oyo-records-94-12-success-in-november-2026-rn-nursing-council-examination/"
+    },
+    {
+     "title": "Atiba University: 100% success in the NMCN midwifery examination",
+     "url": "https://atibauniversity.edu.ng/atiba-university-oyo-nursing-students-record-100-success-in-nmcn-midwifery-examination/"
+    },
+    {
+     "title": "Atiba University official site: The President/Founder",
+     "url": "https://atibauniversity.edu.ng/the-president-founder/"
+    },
+    {
+     "title": "Atiba University official site: The Chancellor",
+     "url": "https://atibauniversity.edu.ng/the-chancellor/"
+    },
+    {
+     "title": "Atiba University official site: The Pro Chancellor",
+     "url": "https://atibauniversity.edu.ng/the-pro-chancellor/"
+    },
+    {
+     "title": "Atiba University official site: Bursar",
+     "url": "https://atibauniversity.edu.ng/bursar/"
+    },
+    {
+     "title": "Tribune: Atiba University graduates 197 students in six years (report, undated copy)",
+     "url": "https://tribuneonlineng.com/atiba-university-graduates-197-students-in-six-years-report"
+    },
+    {
+     "title": "Atiba University official site: Eligibility and Admission Process",
+     "url": "https://atibauniversity.edu.ng/admission/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Oyo: the local setting",
+   "paragraphs": [
+    "Atiba University is in Oyo, a city in Oyo State. Wikipedia says the city was founded in the 1830s as the capital of the remnant of the historic Oyo Empire. Its people call it New Oyo, in Yoruba Ọ̀yọ́ Àtìbà, to distinguish it from the earlier capital to the north, Old Oyo or Ọ̀yọ́-Ilé, which was deserted as a result of the Yoruba civil wars. The article says its inhabitants are mostly Yoruba and its ruler is the Alaafin of Oyo, and that the city has four local government areas: Atiba, whose headquarters is at Offa-Meta, Oyo East, Oyo West and Afijio. The Atiba local government area bears the same name as the university, but we found no source saying how the university's name was chosen, so we do not state one.",
+    "The Oyo Empire's history gives the town much of its identity. Wikipedia describes the empire as a Yoruba state in West Africa that grew into the largest Yoruba-speaking state, helped by trade and by the military use of cavalry, and says it was among the most politically important states in Western Africa from the late sixteenth to the early eighteenth century. It says oral tradition ascribes the founding to Ọranmiyan, whose title became Alaafin, meaning owner of the palace, and that the founding date of about 1300 is only estimated by counting back through the king list. The Oyo State article says the empire ruled much of Yorubaland from about 1300 to 1896 and that it collapsed in 1835, while the Alaafin continues in a ceremonial role in the new city.",
+    "The Alaafin article says the Alaafin and the Oyo Mesi formed the central government of the empire, with provincial government in the hands of lesser rulers who owed the Alaafin obligations. It names the present Alaafin as His Imperial Majesty Oba Akeem Owoade I, who succeeded Oba Lamidi Adeyemi III, the 45th Alaafin. As that article may not be current, a reader should check any recent change of title directly.",
+    "Oyo State is in south-western Nigeria, with its capital at Ibadan. Wikipedia says it borders Kwara State to the north, Osun State to the south-east, Ogun State to the south and the Republic of Benin to the west, and covers about 28,454 square kilometres, with a projected population of 7,976,100 in 2022. It was formed in 1976 from Western State. The article describes an equatorial climate with a dry season from November to March and a wet season from April to October, and average daily temperatures between 25 and 35 degrees Celsius. It calls the economy largely agrarian, with cassava, cocoa and tobacco among the principal crops, and says the state is the site of the University of Ibadan, founded in 1948.",
+    "The Oyo article lists five higher education institutions in the city: the Federal College of Education (Special), Ajayi Crowther University, Emmanuel Alayande University of Education, the Federal School of Surveying and Atiba University. It lists the main markets as Akesan, Ajegunle, Owode, Saabo, Oparinde and Irepo, and says bank branches including GTBank, First Bank, Zenith Bank, Access Bank and UBA operate in the city. It adds that Wole Soyinka's play Death and the King's Horseman is based on an incident that happened in Oyo in 1946, and that the climate is most humid from June to September, with March the hottest month and June the wettest.",
+    "Old Oyo National Park, which Wikipedia says lies across northern Oyo State and southern Kwara State, is the closest major natural attraction the sources describe. The article gives its area as 2,512 square kilometres, says its administrative head office is in the Isokun area of Oyo along the Oyo-Iseyin road, and says it contains a museum of artefacts from the ancient Oyo Empire. The Oyo article also lists it among the city's hangout spots.",
+    "For a prospective student, this means a Yoruba city with a long royal history and several higher institutions. We did not find reliable figures for the city's current population or for local rents and living costs, so we do not give any. Students living off campus should compare the accommodation fee on the university's schedule with local options, check security arrangements and read the university's guidance on transport."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Oyo, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Oyo,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Oyo State",
+     "url": "https://en.wikipedia.org/wiki/Oyo_State"
+    },
+    {
+     "title": "Wikipedia: Oyo Empire",
+     "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+    },
+    {
+     "title": "Wikipedia: Alaafin of Oyo",
+     "url": "https://en.wikipedia.org/wiki/Alaafin"
+    },
+    {
+     "title": "Wikipedia: Old Oyo National Park",
+     "url": "https://en.wikipedia.org/wiki/Old_Oyo_National_Park"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's contact page gives its address as Km 5, Oyo-Iseyin Road, PMB 1077, Oyo, and lists an enquiry email address. The page also lists further addresses in Lagos (Apapa and Ogba), Ibadan, Modakeke and Ile-Ife, and an entry for the Obafemi Awolowo University central market, which appear to be liaison or study offices rather than campuses, so confirm with the university which office you need.",
+    "Wikipedia says Oyo is centrally located on the dual-carriageway A1 expressway from Lagos, which links Ibadan to Ilorin. The Iseyin road on which the campus stands is the same road on which, per the Old Oyo National Park article, the park's administrative head office sits in the Isokun area of Oyo. The sources we read give no bus routes, fares or distances from Ibadan or Lagos, so we do not state any. Confirm the route and transport arrangements with the university, and the date and time of any visit with the admissions office, before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Atiba University official site: Contact",
+     "url": "https://atibauniversity.edu.ng/contact/"
+    },
+    {
+     "title": "Wikipedia: Oyo, Nigeria",
+     "url": "https://en.wikipedia.org/wiki/Oyo,_Nigeria"
+    },
+    {
+     "title": "Wikipedia: Old Oyo National Park",
+     "url": "https://en.wikipedia.org/wiki/Old_Oyo_National_Park"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Atiba University?",
+   "a": "A private university at Oyo, Oyo State. Its official site says it was registered by the NUC on 6 December 2017 and received a provisional licence dated 19 December 2017."
+  },
+  {
+   "q": "Does Atiba University have a full licence?",
+   "a": "InsideOyo reports a full operational licence in an NUC letter dated 8 April 2021, signed for the Executive Secretary by the Director of Inspection and Monitoring."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Sunday Olawale Okeniyi, named in the university's own news posts of November 2026 and on its Vice-Chancellor page."
+  },
+  {
+   "q": "Who founded the university?",
+   "a": "Dr James Adesokan Ojebode is named as Founder and President on the official site."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "Allied Health Sciences, Arts, Social and Management Sciences, Agricultural Science, Natural and Applied Sciences, Education and Law, according to its menu."
+  },
+  {
+   "q": "Which programmes did the NUC accredit in 2026?",
+   "a": "A letter of 7 April 2026 gives full accreditation to six programmes and interim accreditation to Public Health, Law and International Relations."
+  },
+  {
+   "q": "What JAMB score does it ask for?",
+   "a": "The Admission page asks UTME candidates for 140 or above who chose Atiba University as first or second choice, or who are seeking a change of institution."
+  },
+  {
+   "q": "What if my JAMB score is below 140?",
+   "a": "The Admission page directs such candidates to the one-year JUPEB programme."
+  },
+  {
+   "q": "How much are the 2026/2027 fees?",
+   "a": "Official 100-level totals range from ₦699,000 to ₦2,097,000 for most programmes, and Law is ₦1,989,000. Check the schedule for your programme."
+  },
+  {
+   "q": "Is there a scholarship column in the fee schedule?",
+   "a": "Yes. Most schedules show scholarship totals lower than the standard ones, but the rules for qualifying are not stated in the text we read."
+  },
+  {
+   "q": "Is accommodation available?",
+   "a": "The fee schedules include an accommodation fee of ₦180,000, so on-campus accommodation is offered. We found no figure for bed spaces."
+  },
+  {
+   "q": "Where is the campus?",
+   "a": "Km 5, Oyo-Iseyin Road, PMB 1077, Oyo, according to its contact page."
+  },
+  {
+   "q": "When did freshers resume for 2026/2027?",
+   "a": "The freshers' notice says 25 September 2026 for freshers and 29 September 2026 for returning students."
+  }
+ ]
+}

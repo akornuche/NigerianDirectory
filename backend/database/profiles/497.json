@@ -1,0 +1,287 @@
+{
+ "id": 497,
+ "kind": "university",
+ "name": "American Open University",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "American Open University at a glance",
+   "paragraphs": [
+    "American Open University, also called A-Global, is a private university that teaches online, on campus and in a hybrid form. Its own site describes skills-based, technology-driven programmes and a model that blends online study with centres in south-west Nigeria. The Guardian reports that the National Universities Commission (NUC) licensed it on 13 August 2025 and that its Global Campus is in Ibadan, Oyo State. The university's contact page lists two addresses: the Global Campus at New Bodija, Ibadan, and a second address at Ita-iyalode, Abeokuta, Ogun State.",
+    "The Guardian's report on its first anniversary says the university had grown to 21 programmes at three levels in its first year: eight undergraduate degrees, three professional master's programmes and ten executive and professional development certificate programmes. The undergraduate degrees are in two colleges, Technology and Business, and the NUC approved the three master's programmes on 19 June 2026.",
+    "The Founder and President is Professor David Seyi Akanbi, according to the Guardian, and Dr David Seyi Akanbi in Legit.ng's report of the launch. The university's site publishes a 2026/2027 fee schedule, which the fees section summarises, and it says admission is on a rolling basis."
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: About",
+     "url": "https://aouniversity.edu.ng/about"
+    },
+    {
+     "title": "Guardian: American Open University (A-Global) marks first anniversary as a licensed private university",
+     "url": "https://guardian.ng/?p=2897525"
+    },
+    {
+     "title": "American Open University official site: Contact",
+     "url": "https://aouniversity.edu.ng/contact"
+    },
+    {
+     "title": "Legit.ng: American Open University launches in Nigeria, \"We are here to fix that\"",
+     "url": "https://www.legit.ng/education/1696348-american-open-university-launches-nigeria-fix"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The Guardian says the NUC licensed American Open University on 13 August 2025. Legit.ng reports that the university officially began operation at its Global Campus in Ibadan at an event on Monday 9 February 2026 with the theme \"Future Forward\", at which the Founder said the university had partnerships with Microsoft, Google and Cisco. The Guardian's anniversary report also dates the formal opening of the Global Campus to February 2026.",
+    "In its first year, the Guardian reports, the university took on 40 faculty members from around the world under its EDGE framework, which stands for Educate, Develop, Grow and Empower, and sponsored eight of them to obtain Cisco certification. It introduced a SKILL scholarship that assesses applicants on need, technical knowledge, innovation, leadership potential and self-directed learning, and ran a free software-development bootcamp in four cities, Ibadan, Abeokuta, Ogbomoso and Ondo Town. Three participants of the bootcamp won full B.Sc. scholarships at a pitch day on 9 May, and a fourth received a discretionary scholarship, bringing the number on full scholarships to four.",
+    "On 19 June 2026 the NUC approved the university's first postgraduate programmes, according to a letter dated that day from the NUC's Office of the Executive Secretary and signed by the Director of Academic Planning, Abubakar M. Girei. The Guardian says the approval followed a resource verification exercise by an NUC panel and allows the first master's cohort to start in 2026/2027. The anniversary report adds that the university trained 120 journalists of the Nigeria Union of Journalists in Oyo State in artificial intelligence, trained 100 senior public-service leaders with the state's Ministry of Establishments and Training, and plans a five-year strategy, EDGE Strategy 2026 to 2030.",
+    "The anniversary report says more than 220 professionals took part in its flagship training programmes and that over 1,230 applications were processed in the year. These are the university's own figures, relayed by the newspaper, and we could not verify them independently."
+   ],
+   "sources": [
+    {
+     "title": "Guardian: American Open University (A-Global) marks first anniversary as a licensed private university",
+     "url": "https://guardian.ng/?p=2897525"
+    },
+    {
+     "title": "Legit.ng: American Open University launches in Nigeria, \"We are here to fix that\"",
+     "url": "https://www.legit.ng/education/1696348-american-open-university-launches-nigeria-fix"
+    },
+    {
+     "title": "Guardian: NUC approves three AI-integrated postgraduate programmes for American Open University",
+     "url": "https://guardian.ng/?p=2885070"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Colleges and programmes",
+   "paragraphs": [
+    "The university's undergraduate page describes eight B.Sc. programmes in two colleges, the College of Technology and the College of Business, each with four programmes. The fee schedule groups Cybersecurity, Data Science, Software Engineering and Information Technology under Technology, and Entrepreneurship, Business Administration, Business Information Technology and Public Administration under Business. Each programme is described as available online, on campus or hybrid, with admission requirements of five O-level credits including English Language and Mathematics, subject credits relevant to the programme, a UTME or Direct Entry qualification where applicable, and a working device with a reliable internet connection.",
+    "The site says the College of Business programmes are accredited by the UK's Chartered Management Institute (CMI), and that this applies to those programmes and not to the university as a whole. It also says the university is licensed by the NUC. The master's programmes are the MBA, 36 credits over 12 to 15 months, and the MIT and MPA, 30 credits over 12 months, all delivered in the HyFlex model with five start terms a year."
+   ],
+   "items": [
+    {
+     "name": "College of Technology",
+     "detail": "Cybersecurity, Data Science, Software Engineering and Information Technology, according to the fee schedule's grouping."
+    },
+    {
+     "name": "College of Business",
+     "detail": "Entrepreneurship, Business Administration, Business Information Technology and Public Administration, according to the fee schedule's grouping; the programmes are accredited by the Chartered Management Institute."
+    },
+    {
+     "name": "School of Postgraduate Studies",
+     "detail": "MBA, MIT and MPA, approved by the NUC on 19 June 2026, with AI integrated across the curricula, according to the Guardian."
+    }
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: Undergraduate programmes",
+     "url": "https://aouniversity.edu.ng/academics-bsc"
+    },
+    {
+     "title": "American Open University official site: Fees and aid, 2026/2027",
+     "url": "https://aouniversity.edu.ng/fees-and-aid"
+    },
+    {
+     "title": "American Open University official site: Licensure and accreditation",
+     "url": "https://aouniversity.edu.ng/accreditation"
+    },
+    {
+     "title": "American Open University official site: Master's programmes",
+     "url": "https://aouniversity.edu.ng/academics-masters"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission",
+   "paragraphs": [
+    "The admissions page says the university admits on a rolling basis across undergraduate and postgraduate study, with no single national cycle. It says applicants awaiting examination results are not eligible, and every applicant must submit a Statement of Purpose of 500 to 750 words, pass a digital skills test and have intermediate computer skills. Applicants with limited IT skills must first complete a free preparatory course, Learning in the Digital Age.",
+    "The Guardian says the university began taking applications for 2026/2027, with requirements and procedures available from the Office of the Registrar and on the website. An applicant should check with the NUC and the Joint Admissions and Matriculation Board that the programme is approved, and ask how admission is recorded, before paying any fee."
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: Admissions",
+     "url": "https://aouniversity.edu.ng/admissions"
+    },
+    {
+     "title": "Guardian: NUC approves three AI-integrated postgraduate programmes for American Open University",
+     "url": "https://guardian.ng/?p=2885070"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees",
+   "paragraphs": [
+    "The official 2026/2027 fee schedule lists regular tuition per academic session of 2,100,000 naira for the College of Technology programmes and 1,800,000 naira for the College of Business programmes. Merit scholarships are awarded up to a stated maximum at three levels, Start and Accelerate at up to 70 percent off, Advance I at up to 60 percent and Advance II at up to 50 percent. At the maximum award the Technology tuition is 630,000, 840,000 or 1,050,000 naira, and the Business tuition is 540,000, 720,000 or 900,000 naira, for the 2026/2027 session only. The site says the actual tuition depends on the scholarship offered at admission.",
+    "International students are not eligible for scholarships and pay 1,500 US dollars per session for undergraduate programmes. Master's tuition is quoted for the whole programme: 1,200,000 naira for the MBA and 1,000,000 naira each for the MIT and MPA, or 1,750 and 1,500 US dollars for international students. An acceptance fee of 100,000 naira applies, or 150,000 naira for international students. The site says the session fee is all-inclusive and that payment can be in full, in three instalments over the first eight weeks, or monthly through a financing option. It tells students to pay only through the channels on the student invoice. Fees can change, so confirm them with the university."
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: Fees and aid, 2026/2027",
+     "url": "https://aouniversity.edu.ng/fees-and-aid"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The university says its learning is delivered online, with centres in south-west Nigeria where learners can walk in and get support in person. The student-life page describes study online, on campus and in hybrid form, project-team cohorts, rolling admission, and academic advising and technical support throughout. It does not describe hostels, sports or student societies, and we found no independent description of the campuses.",
+    "The contact page invites visitors to its campuses and study centres, listing the Global Campus at New Bodija, Ibadan, and a second address at Ita-iyalode, Abeokuta, and says the admissions team responds within one working day. The university also runs an EDGE institute for professional and certificate courses, according to its site."
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: About",
+     "url": "https://aouniversity.edu.ng/about"
+    },
+    {
+     "title": "American Open University official site: Contact",
+     "url": "https://aouniversity.edu.ng/contact"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Notable alumni",
+   "paragraphs": [
+    "The university was licensed in August 2025 and began operating its Global Campus in February 2026, so no graduating class has been reported. We found no list of alumni and name none."
+   ],
+   "items": [
+    {
+     "name": "No sourced alumni",
+     "detail": "No graduation report was found in the sources we read."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Guardian: American Open University (A-Global) marks first anniversary as a licensed private university",
+     "url": "https://guardian.ng/?p=2897525"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Leadership",
+   "paragraphs": [
+    "The Guardian and Legit.ng name the Founder and President as David Seyi Akanbi, with the title Professor in the Guardian's 2026 reports and Dr in Legit.ng's report of the launch. The university's leadership page presents a Global Advisory Council that includes academics and professionals from Nigeria, the United States and other countries, among them Senator Fatai Buhari of Oyo North, the University of Port Harcourt board chairman Dr Sally Nkem Adukwu-Bolujoko, and Professor John Ifediora, an emeritus professor of economics at the University of Wisconsin. The page, as we read it, does not name a Vice-Chancellor or Registrar.",
+    "Because we found no source that names a Vice-Chancellor, the head of the academic side is unverified. The founder's title as President appears in the Guardian's reports on the NUC approval and on the first anniversary."
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: Leadership",
+     "url": "https://aouniversity.edu.ng/leadership"
+    },
+    {
+     "title": "Guardian: NUC approves three AI-integrated postgraduate programmes for American Open University",
+     "url": "https://guardian.ng/?p=2885070"
+    },
+    {
+     "title": "Guardian: American Open University (A-Global) marks first anniversary as a licensed private university",
+     "url": "https://guardian.ng/?p=2897525"
+    },
+    {
+     "title": "Legit.ng: American Open University launches in Nigeria, \"We are here to fix that\"",
+     "url": "https://www.legit.ng/education/1696348-american-open-university-launches-nigeria-fix"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Ibadan, Abeokuta and the south-west: the local setting",
+   "paragraphs": [
+    "The Global Campus is in Ibadan, which Wikipedia describes as the capital and most populous city of Oyo State, with about 4.3 million people in its metropolitan area. At 3,080 square kilometres it is the country's largest city by land area, and at independence in 1960 it was the largest and most populous city in Nigeria. The article says the principal inhabitants are the Yoruba people, alongside communities such as the Igbo, Hausa, Edo and Ebira, and it cites UN-Habitat for ranking Ibadan among the fastest-growing cities in sub-Saharan Africa. It places the city in south-western Nigeria, 120 kilometres inland northeast of Lagos and 440 kilometres south-west of Abuja.",
+    "On its history, Wikipedia says Ibadan, from the phrase Eba-Odan, meaning by the edge of the meadow, came into existence in 1829, in a period of turmoil in Yorubaland when older cities such as Old Oyo, Ijaye and Owu disappeared and newer ones such as Abeokuta and Ibadan arose. According to local historians, Lagelu founded the city as a war camp for warriors from Oyo, Ife and Ijebu. It kept a martial character until the last decade of the nineteenth century, and between the 1860s and 1890s it became the centre of an empire extending over much of northern and eastern Yorubaland. The article describes it as a military republic, administered by four chiefs, one office being reserved for women.",
+    "The article calls Ibadan the host of the University of Ibadan, established as a college of the University of London in 1948 and made autonomous in 1962. Other institutions include the Polytechnic, Ibadan, Lead City University and the University College Hospital, the first teaching hospital in Nigeria, along with the International Institute of Tropical Agriculture, established in 1967. It says the first Western schools in the city were started in 1853 by the Reverend David Hinderer and Anna Hinderer.",
+    "On the economy, Wikipedia says Ibadan is the capital of the second-largest state economy in Nigeria after Lagos and, with its position on the railway line from Lagos to Kano, a major trading centre for cassava, cocoa, cotton, timber, rubber and palm oil. For climate, it describes a tropical wet and dry climate, with the wet season from March to October, interrupted by a lull in August, a dry season from November to February with the harmattan, and annual rainfall of about 1,230 millimetres over 123 days.",
+    "The second address is in Abeokuta, the capital of Ogun State, which Wikipedia says lies on both banks of the Ogun River near granite outcrops. Its name means under the rock, in reference to Olumo Rock. The article says the city was founded around 1830 by Egba people who came as refugees after the collapse of the Oyo Empire and settled around Olumo Rock under the leader Sodeke. It adds that the Egba defeated the army of King Gezo of Dahomey in the 1851 Battle of Abeokuta, that the British incorporated Egba lands into the colony of Nigeria in 1914, and that missionaries introduced rice and cotton in the 1850s.",
+    "The Abeokuta article's infobox gives the city's coordinates as 7°9′39″N 3°20′54″E, which helps place the second address on a map. The article on the Egba people lists the four divisions of the Egba nation as the Ake, Owu, Oke Ona and Gbagura, each with its own king, and says the British recognised the Alake as paramount ruler. It says Egbaland was where the missionary Henry Townsend lived and was the home of the first newspaper in Nigeria, Iwe Iroyin. Because the university states that its centres are in south-west Nigeria and its bootcamps ran in Ibadan, Abeokuta, Ogbomoso and Ondo Town, the region as a whole is the relevant setting."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    },
+    {
+     "title": "Wikipedia: Abeokuta",
+     "url": "https://en.wikipedia.org/wiki/Abeokuta"
+    },
+    {
+     "title": "Wikipedia: Egba people",
+     "url": "https://en.wikipedia.org/wiki/Egba_people"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's contact page gives the Global Campus address as 3 Oladosu Oladipo Close, Ashi Area, New Bodija, Ibadan, Oyo State, and the Abeokuta address as 1 Muideen Agboke Street, opposite Foodco Supermarket, Ita-iyalode, Abeokuta, Ogun State. Wikipedia says Ibadan is 120 kilometres inland from Lagos. Because most teaching is delivered online, confirm with the admissions team which sessions, residencies or examinations you must attend in person, and where, before you plan travel."
+   ],
+   "sources": [
+    {
+     "title": "American Open University official site: Contact",
+     "url": "https://aouniversity.edu.ng/contact"
+    },
+    {
+     "title": "Wikipedia: Ibadan",
+     "url": "https://en.wikipedia.org/wiki/Ibadan"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is American Open University?",
+   "a": "A private university, also called A-Global, offering online, on-campus and hybrid study. The Guardian says the NUC licensed it on 13 August 2025."
+  },
+  {
+   "q": "Where is it located?",
+   "a": "Its contact page lists a Global Campus at New Bodija, Ibadan, Oyo State, and a second address at Ita-iyalode, Abeokuta, Ogun State."
+  },
+  {
+   "q": "Who founded it?",
+   "a": "The Guardian and Legit.ng name Professor or Dr David Seyi Akanbi as Founder and President."
+  },
+  {
+   "q": "What programmes does it offer?",
+   "a": "Eight B.Sc. programmes in Technology and Business, three master's programmes (MBA, MIT, MPA) and professional certificate courses, according to its site and the Guardian."
+  },
+  {
+   "q": "When did the NUC approve the master's programmes?",
+   "a": "The Guardian reports an NUC letter dated 19 June 2026 approving the MBA, MIT and MPA, with the first cohort in 2026/2027."
+  },
+  {
+   "q": "What is the 2026/2027 undergraduate tuition?",
+   "a": "The official fee schedule lists regular tuition of 2,100,000 naira for Technology and 1,800,000 naira for Business per session, before merit scholarships."
+  },
+  {
+   "q": "Are scholarships offered?",
+   "a": "Yes. The site lists merit scholarships of up to 70, 60 or 50 percent off in 2026/2027, and the university also runs a SKILL scholarship."
+  },
+  {
+   "q": "How does admission work?",
+   "a": "The site says admission is rolling, requires a Statement of Purpose and a digital skills test, and excludes applicants still awaiting results."
+  },
+  {
+   "q": "Are the business programmes accredited?",
+   "a": "The site says the College of Business programmes are accredited by the UK's Chartered Management Institute, which applies to those programmes only."
+  },
+  {
+   "q": "What is the HyFlex model?",
+   "a": "The Guardian says it lets students study fully online, fully on campus or in a mix of both."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "We found no source naming one, so the head of the academic side is unverified. The Founder and President is David Seyi Akanbi."
+  },
+  {
+   "q": "Where is Ibadan?",
+   "a": "Ibadan is the capital of Oyo State, in south-western Nigeria, about 120 kilometres inland from Lagos, according to Wikipedia."
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": 433,
+ "kind": "university",
+ "name": "Baba-Ahmed University Kano",
+ "updated": "2026-12-11",
+ "sections": [
+  {
+   "id": "overview",
+   "title": "Baba-Ahmed University Kano at a glance",
+   "paragraphs": [
+    "Baba-Ahmed University Kano (BAUK) is a private university at Sharada Industrial Estate, Phase 1, in Kano, northern Nigeria. Its official site gives its motto as Value by Knowledge. The founder and Pro-Chancellor is Senator Yusuf Datti Baba-Ahmed, who also founded Baze University in Abuja, and the Chancellor and chairman of the Board of Trustees is His Highness Alhaji Nasir Ado Bayero. The Vice-Chancellor named in the university's own documents of 2026 is Professor Adamu Idris Tanko.",
+    "The official site lists three faculties: Science and Computing, Social and Management Sciences, and Law. The university's Academic and Examinations Regulations, second edition, which the university publishes as a PDF, lists fourteen degree programmes. A Voice of Nigeria report on the first convocation says the university then ran eleven programmes and graduated 177 students. The sections below give the figures that can be traced and say where the sources differ.",
+    "Three things are worth knowing before applying. First, the tuition figures on the official site are per semester and are stated to be under annual review. Second, the Regulations say the university has outsourced student accommodation to approved vendors, which is different from the way some of the site's wording reads, so ask what housing is available. Third, we found no NUC accreditation result for any programme and no figure for enrolment, so both are stated as unverified."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: About",
+     "url": "https://bauk.edu.ng/about.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Academics and faculties",
+     "url": "https://bauk.edu.ng/academics.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    },
+    {
+     "title": "Voice of Nigeria: Women shine as Baba-Ahmed University holds maiden convocation (undated copy)",
+     "url": "https://von.gov.ng/women-shine-as-baba-ahmed-university-holds-maiden-convocation/"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Admissions and tuition",
+     "url": "https://bauk.edu.ng/admissions.php"
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "title": "History of the university",
+   "paragraphs": [
+    "The About page sets out a timeline. It gives 2022 as the year of NUC charter and approval, described as official licensing and approval to commence academic operations, 2023 as the maiden student intake across the faculties of computing, management and social sciences, and 2024 to 2026 as a period of faculty and ERP expansion that included the launch of the Faculty of Law and the deployment of specialised technology labs. The page does not give the day of the approval, and we did not read an NUC notice, so we give only the year.",
+    "The Regulations describe the founder's reasons. They say Senator Baba-Ahmed was driven by the success he had achieved with Baze University, Abuja, and wanted to provide opportunities for improved access to university education for the growing number of qualified candidates seeking placement. They say the university is named after Baba-Ahmed, a Zaria-based Islamic scholar who enrolled his wards in Western schools, served as a councillor for two emirs on Shari'a and Islamic jurisprudence and built a family known for Islamic scholarship. Wikipedia's article on Yusuf Datti Baba-Ahmed describes him as a Nigerian politician, economist and educational investor, and says his father was a respected Islamic cleric in Zaria.",
+    "A Voice of Nigeria report, which we read without a date, says the university held its maiden convocation, graduating 177 students. According to the Vice-Chancellor's address as the report gives it, 22 earned First Class Honours, 57 Second Class Upper, 65 Second Class Lower, 32 Third Class and one a Pass. It says the university conferred its first honorary doctorate, a D.Litt. honoris causa, and that the Chancellor was represented at the event by a former Minister of Education. The home page of the university's own site carries photographs captioned as the Second Convocation, in an image folder labelled 2026, so the university appears to have held a second convocation in 2026, but we found no report giving its figures.",
+    "Other dated items on the official news page are the publication of the second edition of the student handbook on 1 September 2026, the announcement of the orientation ceremony for newly admitted students on 10 September 2026, the release of the 2026/2027 first-semester admission list on 17 September 2026 and the unveiling of an academic management suite by the ICT unit on 2 October 2026. Allschool.ng published the university's invitation to its fifth matriculation ceremony on Thursday 11 June 2026. The news page also lists a memorandum of understanding with the Kano State Government on healthcare research and a football championship win, without dates in the text we read."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: About",
+     "url": "https://bauk.edu.ng/about.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    },
+    {
+     "title": "Wikipedia: Yusuf Datti Baba-Ahmed",
+     "url": "https://en.wikipedia.org/wiki/Yusuf_Datti_Baba-Ahmed"
+    },
+    {
+     "title": "Voice of Nigeria: Women shine as Baba-Ahmed University holds maiden convocation (undated copy)",
+     "url": "https://von.gov.ng/women-shine-as-baba-ahmed-university-holds-maiden-convocation/"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: News and events",
+     "url": "https://bauk.edu.ng/news.php"
+    },
+    {
+     "title": "Allschool.ng: Baba Ahmed University matriculation ceremony date 2026 announced (10 June 2026)",
+     "url": "https://allschool.ng/baba-ahmed-university-matriculation-ceremony-date/"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Admissions and tuition",
+     "url": "https://bauk.edu.ng/admissions.php"
+    }
+   ]
+  },
+  {
+   "id": "faculties",
+   "title": "Faculties and programmes",
+   "paragraphs": [
+    "The official Academics page lists three faculties. The Regulations' schedule of degree programmes lists the same three, with durations in semesters: eight normal and twelve maximum for each B.Sc. programme and ten normal and fourteen maximum for each law programme, reduced by two semesters for students who enter at 200 level. The Regulations say the list is subject to change as Senate introduces or phases out programmes, and that the schedule takes account of the programmes the NUC approved and, for the law degree, the Council of Legal Education.",
+    "The two documents differ on law. The Academics page says the Faculty of Law offers its undergraduate legal education through a Civil Law degree programme over five sessions, while the Regulations list both a Bachelor of Law (Civil) and a Bachelor of Law (Islamic) and name departments of Public Law and Islamic Law. The Voice of Nigeria report lists eleven programmes at the time of the first convocation, and the list did not include Law or Criminology and Security Studies, so those two appear to have been added since. Confirm the current list and each programme's approval status with the university.",
+    "We found no NUC accreditation or resource-verification notice for any programme, so we state no accreditation status. The Regulations describe an academic structure of deans, heads of department and an Academic Planning directorate. The Research page names four research clusters, which are its own descriptions: artificial intelligence, cybersecurity and data science; economic governance and trade; jurisprudence and institutional reform; and sustainable energy and smart infrastructure."
+   ],
+   "items": [
+    {
+     "name": "Faculty of Science and Computing",
+     "detail": "B.Sc. Biochemistry, B.Sc. Computer Science and B.Sc. Software Engineering."
+    },
+    {
+     "name": "Faculty of Social and Management Sciences",
+     "detail": "B.Sc. Accounting, Business Administration, Criminology and Security Studies, Economics, Entrepreneurship, International Relations, Political Science, Public Administration and Sociology."
+    },
+    {
+     "name": "Faculty of Law",
+     "detail": "The website lists a Civil Law degree over ten semesters. The Regulations list Bachelor of Law (Civil) and Bachelor of Law (Islamic), each with a normal duration of ten semesters."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: Academics and faculties",
+     "url": "https://bauk.edu.ng/academics.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    },
+    {
+     "title": "Voice of Nigeria: Women shine as Baba-Ahmed University holds maiden convocation (undated copy)",
+     "url": "https://von.gov.ng/women-shine-as-baba-ahmed-university-holds-maiden-convocation/"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Research",
+     "url": "https://bauk.edu.ng/research.php"
+    }
+   ]
+  },
+  {
+   "id": "admission",
+   "title": "Admission requirements and how to apply",
+   "paragraphs": [
+    "The Admissions page says entry is through the UTME conducted by JAMB or through Direct Entry. It gives a minimum UTME score of 150, varying by programme, five credits in relevant subjects at not more than two sittings, a credit in English Language for all programmes and a credit in Mathematics for science and business programmes, and says candidates must complete the university's Post-UTME online screening. For Direct Entry it lists HND, ND or A-level qualifications with at least two passes, and the Academics page adds IJMB, JUPEB and NCE and says candidates need five O'Level credits including English and Mathematics.",
+    "The Regulations are more detailed. For 100 level, a candidate must have the UTME score the Senate sets, be at least 16 years old, and hold one of several certificates, such as WAEC, NECO, GCE O/Level, NABTEB, the Senior or Higher Islamic School Certificate or an NBAIS certificate, with credits in English Language and at least four other subjects relevant to the programme, obtained at not more than two sittings. They require a credit in Mathematics for all programmes in the Faculty of Science and Computing, which is narrower than the site's wording on business programmes, so ask which applies to your programme.",
+    "For Direct Entry at 200 level the Regulations require an application through JAMB, at least three credits at not more than two sittings including English and two relevant subjects, and one of a National Diploma at credit level or above from an accredited institution, a GCE A-level with credits in two subjects, the NCE or the IJMB certificate, and add that some programmes may require a screening examination. The Admissions page lists the application steps as creating an account on the admissions portal, uploading O'Level results, the JAMB result slip and a passport photograph, online verification and printing the provisional admission letter once approved. The university's list of successful candidates for the 2026/2027 first semester is dated 17 September 2026."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: Admissions and tuition",
+     "url": "https://bauk.edu.ng/admissions.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Academics and faculties",
+     "url": "https://bauk.edu.ng/academics.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "title": "Fees and costs",
+   "paragraphs": [
+    "The Admissions page gives tuition per semester for the 2026/2027 session: ₦912,900 for Sciences and Computing, ₦812,900 for Social and Management Sciences and ₦1,219,300 for Law (Civil Law). It adds that fees are subject to annual review and that applicants should contact the Bursary for details, and that some scholarships may be awarded to deserving applicants without saying how. It does not state the application fee or any other charges, so the total yearly cost cannot be calculated from the sources we read.",
+    "The Regulations add the conditions. They say enrolment is confirmed only on full payment of tuition, which is paid at the beginning of each semester, that tuition does not cover accommodation, feeding and living expenses, and that no student may attend lectures or sit examinations without paying the full tuition for the semester, with degrees withheld from those with outstanding debts. A replacement ID card costs ₦1,000, and academic robes for matriculation and graduation are rented, at a fee the Registry announces.",
+    "The refund policy in the Regulations applies a 20 per cent administrative charge to every refund and counts from the date of the application receipt. A written request made more than two weeks before the semester begins can recover 100 per cent less the administrative charge, a request within two weeks of commencement 50 per cent less the charge, and a request after two weeks into the semester nothing. The Regulations also list bank details, which we do not reproduce; confirm the payment account only through the university's official channels and the student portal."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: Admissions and tuition",
+     "url": "https://bauk.edu.ng/admissions.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "campus-life",
+   "title": "Campus life and facilities",
+   "paragraphs": [
+    "The Regulations say the university has outsourced student accommodation. Students may choose from approved vendors, live at home or arrange their own accommodation, vendor fees are available at the Student Affairs Division, and students make their own meal arrangements. The same document also contains a policy on halls of residence, with rules for room assignment, resident assistants and check-in at the Dean of Student Affairs' office, so the university appears to have written its rules to cover housing in more than one form. Ask the Student Affairs Division which arrangement applies in the current session.",
+    "The About page describes smart classrooms, digital libraries and e-learning platforms, 24-hour security and student welfare services, industry links for internships and laboratories for research. These are the university's own descriptions, and we found no figures for library holdings, laboratory equipment or bed spaces. The site's menu links to a campus tour page and a student life page, but both returned not-found errors when we tried them. The Regulations describe the library as headed by a University Librarian, mini-libraries in faculties and departments, a code of student conduct, student associations that must be recognised by the Student Affairs Office, and a dress code.",
+    "Student government and clubs are covered in the Regulations only as rules for recognition, finances and compliance. The university's site lists a student portal, a returning-students page and a staff portal. The university won the football championship of the MTN University Games, according to a news item on its site that is undated, and we cannot confirm the details independently."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: About",
+     "url": "https://bauk.edu.ng/about.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: News and events",
+     "url": "https://bauk.edu.ng/news.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Contact",
+     "url": "https://bauk.edu.ng/contact.php"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "title": "Alumni and notable people",
+   "paragraphs": [
+    "The first graduating class, reported by Voice of Nigeria, numbered 177, and the report says 19 of the 22 First Class graduates were women, and that two women shared the best overall CGPA of 4.97 out of 5.00. The report says some of the First Class graduates would be appointed Graduate Assistants. We found no verified list of alumni beyond that report, which carries no date.",
+    "The people below are named by the university as its leaders. They are not alumni."
+   ],
+   "items": [
+    {
+     "name": "Sen. Yusuf Datti Baba-Ahmed, Founder and Pro-Chancellor",
+     "detail": "Named as founder, Visitor and Pro-Chancellor and Chairman of the Governing Council in the Regulations. Wikipedia describes him as the founder of Baze University and a politician and economist."
+    },
+    {
+     "name": "HH Alhaji Nasir Ado Bayero, OFR, Chancellor",
+     "detail": "Named as Chancellor and chairman of the Board of Trustees in the Regulations and on the About page."
+    },
+    {
+     "name": "Professor Adamu Idris Tanko, Vice-Chancellor",
+     "detail": "Named as Vice-Chancellor and chairman of Senate in the Regulations and on the official site."
+    },
+    {
+     "name": "Dr Samuel Olu Ademilua, Registrar",
+     "detail": "Named as Registrar and Secretary to the Council, Senate and Congregation in the Regulations."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Voice of Nigeria: Women shine as Baba-Ahmed University holds maiden convocation (undated copy)",
+     "url": "https://von.gov.ng/women-shine-as-baba-ahmed-university-holds-maiden-convocation/"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vice-chancellor",
+   "title": "Vice-Chancellor and leadership",
+   "paragraphs": [
+    "The university's About page and its Regulations, approved by the Senate on 9 September 2026, name Professor Adamu Idris Tanko, PhD, FRGS, FANG, as Vice-Chancellor and chairman of Senate, and the university's invitation to its fifth matriculation of 11 June 2026 carries his name too. Those are within the last twelve months, so we give him as the current Vice-Chancellor. We found no biography of him in the sources we read, so we give no qualifications beyond the post-nominal letters the university prints.",
+    "The Regulations name the principal officers: Dr Samuel Olu Ademilua as Registrar, Alhaji Shuaibu Inuwa Mora as Bursar and Mrs Ruqayyatu Hadi Barwa as acting University Librarian (the site spells the name Ruqayyah). They name Professor Nurudeen Abu as Director of Academic Planning, Professor Ibrahim Abdullahi as acting Dean of Science and Computing, Dr Shehu Kuranga Muhammad as Dean of Social and Management Sciences and Professor Nuhu Musa Idris as acting Dean of Law. Heads of department are listed for Accounting, Business Administration and Entrepreneurship, Economics, International Relations, Political Science, Public Administration, Sociology and Security Studies, Biochemistry, Computer Science, Software Engineering, Public Law and Islamic Law.",
+    "The Board of Trustees in the Regulations has the Chancellor as chairman, with Senator Yusuf Datti Baba-Ahmed as Founder and Pro-Chancellor, and members Distinguished Senator Ibrahim Shekarau, Chief Newton Chukwukadibia Jibunoh, Hajia Afiya Bashir Dalhatu, Rev. Fr. Dr Barnabas Ishaku Sama'ila Shabayan and Alhaji Yusuf Maitama Bello. The Regulations say the Chancellor's function is largely ceremonial and that the Founder and Pro-Chancellor plays a major role in oversight of the university's business. The Regulations also name the university's website as babaahmeduniversity.edu.ng, while the live site is at bauk.edu.ng, so confirm which address is current."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: About",
+     "url": "https://bauk.edu.ng/about.php"
+    },
+    {
+     "title": "Baba-Ahmed University Kano: Academic and Examinations Regulations, second edition (2026-2030), PDF",
+     "url": "https://bauk.edu.ng/BAUK-Student-Handbook-2nd-Edition-2026.pdf"
+    },
+    {
+     "title": "Allschool.ng: Baba Ahmed University matriculation ceremony date 2026 announced (10 June 2026)",
+     "url": "https://allschool.ng/baba-ahmed-university-matriculation-ceremony-date/"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Kano: the local setting",
+   "paragraphs": [
+    "Baba-Ahmed University Kano is at Sharada Industrial Estate, Phase 1, in Kano, the capital of Kano State. The university's contact page describes Sharada as an accessible industrial and academic hub, which is the university's own description, and we found no independent source on the Sharada district itself. Wikipedia describes Kano as a city in northern Nigeria and the capital of Kano State, and as the second largest city in Nigeria after Lagos, with over four million people living within about 449 square kilometres. It places the city in the savanna south of the Sahel and calls it a major route of the trans-Saharan trade.",
+    "The article names the Hausa and Fulani as the principal inhabitants, says Kano was cosmopolitan centuries before British colonisation, with Arab, Tuareg and Kanuri settled populations, and says Hausa is a lingua franca for over 70 million speakers in the region. It says the city is one of the seven medieval Hausa kingdoms, that Islam arrived in the eleventh century or earlier through the trans-Saharan trade and that Kano became the commercial centre of northern Nigeria. It says the city was first known as Dala after the hill of that name, and that the Kano Chronicle names Bagauda as the first king in 999 and Muhammad Rumfa, who reigned from 1463 to 1499, among the rulers under whom the city's trade flourished.",
+    "The Kano Emirate article says the emirate was formed in 1805 during the Fulani jihad, when the Hausa-led sultanate was deposed, and that the emirate became a vassal of the Sokoto Caliphate. It says the powers of the emirate were steadily reduced during and after the British period, and that the emirate is preserved today as the Kano Emirate Council. The Chancellor of the university, Alhaji Nasir Ado Bayero, is named in the university's own documents, but we did not find a source in our reading that describes his role in the emirate, so we say nothing further about it.",
+    "On climate, Wikipedia gives Kano an elevation of 481 metres and a tropical savanna climate, with about 980 millimetres of rain a year, most of it from June to September. It says the city is very hot for most of the year, peaking in April, and less hot from December to February, with morning temperatures averaging between 14 and 16 degrees Celsius. On the economy, it says Kano has served since the Middle Ages as the southern end of trans-Saharan trade routes, was connected by rail in 1911, and is a centre for the production and export of hides, skins, groundnuts and cotton.",
+    "The Education section of the Kano article names Bayero University Kano as the oldest university in the city, traced to the Ahmadu Bello College set up in 1962 and a federal university from 1977. It also lists Sa'adatu Rimi University of Education, Skyline University Nigeria, founded in 2018, and Yusuf Maitama Sule University, founded in 2012, along with Kano State Polytechnic, founded in 1975, the Federal College of Education and the Aminu Kano College of Islamic Legal Studies. The same article lists the water supply from the Challawa Gorge Dam. A student arriving from outside Kano joins a large university city with several older institutions.",
+    "For visitors and new students, the sources give general facts only. The city has a hot, dry-season character and a short rainy season, so students should plan for heat from March to May. We did not find sourced figures for rents, food or local transport, so we give none. The university's own documents state that tuition does not cover accommodation or feeding, so budget separately for both and compare vendor prices through the Student Affairs Division. Check the current official travel advice for Kano State and the area before travelling, and confirm arrival arrangements with the university."
+   ],
+   "sources": [
+    {
+     "title": "Wikipedia: Kano (city)",
+     "url": "https://en.wikipedia.org/wiki/Kano_(city)"
+    },
+    {
+     "title": "Wikipedia: Kano Emirate",
+     "url": "https://en.wikipedia.org/wiki/Kano_Emirate"
+    },
+    {
+     "title": "Wikipedia: Kano State",
+     "url": "https://en.wikipedia.org/wiki/Kano_State"
+    },
+    {
+     "title": "Baba-Ahmed University Kano official site: Contact",
+     "url": "https://bauk.edu.ng/contact.php"
+    }
+   ]
+  },
+  {
+   "id": "getting-there",
+   "title": "Getting there",
+   "paragraphs": [
+    "The university's address is No. 306, Sharada Industrial Estate, Phase 1, Sharada, Kano. Wikipedia says the Mallam Aminu Kano International Airport lies near the city, and lists Egypt Air, Ethiopian Airlines, Saudia and Qatar Airways among the international airlines serving it for passenger and cargo trips. It says Kano has a railway station with trains to Lagos routed through Kaduna, and that the line from Kano to Lagos was rehabilitated by 2013.",
+    "We found no published directions from the airport, the station or the city centre to the Sharada campus, and no fares or journey times, so we give none. The Wikipedia transport details may be out of date, so check current flights and rail services before booking. Confirm the route, the arrival arrangements and the date of any visit with the admissions office before you travel."
+   ],
+   "sources": [
+    {
+     "title": "Baba-Ahmed University Kano official site: Contact",
+     "url": "https://bauk.edu.ng/contact.php"
+    },
+    {
+     "title": "Wikipedia: Kano (city)",
+     "url": "https://en.wikipedia.org/wiki/Kano_(city)"
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is Baba-Ahmed University Kano?",
+   "a": "A private university at Sharada Industrial Estate, Kano, founded by Senator Yusuf Datti Baba-Ahmed, who also founded Baze University in Abuja."
+  },
+  {
+   "q": "Who is the Vice-Chancellor?",
+   "a": "Professor Adamu Idris Tanko, named in the university's About page and its 2026 Academic and Examinations Regulations."
+  },
+  {
+   "q": "Who is the Chancellor?",
+   "a": "His Highness Alhaji Nasir Ado Bayero, OFR, who chairs the Board of Trustees, according to the university."
+  },
+  {
+   "q": "What faculties does it have?",
+   "a": "Science and Computing, Social and Management Sciences, and Law."
+  },
+  {
+   "q": "How many programmes are there?",
+   "a": "The 2026 Regulations list fourteen degree programmes. A report on the first convocation said eleven were running then."
+  },
+  {
+   "q": "Is the law degree Civil Law only?",
+   "a": "The website mentions Civil Law only, but the Regulations list both Bachelor of Law (Civil) and Bachelor of Law (Islamic)."
+  },
+  {
+   "q": "What JAMB score is required?",
+   "a": "The Admissions page gives a minimum UTME score of 150, varying by programme, plus the Post-UTME online screening."
+  },
+  {
+   "q": "How much is tuition for 2026/2027?",
+   "a": "Per semester: ₦912,900 for Sciences and Computing, ₦812,900 for Social and Management Sciences and ₦1,219,300 for Law."
+  },
+  {
+   "q": "Does tuition include accommodation?",
+   "a": "No. The Regulations say tuition does not cover accommodation, feeding or other living costs."
+  },
+  {
+   "q": "Is hostel accommodation provided?",
+   "a": "The Regulations say student accommodation is outsourced to approved vendors, and that students may also live at home."
+  },
+  {
+   "q": "Can fees be refunded?",
+   "a": "The Regulations allow refunds less a 20 per cent charge: 100 per cent before two weeks to the semester, 50 per cent within two weeks, none afterwards."
+  },
+  {
+   "q": "How many students graduated at the first convocation?",
+   "a": "A Voice of Nigeria report says 177, including 22 with First Class Honours."
+  },
+  {
+   "q": "Where is Sharada?",
+   "a": "The university gives its address as No. 306, Sharada Industrial Estate, Phase 1, Kano."
+  }
+ ]
+}
