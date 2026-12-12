@@ -1,0 +1,114 @@
+{
+ "taken": "2026-12-12",
+ "note": "values before the batch 11 row changes (owner-approved)",
+ "rows": [
+  {
+   "id": 366,
+   "name": "Admiralty University",
+   "slug": "admiralty-university",
+   "website": "https://adun.edu.ng",
+   "principal_name": "Prof. Dili Ofuokwu",
+   "meta_title": "Admiralty University: Federal University in Delta",
+   "meta_description": "Admiralty University is a federal university in Ibusa, Delta, founded in 2023. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 368,
+   "name": "African Aviation and Aerospace University",
+   "slug": "african-aviation-and-aerospace-university",
+   "website": "https://aaau.edu.ng",
+   "principal_name": "Prof. Tilmann Gabriel (Ag.)",
+   "meta_title": "African Aviation and Aerospace University, FCT",
+   "meta_description": "African Aviation and Aerospace University: federal university in Abuja, FCT, founded in 2023. History, location and admission."
+  },
+  {
+   "id": 424,
+   "name": "Ahman Pategi University",
+   "slug": "ahman-pategi-university",
+   "website": null,
+   "principal_name": "Prof. Adebola Mahfouz Adedimeji",
+   "meta_title": "Ahman Pategi University: Private University in Kwara",
+   "meta_description": "Ahman Pategi University is a private university in Pategi, Kwara, founded in 2021. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 427,
+   "name": "Anan University",
+   "slug": "anan-university",
+   "website": "https://ananuniversity.edu.ng",
+   "principal_name": "Prof. Inuwa Musa-Fodio",
+   "meta_title": "Anan University: Private University in Plateau",
+   "meta_description": "Anan University is a private university in Kwall, Plateau, founded in 2021. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 433,
+   "name": "Baba Ahmed University",
+   "slug": "baba-ahmed-university",
+   "website": "https://bauk.edu.ng",
+   "principal_name": "Prof. Adamu Idris Tanko",
+   "meta_title": "Baba Ahmed University: Private University in Kano",
+   "meta_description": "Baba Ahmed University is a private university in Kano, founded in 2022. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 447,
+   "name": "Amadeus University",
+   "slug": "amadeus-university",
+   "website": "https://amadeus.edu.ng",
+   "principal_name": null,
+   "meta_title": "Amadeus University: Private University in Abia",
+   "meta_description": "Amadeus University is a private university in Amizi, Abia, founded in 2023. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 449,
+   "name": "Azman University",
+   "slug": "azman-university",
+   "website": null,
+   "principal_name": "Prof. Fatima Batul Mukhtar",
+   "meta_title": "Azman University: Private University in Kano",
+   "meta_description": "Azman University is a private university in Kano, founded in 2023. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 470,
+   "name": "Al-Muhibbah Open University",
+   "slug": "al-muhibbah-open-university",
+   "website": null,
+   "principal_name": "Prof. Muhtar Hanif Alhassan",
+   "meta_title": "Al-Muhibbah Open University: Private University in FCT",
+   "meta_description": "Al-Muhibbah Open University is a private university in Abuja, FCT, founded in 2023. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 482,
+   "name": "Abdulrasaq Abubakar Toyin University",
+   "slug": "abdulrasaq-abubakar-toyin-university",
+   "website": null,
+   "principal_name": null,
+   "meta_title": "Abdulrasaq Abubakar Toyin University, Kwara",
+   "meta_description": "Abdulrasaq Abubakar Toyin University: private university in Ganmo, Kwara, founded in 2025. History, location and admission."
+  },
+  {
+   "id": 495,
+   "name": "Azione Verde University",
+   "slug": "azione-verde-university",
+   "website": "https://azioneverdeuniversity.edu.ng",
+   "principal_name": null,
+   "meta_title": "Azione Verde University: Private University in Imo",
+   "meta_description": "Azione Verde University is a private university in Amaigbo, Imo, founded in 2025. History, location, programmes and how admission works, with sources."
+  },
+  {
+   "id": 521,
+   "name": "Abdulsalam Abubakar University of Agriculture and Climate Action",
+   "slug": "abdulsalam-abubakar-university-of-agriculture-and-climate-action",
+   "website": null,
+   "principal_name": null,
+   "meta_title": "Abdulsalam Abubakar University of Agriculture and Climate Ac",
+   "meta_description": "Abdulsalam Abubakar University of Agriculture and Climate Action: state university in Mokwa, Niger, founded in 2025. History, location and admission."
+  },
+  {
+   "id": 530,
+   "name": "Abdulfattah Durojaiye University",
+   "slug": "abdulfattah-durojaiye-university",
+   "website": null,
+   "principal_name": null,
+   "meta_title": "Abdulfattah Durojaiye University: Private University in Ogun",
+   "meta_description": "Abdulfattah Durojaiye University: private university in Abeokuta, Ogun, founded in 2026. History, location and admission."
+  }
+ ]
+}
