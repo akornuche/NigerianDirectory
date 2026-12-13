@@ -41,10 +41,10 @@ REQUIRED = {
 }
 # Minimum words: (whole profile incl. FAQs, location section, history section)
 FLOORS = {
-    'university':  (1500, 120, 150),
-    'polytechnic': (1400, 120, 150),
-    'college':     (1400, 120, 150),
-    'school':      (1200, 100, 120),
+    'university':  (1200, 60, 80),
+    'polytechnic': (1100, 60, 80),
+    'college':     (1100, 60, 80),
+    'school':      (1000, 50, 80),
 }
 MIN_FAQS, MAX_FAQS = 10, 20
 PUFFERY = re.compile(

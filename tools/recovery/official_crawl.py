@@ -31,7 +31,8 @@ out, key, base = sys.argv[1], sys.argv[2], sys.argv[3].rstrip('/')
 maxp = int(sys.argv[4]) if len(sys.argv) > 4 else 14
 host = urllib.parse.urlparse(base).hostname.replace('www.', '')
 d = os.path.join(out, key); os.makedirs(d, exist_ok=True)
-seen, queue, n = set(), [base + '/'], 0
+PROBES = ['history', 'about', 'about-us', 'about-us/history', 'our-history', 'brief-history', 'contact', 'contact-us', 'vice-chancellor', 'the-vice-chancellor', 'administration', 'management', 'principal-officers', 'university-management', 'library', 'accommodation', 'hostels', 'student-life', 'fees', 'faculties', 'schools', 'colleges', 'academics', 'admissions', 'location', 'governing-council']
+seen, queue, n = set(), [base + '/'] + [f'{base}/{x}' for x in PROBES], 0
 while queue and n < maxp:
     u = queue.pop(0)
     if u in seen: continue

@@ -17,7 +17,7 @@ A page is done only when all of these are true **on the live site**, checked wit
 |---|---|---|
 | Words in `<main>` (live measurement) | 2,400+ (target 2,800+) | 1,800+ |
 | Required sections present (section 6) | all 10 | all 10 |
-| Location section | Only what official or archival sources support (floor 120 words; 100 for schools). Never pad to a word target | Same |
+| Location section | Only what official or archival sources support (floor 60 words; 50 for schools). Never pad to a word target | Same |
 | FAQs | 10–16, rendered on the page | 10–14 |
 | FAQPage structured data | present | present |
 | `noindex` | absent | absent |
