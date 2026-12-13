@@ -17,11 +17,16 @@ if (!KEY) {
   process.exit(1);
 }
 
+async function locs(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  return [...(await res.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+}
+
+// /sitemap.xml is a sitemap index; read each child it lists.
 async function sitemapUrls() {
-  const res = await fetch(`${SITE}/sitemap.xml`);
-  if (!res.ok) throw new Error(`sitemap: HTTP ${res.status}`);
-  const xml = await res.text();
-  return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
+  const children = await locs(`${SITE}/sitemap.xml`);
+  return (await Promise.all(children.map(locs))).flat();
 }
 
 const keyFile = await fetch(`${SITE}/indexnow-key.txt`).then((r) => (r.ok ? r.text() : ''));

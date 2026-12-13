@@ -8,8 +8,23 @@ they cannot prove a fact is true (the fact-check pass does that), but they
 stop the failures we actually hit: missing sections, sections without
 sources, too few FAQs, thin location history, puffery and placeholders.
 """
-import json, re, sys
+import json, os, re, sys
 from datetime import date
+
+# Public pages must not name or cite Wikipedia/Wikidata (owner decision, 13 Dec 2026):
+# facts are verified against official sources (institution, NUC, JAMB, official notices,
+# credible news archives) and written in our own voice. Wikipedia is a research lead only.
+# Profiles loaded before this rule are listed in the baseline file and only WARN until
+# they are re-verified and cleaned; every other profile must be clean.
+WIKI = re.compile(r"wikipedia|wikidata", re.I)
+BASELINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..',
+                        'documents', 'recovery', 'wikipedia_baseline.txt')
+
+def wikipedia_baseline():
+    try:
+        return {l.strip() for l in open(BASELINE) if l.strip() and not l.startswith('#')}
+    except OSError:
+        return set()
 
 # Section ids each kind of page must have, in reading order. Keep in step with
 # the section tables in documents/CONTENT_PLAYBOOK.md and the templates in
@@ -133,6 +148,20 @@ def check(path):
         total += words(q) + words(a)
     if total < floor_total:
         errors.append(f'{total} words in total; minimum {floor_total} for a {kind} (target 2,500+)')
+    public = []
+    for sec in d.get('sections', []):
+        public += sec.get('paragraphs', [])
+        for it in sec.get('items', []):
+            public += [it.get('name', ''), it.get('detail', '')]
+        for src in sec.get('sources', []):
+            public += [src.get('title', ''), src.get('url', '')]
+    for f in d.get('faqs', []):
+        public += [f.get('q', ''), f.get('a', '')]
+    hits = sum(len(WIKI.findall(t or '')) for t in public)
+    if hits:
+        msg = (f'{hits} mention(s) of Wikipedia/Wikidata in public text or source links: verify against '
+               'official sources, rewrite in our own words, drop what cannot be verified')
+        (warns if str(d.get('id')) in wikipedia_baseline() else errors).append(msg)
     return errors, warns
 
 

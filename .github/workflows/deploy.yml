@@ -40,5 +40,9 @@ jobs:
           check "https://nigeriandirectory-api.vercel.app/api/news/months?limit=1" "months" || status=1
           check "https://www.nigeriandirectory.com.ng/" "Nigerian Directory" || status=1
           check "https://www.nigeriandirectory.com.ng/news/" "News" || status=1
-          check "https://www.nigeriandirectory.com.ng/sitemap.xml" "<urlset" || status=1
+          check "https://www.nigeriandirectory.com.ng/sitemap.xml" "<sitemapindex" || status=1
+          check "https://www.nigeriandirectory.com.ng/sitemap-pages.xml" "<urlset" || status=1
+          check "https://www.nigeriandirectory.com.ng/sitemap-universities.xml" "<urlset" || status=1
+          check "https://www.nigeriandirectory.com.ng/sitemap-schools.xml" "<urlset" || status=1
+          check "https://www.nigeriandirectory.com.ng/sitemap-news.xml" "<urlset" || status=1
           exit $status

@@ -4,7 +4,7 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 
 | Guide § | Requirement | Status | Notes |
 |---|---|---|---|
-| 3.1 | DB backup, verified restorable to staging | PARTIAL | JSON export done, counts match. Neon branch `pre-recovery-2026-12-13` (br-frosty-paper-arv6hj02) created from main on 13 Dec as a restorable snapshot. Restore test to a staging branch still to do. |
+| 3.1 | DB backup, verified restorable to staging | DONE | JSON export (counts match) and Neon branch `pre-recovery-2026-12-13` (br-frosty-paper-arv6hj02). Restore test passed: staging branch `staging-recovery-2026-12-13` (br-frosty-recipe-arh74013) made from the snapshot; all 14 tables match the manifest row counts. |
 | 3.1 | Code/config backup, release tag, staging env | PARTIAL | Bundle + local tag (main d0694cf). Tag not pushed. Staging = Vercel preview + Neon branch (blocked). |
 | 3.1 | Who approves deploy/rollback | TODO | Owner to name. |
 | 3.2 | GSC page-indexing exports (448/173/all statuses) | BLOCKED | UI-only. Owner must export. |
@@ -31,10 +31,10 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 | 9.4 | 1 duplicate | BLOCKED | Need GSC list. |
 | 9.5 | URL normalisation | PARTIAL | See 5.4. |
 | 10.1 | Sitemap rules incl. truthful lastmod | DONE (pending deploy) | State/landing pages now use the newest record updated_at; profiles use updated_at. |
-| 10.2 | Sitemap structure/index | PARTIAL | Existing sitemap.xml + ai-sitemap.xml are valid; guide says keep valid naming. /sitemap_index.xml 404 (the guide's example, not needed). |
+| 10.2 | Sitemap structure/index | DONE (pending deploy) | `/sitemap.xml` becomes a sitemap index (kept URL, so one submission) with `sitemap-pages.xml` (74), `sitemap-universities.xml` (239), `sitemap-schools.xml` (110), `sitemap-news.xml` (105) = 528, identical to the current single file. CI checks, IndexNow, audit script and smoke test updated. ai-sitemap.xml now has record-based lastmod; stop submitting it to Google at submission time (owner agreed). |
 | 10.3-10.4 | robots.txt and route-class policy | PARTIAL | Matches except news/state decisions. |
 | 11.1-11.4 | Mobile parity, performance, structured data, metadata | PARTIAL | JSON-LD uses CollegeOrUniversity/School; no Review/AggregateRating seen. Check H1/title uniqueness and visible-match. |
-| 12 | QA checklist and smoke tests | PARTIAL | `tools/recovery/smoke.mjs` built (status, hops, canonical, noindex, taxonomy, 404). On current production it FAILS the taxonomy check (9 of 12 links on the Abia schools page redirect), confirming the bug; it should pass after deploy. |
+| 12 | QA checklist and smoke tests | DONE for 12.2 (PR #42 deployed 13 Dec; smoke test passes on production, school pages link only schools). 12.1 checklist items still open. |  `tools/recovery/smoke.mjs` built (status, hops, canonical, noindex, taxonomy, 404). On current production it FAILS the taxonomy check (9 of 12 links on the Abia schools page redirect), confirming the bug; it should pass after deploy. |
 | 13 | Weekly report format | TODO | Script from GSC API + inspection. |
 | 14.6 | Deploy sequence, single sitemap submission | TODO | PR, CI, deploy, smoke, resubmit once. No bulk requests. |
 
@@ -45,3 +45,7 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 
 ## Note on main (13 Dec)
 The owner pushed `5a1b8c5` to main after PR #41 (sitemap now lists state pages only where indexable listings exist: 27 school and 37 university state pages; sitemap.xml 526 URLs; AI sitemap errors now return 500). Merged into this branch cleanly; type-check clean. Production deployment `dpl_BmTEamSLTeyrM4yoNJRFGqxBiLM2` is that commit.
+
+## 13 Dec: post-deploy results (PR #42, commit f93acae)
+- Smoke test passes on production once the 5-minute caches expired (Abia 12 -> 3 links, none redirecting).
+- Rendered-HTML sample (37 sitemap pages): unique titles and H1s, exactly one H1, meta descriptions present, JSON-LD valid, no Review/AggregateRating, server-rendered content present. Weak spot: some state pages are thin (about 140-200 words, e.g. Bauchi and Gombe universities) - guide 7.4 says index state pages selectively.

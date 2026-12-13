@@ -1,0 +1,220 @@
+id,name,units,words,words_in_8gram_matches,pct_matched,longest_run,units_run_8plus,units_run_12plus,units_run_20plus
+1222,Federal Government College Ilorin,47,2239,381,17.0,23,18,12,2
+201,University of Ibadan,45,2327,298,12.8,48,20,4,1
+202,University of Lagos,79,3847,574,14.9,36,37,19,2
+208,Abia State University,34,2213,237,10.7,19,17,5,0
+209,Abubakar Tafawa Balewa University,42,1933,264,13.7,17,14,4,0
+210,Achievers University,40,2322,506,21.8,20,26,11,1
+211,Adamawa State University,34,1989,220,11.1,24,13,3,1
+212,Adekunle Ajasin University,38,2028,344,17.0,21,20,8,1
+213,Adeleke University,48,2405,413,17.2,46,19,11,2
+214,African University of Science and Technology,43,2451,219,8.9,21,10,5,1
+215,Air Force Institute of Technology,39,2460,291,11.8,23,16,8,2
+216,Ajayi Crowther University,39,1913,261,13.6,25,12,5,2
+217,Akwa Ibom State University,44,2309,416,18.0,43,21,10,2
+218,Al-Hikmah University,38,2171,182,8.4,16,8,3,0
+219,Al-Qalam University,46,2576,133,5.2,17,10,2,0
+220,"Alex Ekwueme Federal University, Ndufu-Alike",40,2114,98,4.6,19,6,4,0
+221,Ambrose Alli University,55,2496,213,8.5,17,12,4,0
+222,American University of Nigeria,40,2294,238,10.4,17,11,6,0
+223,Anchor University,38,1991,197,9.9,16,12,3,0
+224,Arthur Jarvis University,41,2385,175,7.3,25,9,2,1
+225,Augustine University,48,2585,143,5.5,15,10,3,0
+226,Babcock University,40,1999,239,12.0,12,18,1,0
+227,"Sa'adu Zungur University, Gadau (formerly Bauchi State University)",36,1971,201,10.2,14,11,4,0
+228,Bayero University Kano,57,2396,276,11.5,12,19,1,0
+229,Baze University,39,2285,239,10.5,29,10,7,1
+230,Bells University of Technology,44,3012,249,8.3,17,12,5,0
+231,Benson Idahosa University,43,2466,468,19.0,16,23,13,0
+232,"Rev. Fr. Moses Orshio Adasu University, Makurdi",43,2044,230,11.3,15,20,5,0
+233,Bingham University,43,2592,423,16.3,25,24,9,3
+234,Kashim Ibrahim University,54,3097,242,7.8,25,10,5,1
+235,Bowen University,43,2275,473,20.8,56,23,7,3
+236,Caritas University,37,2080,193,9.3,23,15,3,1
+237,Chrisland University,41,2983,283,9.5,14,15,4,0
+238,Christopher University,47,2444,134,5.5,20,7,2,1
+239,Chukwuemeka Odumegwu Ojukwu University,42,1962,238,12.1,23,15,3,1
+240,Confluence University of Science and Technology,56,3112,167,5.4,16,11,3,0
+241,Covenant University Ota,38,2344,246,10.5,19,12,2,0
+242,Crawford University,33,1971,336,17.0,19,17,7,0
+243,Crescent University,34,1969,210,10.7,14,13,4,0
+245,Delta State University,41,2610,196,7.5,15,14,2,0
+246,Delta State University of Science and Technology,66,3431,512,14.9,22,28,13,4
+247,Dominican University,48,3426,126,3.7,14,10,1,0
+248,Ebonyi State University,38,2164,295,13.6,22,16,5,1
+249,Edo State University Uzairue,55,3955,307,7.8,22,16,8,1
+251,Ekiti State University,37,1979,238,12.0,22,14,8,2
+252,Eko University of Medicine and Health Sciences,55,3692,166,4.5,29,9,3,1
+253,Elizade University,42,2375,415,17.5,30,23,8,4
+254,Enugu State University of Science and Technology,44,2050,366,17.9,20,19,6,1
+255,"Evangel University, Akaeze",39,2602,135,5.2,18,8,5,0
+256,"Federal University of Agriculture, Abeokuta",37,1935,218,11.3,15,16,2,0
+258,Federal University of Petroleum Resources Effurun,44,2554,330,12.9,27,18,6,2
+259,"Federal University of Technology, Akure",39,1987,183,9.2,16,16,4,0
+260,"Federal University of Technology, Minna",38,1991,250,12.6,19,16,3,0
+261,"Federal University of Technology, Owerri",55,2651,500,18.9,47,27,15,4
+262,"Federal University, Birnin Kebbi",48,2424,273,11.3,16,17,5,0
+263,"Federal University, Dutse",40,2174,111,5.1,15,9,3,0
+264,"Federal University, Dutsin-Ma",41,2167,72,3.3,10,8,0,0
+265,"Federal University, Gashua",50,2568,217,8.5,19,15,5,0
+266,"Federal University, Gusau",47,2393,216,9.0,21,9,6,1
+267,"Federal University, Kashere",40,2176,115,5.3,13,8,1,0
+268,Federal University of Lafia,41,2149,213,9.9,18,14,6,0
+269,"Federal University, Lokoja",39,2096,80,3.8,16,6,2,0
+270,"Federal University, Otuoke",40,1932,194,10.0,20,13,4,1
+271,"Federal University, Oye-Ekiti",39,2007,210,10.5,24,13,4,2
+272,"Federal University, Wukari",39,1965,152,7.7,11,10,0,0
+273,Godfrey Okoye University,38,2338,189,8.1,19,15,5,0
+274,Gombe State University,45,2153,310,14.4,20,19,7,1
+276,Gregory University,38,2152,378,17.6,18,20,8,0
+277,Hallmark University,43,2188,147,6.7,14,10,2,0
+278,Ibrahim Badamasi Babangida University,34,2172,232,10.7,19,12,5,0
+279,Igbinedion University Okada,40,2528,256,10.1,22,12,6,2
+280,Ignatius Ajuru University of Education,45,2548,207,8.1,22,12,7,1
+281,Imo State University,37,2026,204,10.1,16,12,7,0
+282,Kaduna State University,38,1964,188,9.6,14,13,3,0
+285,"Abdullahi Fodio University of Science and Technology, Aliero",47,2666,186,7.0,17,10,3,0
+286,Kings University,61,3379,241,7.1,19,20,4,0
+288,Kwara State University,44,2484,211,8.5,17,15,2,0
+289,"Kwararafa University, Wukari",42,2516,176,7.0,19,7,5,0
+290,Ladoke Akintola University of Technology,46,2388,195,8.2,13,13,2,0
+291,Lagos State University of Education,54,2696,66,2.4,13,5,1,0
+292,Lagos State University of Science and Technology,49,2488,217,8.7,32,13,3,1
+293,Landmark University,54,3032,215,7.1,19,15,7,0
+294,Lead City University,52,3014,270,9.0,19,13,3,0
+295,Madonna University,37,2178,232,10.7,21,13,3,1
+298,McPherson University,51,3257,188,5.8,13,12,1,0
+299,Michael Okpara University of Agriculture,39,1923,278,14.5,31,19,3,2
+300,"Modibbo Adama University, Yola",48,2044,326,15.9,18,19,8,0
+301,Mountain Top University,33,1958,189,9.7,24,13,2,1
+303,Nasarawa State University,40,1896,355,18.7,35,21,10,3
+304,Niger Delta University,53,3141,246,7.8,25,15,3,1
+305,Nile University of Nigeria,43,2257,321,14.2,15,18,5,0
+306,Nnamdi Azikiwe University,42,2272,233,10.3,24,19,4,2
+307,Novena University,38,2028,163,8.0,15,12,1,0
+308,Oduduwa University,37,2115,223,10.5,19,12,4,0
+309,Olabisi Onabanjo University,49,2704,382,14.1,31,20,8,2
+311,Osun State University,46,2396,247,10.3,23,16,4,1
+312,PAMO University of Medical Sciences,31,1934,302,15.6,28,11,8,4
+313,Pan-Atlantic University,36,2042,228,11.2,26,13,4,1
+314,Paul University,35,1955,167,8.5,22,8,5,1
+316,Plateau State University,48,2523,356,14.1,19,19,9,0
+317,Precious Cornerstone University,51,3307,209,6.3,15,14,2,0
+318,Redeemer's University,38,2025,227,11.2,17,15,5,0
+319,Renaissance University,44,2479,136,5.5,13,12,3,0
+320,Rhema University,33,2061,124,6.0,16,8,3,0
+321,Ritman University,42,2795,520,18.6,31,15,9,5
+322,Salem University,43,2309,165,7.1,35,8,2,1
+325,Sokoto State University,42,2321,276,11.9,20,19,7,1
+326,Sule Lamido University,44,2287,324,14.2,22,21,9,1
+327,"Summit University, Offa",40,2468,155,6.3,14,7,2,0
+328,Tai Solarin Federal University of Education,38,2113,245,11.6,30,15,6,2
+329,Tansian University,35,2445,336,13.7,27,18,7,1
+330,Taraba State University,49,2448,198,8.1,20,12,6,1
+331,Umaru Musa Yar'Adua University,45,1976,219,11.1,20,13,4,1
+332,Yakubu Gowon University,40,2190,229,10.5,21,15,5,2
+333,"University of Africa, Toru-Orua",36,2157,247,11.5,16,15,4,0
+334,University of Benin,56,2972,269,9.1,21,18,7,1
+335,University of Calabar,49,2267,251,11.1,25,17,5,1
+337,University of Ilorin,58,2810,440,15.7,24,24,13,2
+338,University of Jos,60,2550,386,15.1,17,26,10,0
+339,University of Maiduguri,63,2746,264,9.6,22,18,6,2
+340,University of Mkar,35,2031,256,12.6,18,11,9,0
+342,University of Port Harcourt,48,2270,290,12.8,35,16,7,2
+343,University of Uyo,35,1931,155,8.0,21,11,2,1
+344,Usmanu Danfodiyo University,44,1985,152,7.7,17,12,1,0
+345,Veritas University,38,2190,182,8.3,22,12,4,2
+346,Wellspring University,40,2496,221,8.9,26,17,7,1
+347,Western Delta University,37,1983,295,14.9,26,16,6,2
+348,Yobe State University,42,2432,163,6.7,18,10,5,0
+349,"Northwest University, Kano",35,1936,183,9.5,13,10,2,0
+350,Zamfara State University,54,2419,206,8.5,24,9,6,2
+351,Ahmadu Bello University,59,2711,420,15.5,35,27,10,3
+352,National Open University of Nigeria,58,2910,256,8.8,16,20,3,0
+353,Nigeria Police Academy,44,2301,135,5.9,19,8,1,0
+354,Nigerian Defence Academy,43,2682,212,7.9,31,13,3,1
+355,Obafemi Awolowo University,49,2446,282,11.5,18,20,7,0
+356,Joseph Sarwuan Tarka University,43,2279,326,14.3,24,19,9,2
+357,Nigeria Maritime University,68,4167,194,4.7,16,13,5,0
+358,Nigerian Army University,54,2791,286,10.2,44,12,6,1
+360,"Federal University of Agriculture, Zuru",48,2314,221,9.6,21,9,6,1
+361,"Federal University of Technology, Babura",59,3339,181,5.4,19,14,4,0
+362,"Federal University of Technology, Ikot Abasi",51,2884,190,6.6,19,12,4,0
+363,"Federal University of Health Sciences, Azare",60,3012,406,13.5,21,26,11,1
+365,"David Umahi Federal University of Health Sciences, Uburu",44,2226,123,5.5,19,8,3,0
+366,Admiralty University,46,2713,169,6.2,22,10,3,1
+367,Federal University of Transportation,47,2612,215,8.2,31,9,3,2
+368,African Aviation and Aerospace University,44,2186,119,5.4,18,7,4,0
+373,"Federal University of Agriculture, Mubi",47,2542,160,6.3,24,11,3,1
+374,"Federal University of Education, Zaria",60,3187,171,5.4,18,12,4,0
+375,Alvan Ikoku Federal University of Education,52,2736,223,8.2,23,10,5,2
+376,Yusuf Maitama Sule Federal University of Education,59,3042,295,9.7,23,19,3,2
+377,Adeyemi Federal University of Education,46,2484,266,10.7,21,14,5,1
+384,"Federal University of Applied Sciences, Kachia",63,3538,337,9.5,39,21,6,1
+386,Federal University of Technology and Environmental Sciences,58,3110,378,12.2,19,25,13,0
+388,"Federal University of Health Sciences and Technology, Tsafe",56,2876,411,14.3,21,21,6,1
+390,"Federal University of Science and Technology, Epe",61,2982,586,19.7,36,27,13,3
+392,Joseph Ayo Babalola University,43,2415,106,4.4,11,9,0,0
+393,Caleb University,42,2467,324,13.1,22,21,8,2
+394,Fountain University,37,2059,227,11.0,13,17,2,0
+395,Obong University,46,3118,157,5.0,25,9,2,1
+396,Wesley University,40,2360,211,8.9,18,11,3,0
+397,Afe Babalola University,44,1989,160,8.0,18,12,4,0
+398,Glorious Vision University,48,2806,168,6.0,16,12,4,0
+399,Southwestern University,44,2330,189,8.1,18,11,4,0
+400,Edwin Clark University,58,3278,199,6.1,22,14,4,1
+401,Hezekiah University,55,3043,159,5.2,23,12,5,1
+402,Michael and Cecilia Ibru University,55,3021,166,5.5,14,11,2,0
+403,Kola Daisi University,52,3134,158,5.0,11,10,0,0
+404,Legacy University,47,2841,228,8.0,21,13,4,1
+405,Ojaja University,41,2471,259,10.5,54,11,5,1
+406,Coal City University,35,2087,168,8.0,19,13,3,0
+407,Clifford University,41,3010,302,10.0,20,17,6,1
+408,Spiritan University,52,3195,114,3.6,16,7,3,0
+409,Atiba University,59,3793,166,4.4,18,11,3,0
+416,Ave Maria University,34,1931,277,14.3,31,13,8,1
+417,Al-Istiqama University,43,2723,207,7.6,16,10,3,0
+424,Ahman Pategi University,37,2086,224,10.7,30,12,3,1
+427,Anan University,64,4038,105,2.6,13,7,3,0
+429,Al-Ansar University,48,2619,325,12.4,40,16,6,3
+433,Baba-Ahmed University Kano,52,3302,235,7.1,20,15,3,1
+440,Rayhaan University,57,3144,297,9.4,28,18,7,3
+441,Muhammad Kamalud-deen University,58,3070,741,24.1,44,30,13,7
+443,Aletheia University,43,2193,266,12.1,19,15,7,0
+447,Amadeus University,44,2140,131,6.1,14,10,1,0
+448,Vision University,56,3037,390,12.8,23,21,9,1
+449,Azman University,62,3676,178,4.8,23,9,4,2
+453,Gerar University of Medical Sciences,56,2661,434,16.3,27,24,13,1
+456,Amaj University,36,1987,86,4.3,19,5,1,0
+458,Wigwe University,45,2476,202,8.2,22,12,3,2
+470,Al-Muhibbah Open University,41,2251,118,5.2,13,6,2,0
+476,Al-Bayan University,37,2127,137,6.4,14,10,2,0
+478,African School of Economics,57,2700,397,14.7,22,24,12,1
+481,Minaret University,56,3108,288,9.3,13,21,5,0
+482,Abdulrasaq Abubakar Toyin University,43,2687,324,12.1,25,13,6,2
+484,Lens University,39,2423,313,12.9,49,14,6,2
+486,Tonnie Iredia University of Communication,51,2421,441,18.2,18,28,12,0
+495,Azione Verde University,48,2840,163,5.7,17,9,4,0
+497,American Open University,41,2407,190,7.9,17,8,3,0
+498,Abdulkadir Kure University,50,2424,174,7.2,17,13,2,0
+499,Abiola Ajimobi Technical University,60,3694,157,4.3,13,10,2,0
+500,Aliko Dangote University of Science and Technology,34,1971,189,9.6,17,10,2,0
+501,Bayelsa Medical University,38,2323,218,9.4,19,10,6,0
+502,Dennis Osadebay University,48,2314,134,5.8,19,10,2,0
+503,Emmanuel Alayande University of Education,41,2169,169,7.8,26,9,3,1
+504,Kingsley Ozumba Mbadiwe University,48,3042,211,6.9,23,12,2,1
+505,Prince Abubakar Audu University,40,2154,146,6.8,17,10,3,0
+506,Olusegun Agagu University of Science and Technology,41,2498,160,6.4,16,13,3,0
+507,Rivers State University,45,1869,199,10.6,15,16,2,0
+508,University of Cross River State,40,2107,204,9.7,23,11,4,1
+509,University of Delta,41,2100,206,9.8,21,9,6,1
+510,"University of Nigeria, Nsukka",51,2436,286,11.7,22,15,4,2
+511,Lagos State University,55,2999,532,17.7,42,31,12,3
+512,"University of Medical Sciences, Ondo",56,3238,177,5.5,17,9,4,0
+513,Moshood Abiola University of Science and Technology,38,2072,131,6.3,17,8,3,0
+515,"Bamidele Olumilua University of Education, Science and Technology",41,2186,84,3.8,16,7,1,0
+521,Abdulsalam Abubakar University of Agriculture and Climate Action,38,2112,139,6.6,16,7,4,0
+530,Abdulfattah Durojaiye University,44,2431,112,4.6,14,7,3,0
+532,Adeche Momoh University,40,2104,206,9.8,31,9,4,2
+73,Federal Government College Maiduguri,48,2096,346,16.5,33,20,12,2
+75,Federal Government Girls College Bauchi,48,2166,369,17.0,36,19,11,2

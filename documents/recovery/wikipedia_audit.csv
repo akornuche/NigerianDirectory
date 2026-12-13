@@ -1,0 +1,220 @@
+id,kind,name,sentences_naming_wikipedia,wikipedia_source_links,other_source_links,sections_total,sections_with_only_wikipedia_sources,wiki_only_section_ids
+259,university,"Federal University of Technology, Akure",8,11,5,10,7,history faculties fees campus-life alumni location getting-there
+337,university,University of Ilorin,4,11,7,10,7,overview history faculties campus-life alumni location getting-there
+281,university,Imo State University,37,13,4,10,6,history faculties campus-life alumni location getting-there
+274,university,Gombe State University,27,17,6,10,6,faculties fees campus-life alumni location getting-there
+271,university,"Federal University, Oye-Ekiti",24,12,5,10,6,overview faculties campus-life alumni location getting-there
+351,university,Ahmadu Bello University,11,14,7,10,6,overview faculties campus-life alumni location getting-there
+251,university,Ekiti State University,10,11,4,10,6,history faculties campus-life alumni location getting-there
+212,university,Adekunle Ajasin University,6,14,4,10,6,history faculties campus-life alumni location getting-there
+355,university,Obafemi Awolowo University,3,11,5,10,6,overview history faculties alumni location getting-there
+510,university,"University of Nigeria, Nsukka",3,16,6,10,6,overview history faculties alumni location getting-there
+282,university,Kaduna State University,30,12,6,10,5,faculties campus-life alumni location getting-there
+300,university,"Modibbo Adama University, Yola",29,12,6,10,5,faculties campus-life alumni location getting-there
+424,university,Ahman Pategi University,26,14,9,10,5,faculties fees alumni location getting-there
+256,university,"Federal University of Agriculture, Abeokuta",7,12,6,10,5,history faculties alumni location getting-there
+261,university,"Federal University of Technology, Owerri",6,12,7,10,5,history campus-life alumni location getting-there
+209,university,Abubakar Tafawa Balewa University,5,12,7,10,5,faculties fees alumni location getting-there
+332,university,Yakubu Gowon University,5,15,8,10,5,faculties fees campus-life location getting-there
+227,university,"Sa'adu Zungur University, Gadau (formerly Bauchi State University)",4,15,6,10,5,faculties campus-life alumni location getting-there
+328,university,Tai Solarin Federal University of Education,4,13,6,10,5,history fees campus-life alumni location
+344,university,Usmanu Danfodiyo University,4,13,7,10,5,faculties fees alumni location getting-there
+511,university,Lagos State University,3,13,12,10,5,overview faculties alumni location getting-there
+208,university,Abia State University,34,14,12,10,4,fees alumni location getting-there
+484,university,Lens University,31,11,12,10,4,campus-life alumni location getting-there
+396,university,Wesley University,27,12,10,10,4,fees alumni location getting-there
+356,university,Joseph Sarwuan Tarka University,24,12,12,10,4,faculties fees location getting-there
+331,university,Umaru Musa Yar'Adua University,22,12,6,10,4,faculties alumni location getting-there
+254,university,Enugu State University of Science and Technology,21,16,10,10,4,campus-life alumni location getting-there
+308,university,Oduduwa University,19,11,11,10,4,campus-life alumni location getting-there
+299,university,Michael Okpara University of Agriculture,4,14,7,10,4,campus-life alumni location getting-there
+202,university,University of Lagos,3,14,17,10,4,overview alumni location getting-there
+306,university,Nnamdi Azikiwe University,2,13,10,10,4,fees alumni location getting-there
+429,university,Al-Ansar University,34,12,14,10,3,fees alumni location
+215,university,Air Force Institute of Technology,29,11,11,10,3,history location getting-there
+217,university,Akwa Ibom State University,28,17,7,10,3,alumni location getting-there
+270,university,"Federal University, Otuoke",28,17,7,10,3,alumni location getting-there
+210,university,Achievers University,27,12,11,10,3,alumni location getting-there
+229,university,Baze University,26,11,11,10,3,alumni location getting-there
+305,university,Nile University of Nigeria,25,10,7,10,3,alumni location getting-there
+311,university,Osun State University,25,14,10,10,3,alumni location getting-there
+348,university,Yobe State University,25,12,12,10,3,alumni location getting-there
+397,university,Afe Babalola University,25,12,7,10,3,alumni location getting-there
+303,university,Nasarawa State University,23,13,7,10,3,alumni location getting-there
+239,university,Chukwuemeka Odumegwu Ojukwu University,22,13,8,10,3,history alumni location
+263,university,"Federal University, Dutse",22,12,11,10,3,alumni location getting-there
+295,university,Madonna University,21,14,13,10,3,alumni location getting-there
+316,university,Plateau State University,21,15,12,10,3,alumni location getting-there
+447,university,Amadeus University,17,10,16,10,3,fees alumni location
+267,university,"Federal University, Kashere",13,10,16,10,3,alumni location getting-there
+456,university,Amaj University,13,8,11,10,3,campus-life location getting-there
+515,university,"Bamidele Olumilua University of Education, Science and Technology",13,7,18,10,3,alumni location getting-there
+352,university,National Open University of Nigeria,11,11,16,10,3,faculties alumni location
+226,university,Babcock University,6,12,12,10,3,fees alumni location
+201,university,University of Ibadan,4,9,11,10,3,alumni location getting-there
+228,university,Bayero University Kano,4,13,8,10,3,alumni location getting-there
+260,university,"Federal University of Technology, Minna",4,13,8,10,3,alumni location getting-there
+507,university,Rivers State University,4,12,10,10,3,faculties alumni location
+290,university,Ladoke Akintola University of Technology,3,12,10,10,3,alumni location getting-there
+338,university,University of Jos,3,14,10,10,3,alumni location getting-there
+339,university,University of Maiduguri,3,13,14,10,3,alumni location getting-there
+342,university,University of Port Harcourt,3,13,14,10,3,faculties alumni location
+335,university,University of Calabar,2,10,13,10,3,alumni location getting-there
+343,university,University of Uyo,2,14,10,10,3,faculties location getting-there
+304,university,Niger Delta University,39,15,27,10,2,location getting-there
+321,university,Ritman University,37,12,14,10,2,alumni location
+262,university,"Federal University, Birnin Kebbi",33,11,14,10,2,alumni location
+219,university,Al-Qalam University,28,12,22,10,2,location getting-there
+394,university,Fountain University,28,11,11,10,2,alumni location
+213,university,Adeleke University,27,11,21,10,2,alumni location
+231,university,Benson Idahosa University,26,11,9,10,2,alumni location
+289,university,"Kwararafa University, Wukari",26,14,18,10,2,location getting-there
+312,university,PAMO University of Medical Sciences,26,11,8,10,2,location getting-there
+233,university,Bingham University,25,14,20,10,2,location getting-there
+241,university,Covenant University Ota,25,10,13,10,2,alumni location
+393,university,Caleb University,25,13,15,10,2,location getting-there
+506,university,Olusegun Agagu University of Science and Technology,25,10,16,10,2,location getting-there
+313,university,Pan-Atlantic University,24,10,10,10,2,alumni location
+235,university,Bowen University,22,14,11,10,2,alumni location
+327,university,"Summit University, Offa",22,10,18,10,2,fees location
+330,university,Taraba State University,22,15,9,10,2,alumni location
+211,university,Adamawa State University,21,10,11,10,2,alumni vice-chancellor
+216,university,Ajayi Crowther University,21,10,8,10,2,alumni location
+258,university,Federal University of Petroleum Resources Effurun,20,10,17,10,2,alumni location
+288,university,Kwara State University,20,8,16,10,2,alumni getting-there
+505,university,Prince Abubakar Audu University,20,10,10,10,2,location getting-there
+318,university,Redeemer's University,19,10,10,10,2,alumni location
+406,university,Coal City University,19,9,17,10,2,location getting-there
+329,university,Tansian University,18,9,13,10,2,alumni location
+345,university,Veritas University,18,12,14,10,2,alumni location
+346,university,Wellspring University,18,8,17,10,2,location getting-there
+509,university,University of Delta,18,9,20,10,2,alumni location
+278,university,Ibrahim Badamasi Babangida University,17,12,16,10,2,alumni getting-there
+320,university,Rhema University,15,7,15,10,2,location getting-there
+340,university,University of Mkar,15,7,10,10,2,alumni location
+508,university,University of Cross River State,15,8,15,10,2,alumni location
+242,university,Crawford University,14,13,15,10,2,alumni location
+276,university,Gregory University,12,8,14,10,2,location getting-there
+476,university,Al-Bayan University,11,7,19,10,2,location getting-there
+513,university,Moshood Abiola University of Science and Technology,11,5,16,10,2,location getting-there
+530,university,Abdulfattah Durojaiye University,10,4,13,10,2,location getting-there
+333,university,"University of Africa, Toru-Orua",9,5,20,10,2,location getting-there
+532,university,Adeche Momoh University,9,5,8,10,2,location getting-there
+221,university,Ambrose Alli University,5,12,11,10,2,alumni location
+521,university,Abdulsalam Abubakar University of Agriculture and Climate Action,5,4,19,10,2,location getting-there
+232,university,"Rev. Fr. Moses Orshio Adasu University, Makurdi",3,11,12,10,2,alumni location
+334,university,University of Benin,2,11,17,10,2,alumni location
+294,university,Lead City University,29,11,25,10,1,alumni
+309,university,Olabisi Onabanjo University,27,13,14,10,1,location
+265,university,"Federal University, Gashua",26,10,24,10,1,location
+354,university,Nigerian Defence Academy,26,11,22,10,1,alumni
+498,university,Abdulkadir Kure University,26,11,23,10,1,location
+347,university,Western Delta University,24,9,12,10,1,location
+500,university,Aliko Dangote University of Science and Technology,24,9,17,10,1,alumni
+307,university,Novena University,22,10,12,10,1,alumni
+319,university,Renaissance University,21,12,23,10,1,location
+325,university,Sokoto State University,21,10,16,10,1,location
+395,university,Obong University,21,10,22,10,1,location
+230,university,Bells University of Technology,20,10,21,10,1,location
+246,university,Delta State University of Science and Technology,20,13,23,10,1,location
+279,university,Igbinedion University Okada,20,11,16,10,1,alumni
+322,university,Salem University,20,9,18,10,1,location
+222,university,American University of Nigeria,19,8,14,10,1,location
+255,university,"Evangel University, Akaeze",19,11,24,10,1,location
+273,university,Godfrey Okoye University,19,10,12,10,1,location
+502,university,Dennis Osadebay University,19,9,27,10,1,location
+223,university,Anchor University,18,9,18,10,1,location
+349,university,"Northwest University, Kano",18,10,9,10,1,alumni
+326,university,Sule Lamido University,17,10,18,10,1,alumni
+353,university,Nigeria Police Academy,17,9,18,10,1,location
+285,university,"Abdullahi Fodio University of Science and Technology, Aliero",16,11,26,10,1,alumni
+301,university,Mountain Top University,16,10,17,10,1,alumni
+377,university,Adeyemi Federal University of Education,16,8,30,10,1,location
+268,university,Federal University of Lafia,15,11,15,10,1,alumni
+360,university,"Federal University of Agriculture, Zuru",15,9,16,10,1,location
+366,university,Admiralty University,15,7,25,10,1,location
+367,university,Federal University of Transportation,15,9,24,10,1,location
+218,university,Al-Hikmah University,14,10,17,10,1,location
+243,university,Crescent University,14,10,18,10,1,location
+501,university,Bayelsa Medical University,14,7,25,10,1,location
+224,university,Arthur Jarvis University,13,9,21,10,1,location
+237,university,Chrisland University,13,6,30,10,1,location
+253,university,Elizade University,13,8,17,10,1,location
+266,university,"Federal University, Gusau",13,9,24,10,1,location
+272,university,"Federal University, Wukari",13,9,17,10,1,alumni
+350,university,Zamfara State University,13,9,28,10,1,location
+236,university,Caritas University,12,11,16,10,1,location
+365,university,"David Umahi Federal University of Health Sciences, Uburu",12,4,26,10,1,location
+264,university,"Federal University, Dutsin-Ma",11,9,14,10,1,alumni
+269,university,"Federal University, Lokoja",11,7,17,10,1,alumni
+277,university,Hallmark University,11,7,23,10,1,location
+314,university,Paul University,11,8,24,10,1,location
+362,university,"Federal University of Technology, Ikot Abasi",10,4,28,10,1,location
+373,university,"Federal University of Agriculture, Mubi",9,7,25,10,1,location
+292,university,Lagos State University of Science and Technology,8,7,25,10,1,location
+503,university,Emmanuel Alayande University of Education,8,4,24,10,1,location
+417,university,Al-Istiqama University,7,4,27,10,1,location
+443,university,Aletheia University,7,5,26,10,1,location
+497,university,American Open University,6,4,22,10,1,location
+1222,school,Federal Government College Ilorin,5,6,21,10,1,location
+375,university,Alvan Ikoku Federal University of Education,5,3,30,10,1,location
+409,university,Atiba University,5,7,45,10,1,location
+470,university,Al-Muhibbah Open University,5,3,29,10,1,location
+482,university,Abdulrasaq Abubakar Toyin University,5,3,22,10,1,location
+75,school,Federal Government Girls College Bauchi,5,5,17,10,1,location
+245,university,Delta State University,30,12,21,10,0,
+280,university,Ignatius Ajuru University of Education,29,10,19,10,0,
+234,university,Kashim Ibrahim University,24,12,28,10,0,
+247,university,Dominican University,23,7,32,10,0,
+249,university,Edo State University Uzairue,23,14,29,10,0,
+214,university,African University of Science and Technology,22,5,23,10,0,
+240,university,Confluence University of Science and Technology,21,11,25,10,0,
+392,university,Joseph Ayo Babalola University,21,17,21,10,0,
+363,university,"Federal University of Health Sciences, Azare",20,9,30,10,0,
+407,university,Clifford University,18,11,28,10,0,
+286,university,Kings University,16,14,40,10,0,
+358,university,Nigerian Army University,16,9,24,10,0,
+404,university,Legacy University,16,9,22,10,0,
+499,university,Abiola Ajimobi Technical University,16,10,29,10,0,
+357,university,Nigeria Maritime University,15,11,49,10,0,
+504,university,Kingsley Ozumba Mbadiwe University,15,10,23,10,0,
+384,university,"Federal University of Applied Sciences, Kachia",14,8,38,10,0,
+449,university,Azman University,14,11,50,10,0,
+374,university,"Federal University of Education, Zaria",13,9,32,10,0,
+238,university,Christopher University,12,7,27,10,0,
+248,university,Ebonyi State University,12,9,18,10,0,
+293,university,Landmark University,12,7,14,10,0,
+376,university,Yusuf Maitama Sule Federal University of Education,12,10,31,10,0,
+478,university,African School of Economics,12,6,41,10,0,
+368,university,African Aviation and Aerospace University,11,8,19,10,0,
+398,university,Glorious Vision University,11,7,32,10,0,
+402,university,Michael and Cecilia Ibru University,11,11,32,10,0,
+252,university,Eko University of Medicine and Health Sciences,10,6,56,10,0,
+317,university,Precious Cornerstone University,10,6,41,10,0,
+401,university,Hezekiah University,9,9,23,10,0,
+220,university,"Alex Ekwueme Federal University, Ndufu-Alike",8,6,19,10,0,
+400,university,Edwin Clark University,8,9,36,10,0,
+408,university,Spiritan University,8,6,43,10,0,
+512,university,"University of Medical Sciences, Ondo",8,5,46,10,0,
+225,university,Augustine University,7,5,28,10,0,
+399,university,Southwestern University,7,4,19,10,0,
+403,university,Kola Daisi University,7,3,41,10,0,
+405,university,Ojaja University,7,3,30,10,0,
+427,university,Anan University,7,8,38,10,0,
+298,university,McPherson University,6,6,33,10,0,
+361,university,"Federal University of Technology, Babura",6,3,52,10,0,
+416,university,Ave Maria University,6,3,14,10,0,
+433,university,Baba-Ahmed University Kano,6,5,31,10,0,
+481,university,Minaret University,6,3,48,10,0,
+386,university,Federal University of Technology and Environmental Sciences,5,3,47,10,0,
+388,university,"Federal University of Health Sciences and Technology, Tsafe",5,5,36,10,0,
+486,university,Tonnie Iredia University of Communication,5,4,25,10,0,
+73,school,Federal Government College Maiduguri,5,5,23,10,0,
+291,university,Lagos State University of Education,4,2,27,10,0,
+390,university,"Federal University of Science and Technology, Epe",4,4,38,10,0,
+440,university,Rayhaan University,4,3,45,10,0,
+448,university,Vision University,4,5,32,10,0,
+453,university,Gerar University of Medical Sciences,4,4,40,10,0,
+458,university,Wigwe University,4,3,35,10,0,
+495,university,Azione Verde University,4,6,36,10,0,
+441,university,Muhammad Kamalud-deen University,3,3,31,10,0,

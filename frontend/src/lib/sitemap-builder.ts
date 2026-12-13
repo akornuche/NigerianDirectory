@@ -1,21 +1,35 @@
-import { MetadataRoute } from 'next';
 import { neon } from '@neondatabase/serverless';
 import { getContent } from '@/lib/content';
 import { assessContentQuality } from '@/lib/content-quality';
 import { toSlugSegment } from '@/lib/slug';
 import { stateSlugsFromIndexableListings } from '@/lib/sitemap-utils';
 
-// ISR: generate once, cache for 24 hours
-// Googlebot never triggers a cold DB query
-export const revalidate = 3600;
+export interface SitemapEntry {
+  url: string;
+  lastModified: Date;
+  changeFrequency?: 'daily' | 'weekly' | 'monthly' | 'yearly';
+  priority?: number;
+}
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
+export const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
 const SITE_UPDATED = new Date('2026-10-19');
 
 // Must match the segments the pages link to and the API resolves.
 const toSlug = (s: string) => toSlugSegment(s);
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+export interface SitemapGroups {
+  pages: SitemapEntry[];
+  universities: SitemapEntry[];
+  schools: SitemapEntry[];
+  news: SitemapEntry[];
+}
+
+/**
+ * One query set, four sitemaps grouped by content type (guide 10.1-10.2). Only
+ * indexable, canonical, 200 URLs are listed. A database error throws, so a
+ * route answers 500 (not cached) instead of publishing an empty sitemap.
+ */
+export async function buildSitemapGroups(): Promise<SitemapGroups> {
   const [schools, universities, blogPosts, newsDays] = await Promise.all([
     getSchools(),
     getUniversities(),
@@ -38,7 +52,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const latestOf = (m: Map<string, Date>) =>
     Array.from(m.values()).reduce((a, b) => (b > a ? b : a), SITE_UPDATED);
 
-  const staticPages: MetadataRoute.Sitemap = [
+  const staticPages: SitemapEntry[] = [
     { url: `${BASE_URL}/`,                       lastModified: SITE_UPDATED, changeFrequency: 'daily',   priority: 1.0 },
     { url: `${BASE_URL}/education/schools/`,      lastModified: latestOf(schoolLatest), changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${BASE_URL}/education/universities/`, lastModified: latestOf(uniLatest), changeFrequency: 'weekly',  priority: 0.9 },
@@ -81,7 +95,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   // The news digest: the archive, each month and each published day.
-  const newsPages: MetadataRoute.Sitemap = newsDays.length
+  const newsPages: SitemapEntry[] = newsDays.length
     ? [
         { url: `${BASE_URL}/news/`, lastModified: new Date(newsDays[0].updated_at), changeFrequency: 'daily', priority: 0.9 },
         ...Array.from(new Set(newsDays.map((d) => d.day.slice(0, 7)))).map((ym) => ({
@@ -97,54 +111,46 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ]
     : [];
 
-  return [
-    ...staticPages,
-    ...newsPages,       //   7
-    ...schoolStatePages,  //  37
-    ...uniStatePages,     //  37
-    ...schoolPages,       // 408
-    ...universityPages,   // 304
-    ...blogPostPages,     //   n
-    // Total: ~795+ URLs (school /blog/ pages excluded — no real content yet)
-  ];
+  return {
+    pages: [...staticPages, ...schoolStatePages, ...uniStatePages, ...blogPostPages],
+    universities: universityPages,
+    schools: schoolPages,
+    news: newsPages,
+  };
 }
 
 async function getSchools() {
-  try {
-    const sql = neon(process.env.DATABASE_URL!);
-    const rows = await sql`
-      SELECT slug, state, area, updated_at,
-             enriched_history, enriched_academics,
-             enriched_campus_info, enriched_student_life, profile
-      FROM schools
-      WHERE institution_category = 'school' AND verification_status = 'verified' ORDER BY state, name
-    `;
-    return rows.filter((r) => assessContentQuality(r).indexable).map((r) => ({
-      slug: r.slug as string,
-      state: toSlug(r.state as string),
-      area: toSlug((r.area ?? r.state) as string),
-      updated_at: r.updated_at as string,
-    }));
-  } catch { return []; }
+  const sql = neon(process.env.DATABASE_URL!);
+  const rows = await sql`
+    SELECT slug, state, area, updated_at,
+           enriched_history, enriched_academics,
+           enriched_campus_info, enriched_student_life, profile
+    FROM schools
+    WHERE institution_category = 'school' AND verification_status = 'verified' ORDER BY state, name
+  `;
+  return rows.filter((r) => assessContentQuality(r).indexable).map((r) => ({
+    slug: r.slug as string,
+    state: toSlug(r.state as string),
+    area: toSlug((r.area ?? r.state) as string),
+    updated_at: r.updated_at as string,
+  }));
 }
 
 async function getUniversities() {
-  try {
-    const sql = neon(process.env.DATABASE_URL!);
-    const rows = await sql`
-      SELECT slug, state, city, updated_at,
-             enriched_history, enriched_academics,
-             enriched_campus_info, enriched_student_life, profile
-      FROM schools
-      WHERE institution_category = 'university' AND verification_status = 'verified' ORDER BY state, name
-    `;
-    return rows.filter((r) => assessContentQuality(r).indexable).map((r) => ({
-      slug: r.slug as string,
-      state: toSlug(r.state as string),
-      city: toSlug((r.city ?? r.state) as string),
-      updated_at: r.updated_at as string,
-    }));
-  } catch { return []; }
+  const sql = neon(process.env.DATABASE_URL!);
+  const rows = await sql`
+    SELECT slug, state, city, updated_at,
+           enriched_history, enriched_academics,
+           enriched_campus_info, enriched_student_life, profile
+    FROM schools
+    WHERE institution_category = 'university' AND verification_status = 'verified' ORDER BY state, name
+  `;
+  return rows.filter((r) => assessContentQuality(r).indexable).map((r) => ({
+    slug: r.slug as string,
+    state: toSlug(r.state as string),
+    city: toSlug((r.city ?? r.state) as string),
+    updated_at: r.updated_at as string,
+  }));
 }
 
 async function getBlogPosts() {
@@ -155,12 +161,10 @@ async function getBlogPosts() {
 }
 
 async function getNewsDays() {
-  try {
-    const sql = neon(process.env.DATABASE_URL!);
-    const rows = await sql`
-      SELECT TO_CHAR(day, 'YYYY-MM-DD') AS day, updated_at
-      FROM news_days WHERE status = 'published' ORDER BY day DESC
-    `;
-    return rows.map((r) => ({ day: r.day as string, updated_at: r.updated_at as string }));
-  } catch { return []; }
+  const sql = neon(process.env.DATABASE_URL!);
+  const rows = await sql`
+    SELECT TO_CHAR(day, 'YYYY-MM-DD') AS day, updated_at
+    FROM news_days WHERE status = 'published' ORDER BY day DESC
+  `;
+  return rows.map((r) => ({ day: r.day as string, updated_at: r.updated_at as string }));
 }
