@@ -220,7 +220,7 @@
     },
     {
       "q": "Who owns Rhema University?",
-      "a": "It is a private, faith-based university. Wikipedia says it was founded by Living Word Ministries International."
+      "a": "It is a private, faith-based university. It was founded by Living Word Ministries International."
     },
     {
       "q": "Who is the Vice-Chancellor of Rhema University?",
@@ -260,7 +260,7 @@
     },
     {
       "q": "When was Abia State created?",
-      "a": "On 27 August 1991, out of Imo State, according to Wikipedia."
+      "a": "On 27 August 1991, out of Imo State."
     }
   ]
 }

@@ -217,15 +217,15 @@
   "faqs": [
     {
       "q": "Where is Oduduwa University?",
-      "a": "At Ipetumodu in Ife North Local Government Area, Osun State, near Ile-Ife, according to Wikipedia."
+      "a": "At Ipetumodu in Ife North Local Government Area, Osun State, near Ile-Ife."
     },
     {
       "q": "Is Oduduwa University private or public?",
-      "a": "It is a private university established in 2009, according to Wikipedia."
+      "a": "It is a private university established in 2009."
     },
     {
       "q": "Why is it called Oduduwa University?",
-      "a": "Wikipedia says it was named after Oduduwa, the progenitor of the Yoruba people."
+      "a": "It was named after Oduduwa, the progenitor of the Yoruba people."
     },
     {
       "q": "Who founded Oduduwa University?",
@@ -265,11 +265,11 @@
     },
     {
       "q": "Who founded Ipetumodu?",
-      "a": "Wikipedia says the warriors Obatala and Orunmila, contemporaries of Oduduwa, founded it after leaving Ile-Ife."
+      "a": "The warriors Obatala and Orunmila, contemporaries of Oduduwa, founded it after leaving Ile-Ife."
     },
     {
       "q": "What local government is Oduduwa University in?",
-      "a": "Ife North Local Government Area, whose headquarters is Ipetumodu and which was created in 1989, according to Wikipedia."
+      "a": "Ife North Local Government Area, whose headquarters is Ipetumodu and which was created in 1989."
     }
   ]
 }

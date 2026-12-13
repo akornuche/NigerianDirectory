@@ -221,7 +221,7 @@
   "faqs": [
     {
       "q": "Where is Wesley University?",
-      "a": "In Ondo City, Ondo State, according to Wikipedia."
+      "a": "In Ondo City, Ondo State."
     },
     {
       "q": "Is Wesley University private?",
@@ -229,11 +229,11 @@
     },
     {
       "q": "What was Wesley University called before?",
-      "a": "Wesley University of Science and Technology, abbreviated WUSTO, according to Wikipedia."
+      "a": "Wesley University of Science and Technology, abbreviated WUSTO."
     },
     {
       "q": "When did Wesley University start teaching?",
-      "a": "Wikipedia says it received its provisional licence in 2007 and commenced academic activities in May 2008."
+      "a": "It received its provisional licence in 2007 and commenced academic activities in May 2008."
     },
     {
       "q": "Who is the Vice-Chancellor of Wesley University?",
@@ -265,7 +265,7 @@
     },
     {
       "q": "When was Ondo State created?",
-      "a": "On 3 February 1976, from the former Western State, according to Wikipedia."
+      "a": "On 3 February 1976, from the former Western State."
     }
   ]
 }

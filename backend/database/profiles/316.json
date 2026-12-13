@@ -280,7 +280,7 @@
     },
     {
       "q": "Where is Plateau State University?",
-      "a": "At Diram village in the Bokkos Local Government Area of Plateau State, about 70 kilometres from Jos, according to Wikipedia."
+      "a": "At Diram village in the Bokkos Local Government Area of Plateau State, about 70 kilometres from Jos."
     },
     {
       "q": "Who is the Vice-Chancellor of Plateau State University?",
@@ -328,11 +328,11 @@
     },
     {
       "q": "When was Plateau State created?",
-      "a": "Wikipedia says Plateau State was created in 1976 from Benue-Plateau State, and that Nasarawa State was carved out of it in 1996."
+      "a": "Plateau State was created in 1976 from Benue-Plateau State, and Nasarawa State was carved out of it in 1996."
     },
     {
       "q": "Why is Jos called Tin City?",
-      "a": "Wikipedia says the city grew rapidly after the British discovered vast tin deposits nearby, and Jos is still often called \"Tin City\"."
+      "a": "The city grew rapidly after the British discovered vast tin deposits nearby, and Jos is still often called \"Tin City\"."
     }
   ]
 }

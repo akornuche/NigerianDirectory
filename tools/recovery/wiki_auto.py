@@ -73,7 +73,25 @@ def main(out, ids):
                         e['s'][x] = y; n += 1
                     else:
                         left += 1
-        if e['s']:
+        for f in d['faqs']:
+            if not (WIKI.search(f['a']) or REF.search(f['a'])):
+                continue
+            parts = SPLIT.split(f['a'])
+            new, ok = [], True
+            for x in parts:
+                if WIKI.search(x) or REF.search(x):
+                    y = propose(x)
+                    if not y:
+                        ok = False
+                        break
+                    new.append(y)
+                else:
+                    new.append(x)
+            if ok:
+                e.setdefault('f', {})[f['q']] = ' '.join(new); n += 1
+            else:
+                left += 1
+        if e['s'] or e.get('f'):
             edits[i] = e
     json.dump(edits, open(out, 'w'), ensure_ascii=False, indent=1)
     print(f'{n} automatic rewrites proposed, {left} sentences left for hand rewriting')

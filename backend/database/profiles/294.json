@@ -299,7 +299,7 @@
   "faqs": [
     {
       "q": "Where is Lead City University?",
-      "a": "It is in Ibadan, the capital of Oyo State in south-western Nigeria, according to Wikipedia. A faculty biography on the university's site places it at Toll Gate, Ibadan."
+      "a": "It is in Ibadan, the capital of Oyo State in south-western Nigeria. A faculty biography on the university's site places it at Toll Gate, Ibadan."
     },
     {
       "q": "Is Lead City University private or public?",
@@ -327,11 +327,11 @@
     },
     {
       "q": "Does Lead City University offer law?",
-      "a": "Wikipedia says the university is accredited by the Council of Legal Education and can send students to the Nigerian Law School. Check the current accreditation list with the university."
+      "a": "The university is accredited by the Council of Legal Education and can send students to the Nigerian Law School. Check the current accreditation list with the university."
     },
     {
       "q": "What do I need to enter?",
-      "a": "At least five credit passes including English and mathematics in WASSCE, NECO, NABTEB or equivalent, with the university as your first UTME choice, according to Wikipedia. Faculties add subject requirements, for example Physics and Chemistry for engineering."
+      "a": "At least five credit passes including English and mathematics in WASSCE, NECO, NABTEB or equivalent, with the university as your first UTME choice. Faculties add subject requirements, for example Physics and Chemistry for engineering."
     },
     {
       "q": "What is the professional certificate requirement?",
@@ -351,7 +351,7 @@
     },
     {
       "q": "How far is Ibadan from Lagos and Abuja?",
-      "a": "About 120 kilometres north-east of Lagos and 440 kilometres south-west of Abuja, according to Wikipedia."
+      "a": "About 120 kilometres north-east of Lagos and 440 kilometres south-west of Abuja."
     }
   ]
 }
