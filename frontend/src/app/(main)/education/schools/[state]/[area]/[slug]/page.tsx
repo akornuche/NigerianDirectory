@@ -22,6 +22,7 @@ import AdBanner from '@/components/ads/AdBanner';
 import PhotoCredit from '@/components/content/PhotoCredit';
 import InstitutionProfile, { faqJsonLd, type InstitutionProfileData } from '@/components/content/InstitutionProfile';
 import { assessContentQuality } from '@/lib/content-quality';
+import { publicSources } from '@/lib/public-sources';
 import { pageTitle } from '@/lib/seo';
 import { recordPath } from '@/lib/slug';
 
@@ -689,7 +690,7 @@ export default async function SchoolPage({ params }: Props) {
               )}
 
               {/* External Resources - Outbound Links for SEO */}
-              {school.content_sources && school.content_sources.length > 0 && (
+              {publicSources(school.content_sources).length > 0 && (
                 <div className="card p-6 lg:p-8">
                   <div className="flex items-center gap-3 mb-4">
                     <div className="p-2 bg-primary-100 rounded-lg">
@@ -703,7 +704,7 @@ export default async function SchoolPage({ params }: Props) {
                     Learn more about {school.name} from these trusted sources:
                   </p>
                   <ol className="space-y-3">
-                    {school.content_sources.map((source: { url: string; title?: string; name?: string; type?: string }, index: number) => {
+                    {publicSources(school.content_sources).map((source: { url: string; title?: string; name?: string; type?: string }, index: number) => {
                       // The crawler stores machine labels such as
                       // 'official_website' and 'web_search'. Rendering those
                       // raw put strings like "(web_search)" on the page.
