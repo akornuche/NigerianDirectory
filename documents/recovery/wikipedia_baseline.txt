@@ -1,13 +1,6 @@
 # Profile ids that still name or cite Wikipedia/Wikidata in public text. The validator
 # only WARNS for these; every other profile must be clean (ERROR). Remove an id once
 # its profile is re-verified against official sources and re-loaded.
-215
-216
-217
-218
-219
-220
-221
 222
 223
 224
