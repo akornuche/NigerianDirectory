@@ -9,7 +9,7 @@
       "title": "Ahmadu Bello University at a glance",
       "paragraphs": [
         "Ahmadu Bello University (ABU) is a federal public research university in Zaria, Kaduna State. It opened on 4 October 1962 as the University of Northern Nigeria and bears the name of Sir Ahmadu Bello, who in 1954 became the first Premier of Northern Nigeria. His former residence in Kaduna, Arewa House, is now a museum and research centre managed by the university. It runs two campuses in Zaria: Samaru, home to the Senate Building, most faculties and the admission of new students, and Kongo, near Zaria old city, home to the faculties of Law and Administration.",
-        "ABU is one of the biggest universities in Africa. Wikipedia describes it as having four colleges, three schools, 18 faculties, 110 academic departments, 17 centres and seven institutes, with more than 600 professors, about 3,000 academic staff, over 7,000 non-teaching staff and more than 400 postgraduate programmes. Its land area of about 7,000 hectares makes it, by Wikipedia's account, the largest university in sub-Saharan Africa by land occupied. Wikidata records 41,555 students in 2019.",
+        "ABU is one of the biggest universities in Africa. It has four colleges, three schools, 18 faculties, 110 academic departments, 17 centres and seven institutes, with more than 600 professors, about 3,000 academic staff, over 7,000 non-teaching staff and more than 400 postgraduate programmes. Its land area of about 7,000 hectares makes it, by one account, the largest university in sub-Saharan Africa by land occupied. A 2019 count gave 41,555 students.",
         "ABU's reach extends well beyond Zaria. It nurtured two other universities, Bayero University Kano and Abubakar Tafawa Balewa University, Bauchi, and about 30 colleges of education, polytechnics and schools of basic studies are affiliated to it. More than any other Nigerian university, it has drawn students from every state of the federation."
       ],
       "sources": [
@@ -51,7 +51,7 @@
       "id": "faculties",
       "title": "Faculties and programmes",
       "paragraphs": [
-        "ABU has 18 faculties, more than 100 academic departments and over 400 postgraduate programmes, reflecting its aim to become a postgraduate-centred university. Vice-chancellors normally serve one five-year, non-renewable term, with a chancellor as ceremonial head. Faculties and departments listed by Wikipedia include those below."
+        "ABU has 18 faculties, more than 100 academic departments and over 400 postgraduate programmes, reflecting its aim to become a postgraduate-centred university. Vice-chancellors normally serve one five-year, non-renewable term, with a chancellor as ceremonial head. Faculties and departments include those below."
       ],
       "items": [
         {
@@ -114,7 +114,7 @@
       "id": "admission",
       "title": "Admission requirements and cut-off marks",
       "paragraphs": [
-        "ABU's general UTME cut-off for the 2025/2026 session was 180, according to Legit.ng, and Wikipedia gives the same minimum. Candidates need at least five O'Level credits in WAEC, NECO or SSCE, including Mathematics, English Language and other subjects relevant to the course. Legit.ng adds that the JAMB result must be no more than three years old.",
+        "ABU's general UTME cut-off for the 2025/2026 session was 180, according to Legit.ng. Candidates need at least five O'Level credits in WAEC, NECO or SSCE, including Mathematics, English Language and other subjects relevant to the course. Legit.ng adds that the JAMB result must be no more than three years old.",
         "Scoring 180 only qualifies you for ABU's Post-UTME screening, which is managed through the portal at portal.abu.edu.ng, where candidates register, pay, download documents and check their screening status. Competitive courses such as Medicine, Law, Pharmacy and the engineering programmes need higher scores. ABU had not published its 2026/2027 departmental cut-off marks in any source we could verify, so check the portal before choosing a course."
       ],
       "sources": [
@@ -161,7 +161,7 @@
       "id": "alumni",
       "title": "Notable alumni",
       "paragraphs": [
-        "Few Nigerian universities have produced as many national leaders as ABU: vice-presidents, chief justices, central bank governors, inspectors-general of police, governors and ministers. Wikipedia's list of alumni includes the following."
+        "Few Nigerian universities have produced as many national leaders as ABU: vice-presidents, chief justices, central bank governors, inspectors-general of police, governors and ministers. Listed alumni include the following."
       ],
       "items": [
         {
@@ -342,7 +342,7 @@
   "faqs": [
     {
       "q": "What is the ABU Zaria cut-off mark?",
-      "a": "ABU's general UTME cut-off for 2025/2026 was 180, according to Legit.ng and Wikipedia. Competitive courses need higher scores, and admission also depends on the Post-UTME screening."
+      "a": "ABU's general UTME cut-off for 2025/2026 was 180, according to Legit.ng. Competitive courses need higher scores, and admission also depends on the Post-UTME screening."
     },
     {
       "q": "What O'Level results do I need for ABU?",
@@ -374,7 +374,7 @@
     },
     {
       "q": "Is ABU the largest university in Africa?",
-      "a": "Wikipedia describes ABU as the largest university in sub-Saharan Africa by land area, covering about 7,000 hectares."
+      "a": "ABU is described as the largest university in sub-Saharan Africa by land area, covering about 7,000 hectares."
     },
     {
       "q": "How many faculties does ABU have?",
