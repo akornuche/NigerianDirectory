@@ -74,7 +74,7 @@ export async function GET() {
        exist, so every one of those URLs returned 404. -->
   <url>
     <loc>${baseUrl}/for-ai-agents/</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -115,16 +115,19 @@ export async function GET() {
 }
 
 function stateListingUrls(schools: AiSitemapSchool[], baseUrl: string): string {
-  const today = new Date().toISOString().split('T')[0];
-  const paths = new Set<string>();
+  // A listing page changed when one of its records changed (guide 10.1).
+  const latest = new Map<string, string>();
   for (const school of schools) {
     const section = school.institution_category === 'university' ? 'universities' : 'schools';
-    if (school.state) paths.add(`/education/${section}/${toSlug(school.state)}/`);
+    if (!school.state) continue;
+    const path = `/education/${section}/${toSlug(school.state)}/`;
+    const day = new Date(school.updated_at || 0).toISOString().split('T')[0];
+    if (!latest.has(path) || day > latest.get(path)!) latest.set(path, day);
   }
-  return Array.from(paths).sort().map((path) => `
+  return Array.from(latest.keys()).sort().map((path) => `
   <url>
     <loc>${baseUrl}${path}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${latest.get(path)}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`).join('');

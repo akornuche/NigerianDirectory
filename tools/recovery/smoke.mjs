@@ -17,8 +17,16 @@ async function final(u) {
 }
 const tag = (html, re) => (html.match(re) || [])[1] || '';
 
-const sm = await (await get(`${BASE}/sitemap.xml`)).text();
-const urls = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+// /sitemap.xml is an index; read every child and report counts per file.
+const locs = async (u) => [...(await (await get(u)).text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+const children = await locs(`${BASE}/sitemap.xml`);
+const urls = [];
+for (const c of children) {
+  const l = c.endsWith('.xml') ? await locs(c) : [];
+  console.log(`sitemap    ${l.length} URLs  ${c}`);
+  urls.push(...(l.length ? l : []));
+}
+if (!children.length) { console.log('  FAIL empty sitemap index'); process.exit(1); }
 const pick = (re, n) => urls.filter((u) => re.test(u)).slice(0, n);
 const sample = [
   [BASE + '/', 'home'],

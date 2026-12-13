@@ -31,7 +31,7 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 | 9.4 | 1 duplicate | BLOCKED | Need GSC list. |
 | 9.5 | URL normalisation | PARTIAL | See 5.4. |
 | 10.1 | Sitemap rules incl. truthful lastmod | DONE (pending deploy) | State/landing pages now use the newest record updated_at; profiles use updated_at. |
-| 10.2 | Sitemap structure/index | PARTIAL | Existing sitemap.xml + ai-sitemap.xml are valid; guide says keep valid naming. /sitemap_index.xml 404 (the guide's example, not needed). |
+| 10.2 | Sitemap structure/index | DONE (pending deploy) | `/sitemap.xml` becomes a sitemap index (kept URL, so one submission) with `sitemap-pages.xml` (74), `sitemap-universities.xml` (239), `sitemap-schools.xml` (110), `sitemap-news.xml` (105) = 528, identical to the current single file. CI checks, IndexNow, audit script and smoke test updated. ai-sitemap.xml now has record-based lastmod; stop submitting it to Google at submission time (owner agreed). |
 | 10.3-10.4 | robots.txt and route-class policy | PARTIAL | Matches except news/state decisions. |
 | 11.1-11.4 | Mobile parity, performance, structured data, metadata | PARTIAL | JSON-LD uses CollegeOrUniversity/School; no Review/AggregateRating seen. Check H1/title uniqueness and visible-match. |
 | 12 | QA checklist and smoke tests | DONE for 12.2 (PR #42 deployed 13 Dec; smoke test passes on production, school pages link only schools). 12.1 checklist items still open. |  `tools/recovery/smoke.mjs` built (status, hops, canonical, noindex, taxonomy, 404). On current production it FAILS the taxonomy check (9 of 12 links on the Abia schools page redirect), confirming the bug; it should pass after deploy. |

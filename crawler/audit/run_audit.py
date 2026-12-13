@@ -102,10 +102,18 @@ def audit(records):
     return issues
 
 
+def sitemap_locs(url):
+    """URLs in a sitemap; a sitemap index is expanded into its child files."""
+    xml = urllib.request.urlopen(url, timeout=60).read().decode()
+    locs = re.findall(r'<loc>(.*?)</loc>', xml)
+    if '<sitemapindex' in xml:
+        return [u for child in locs for u in sitemap_locs(child)]
+    return locs
+
+
 def check_sitemap(url):
     issues = []
-    xml = urllib.request.urlopen(url, timeout=60).read().decode()
-    for loc in re.findall(r'<loc>(.*?)</loc>', xml):
+    for loc in sitemap_locs(url):
         if re.search(r'\s', loc):
             issues.append((None, 'sitemap', loc, '', 'malformed URL', 'contains whitespace'))
             continue
