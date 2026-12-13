@@ -130,6 +130,17 @@ python3 -I tools/content/excerpt.py "$R/wiki/Ilorin.txt" "LEAD|^History|Economy"
 
 Read excerpts, not whole articles. Each excerpt line is prefixed with its section, which makes the fact-check easy.
 
+### 5.1a Wikipedia and Wikidata are research leads, never public sources (rule from 13 Dec 2026)
+
+Public pages must not name, quote or link Wikipedia or Wikidata, and must not say that information was "reported by Wikipedia". NigerianDirectory presents independently verified entries, not a second copy of another site. So:
+
+1. Use Wikipedia only to find leads (names, dates, places, links to references). Every fact that reaches a page is confirmed against an official or primary source: the institution's own site and notices, the NUC, JAMB, official publications, or a dated report in a credible news outlet. Cite that source, not the lead.
+2. If a fact is supported only by Wikipedia/Wikidata, **leave it out**. Do not soften it with "reportedly" and do not keep it unsourced.
+3. Write in our own editorial voice. Never rearrange or lightly paraphrase a Wikipedia paragraph: Wikipedia text is licensed CC BY-SA (attribution and share-alike), so close adaptation without compliance is a licence problem as well as a quality problem. Facts are free; sentences are not.
+4. Each section ends with real sources, shown under a "References and official sources" list that links only to the specific page that supports the statement (not a homepage when a precise page exists).
+5. Alumni, enrolment and history rows below that name Wikipedia as an "acceptable" source are now **leads only**: find the institution's alumni page or a news profile, or drop the entry.
+6. `validate_profile.py` enforces this: a new profile that mentions Wikipedia or Wikidata in public text or source links fails. Profiles loaded earlier are listed in `documents/recovery/wikipedia_baseline.txt` and only warn until cleaned; remove an id from that file in the same PR that cleans the profile. `tools/recovery/wikipedia_audit.py` ranks the remaining profiles (sections whose only sources are Wikipedia need the most work).
+
 ### 5.2 Source ladder: what to trust for which fact
 
 | Fact | Best source | Acceptable | Avoid |
@@ -137,10 +148,10 @@ Read excerpts, not whole articles. Each excerpt line is prefixed with its sectio
 | Current head, appointment date | Institution's own notice; Federal Ministry of Information; NUC | Premium Times, Punch, The Guardian (NG), BusinessDay, Leadership, Daily Trust, TheCable | Blogs without a date; Wikipedia infobox (often out of date) |
 | Admission dates, cut-offs, screening fee | Institution's portal notice; JAMB | Education news sites that reproduce the notice with its date (e.g. MySchoolGist, Nigeria Startup Act); corroborate if possible | Undated "requirements" pages, prior sessions presented as current |
 | Fees | Official fee schedule or portal notice | Named news report quoting the institution | Fee "estimates" pages; anything without session/year |
-| History, founding, past heads, schools/faculties | Institution "About/History" page | Wikipedia (cite the article) | Uncited listicles |
-| Notable alumni | Wikipedia "notable alumni" list or the institution's alumni page | News profiles that state the person studied there | Names from memory |
-| Location history and geography | Wikipedia articles on the town, the kingdom/people and the state | Official state government pages | Tourism blogs |
-| Enrolment numbers | Wikidata (`P2196`, with its year); the institution's own figures | Wikipedia (say "Wikipedia reports…") | Undated claims |
+| History, founding, past heads, schools/faculties | Institution "About/History" page | NUC, official publications, dated credible news reports (Wikipedia is a lead only, see 5.1a) | Uncited listicles |
+| Notable alumni | Institution's alumni page | News profiles that state the person studied there | Names from memory |
+| Location history and geography | Official state government pages, institutional histories, dated news archives (Wikipedia articles are leads only) | Official state government pages | Tourism blogs |
+| Enrolment numbers | The institution's own figures; NUC or JAMB statistics with the year (Wikidata `P2196` is a lead only) | A dated news report quoting the institution | Undated claims |
 | Rankings | The ranking publisher's page (THE, uniRank, Webometrics) with the year | News report of the ranking | "Top university" claims with no publisher |
 
 ### 5.3 Known blocked or unreliable sources (go straight to alternatives)

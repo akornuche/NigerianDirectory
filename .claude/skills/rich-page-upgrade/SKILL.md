@@ -10,6 +10,7 @@ Read `documents/CONTENT_PLAYBOOK.md` in full before doing anything else, and fol
 ## Non-negotiables
 
 - **No assumed facts.** Every fact comes from a page fetched and read in this session, and every section lists its sources. Anything that cannot be verified (fees, hostels, alumni, the current head) is stated as unverified, never estimated.
+- **Never name or link Wikipedia or Wikidata on a public page** (playbook 5.1a): verify against official sources and write in our own voice; drop facts only Wikipedia supports. Validator-enforced.
 - **Attribute** traditions, rankings and praise. When sources conflict, give both versions or leave the detail out.
 - **Current heads of institution** need a source dated within the last 12 months.
 - **Done means measured live.** Run `tools/content/measure_pages.py` twice, a few minutes apart. Never report work as done from a merge, a load or a local build alone.
