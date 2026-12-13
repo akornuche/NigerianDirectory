@@ -17,6 +17,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 PROF = os.path.join(ROOT, 'backend', 'database', 'profiles')
 BASE = os.path.join(ROOT, 'documents', 'recovery', 'wikipedia_baseline.txt')
 WIKI = re.compile(r'wiki(pedia|data)', re.I)
+# Follow-on attributions that pointed at a Wikipedia article ("The article says...").
+REF = re.compile(r"\b(the (same )?article|its infobox|the infobox|(?<![\w,] )it says|it records|it adds|it notes|it describes|it lists|it gives|per the article)\b", re.I)
 SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-Z"\'‘“(₦0-9])')
 
 
@@ -33,12 +35,14 @@ def extract(ids):
                 for x in SPLIT.split(p):
                     if WIKI.search(x):
                         print(f'S[{s["id"]}] {x}')
+                    elif REF.search(x):
+                        print(f'R[{s["id"]}] {x}')
             for it in s.get('items', []):
                 for k in ('name', 'detail'):
                     if WIKI.search(it.get(k) or ''):
                         print(f'I[{s["id"]}] {it.get(k)}')
         for f in d['faqs']:
-            if WIKI.search(f['q'] + ' ' + f['a']):
+            if WIKI.search(f['q'] + ' ' + f['a']) or REF.search(f['a']):
                 print(f'F {f["q"]} => {f["a"]}')
 
 
