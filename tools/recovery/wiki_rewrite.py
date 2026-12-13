@@ -94,6 +94,8 @@ def apply(path):
         print(f'{i}: {status}', *(f'\n   missing: {m}' for m in missing), *(f'\n   unknown FAQ: {u[:60]}' for u in unknown))
         if status == 'clean':
             done.append(i)
+    if os.environ.get('WIKI_NO_BASELINE'):
+        return
     base = [b for b in base if b not in done]
     open(BASE, 'w').write('\n'.join(base) + '\n')
 
