@@ -31,10 +31,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getNewsDays(),
   ]);
 
+  // A listing page changed when a record on it changed, not on a fixed date.
+  const latestByState = (rows: { state: string; updated_at: string }[]) => {
+    const m = new Map<string, Date>();
+    for (const r of rows) {
+      if (!r.updated_at) continue;
+      const d = new Date(r.updated_at);
+      if (!m.has(r.state) || d > m.get(r.state)!) m.set(r.state, d);
+    }
+    return m;
+  };
+  const schoolLatest = latestByState(schools);
+  const uniLatest = latestByState(universities);
+  const latestOf = (m: Map<string, Date>) =>
+    Array.from(m.values()).reduce((a, b) => (b > a ? b : a), SITE_UPDATED);
+
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/`,                       lastModified: SITE_UPDATED, changeFrequency: 'daily',   priority: 1.0 },
-    { url: `${BASE_URL}/education/schools/`,      lastModified: SITE_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
-    { url: `${BASE_URL}/education/universities/`, lastModified: SITE_UPDATED, changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${BASE_URL}/education/schools/`,      lastModified: latestOf(schoolLatest), changeFrequency: 'weekly',  priority: 0.9 },
+    { url: `${BASE_URL}/education/universities/`, lastModified: latestOf(uniLatest), changeFrequency: 'weekly',  priority: 0.9 },
     { url: `${BASE_URL}/blog/`,                   lastModified: SITE_UPDATED, changeFrequency: 'daily',   priority: 0.8 },
     { url: `${BASE_URL}/about/`,                  lastModified: SITE_UPDATED, changeFrequency: 'monthly', priority: 0.5 },
     { url: `${BASE_URL}/contact/`,                lastModified: SITE_UPDATED, changeFrequency: 'monthly', priority: 0.5 },
@@ -44,12 +59,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const schoolStatePages = STATES.map((s) => ({
     url: `${BASE_URL}/education/schools/${s}/`,
-    lastModified: SITE_UPDATED, changeFrequency: 'weekly' as const, priority: 0.8,
+    lastModified: schoolLatest.get(s) ?? SITE_UPDATED, changeFrequency: 'weekly' as const, priority: 0.8,
   }));
 
   const uniStatePages = STATES.map((s) => ({
     url: `${BASE_URL}/education/universities/${s}/`,
-    lastModified: SITE_UPDATED, changeFrequency: 'weekly' as const, priority: 0.8,
+    lastModified: uniLatest.get(s) ?? SITE_UPDATED, changeFrequency: 'weekly' as const, priority: 0.8,
   }));
 
   const schoolPages = schools.map((s) => ({

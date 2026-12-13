@@ -19,7 +19,7 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 | 5.3 | Robots / noindex audit | PARTIAL | robots.txt reviewed (no block). Per-record gate OK. Register pages now noindex (c47c2b5). |
 | 5.4 | Canonical correctness, one host/slash/case/param policy | PARTIAL | Query variants canonicalise to the clean URL. http->https on the apex takes 2 redirects (guide: one hop; Vercel domain setting). |
 | 5.5 | SSR/crawlable anchors/mobile parity | TODO | Need rendered-HTML check of profile and state pages. |
-| 6.1 | Taxonomy: schools query excludes universities, regression tests | PARTIAL | Query fixed (c47c2b5). Regression test TODO. Universities landing query to verify. Breadcrumbs/routes already 308 universities away from /schools/. |
+| 6.1 | Taxonomy: schools query excludes universities, regression tests | DONE | Query fixed (c47c2b5); regression test added (backend publication-gate). Universities landing query to verify. Breadcrumbs/routes already 308 universities away from /schools/. |
 | 6.2 | One source for counts; claims | PARTIAL | About-page claims gone from live HTML. Counts still hard-coded in places; "36 states" vs "36 states and the FCT" mixed. |
 | 6.3-6.4 | Publication gate and content model | PARTIAL | Gate exists (content-quality.ts); verification fields exist. Not all of the guide's fields (reviewer, last_substantive_review_at). |
 | 6.5-6.7 | No empty sections; thin-page decisions | TODO | Per-record decision for the 42 + 90 noindex and 114 thin schools. |
@@ -30,11 +30,11 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 | 9.3 | 1 noindex | PARTIAL | Likely Obio Akpa (thin, deliberate). Confirm with GSC list. |
 | 9.4 | 1 duplicate | BLOCKED | Need GSC list. |
 | 9.5 | URL normalisation | PARTIAL | See 5.4. |
-| 10.1 | Sitemap rules incl. truthful lastmod | PARTIAL | All 538 URLs 200/self-canonical/indexable. Static pages use one constant lastmod; DB updated_at otherwise. |
+| 10.1 | Sitemap rules incl. truthful lastmod | DONE (pending deploy) | State/landing pages now use the newest record updated_at; profiles use updated_at. |
 | 10.2 | Sitemap structure/index | PARTIAL | Existing sitemap.xml + ai-sitemap.xml are valid; guide says keep valid naming. /sitemap_index.xml 404 (the guide's example, not needed). |
 | 10.3-10.4 | robots.txt and route-class policy | PARTIAL | Matches except news/state decisions. |
 | 11.1-11.4 | Mobile parity, performance, structured data, metadata | PARTIAL | JSON-LD uses CollegeOrUniversity/School; no Review/AggregateRating seen. Check H1/title uniqueness and visible-match. |
-| 12 | QA checklist and smoke tests | TODO | Build a script (`tools/recovery/smoke.mjs`) covering 12.2. |
+| 12 | QA checklist and smoke tests | PARTIAL | `tools/recovery/smoke.mjs` built (status, hops, canonical, noindex, taxonomy, 404). On current production it FAILS the taxonomy check (9 of 12 links on the Abia schools page redirect), confirming the bug; it should pass after deploy. |
 | 13 | Weekly report format | TODO | Script from GSC API + inspection. |
 | 14.6 | Deploy sequence, single sitemap submission | TODO | PR, CI, deploy, smoke, resubmit once. No bulk requests. |
 

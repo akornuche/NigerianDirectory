@@ -59,6 +59,18 @@ describe('public School reads filter on verification', () => {
     });
 });
 
+describe('school lists never contain universities (guide 6.1)', () => {
+    const NO_UNIVERSITY = "institution_category, 'school') <> 'university'";
+
+    test.each([
+        ['getByState', () => School.getByState('lagos')],
+        ['getFeatured', () => School.getFeatured()],
+    ])('%s excludes university records', async (_name, call) => {
+        await call();
+        expect(sqlOfCall()).toContain(NO_UNIVERSITY);
+    });
+});
+
 describe('slug aliases', () => {
     test('resolve only to a published replacement', async () => {
         database.query.mockResolvedValueOnce({ rows: [{ slug: 'new-slug' }] });
