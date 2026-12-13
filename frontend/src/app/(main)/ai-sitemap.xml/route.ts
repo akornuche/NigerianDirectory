@@ -14,11 +14,10 @@ const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirecto
 export const dynamic = 'force-dynamic';
 
 /**
- * Shape consumed from /api/ai/schools when building the sitemap.
+ * Shape used to build canonical listing URLs after content-quality filtering.
  *
- * Only the fields this route reads are declared. Everything is optional
- * except name, because the AI endpoint enriches records progressively and
- * may omit sections for institutions that have not been processed yet.
+ * The query reads the database directly so this sitemap is not limited by the
+ * AI API's result cap.
  */
 interface AiSitemapSchool {
   name: string;
@@ -41,7 +40,7 @@ export async function GET() {
     const rows = await sql`
             SELECT name, type, city, state, area, slug, updated_at, institution_category,
               enriched_history, enriched_academics,
-              enriched_campus_info, enriched_student_life
+              enriched_campus_info, enriched_student_life, profile
       FROM schools
       WHERE institution_category IN ('school', 'university')
         AND verification_status = 'verified'
@@ -50,20 +49,20 @@ export async function GET() {
     const schools: AiSitemapSchool[] = rows
       .filter((row) => assessContentQuality(row).indexable)
       .map((row) => ({
-      name: row.name as string,
-      type: row.type as string | undefined,
-      city: row.city as string | undefined,
-      state: row.state as string | undefined,
-      area: row.area as string | undefined,
-      institution_category: row.institution_category as string | undefined,
-      updated_at: row.updated_at as string | undefined,
-      seo: { url_slug: row.slug as string },
-      location: {
-        full_address: `${row.city || row.state}, ${row.state}, Nigeria`,
+        name: row.name as string,
+        type: row.type as string | undefined,
         city: row.city as string | undefined,
         state: row.state as string | undefined,
-      },
-      education: { type: row.type as string | undefined },
+        area: row.area as string | undefined,
+        institution_category: row.institution_category as string | undefined,
+        updated_at: row.updated_at as string | undefined,
+        seo: { url_slug: row.slug as string },
+        location: {
+          full_address: `${row.city || row.state}, ${row.state}, Nigeria`,
+          city: row.city as string | undefined,
+          state: row.state as string | undefined,
+        },
+        education: { type: row.type as string | undefined },
       }));
 
     // Generate AI-optimized sitemap
@@ -105,29 +104,11 @@ export async function GET() {
 
   } catch (error) {
     console.error('AI Sitemap generation error:', error);
-    
-    // Return minimal AI sitemap on error
-    const fallbackSitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>${baseUrl}/api/ai/schools</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>${baseUrl}/api/ai/context/nigeria-education</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-</urlset>`;
-
-    return new Response(fallbackSitemap, {
-      status: 200,
+    return new Response('Unable to generate AI sitemap', {
+      status: 500,
       headers: {
-        'Content-Type': 'application/xml',
-        'Cache-Control': 'public, max-age=3600' // 1 hour for error case
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'no-store',
       },
     });
   }
