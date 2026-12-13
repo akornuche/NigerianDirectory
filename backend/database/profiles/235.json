@@ -1,304 +1,291 @@
 {
- "id": 235,
- "kind": "university",
- "name": "Bowen University",
- "updated": "2026-12-03",
- "sections": [
-  {
-   "id": "overview",
-   "title": "Bowen University at a glance",
-   "paragraphs": [
-    "Bowen University is a private Baptist Christian university in Iwo, Osun State, south-western Nigeria. Wikipedia says it is affiliated with the Nigerian Baptist Convention, which the Tribune Online report of 2018 names as its proprietor, and gives its campus as urban. The university's website is bowen.edu.ng. The Federal Government approved its establishment and the National Universities Commission licensed it to operate, according to Wikipedia.",
-    "Enrolment figures differ by source and year. Wikipedia says the university had about 5,000 students in 2017, while Wikidata records 3,849 for 2019. We found no current total published by the university. Bowen's own news page reported that the university would hold its 21st convocation on Saturday 7 November 2026, \"20 years after our first\". The Vice-Chancellor is Professor Jonathan O. Babalola, named on the university's website on 1 May 2026."
-   ],
-   "sources": [
+  "id": 235,
+  "kind": "university",
+  "name": "Bowen University",
+  "updated": "2026-12-03",
+  "sections": [
     {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
+      "id": "overview",
+      "title": "Bowen University at a glance",
+      "paragraphs": [
+        "Bowen University is a Christian university in the Baptist tradition at Iwo, Osun State, in south-western Nigeria. The Nigerian Baptist Convention founded it, the Federal Government approved it on 17 July 2001 and the National Universities Commission (NUC) licensed it. Its own history page calls it the first Baptist university in Africa. The university's website is bowen.edu.ng.",
+        "Teaching is organised through colleges rather than faculties. The About page counts eight colleges, from Computing Studies and Health Sciences to Law, Liberal Studies and Postgraduate Studies, and says the university had more than 6,400 students in April 2026 and more than 1,000 academic and support staff. It describes its aim as an education that is academically demanding, morally sound and relevant to society at a cost families can manage."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: About Bowen",
+          "url": "https://bowen.edu.ng/about-us/"
+        },
+        {
+          "title": "Bowen University: History",
+          "url": "https://bowen.edu.ng/history/"
+        }
+      ]
     },
     {
-     "title": "Wikidata: Bowen University (student count)",
-     "url": "https://www.wikidata.org/wiki/Q16255327"
+      "id": "history",
+      "title": "History of the university",
+      "paragraphs": [
+        "The university takes its name from Rev. Thomas Jefferson Bowen, the American Baptist missionary. Its history page says his family opened a school at Ijaiye Orile, in present-day Oyo State, in 1854, and that the Baptist schools that grew from it prepared the ground for a university. The idea of a Baptist university for Nigeria was first proposed in 1938, a proposal was presented in 1956, and in July 1957 the Baptist Mission of Nigeria and the Nigerian Baptist Convention endorsed it.",
+        "The Federal Government approved Bowen on 17 July 2001, and the NUC issued its licence. Academic work began on 4 November 2002 with 506 pioneer students in Agriculture, Science and Science Education, and Social and Management Sciences. The NUC approved the MBBS, Anatomy and Physiology programmes in 2009, the Faculty of Humanities admitted students from 2012, and legal education was approved in December 2012. In 2019 the faculties gave way to colleges, with 54 programmes across seven colleges at that point.",
+        "Leadership has changed hands five times in the university's life. The Past Vice-Chancellors page lists Professor J. T. Okedara (2001 to 2003), Professor T. O. Olagbemiro (2003 to 2013), Professor M. A. Ojo (2013 to 2018) and Professor J. O. Ogunwole (2018 to 2023), who led what the university calls the Bowen Renaissance and merged faculties into colleges. Professor Jonathan Oyebamiji Babalola has led the university since 2023."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: History",
+          "url": "https://bowen.edu.ng/history/"
+        },
+        {
+          "title": "Bowen University: Past Vice-Chancellors",
+          "url": "https://bowen.edu.ng/past-vice-chancellors/"
+        }
+      ]
     },
     {
-     "title": "Bowen University: Staff news (tag page, 2026 stories)",
-     "url": "https://bowen.edu.ng/tag/staff/"
+      "id": "faculties",
+      "title": "Faculties and programmes",
+      "paragraphs": [
+        "Bowen's website lists its colleges as Agriculture, Engineering and Sciences; Computing Studies; Environmental Sciences; Health Sciences; Law; Liberal Studies; Management and Social Sciences; and Postgraduate Studies. The programme lists below come from the MySchoolGist 2026/2027 guide, which the university's own admission page does not repeat in full; the admission page mentions 43 undergraduate degrees. Confirm the current list with the university."
+      ],
+      "items": [
+        {
+          "name": "College of Agriculture, Engineering and Science",
+          "detail": "Biochemistry, Electrical and Electronics Engineering, Food Science and Technology, Industrial Chemistry, Mathematics, Mechatronics Engineering, Microbiology, Physics, Pure and Applied Biology and Statistics."
+        },
+        {
+          "name": "College of Computing and Communication Studies",
+          "detail": "Communication Arts, Computer Science, Cyber Security, Information Technology, Mass Communication and Software Engineering."
+        },
+        {
+          "name": "College of Environmental Sciences",
+          "detail": "Architecture, and Surveying and Geo-Informatics."
+        },
+        {
+          "name": "College of Health Sciences",
+          "detail": "Anatomy, Doctor of Physiotherapy, Medical Laboratory Science, Medicine and Surgery, Nursing Science, Nutrition and Dietetics, Physiology and Public Health."
+        },
+        {
+          "name": "College of Law",
+          "detail": "Law (LL.B)."
+        },
+        {
+          "name": "College of Liberal Studies",
+          "detail": "English, History and Diplomatic Studies, Music, Religious Studies and Theatre Arts."
+        },
+        {
+          "name": "College of Management and Social Sciences",
+          "detail": "Accounting and Finance, Business Administration, Economics, Industrial Relations and Personnel Management, International Relations, Political Science, Politics and Law, and Sociology."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Home",
+          "url": "https://bowen.edu.ng/"
+        },
+        {
+          "title": "Bowen University: About Bowen",
+          "url": "https://bowen.edu.ng/about-us/"
+        },
+        {
+          "title": "Bowen University: 2026/2027 Admission",
+          "url": "https://bowen.edu.ng/admissions-bowen/"
+        },
+        {
+          "title": "MySchoolGist: Bowen University 2026/2027 admission guide",
+          "url": "https://myschoolgist.com/bowen-university/post-utme-form-186295/"
+        }
+      ]
     },
     {
-     "title": "Tribune Online (1 August 2018): Bowen University appoints Professor Joshua Ogunwole as new VC",
-     "url": "https://tribuneonlineng.com/bowen-university-appoints-professor-joshua-ogunwole-as-new-vc/amp"
+      "id": "admission",
+      "title": "Admission",
+      "paragraphs": [
+        "The university's 2026/2027 admission page says applications are open on the undergraduate portal and that the form is sold online only, with no sales outlets. Applicants must have sat the 2026 UTME and chosen Bowen as their first choice. They need credits in at least five subjects at WAEC, GCE or NECO, including English Language, with the other four set by each college, obtained in no more than two sittings. For Medicine and Surgery (MB;BS), Nursing Science and Physiotherapy all five credits must come from one sitting. Candidates still awaiting results may apply.",
+        "After buying the form, candidates follow the portal's instructions, complete the application and take the online post-UTME. Other routes that the aggregator guide mentions, such as Direct Entry, A-Level and JUPEB or IJMB entry to 200 level, should be confirmed on the portal, as should the cut-off mark, which the university's page does not state. The Admissions Office is in the Senate Building on the main campus (admissions@bowen.edu.ng; office hours Monday to Friday, 8:00am to 4:00pm). The university warns that no staff member will ask for payment into a personal account and that payment goes only through its official portals; it also published an admission fraud disclaimer for 2026/2027."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: 2026/2027 Admission",
+          "url": "https://bowen.edu.ng/admissions-bowen/"
+        },
+        {
+          "title": "Bowen University: Contact Us",
+          "url": "https://bowen.edu.ng/contact-us-4/"
+        },
+        {
+          "title": "MySchoolGist: Bowen University 2026/2027 admission guide",
+          "url": "https://myschoolgist.com/bowen-university/post-utme-form-186295/"
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "title": "School fees",
+      "paragraphs": [
+        "Bowen publishes its 2026/2027 tuition schedule by level. The page lists fees for 100 level at between ₦615,900 and ₦6,089,520 across 44 programmes, 200 level at ₦620,900 to ₦5,165,168 (44 programmes), 300 level at ₦560,900 to ₦4,478,348 (43 programmes), 400 level at ₦500,450 to ₦2,014,348 (43 programmes), 500 level at ₦732,710 to ₦4,899,620 (11 programmes), and single programmes at 600 and 700 level at ₦4,634,520 and ₦3,509,220. A-Level students pay ₦893,250 in total. The page has a fee finder for individual programmes.",
+        "The Governing Council approved a payment plan for 2026/2027: new 100-level, transfer and direct-entry students pay 50% at the start of the session, 20% before the first-semester examinations, 20% at the start of the second semester and 10% before the second-semester examinations. Returning students pay 40%, 10%, 30% and 20% at the matching points. MB;BS clinical students pay in three equal instalments. Foreign students pay 10% more if resident in Nigeria and 15% more if resident abroad. Pay only through the official payment portal."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Tuition Fees",
+          "url": "https://bowen.edu.ng/tuition-fee/"
+        }
+      ]
+    },
+    {
+      "id": "campus-life",
+      "title": "Campus life",
+      "paragraphs": [
+        "Bowen is a residential university: its accommodation page says every registered undergraduate lives on campus, in halls allocated by Student Affairs on arrival. Students bring their own bedding, are expected in their halls by 10:00pm, with bed checks from 10:30pm, and need an exeat to leave campus; out-of-town trips normally need 48 hours' notice and are limited to about one a month. The rules also bar visits to halls of the opposite sex and list appliances that are not allowed, such as fridges, cookers and immersion heaters.",
+        "The feeding page describes a Pay As You Eat system with no compulsory meal plan and at least eight approved cafeterias, among them the BUPAF and Jubilee cafeterias. Sport and recreation facilities listed on the university's page include a football pitch, basketball, volleyball and tennis courts, a gymnasium and an athletics track, and sports on offer include badminton and athletics as well. The student life page describes clubs, societies and organisations, and the university's news page mentions its Bowen Cares programme of free medical services in surrounding communities. We have not inspected the campus."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Accommodation",
+          "url": "https://bowen.edu.ng/accommodation-2/"
+        },
+        {
+          "title": "Bowen University: Feeding on Campus",
+          "url": "https://bowen.edu.ng/feeding-on-campus/"
+        },
+        {
+          "title": "Bowen University: Sport & Recreation",
+          "url": "https://bowen.edu.ng/sport-and-recreation/"
+        },
+        {
+          "title": "Bowen University: Student Life",
+          "url": "https://bowen.edu.ng/student-life/"
+        }
+      ]
+    },
+    {
+      "id": "alumni",
+      "title": "Notable alumni",
+      "paragraphs": [
+        "We do not name individual alumni, because we could not confirm any list from a source that Bowen or a news report states directly. The headline of a news item on the university's home page, dated 30 November 2026, says five Bowen alumni emerged as members of a newly elected NAAS executive council; we have not read the report, so we do not name them. This section will be expanded when a sourced list is available."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Home",
+          "url": "https://bowen.edu.ng/"
+        }
+      ]
+    },
+    {
+      "id": "vice-chancellor",
+      "title": "The Vice-Chancellor",
+      "paragraphs": [
+        "Professor Jonathan Oyebamiji Babalola is the Vice-Chancellor, and the university calls him its fifth substantive Vice-Chancellor, in office since 2023. His profile describes him as a Professor of Biophysical Chemistry with more than 30 years of research, teaching and administration, a Fellow of the Nigerian Academy of Science and an Alexander von Humboldt Fellow, with 136 publications.",
+        "The Governing Council page lists Rev'd Yusuf Gwadah as Chancellor, Deaconess Joan Olatoyosi Ayo as Pro-Chancellor and Chairman of Council, and Rev'd Dr David O. Idowu, President of the Nigerian Baptist Convention, as Visitor. Prof. Tunde E. Lawal is Deputy Vice-Chancellor, Mr Eyitayo O. Ojemola is Registrar and Mrs Folasade Olapade is Bursar. Check the page for later changes."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Meet the Vice-Chancellor",
+          "url": "https://bowen.edu.ng/vice-chancellor/"
+        },
+        {
+          "title": "Bowen University: Governing Council & Principal Officers",
+          "url": "https://bowen.edu.ng/administration/"
+        },
+        {
+          "title": "Bowen University: Past Vice-Chancellors",
+          "url": "https://bowen.edu.ng/past-vice-chancellors/"
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "title": "Iwo and Osun State: history of the town and state",
+      "paragraphs": [
+        "Bowen University is in Iwo, Osun State. The university's contact page says the main campus is on the Olupona to Iwo Road, gives the main gate's position as 7°35′57″N 4°11′19″E and places the Admissions Office in the Senate Building.",
+        "Osun State's official history page says the state was created on 27 August 1991, when the administration of General Ibrahim Babangida created nine states, with Osun carved out of Oyo State and Osogbo as its capital. It records that the campaign for a separate state began as early as 1950, when the present Osun West, Central and part of Osun East districts were subordinate to the Ibadan District Native Authority, and it describes Ile-Ife, in Osun, as the Yoruba people's ancestral home in Yoruba tradition. The state's website calls Osun the 'State of the Living Spring'.",
+        "We give no history of Iwo itself here, because we could not support it from official or archival sources that we could read."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Contact Us",
+          "url": "https://bowen.edu.ng/contact-us-4/"
+        },
+        {
+          "title": "Osun State Government: History",
+          "url": "https://osunstate.gov.ng/history/"
+        }
+      ]
+    },
+    {
+      "id": "getting-there",
+      "title": "Getting to the campus",
+      "paragraphs": [
+        "The campus is on the Olupona to Iwo Road in Iwo, and the university tells visitors to enter by the Bowen University Main Gate; its contact page links directions. Its Admissions Office is open Monday to Friday, 8:00am to 4:00pm, and can be reached on 0903 064 4224, 0906 271 9315, 0912 832 1313 or 0703 795 6030. We found no sourced road distances, transport timetable or university shuttle, so we give none. Confirm the route with the university before travelling."
+      ],
+      "sources": [
+        {
+          "title": "Bowen University: Contact Us",
+          "url": "https://bowen.edu.ng/contact-us-4/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "history",
-   "title": "History of the university",
-   "paragraphs": [
-    "According to Wikipedia, Bowen University was founded on 17 July 2001 by the Nigerian Baptist Convention on the old 1,300-acre (about 6 square kilometres) campus of the Baptist College. A Provisional Governing Council was inaugurated on 22 August 2001, with Professor J. T. Okedara as Vice-Chancellor and Mr E. A. Lawale as Registrar. Academic activity started on 4 November 2002, with 506 students admitted into the Faculties of Agriculture, Science, Science Education, and Social and Management Sciences.",
-    "Wikipedia says the National Universities Commission approved degree programmes in Medicine (MBBS), Anatomy and Physiology in 2009, and in 2011 the university received approvals to begin the Faculty of Humanities and the Faculty of Law. Its article on Iwo adds that the Baptist College was a teacher training college, one of the oldest in Africa according to that article, and that the college is now the site of Bowen University.",
-    "Tribune Online reported on 1 August 2018 that Professor Joshua Ogunwole took over as Vice-Chancellor from Professor Matthews Ojo, who had served five years, after an interview process run by the Nigerian Baptist Convention. That is an older change of leadership and not the current one. Bowen's own staff news page lists Professor Jonathan O. Babalola as Vice-Chancellor in May 2026.",
-    "The university's website says its 21st convocation, on 7 November 2026, comes 20 years after its first. It also reports that its Governing Council, at its 122nd meeting on Thursday 21 May 2026, approved the appointment of Mrs Folasade Adebukola Olapade as the fifth substantive Bursar, and that on 1 May 2026 it announced its third substantive University Chaplain. On 10 September 2026 it reported that Johnson Olusola Olaosebikan had become the university's first Professor of Business Administration (Entrepreneurship and Skills Reengineering)."
-   ],
-   "sources": [
+  ],
+  "faqs": [
     {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
+      "q": "When was Bowen University founded?",
+      "a": "The Federal Government approved it on 17 July 2001 and the NUC licensed it; academic work began on 4 November 2002, according to the university's history page."
     },
     {
-     "title": "Wikipedia: Iwo, Osun State",
-     "url": "https://en.wikipedia.org/wiki/Iwo,_Osun_State"
+      "q": "Who owns Bowen University?",
+      "a": "The Nigerian Baptist Convention founded it, and its President is listed as the university's Visitor."
     },
     {
-     "title": "Tribune Online (1 August 2018): Bowen University appoints Professor Joshua Ogunwole as new VC",
-     "url": "https://tribuneonlineng.com/bowen-university-appoints-professor-joshua-ogunwole-as-new-vc/amp"
+      "q": "Where is Bowen University?",
+      "a": "In Iwo, Osun State, on the Olupona to Iwo Road, according to the university's contact page."
     },
     {
-     "title": "Bowen University: Staff news (tag page, 2026 stories)",
-     "url": "https://bowen.edu.ng/tag/staff/"
+      "q": "Who is the Vice-Chancellor of Bowen University?",
+      "a": "Professor Jonathan Oyebamiji Babalola, the fifth substantive Vice-Chancellor, in office since 2023."
+    },
+    {
+      "q": "When is Bowen University's 21st convocation?",
+      "a": "Saturday 7 November 2026, according to the university's news page."
+    },
+    {
+      "q": "What do I need to apply to Bowen University?",
+      "a": "The 2026 UTME with Bowen as first choice and credits in five subjects including English Language, in no more than two sittings, according to the university's admission page."
+    },
+    {
+      "q": "Does Bowen University require all five credits in one sitting?",
+      "a": "For Medicine and Surgery, Nursing Science and Physiotherapy, yes."
+    },
+    {
+      "q": "Can I apply to Bowen while awaiting my O'Level result?",
+      "a": "Yes. The admission page says candidates awaiting results may apply."
+    },
+    {
+      "q": "How can I contact Bowen University admissions?",
+      "a": "By e-mail at admissions@bowen.edu.ng or by telephone on 0903 064 4224, according to the contact page."
+    },
+    {
+      "q": "Does Bowen University offer Medicine and Surgery?",
+      "a": "Yes. The 2026/2027 programme list includes Medicine and Surgery in the College of Health Sciences."
+    },
+    {
+      "q": "How many students were first admitted to Bowen University?",
+      "a": "506 pioneer students, when academic work began on 4 November 2002."
+    },
+    {
+      "q": "Does Bowen University offer Law?",
+      "a": "Yes. The university has a College of Law and offers the LL.B."
+    },
+    {
+      "q": "How much are Bowen University school fees?",
+      "a": "They depend on programme and level. For 2026/2027 the university lists 100-level fees from ₦615,900 to ₦6,089,520 across 44 programmes."
+    },
+    {
+      "q": "Do students live on campus at Bowen University?",
+      "a": "Yes. The university says every registered undergraduate lives on campus in halls allocated by Student Affairs."
+    },
+    {
+      "q": "When was Osun State created?",
+      "a": "On 27 August 1991 from Oyo State, with Osogbo as the capital, according to the Osun State Government."
     }
-   ]
-  },
-  {
-   "id": "faculties",
-   "title": "Faculties and programmes",
-   "paragraphs": [
-    "Bowen University organises its programmes in colleges. The MySchoolGist guide for 2026/2027 lists the following colleges and programmes. Wikipedia's article refers to faculties of Agriculture, Science, Science Education, Social and Management Sciences, Humanities and Law, so the college names below may differ from older references. Confirm the current list with the university."
-   ],
-   "items": [
-    {
-     "name": "College of Agriculture, Engineering and Science",
-     "detail": "Biochemistry, Electrical and Electronics Engineering, Food Science and Technology, Industrial Chemistry, Mathematics, Mechatronics Engineering, Microbiology, Physics, Pure and Applied Biology and Statistics."
-    },
-    {
-     "name": "College of Computing and Communication Studies",
-     "detail": "Communication Arts, Computer Science, Cyber Security, Information Technology, Mass Communication and Software Engineering."
-    },
-    {
-     "name": "College of Environmental Sciences",
-     "detail": "Architecture, and Surveying and Geo-Informatics."
-    },
-    {
-     "name": "College of Health Sciences",
-     "detail": "Anatomy, Doctor of Physiotherapy, Medical Laboratory Science, Medicine and Surgery, Nursing Science, Nutrition and Dietetics, Physiology and Public Health."
-    },
-    {
-     "name": "College of Law",
-     "detail": "Law (LL.B)."
-    },
-    {
-     "name": "College of Liberal Studies",
-     "detail": "English, History and Diplomatic Studies, Music, Religious Studies and Theatre Arts."
-    },
-    {
-     "name": "College of Management and Social Sciences",
-     "detail": "Accounting and Finance, Business Administration, Economics, Industrial Relations and Personnel Management, International Relations, Political Science, Politics and Law, and Sociology."
-    }
-   ],
-   "sources": [
-    {
-     "title": "MySchoolGist: Bowen University Post UTME/DE form 2026/2027 for admission",
-     "url": "https://myschoolgist.com/bowen-university/post-utme-form-186295/"
-    },
-    {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
-    }
-   ]
-  },
-  {
-   "id": "admission",
-   "title": "Admission",
-   "paragraphs": [
-    "The MySchoolGist guide says Bowen University opened its undergraduate admission application for the 2026/2027 session, for UTME, Direct Entry and A-Level applicants. Candidates must hold five credits in relevant subjects at SSCE level or its equivalent, including English Language and Mathematics, must meet the minimum UTME cut-off mark and satisfy any course rules set by the university. The guide says some programmes may need extra tests or interviews: Law candidates may sit a Law Aptitude Test and Medicine candidates may take a Medical Screening Test. It also says candidates can gain 200-level admission through JUPEB or IJMB.",
-    "Applicants who have not used the online system before must first create an account on the university's undergraduate admission portal, fill in the form, choose the right admission route and follow the instructions. UTME candidates should apply with the 2026 JAMB result. Direct Entry candidates must have obtained the 2026 Direct Entry form, and A-Level applicants need only their complete O'Level result. Candidates awaiting results can apply but must present the complete O'Level result when they resume. After starting an application, the candidate receives an e-mail from the university. The guide lists the Admission Office e-mail as admissions@bowen.edu.ng.",
-    "The guide does not state the cut-off mark, screening dates or fee, and we could not find them in a source from the university, so we quote none. The guide is from an aggregator and not from the university itself, so confirm the details on the university's portal before you apply."
-   ],
-   "sources": [
-    {
-     "title": "MySchoolGist: Bowen University Post UTME/DE form 2026/2027 for admission",
-     "url": "https://myschoolgist.com/bowen-university/post-utme-form-186295/"
-    }
-   ]
-  },
-  {
-   "id": "fees",
-   "title": "School fees",
-   "paragraphs": [
-    "We could not find a published 2026/2027 fee schedule for Bowen University from the university or another verifiable source, so we do not quote a figure. Fees at private universities differ by programme and can change from year to year. Check the Bursary, the admission portal or the university's website for the current charges, and pay only through official channels."
-   ],
-   "sources": [
-    {
-     "title": "MySchoolGist: Bowen University Post UTME/DE form 2026/2027 for admission",
-     "url": "https://myschoolgist.com/bowen-university/post-utme-form-186295/"
-    }
-   ]
-  },
-  {
-   "id": "campus-life",
-   "title": "Campus life",
-   "paragraphs": [
-    "Wikipedia's gallery for the university shows the Bowen Worship Centre, the Timothy Olagbenro Library and the Jubilee Cafeteria, and its article on Iwo lists Bowen Radio at 101.9 FM among the radio stations in the town. The university's news page says its Directorate of Health Services and students take free medical services to host and surrounding communities every year, under the programme name Bowen Cares, and it mentions an external advertisement for teaching and non-teaching staff on 20 July 2026.",
-    "We could not find a sourced list of hostels by name, student clubs or sports facilities, so we name none. The news page's announcement of a third substantive University Chaplain on 1 May 2026 shows the university has a chaplaincy. The Vice-Chancellor felicitated staff on International Workers' Day 2026, according to the same page."
-   ],
-   "sources": [
-    {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
-    },
-    {
-     "title": "Wikipedia: Iwo, Osun State",
-     "url": "https://en.wikipedia.org/wiki/Iwo,_Osun_State"
-    },
-    {
-     "title": "Bowen University: Staff news (tag page, 2026 stories)",
-     "url": "https://bowen.edu.ng/tag/staff/"
-    }
-   ]
-  },
-  {
-   "id": "alumni",
-   "title": "Notable alumni",
-   "paragraphs": [
-    "Wikipedia's article lists these people as alumni of Bowen University: Bukky Abaniwonda, a Canadian actress of Nigerian descent; Damilola Adegbite, an actress; Eva Alordia, a rapper; Joshua Mike-Bamiloye, a gospel singer; and Layi Wasabi, a skit maker and content creator. We have not verified each entry independently."
-   ],
-   "sources": [
-    {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
-    }
-   ]
-  },
-  {
-   "id": "vice-chancellor",
-   "title": "The Vice-Chancellor",
-   "paragraphs": [
-    "Professor Jonathan O. Babalola is the Vice-Chancellor. Bowen's own news page, in a story dated 1 May 2026, says the Vice-Chancellor of Bowen University, Professor Jonathan O. Babalola, FAS, felicitated staff on International Workers' Day 2026. The directory row carries the same name. We could not find the date of his appointment on a page we fetched, so we give none.",
-    "A 2018 Tribune Online report names Professor Joshua Ogunwole as Vice-Chancellor, after Professor Matthews Ojo, and Wikipedia names Professor J. T. Okedara as the first holder of the office in 2001. Those reports are old and do not show the present head."
-   ],
-   "sources": [
-    {
-     "title": "Bowen University: Staff news (tag page, 2026 stories)",
-     "url": "https://bowen.edu.ng/tag/staff/"
-    },
-    {
-     "title": "Tribune Online (1 August 2018): Bowen University appoints Professor Joshua Ogunwole as new VC",
-     "url": "https://tribuneonlineng.com/bowen-university-appoints-professor-joshua-ogunwole-as-new-vc/amp"
-    },
-    {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
-    }
-   ]
-  },
-  {
-   "id": "location",
-   "title": "Iwo and Osun State: history of the town and state",
-   "paragraphs": [
-    "Bowen University stands in Iwo, a city in Osun State. Wikipedia describes Iwo as a city and local government area whose people, like other Yoruba, are believed to have originated from Ile-Ife, from where it says they migrated in the eleventh century, and gives its nickname as Iwo Olodo Oba. The infobox gives the town's establishment as about the fourteenth century and names Prince Adekola Telu as founder, so the two dates in the article differ and we give both. The article says Iwo was formerly part of old Oyo State and later became one of the major townships of Osun State, and that its paramount ruler is the Oluwo of Iwoland, Oba Abdulrasheed Adewale Akanbi.",
-    "The article gives the 2006 census population of the Iwo local government area as 191,377, and says the Iwo federal constituency also includes the Ayedire and Ola Oluwa local government areas, with Iwo East and Iwo West created as local council development areas for administrative convenience. It gives two different areas for the Iwo local government area, 7,543 square kilometres in the infobox and 245 square kilometres in the text, so we quote neither.",
-    "On religion, Wikipedia says the people of Iwo are majorly Muslim and that the first mosque in Yorubaland, which it says served as the first place of worship and Islamic education, was built there as early as 1655. It also says the first Shariah court in Nigeria was established in Iwo and that the Shariah College of Nigeria is sited at Oke-Afo, Iwo. Christian missionary education came mostly through the Baptists, who built a primary school for each Baptist church branch, the Baptist High School and the Baptist College teacher training college. The Methodists, Catholics and Muslim missionaries followed, and the government later opened schools of its own.",
-    "The article lists Iwo as the home of the first state television in Nigeria, Reality Television Service, founded in 1982, and of Reality Radiovision Services. It says Iwo also hosts the Osun State Agricultural Development Programme and several farms, and lists several community organisations, including the Iwo Board of Trustees, the Iwo Action Council and the Iwoland Development Coalition, formed on 29 August 2014. It also says Iwo has a tropical wet and dry climate, averaging about 29.7 degrees Celsius a year.",
-    "Osun State was created on 27 August 1991 from part of the old Oyo State, according to Wikipedia, and its name comes from the River Osun, the venerated spring that is the manifestation of the Yoruba goddess of the same name. The article says that in the pre-colonial period the area was divided among various western Yoruba states, some town-based and others part of larger empires such as the Oyo Empire, and that from 1877 to 1893 the Kiriji War was fought, ending in a British-brokered stalemate before the area was incorporated into the Southern Nigeria Protectorate, which merged into British Nigeria in 1914. After independence in 1960 it was part of the Western Region until 1967, when the region was split and the area became part of the Western State. In 1976 the Western State was split again.",
-    "The state is primarily inhabited by the Yoruba, mainly of the Ibolo, Ife, Igbomina, Ijesha and Oyo subgroups, and Yoruba and English are its official languages. People practise Christianity, Islam and the traditional faith. The Osun-Osogbo festival is held every year in August on the banks of the river, and the Osun-Osogbo Grove was declared a World Heritage Site in 2005, according to the article. Other festivals it names are the Egungun festival at Iragbiji, Olojo at Ife and Iwude Ijesha at Ilesha, and it names the Erin-Ijesha Waterfalls as a tourist attraction. Its list of mineral resources includes gold, granite, columbite, talc, tantalite and tourmaline.",
-    "The state article says Osun is one of the richer and more developed Nigerian states with a low incidence of extreme poverty, about 4 per cent against a national average of 31 per cent in World Bank data from 2018. Its list of tertiary institutions includes Adeleke University at Ede, Bowen University at Iwo, Fountain University at Osogbo, the Federal College of Education at Iwo, the Federal Polytechnic at Ede, Joseph Ayo Babalola University, Obafemi Awolowo University at Ile-Ife, Osun State University and Westland University at Iwo. Wikipedia describes Bowen as one of three universities in Iwo and its environs, and lists the Iwo to Osogbo road, which runs east from Iwo for 46 kilometres, among the state's major roads."
-   ],
-   "sources": [
-    {
-     "title": "Wikipedia: Iwo, Osun State",
-     "url": "https://en.wikipedia.org/wiki/Iwo,_Osun_State"
-    },
-    {
-     "title": "Wikipedia: Osun State",
-     "url": "https://en.wikipedia.org/wiki/Osun_State"
-    },
-    {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
-    }
-   ]
-  },
-  {
-   "id": "getting-there",
-   "title": "Getting to the campus",
-   "paragraphs": [
-    "Wikipedia places the university in Iwo and gives its coordinates as about 7.62 degrees north and 4.19 degrees east. Its state article lists the Iwo to Osogbo road, running east from Iwo for 46 kilometres, among Osun State's major roads. We could not verify the campus street address, the distance from Osogbo, Ibadan or the nearest airport, or transport fares from a source we fetched, so we do not give them. The university's admission e-mail is admissions@bowen.edu.ng. Confirm the route with the university before you travel."
-   ],
-   "sources": [
-    {
-     "title": "Wikipedia: Bowen University",
-     "url": "https://en.wikipedia.org/wiki/Bowen_University"
-    },
-    {
-     "title": "Wikipedia: Osun State",
-     "url": "https://en.wikipedia.org/wiki/Osun_State"
-    },
-    {
-     "title": "MySchoolGist: Bowen University Post UTME/DE form 2026/2027 for admission",
-     "url": "https://myschoolgist.com/bowen-university/post-utme-form-186295/"
-    }
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "When was Bowen University founded?",
-   "a": "On 17 July 2001, by the Nigerian Baptist Convention, according to Wikipedia. Academic activity began on 4 November 2002."
-  },
-  {
-   "q": "Who owns Bowen University?",
-   "a": "The Nigerian Baptist Convention, according to Wikipedia and Tribune Online."
-  },
-  {
-   "q": "Where is Bowen University?",
-   "a": "In Iwo, Osun State, south-western Nigeria."
-  },
-  {
-   "q": "Who is the Vice-Chancellor of Bowen University?",
-   "a": "Professor Jonathan O. Babalola, named on the university's news page on 1 May 2026."
-  },
-  {
-   "q": "When is Bowen University's 21st convocation?",
-   "a": "Saturday 7 November 2026, according to the university's news page."
-  },
-  {
-   "q": "What do I need to apply to Bowen University?",
-   "a": "Five SSCE credits, including English Language and Mathematics, plus the minimum UTME cut-off and any course rules, according to the MySchoolGist guide for 2026/2027."
-  },
-  {
-   "q": "Does Bowen University require extra tests for some courses?",
-   "a": "The guide says Law candidates may sit a Law Aptitude Test and Medicine candidates may take a Medical Screening Test."
-  },
-  {
-   "q": "Can I apply to Bowen while awaiting my O'Level result?",
-   "a": "Yes, but you must present the complete O'Level result when you resume, according to the guide."
-  },
-  {
-   "q": "How can I contact Bowen University admissions?",
-   "a": "By e-mail at admissions@bowen.edu.ng, according to the guide."
-  },
-  {
-   "q": "Does Bowen University offer Medicine and Surgery?",
-   "a": "Yes. The 2026/2027 programme list includes Medicine and Surgery in the College of Health Sciences, and Wikipedia says the NUC approved the MBBS in 2009."
-  },
-  {
-   "q": "How many students were first admitted to Bowen University?",
-   "a": "506 students, when academic activity began on 4 November 2002, according to Wikipedia."
-  },
-  {
-   "q": "Does Bowen University offer Law?",
-   "a": "Yes. Wikipedia says approvals for the Faculty of Law came in 2011, and the programme list includes an LL.B in the College of Law."
-  },
-  {
-   "q": "What was Bowen University's site before the university?",
-   "a": "The old 1,300-acre campus of the Baptist College, a teacher training college, according to Wikipedia."
-  },
-  {
-   "q": "When was Osun State created?",
-   "a": "On 27 August 1991, from part of the old Oyo State, according to Wikipedia."
-  },
-  {
-   "q": "Where does Osun State get its name?",
-   "a": "From the River Osun, the venerated spring that Wikipedia says is the manifestation of the Yoruba goddess of the same name."
-  }
- ]
+  ]
 }

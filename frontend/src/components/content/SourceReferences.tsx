@@ -1,5 +1,7 @@
 import { LinkIcon, BuildingLibraryIcon, GlobeAltIcon } from '@heroicons/react/24/outline';
 
+import { publicSources } from '@/lib/public-sources';
+
 interface ContentSource {
     url: string;
     title?: string;
@@ -31,7 +33,8 @@ function hostOf(url: string): string {
  * benefit and should not pass ranking signal automatically.
  */
 export default function SourceReferences({ sources, enrichedAt, institutionName }: Props) {
-    if (!sources || sources.length === 0) {
+    sources = publicSources(sources);
+    if (sources.length === 0) {
         return null;
     }
 

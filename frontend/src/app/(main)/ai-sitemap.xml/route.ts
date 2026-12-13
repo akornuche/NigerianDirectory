@@ -47,7 +47,7 @@ export async function GET() {
       ORDER BY institution_category, state, name
     `;
     const schools: AiSitemapSchool[] = rows
-      .filter((row) => assessContentQuality(row).indexable)
+      .filter((row) => assessContentQuality(row, { profileRequired: row.institution_category === 'school' }).indexable)
       .map((row) => ({
         name: row.name as string,
         type: row.type as string | undefined,
