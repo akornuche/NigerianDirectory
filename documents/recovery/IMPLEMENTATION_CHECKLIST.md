@@ -10,14 +10,14 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 | 3.2 | GSC page-indexing exports (448/173/all statuses) | BLOCKED | UI-only. Owner must export. |
 | 3.2 | Sitemaps, URL Inspection, performance, | DONE | Sitemap status, 1,256 inspections, 55 days of performance (API gives up to 16 months: re-run for the full range). |
 | 3.2 | Manual actions / security issues | BLOCKED | Not in API. Owner to screenshot. |
-| 3.2 | Server/CDN logs (30 days), analytics | BLOCKED | Needs Vercel logs and GA export. |
+| 3.2 | Server/CDN logs (30 days), analytics | BLOCKED | Vercel team token works (project nigeriandirectory-frontend), but the runtime-logs endpoint is a never-ending stream that the sandbox proxy does not pass through. Need a Vercel Logs UI export (Googlebot / 5xx, from 14 Nov) or a log drain. GA export also needed. |
 | 3.3 | Baseline dashboard | PARTIAL | Counts by state/cohort exist; Googlebot/5xx/latency need logs. |
 | 4.1 | Master URL inventory (Appendix A columns) | PARTIAL | 22 columns built; Appendix A has 35 (add robots_txt, X-Robots-Tag, live-test, orphan, duplicate_group, decision, owner). |
 | 4.2-4.5 | Template grouping, 448/173 protocols, sampling | PARTIAL | Grouped and inspected all 1,256. Live test (UI-only) and soft-404 review not done. |
 | 5.1 | Fix 3 server errors | TODO | 2 found, both 200 now. Needs logs. Add monitoring/alerts. |
 | 5.2 | Response-code rules | PARTIAL | 410/301 in place; deceptive-200 thin pages to review. |
 | 5.3 | Robots / noindex audit | PARTIAL | robots.txt reviewed (no block). Per-record gate OK. Register pages now noindex (c47c2b5). |
-| 5.4 | Canonical correctness, one host/slash/case/param policy | PARTIAL | Query variants canonicalise to the clean URL. http->https on the apex takes 2 redirects (guide: one hop; Vercel domain setting). |
+| 5.4 | Canonical correctness, one host/slash/case/param policy | PARTIAL | Query variants canonicalise to the clean URL. apex is already a 308 to www in Vercel; http://apex needs 2 hops (https, then www), which is Vercel's default and acceptable. |
 | 5.5 | SSR/crawlable anchors/mobile parity | TODO | Need rendered-HTML check of profile and state pages. |
 | 6.1 | Taxonomy: schools query excludes universities, regression tests | DONE | Query fixed (c47c2b5); regression test added (backend publication-gate). Universities landing query to verify. Breadcrumbs/routes already 308 universities away from /schools/. |
 | 6.2 | One source for counts; claims | PARTIAL | About-page claims gone from live HTML. Counts still hard-coded in places; "36 states" vs "36 states and the FCT" mixed. |
@@ -42,3 +42,6 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 1. Phase 2 code: regression tests, normalisation, lastmod, counts source, rendered-HTML checks, smoke script.
 2. Phase 3: per-record decisions for thin pages; news audit.
 3. QA, PR, staging/preview checks, deploy, one sitemap submission, weekly monitoring.
+
+## Note on main (13 Dec)
+The owner pushed `5a1b8c5` to main after PR #41 (sitemap now lists state pages only where indexable listings exist: 27 school and 37 university state pages; sitemap.xml 526 URLs; AI sitemap errors now return 500). Merged into this branch cleanly; type-check clean. Production deployment `dpl_BmTEamSLTeyrM4yoNJRFGqxBiLM2` is that commit.
