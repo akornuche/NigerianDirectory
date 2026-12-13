@@ -41,10 +41,10 @@ REQUIRED = {
 }
 # Minimum words: (whole profile incl. FAQs, location section, history section)
 FLOORS = {
-    'university':  (2000, 600, 150),
-    'polytechnic': (1800, 600, 150),
-    'college':     (1800, 600, 150),
-    'school':      (1500, 450, 120),
+    'university':  (1500, 120, 150),
+    'polytechnic': (1400, 120, 150),
+    'college':     (1400, 120, 150),
+    'school':      (1200, 100, 120),
 }
 MIN_FAQS, MAX_FAQS = 10, 20
 PUFFERY = re.compile(
@@ -123,7 +123,7 @@ def check(path):
     floor_total, floor_loc, floor_hist = FLOORS[kind]
     loc = next((s for s in sections if s.get('id') == 'location'), None)
     if loc and section_words(loc) < floor_loc:
-        errors.append(f'location section has {section_words(loc)} words; minimum {floor_loc} (target 650-900)')
+        errors.append(f'location section has {section_words(loc)} words; minimum {floor_loc} (write only what independent sources support; never pad)')
     hist = next((s for s in sections if s.get('id') == 'history'), None)
     if hist and section_words(hist) < floor_hist:
         errors.append(f'history section has {section_words(hist)} words; minimum {floor_hist}')
