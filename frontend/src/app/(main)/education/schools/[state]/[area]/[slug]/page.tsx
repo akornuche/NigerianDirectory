@@ -181,7 +181,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.nigeriandirectory.com.ng';
   const schoolUrl = `${siteUrl}/education/schools/${resolvedParams.state}/${resolvedParams.area}/${school.slug}/`;
-  const contentQuality = assessContentQuality(school);
+  const contentQuality = assessContentQuality(school, { profileRequired: true });
   const title = pageTitle(school.meta_title, `${school.name}, ${school.area || school.state}`);
 
   return {

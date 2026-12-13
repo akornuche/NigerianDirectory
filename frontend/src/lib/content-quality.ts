@@ -113,7 +113,17 @@ function isIrrelevant(value: string): boolean {
   return IRRELEVANT_MARKERS.some((marker) => normalized.includes(marker));
 }
 
-export function assessContentQuality(fields: ContentFields): ContentQualityResult {
+export interface AssessOptions {
+  /**
+   * Schools (not universities) are only indexable once they carry a full
+   * sourced profile (owner decision, 13 Dec 2026): the short legacy fields
+   * are not enough while the expansion programme is still working through
+   * the school queue.
+   */
+  profileRequired?: boolean;
+}
+
+export function assessContentQuality(fields: ContentFields, options: AssessOptions = {}): ContentQualityResult {
   const sections = CONTENT_FIELDS.map((field) => ({
     field,
     value: withoutSharedParagraphs((fields[field] || '').trim()),
@@ -134,9 +144,10 @@ export function assessContentQuality(fields: ContentFields): ContentQualityResul
   const profileWords = profileWordCount(fields.profile);
 
   return {
-    indexable:
-      profileWords >= MIN_PROFILE_WORDS ||
-      (substantial && repeatedFields.length === 0 && irrelevantFields.length === 0),
+    indexable: options.profileRequired
+      ? profileWords >= MIN_PROFILE_WORDS
+      : profileWords >= MIN_PROFILE_WORDS ||
+        (substantial && repeatedFields.length === 0 && irrelevantFields.length === 0),
     originalWords: originalWords + profileWords,
     profileWords,
     manageable,

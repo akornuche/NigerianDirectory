@@ -128,7 +128,7 @@ async function getSchools() {
     FROM schools
     WHERE institution_category = 'school' AND verification_status = 'verified' ORDER BY state, name
   `;
-  return rows.filter((r) => assessContentQuality(r).indexable).map((r) => ({
+  return rows.filter((r) => assessContentQuality(r, { profileRequired: true }).indexable).map((r) => ({
     slug: r.slug as string,
     state: toSlug(r.state as string),
     area: toSlug((r.area ?? r.state) as string),
