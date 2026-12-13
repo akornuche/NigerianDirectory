@@ -4,7 +4,7 @@ Status: DONE / PARTIAL / TODO / BLOCKED (needs owner input or access). Updated 1
 
 | Guide § | Requirement | Status | Notes |
 |---|---|---|---|
-| 3.1 | DB backup, verified restorable to staging | PARTIAL | JSON export done, counts match. Not yet restored to a staging DB. No Neon branch (no access). |
+| 3.1 | DB backup, verified restorable to staging | PARTIAL | JSON export done, counts match. Neon branch `pre-recovery-2026-12-13` (br-frosty-paper-arv6hj02) created from main on 13 Dec as a restorable snapshot. Restore test to a staging branch still to do. |
 | 3.1 | Code/config backup, release tag, staging env | PARTIAL | Bundle + local tag (main d0694cf). Tag not pushed. Staging = Vercel preview + Neon branch (blocked). |
 | 3.1 | Who approves deploy/rollback | TODO | Owner to name. |
 | 3.2 | GSC page-indexing exports (448/173/all statuses) | BLOCKED | UI-only. Owner must export. |
