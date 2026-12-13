@@ -1,11 +1,14 @@
 /**
  * Long-form institution profile: sourced sections and an FAQ.
  *
- * Each section carries the pages its facts came from, shown under the section
- * so a reader can check any claim. The FAQ is rendered as plain HTML
+ * Each section stores the pages its facts came from. They are shown once, as a
+ * single numbered reference list at the foot of the profile, so no source is
+ * repeated section after section. The FAQ is rendered as plain HTML
  * (<details>) so every answer is in the server HTML, and as FAQPage
  * structured data for search engines and AI answer engines.
  */
+
+import { publicSources } from '@/lib/public-sources';
 
 export interface ProfileSource {
   title?: string;
@@ -48,9 +51,21 @@ export function faqJsonLd(profile: InstitutionProfileData | null | undefined, pa
   };
 }
 
-export default function InstitutionProfile({ profile, name }: { profile: InstitutionProfileData; name: string }) {
+export default function InstitutionProfile({
+  profile,
+  name,
+  extraSources,
+}: {
+  profile: InstitutionProfileData;
+  name: string;
+  extraSources?: ProfileSource[] | null;
+}) {
   const sections = profile.sections || [];
   const faqs = profile.faqs || [];
+  const references = publicSources<ProfileSource>([
+    ...sections.flatMap((s) => s.sources || []),
+    ...(extraSources || []),
+  ]);
   return (
     <div className="space-y-16">
       {sections.length > 2 && (
@@ -91,19 +106,6 @@ export default function InstitutionProfile({ profile, name }: { profile: Institu
               ))}
             </ul>
           )}
-          {s.sources && s.sources.length > 0 && (
-            <p className="mt-5 text-sm text-ink-muted">
-              Sources:{' '}
-              {s.sources.map((src, i) => (
-                <span key={src.url}>
-                  {i > 0 && ' · '}
-                  <a href={src.url} target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
-                    {src.title || hostOf(src.url)}
-                  </a>
-                </span>
-              ))}
-            </p>
-          )}
         </section>
       ))}
 
@@ -121,6 +123,22 @@ export default function InstitutionProfile({ profile, name }: { profile: Institu
               </details>
             ))}
           </div>
+        </section>
+      )}
+
+      {references.length > 0 && (
+        <section id="references" className="scroll-mt-28">
+          <h2 className="text-2xl font-bold leading-tight text-ink lg:text-3xl">References and official sources</h2>
+          <ol className="mt-5 list-decimal space-y-2 pl-6 text-[15px] leading-relaxed text-ink-2">
+            {references.map((src) => (
+              <li key={src.url}>
+                <a href={src.url} target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
+                  {src.title || hostOf(src.url)}
+                </a>
+                <span className="text-ink-muted"> · {hostOf(src.url)}</span>
+              </li>
+            ))}
+          </ol>
         </section>
       )}
 

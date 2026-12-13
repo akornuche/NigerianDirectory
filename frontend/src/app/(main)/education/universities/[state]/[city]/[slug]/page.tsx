@@ -345,7 +345,7 @@ export default async function UniversityPage({ params }: Props) {
 
                         {/* Long-form sourced profile, when written; otherwise the shorter sections */}
                         {profile?.sections?.length ? (
-                            <InstitutionProfile profile={profile} name={uni.name} />
+                            <InstitutionProfile profile={profile} name={uni.name} extraSources={uni.content_sources} />
                         ) : sections.length > 0 ? (
                             sections.map((section) => (
                                 <div key={section.id} id={section.id} className="scroll-mt-24">
@@ -389,12 +389,15 @@ export default async function UniversityPage({ params }: Props) {
                             </div>
                         )}
 
-                        {/* Attribution for the pages this content was compiled from */}
-                        <SourceReferences
-                            sources={uni.content_sources}
-                            enrichedAt={uni.enriched_at}
-                            institutionName={uni.name}
-                        />
+                        {/* Attribution for the pages this content was compiled from.
+                            A full profile lists these in its own reference list. */}
+                        {!profile?.sections?.length && (
+                            <SourceReferences
+                                sources={uni.content_sources}
+                                enrichedAt={uni.enriched_at}
+                                institutionName={uni.name}
+                            />
+                        )}
                     </div>
 
                     {/* Right Column: Sidebar */}
