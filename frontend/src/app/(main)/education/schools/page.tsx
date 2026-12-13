@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     images: ['/og-image.png'],
     title: 'Schools in Nigeria | NigerianDirectory',
-    description: 'Find top schools across all 36 states of Nigeria. Compare facilities, fees, and programs.',
+    description: 'Find top schools across the 36 states and the FCT. Compare facilities, fees, and programs.',
   },
 };
 
@@ -84,7 +84,7 @@ export default async function SchoolsPage() {
             </h1>
             <p className="mt-6 text-xl text-primary-100">
               Discover the best primary, secondary, boarding, and international schools
-              across all 36 states of Nigeria. Our comprehensive directory helps parents
+              across the 36 states and the FCT. Our comprehensive directory helps parents
               find the perfect educational institution for their children.
             </p>
           </div>
@@ -283,7 +283,7 @@ export default async function SchoolsPage() {
             </p>
             <p>
               Our comprehensive school directory covers all 36 states and the FCT,
-              featuring detailed profiles of thousands of schools. Each listing includes
+              with profiles of verified schools. Each listing includes
               essential information such as curriculum offered, facilities available,
               fee structures, and contact details to help parents make informed decisions.
             </p>

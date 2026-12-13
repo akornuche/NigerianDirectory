@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     openGraph: {
       images: ['/og-image.png'],
         title: 'Universities in Nigeria | NigerianDirectory',
-        description: 'Find top universities across all 36 states of Nigeria. Compare academic programs, facilities, and rankings.',
+        description: 'Find top universities across the 36 states and the FCT. Compare academic programs, facilities, and rankings.',
     },
 };
 
