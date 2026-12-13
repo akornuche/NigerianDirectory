@@ -11,11 +11,12 @@ sources, too few FAQs, thin location history, puffery and placeholders.
 import json, os, re, sys
 from datetime import date
 
-# Public pages must not name or cite Wikipedia/Wikidata (owner decision, 13 Dec 2026):
-# facts are verified against official sources (institution, NUC, JAMB, official notices,
-# credible news archives) and written in our own voice. Wikipedia is a research lead only.
-# Profiles loaded before this rule are listed in the baseline file and only WARN until
-# they are re-verified and cleaned; every other profile must be clean.
+# Body text and FAQs must never name Wikipedia/Wikidata (owner decision, 13 Dec 2026):
+# repeated "according to Wikipedia" lines make a page read like a Wikipedia copy. Facts
+# taken from Wikipedia are kept, rewritten in our own words, and the article is cited once,
+# as a source link, which the page shows in the reference list at the foot. Profiles not
+# yet rewritten are listed in the baseline file and only WARN; every other profile must
+# be clean.
 WIKI = re.compile(r"wikipedia|wikidata", re.I)
 BASELINE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..',
                         'documents', 'recovery', 'wikipedia_baseline.txt')
@@ -153,14 +154,12 @@ def check(path):
         public += sec.get('paragraphs', [])
         for it in sec.get('items', []):
             public += [it.get('name', ''), it.get('detail', '')]
-        for src in sec.get('sources', []):
-            public += [src.get('title', ''), src.get('url', '')]
     for f in d.get('faqs', []):
         public += [f.get('q', ''), f.get('a', '')]
     hits = sum(len(WIKI.findall(t or '')) for t in public)
     if hits:
-        msg = (f'{hits} mention(s) of Wikipedia/Wikidata in public text or source links: verify against '
-               'official sources, rewrite in our own words, drop what cannot be verified')
+        msg = (f'{hits} mention(s) of Wikipedia/Wikidata in body text or FAQs: state the fact in our '
+               'own words and cite the article as a source link instead')
         (warns if str(d.get('id')) in wikipedia_baseline() else errors).append(msg)
     return errors, warns
 

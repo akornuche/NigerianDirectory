@@ -524,7 +524,7 @@ export default async function SchoolPage({ params }: Props) {
 
               {/* Long-form sourced profile when written; otherwise the shorter generated sections */}
               {profile?.sections?.length ? (
-                <InstitutionProfile profile={profile} name={school.name} />
+                <InstitutionProfile profile={profile} name={school.name} extraSources={school.content_sources} />
               ) : contentSections.map((section, index) => (
                 <article key={section.id} id={section.id} className="card p-6 lg:p-8">
                   <div className="flex items-center gap-3 mb-4">
@@ -690,7 +690,7 @@ export default async function SchoolPage({ params }: Props) {
               )}
 
               {/* External Resources - Outbound Links for SEO */}
-              {publicSources(school.content_sources).length > 0 && (
+              {!profile?.sections?.length && publicSources(school.content_sources).length > 0 && (
                 <div className="card p-6 lg:p-8">
                   <div className="flex items-center gap-3 mb-4">
                     <div className="p-2 bg-primary-100 rounded-lg">
