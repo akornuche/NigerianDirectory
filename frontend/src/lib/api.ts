@@ -10,7 +10,7 @@ const API_URL =
     : (process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5001/api');
 
 // Bump after bulk data changes; see apiRequest.
-const DATA_VERSION = '2026-11-23';
+const DATA_VERSION = '2026-12-15';
 
 interface FetchOptions extends RequestInit {
   timeout?: number;
@@ -74,9 +74,11 @@ async function apiRequest<T>(
     // Next.js caches server-side fetch() responses in the Vercel Data Cache
     // by default, and that cache survives deployments. Without an explicit
     // lifetime, pages kept serving API responses stored before records were
-    // unpublished or corrected. Responses may be reused for at most five
-    // minutes; callers can pass their own `cache` or `next` options.
-    next: { revalidate: 300 },
+    // unpublished or corrected. Responses may be reused for at most six
+    // hours (a short lifetime keeps the database awake and uses up Neon
+    // compute hours); bump DATA_VERSION to refresh sooner. Callers can pass
+    // their own `cache` or `next` options.
+    next: { revalidate: 21600 },
     ...rest,
     headers: {
       'Content-Type': 'application/json',

@@ -92,7 +92,7 @@ publicRouter.get('/months', async (req, res, next) => {
              GROUP BY d.day ORDER BY d.day DESC`,
             before ? [oldest, before] : [oldest]
         );
-        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        res.set('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=43200');
         res.json({ months: groupByMonth(days.rows), next: nextMonth });
     } catch (error) {
         next(error);
@@ -117,7 +117,7 @@ publicRouter.get('/month/:ym', async (req, res, next) => {
                   AND day >= ($1::date + INTERVAL '1 month')) AS newer`,
             [start]
         );
-        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        res.set('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=43200');
         res.json({ month: ym, days: days.rows.map(shapeDay), ...nav.rows[0] });
     } catch (error) {
         next(error);
@@ -140,7 +140,7 @@ publicRouter.get('/day/:date', async (req, res, next) => {
             ),
         ]);
         const n = nav.rows[0];
-        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        res.set('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=43200');
         res.json({
             day: ymd(day.rows[0].day),
             lead: day.rows[0].lead,
@@ -159,7 +159,7 @@ publicRouter.get('/day/:date', async (req, res, next) => {
 publicRouter.get('/days', async (req, res, next) => {
     try {
         const r = await query(`SELECT TO_CHAR(day, 'YYYY-MM-DD') AS day FROM news_days WHERE status = 'published' ORDER BY day DESC`);
-        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        res.set('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=43200');
         res.json({ days: r.rows.map((x) => x.day) });
     } catch (error) {
         next(error);
@@ -192,7 +192,7 @@ publicRouter.get('/search', async (req, res, next) => {
             params
         );
         const total = r.rows[0] ? r.rows[0].total : 0;
-        res.set('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=600');
+        res.set('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=43200');
         res.json({
             q, category: category || null, page, total,
             pages: Math.ceil(total / limit),

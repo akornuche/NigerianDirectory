@@ -5,9 +5,11 @@ import AdScripts from '@/components/ads/AdScripts';
 import { CookieConsent } from '@/components/ads';
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 
-// Regenerate cached pages at most every 5 minutes. Directory data comes
-// from the API, whose responses also revalidate every 5 minutes.
-export const revalidate = 300;
+// Regenerate cached pages at most every 6 hours. Directory data changes only
+// when profiles are loaded, and a shorter lifetime keeps the database awake
+// around the clock (Neon compute hours). After a data change, bump
+// DATA_VERSION in lib/api.ts to refresh everything at once.
+export const revalidate = 21600;
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),

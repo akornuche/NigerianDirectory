@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import DayCard from '@/components/news/DayCard';
 import { formatMonth, monthPath, newsApi } from '@/lib/news';
 
+
+export const revalidate = 21600;
 type Params = Promise<{ year: string; month: string }>;
 
 const ymOf = (p: { year: string; month: string }) =>
