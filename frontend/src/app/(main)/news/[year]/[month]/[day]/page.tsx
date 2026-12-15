@@ -5,6 +5,8 @@ import DayStories from '@/components/news/DayStories';
 import ShareStory from '@/components/news/ShareStory';
 import { CATEGORY_LABELS, dayPath, formatDay, formatMonth, formatShortDay, monthPath, newsApi, storyPath } from '@/lib/news';
 
+
+export const revalidate = 3600;
 type Params = Promise<{ year: string; month: string; day: string }>;
 
 const dateOf = (p: { year: string; month: string; day: string }) =>

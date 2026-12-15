@@ -64,7 +64,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
 
 async function get<T>(path: string): Promise<T | null> {
   try {
-    const res = await fetch(`${API_URL}${path}`, { next: { revalidate: 300 } } as RequestInit);
+    const res = await fetch(`${API_URL}${path}`, { next: { revalidate: 3600 } } as RequestInit);
     if (!res.ok) return null;
     return (await res.json()) as T;
   } catch {
