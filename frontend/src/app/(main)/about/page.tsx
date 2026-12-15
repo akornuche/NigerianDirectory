@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 // Counts come from the live directory rather than being hard-coded, so this
 // page never states a number we cannot back up.
-export const revalidate = 3600;
+export const revalidate = 21600;
 
 async function getCounts() {
   try {

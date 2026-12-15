@@ -8,8 +8,7 @@ import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 // Regenerate cached pages at most every 6 hours. Directory data changes only
 // when profiles are loaded, and a shorter lifetime keeps the database awake
 // around the clock (Neon compute hours). After a data change, bump
-// DATA_VERSION in lib/api.ts to refresh everything at once. News pages set
-// their own, shorter lifetime.
+// DATA_VERSION in lib/api.ts to refresh everything at once.
 export const revalidate = 21600;
 
 export const metadata: Metadata = {

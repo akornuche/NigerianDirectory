@@ -7,7 +7,7 @@ import NewsFinder from '@/components/news/NewsFinder';
 import { newsApi } from '@/lib/news';
 
 
-export const revalidate = 3600;
+export const revalidate = 21600;
 export const metadata: Metadata = {
   title: 'Nigeria news, day by day: the daily digest',
   description:

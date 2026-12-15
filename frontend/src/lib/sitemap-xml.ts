@@ -23,5 +23,5 @@ export const XML_HEADERS = {
   'Content-Type': 'application/xml; charset=utf-8',
   // Served at request time (no database access during the build) and cached by
   // the CDN for an hour; a failed run is never cached.
-  'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400',
+  'Cache-Control': 'public, s-maxage=21600, stale-while-revalidate=86400',
 };
